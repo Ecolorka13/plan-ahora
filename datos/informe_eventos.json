@@ -9,7 +9,7 @@
      "url": "sitemap.xml",
      "ok": true,
      "fichas": 2729,
-     "pendientes": 2279,
+     "pendientes": 1379,
      "a_descargar": 900
     }
    ],
@@ -1380,22 +1380,22 @@
     {
      "url": "https://www.parquemineroderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "Expecting value: line 1 column 1 (char 0)"
+     "error": "HTTP Error 404: Not Found"
     },
     {
      "url": "https://www.parquemineroderiotinto.es/agenda",
-     "ok": true,
-     "eventos": 0
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     },
     {
      "url": "https://www.parquemineroderiotinto.es/eventos",
-     "ok": true,
-     "eventos": 0
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     },
     {
      "url": "https://www.parquemineroderiotinto.es/es/agenda",
-     "ok": true,
-     "eventos": 0
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     },
     {
      "url": "https://www.parquemineroderiotinto.es/?post_type=tribe_events&ical=1&eventDisplay=list",
