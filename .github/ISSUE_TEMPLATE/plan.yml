@@ -1,0 +1,53 @@
+name: Añadir un plan
+description: Un evento o sitio que has visto (por ejemplo en Instagram) para que salga en PLAN AHORA.
+title: "Plan: "
+labels: ["plan"]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: ¿Qué es?
+      options:
+        - Evento con fecha
+        - Sitio para visitar (sin fecha)
+    validations:
+      required: true
+  - type: input
+    id: titulo
+    attributes:
+      label: Nombre
+      placeholder: "Feria de la castaña"
+    validations:
+      required: true
+  - type: input
+    id: municipio
+    attributes:
+      label: Pueblo
+      placeholder: "Galaroza"
+    validations:
+      required: true
+  - type: input
+    id: fecha
+    attributes:
+      label: Fecha (si es un evento)
+      description: "Día/mes/año. Si dura varios días: 5/12/2026 - 8/12/2026"
+      placeholder: "5/12/2026"
+  - type: input
+    id: hora
+    attributes:
+      label: Hora (opcional)
+      placeholder: "20:30"
+  - type: input
+    id: lugar
+    attributes:
+      label: Sitio exacto (opcional)
+      placeholder: "Plaza del Ayuntamiento"
+  - type: input
+    id: enlace
+    attributes:
+      label: Enlace donde lo viste (opcional)
+      placeholder: "https://..."
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Notas (opcional)

@@ -1,25 +1,26 @@
-/* PLAN AHORA · app sin servidor: lee los JSON del repositorio y calcula tiempo y distancia en el móvil. */
+/* PLAN AHORA · app sin servidor: lee los JSON del repositorio y calcula tiempo, luz y distancia en el móvil. */
 (function () {
   'use strict';
 
   const CASA = { lat: 37.90125, lon: -6.79731, nombre: 'Casas Rurales Antigua Estación' };
   const COLORES = {
-    visitar: '#b5542d', comer: '#c8901a', ruta: '#2f6b3a', museo: '#6a4fa3', naturaleza: '#2f7fa8', evento: '#d23a5a', anual: '#e58aa0'
+    visitar: '#b5542d', comer: '#c8901a', ruta: '#2f6b3a', museo: '#6a4fa3', naturaleza: '#2f7fa8',
+    evento: '#d23a5a', foto: '#e0a100', especial: '#7a3fb0'
   };
   const NOMBRES_CAT = { todo: 'Todo', visitar: 'Visitar', comer: 'Comer', ruta: 'Rutas', museo: 'Museos', naturaleza: 'Naturaleza' };
   const POR_PAGINA = 60;
+  const URL_ANADIR = 'https://github.com/Ecolorka13/plan-ahora/issues/new?template=plan.yml&title=Plan%3A%20';
 
   const estado = {
     km: Number(guardado('km')) || 30,
-    tab: guardado('tab') || 'siempre',
+    tab: guardado('tab') === 'siempre' ? 'siempre' : 'hoy',
     cat: 'todo',
     siempre: [],
     eventos: [],
-    anuales: [],
     actualizado: {},
-    pronostico: {},   // fecha -> {icono, max, min}
-    mostrados: POR_PAGINA,
-    sel: null
+    tiempo: null,      // datos de Open-Meteo
+    pronostico: {},    // fecha -> {icono, max, min, lluvia}
+    mostrados: POR_PAGINA
   };
 
   function guardado(k) { try { return localStorage.getItem('pa-' + k); } catch (e) { return null; } }
@@ -36,18 +37,28 @@
   // ---------- utilidades ----------
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const hoyISO = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
+  const isoLocal = (d) => new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  const hoyISO = () => isoLocal(new Date());
+  const masDias = (iso, n) => isoLocal(new Date(Date.parse(iso + 'T12:00:00') + n * 86400000));
   const fechaCorta = (iso) => { if (!iso) return ''; const [y, m, d] = iso.slice(0, 10).split('-'); return `${d}/${m}/${y}`; };
-  const urlSegura = (u) => /^https?:\/\//i.test(u || '') && !/instagram\.com|facebook\.com/i.test(u) ? u : null;
+  // enlaces a redes solo en los planes que añades tú a mano
+  const urlSegura = (u, manual) => /^https?:\/\//i.test(u || '') && (manual || !/instagram\.com|facebook\.com/i.test(u)) ? u : null;
   const fmtKm = (k) => (k < 10 ? k.toFixed(1).replace('.', ',') : Math.round(k)) + ' km';
+  const hhmm = (iso) => iso ? iso.slice(11, 16) : '';
+  const sumarMin = (iso, m) => { const d = new Date(iso); d.setMinutes(d.getMinutes() + m); return d.toTimeString().slice(0, 5); };
 
   function nombreDia(iso) {
     const hoy = hoyISO();
-    const man = new Date(Date.parse(hoy + 'T12:00:00') + 86400000).toISOString().slice(0, 10);
     if (iso === hoy) return 'Hoy';
-    if (iso === man) return 'Mañana';
-    const d = new Date(iso + 'T12:00:00');
-    return d.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+    if (iso === masDias(hoy, 1)) return 'Mañana';
+    return new Date(iso + 'T12:00:00').toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+  }
+
+  // último día de "este finde": el domingo que viene (o hoy si es domingo)
+  function finDeFinde() {
+    const hoy = new Date();
+    const dia = hoy.getDay(); // 0 domingo
+    return masDias(hoyISO(), dia === 0 ? 0 : 7 - dia);
   }
 
   async function cargarJSON(ruta) {
@@ -58,11 +69,41 @@
     } catch (e) { return null; }
   }
 
+  // ---------- horario de OpenStreetMap: ¿abierto ahora? (formatos sencillos) ----------
+  const DIAS = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
+  function abiertoAhora(oh) {
+    if (!oh) return null;
+    if (/24\/7/.test(oh)) return true;
+    const ahora = new Date(), dia = ahora.getDay(), min = ahora.getHours() * 60 + ahora.getMinutes();
+    let resultado = null;
+    for (const regla of oh.split(';').map((r) => r.trim()).filter(Boolean)) {
+      const m = regla.match(/^((?:(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?,?)+)?\s*(.*)$/);
+      if (!m) return null;
+      const diasTxt = m[1], horas = m[2].trim();
+      let aplica = !diasTxt;
+      if (diasTxt) {
+        for (const tramo of diasTxt.split(',').filter(Boolean)) {
+          const [a, b] = tramo.split('-').map((x) => DIAS.indexOf(x));
+          if (b === undefined) { if (a === dia) aplica = true; }
+          else if (a <= b ? dia >= a && dia <= b : dia >= a || dia <= b) aplica = true;
+        }
+      }
+      if (/^(PH|SH)/.test(regla)) continue;
+      if (!aplica) continue;
+      if (/off|closed/i.test(horas)) { resultado = false; continue; }
+      const franjas = [...horas.matchAll(/(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})/g)];
+      if (!franjas.length) return null;
+      resultado = franjas.some((f) => {
+        const ini = +f[1] * 60 + +f[2]; let fin = +f[3] * 60 + +f[4]; if (fin <= ini) fin += 1440;
+        return min >= ini && min < fin;
+      });
+    }
+    return resultado === null && /^(?:(?:Mo|Tu|We|Th|Fr|Sa|Su)[-,]?)+\s/.test(oh) ? false : resultado;
+  }
+
   // ---------- mapa ----------
   const mapa = L.map('mapa', { zoomControl: false, attributionControl: true }).setView([CASA.lat, CASA.lon], 10);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 18, attribution: '&copy; OpenStreetMap'
-  }).addTo(mapa);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap' }).addTo(mapa);
   const iconoCasa = L.divIcon({
     className: '', iconSize: [30, 30], iconAnchor: [15, 15],
     html: '<div style="width:30px;height:30px;border-radius:50%;background:#2f6b3a;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-size:15px">🏡</div>'
@@ -78,28 +119,83 @@
     if (ajustar) mapa.fitBounds(circulo.getBounds(), { padding: [6, 6] });
   }
 
-  // ---------- tiempo (Open-Meteo, en el móvil) ----------
+  // ---------- tiempo y luz (Open-Meteo, en el móvil) ----------
   const WMO = (c) => c === 0 ? ['☀️', 'Despejado'] : c <= 2 ? ['🌤️', 'Poco nuboso'] : c === 3 ? ['☁️', 'Nublado']
     : c <= 48 ? ['🌫️', 'Niebla'] : c <= 57 ? ['🌦️', 'Llovizna'] : c <= 67 ? ['🌧️', 'Lluvia'] : c <= 77 ? ['🌨️', 'Nieve']
     : c <= 82 ? ['🌦️', 'Chubascos'] : c <= 86 ? ['🌨️', 'Nieve'] : ['⛈️', 'Tormenta'];
 
   async function cargarTiempo() {
     const url = `https://api.open-meteo.com/v1/forecast?latitude=${CASA.lat}&longitude=${CASA.lon}` +
-      '&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max' +
-      '&timezone=Europe%2FMadrid&forecast_days=16';
+      '&current=temperature_2m,weather_code,cloud_cover,is_day' +
+      '&hourly=cloud_cover,weather_code,precipitation_probability,visibility' +
+      '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,sunrise,sunset' +
+      '&timezone=Europe%2FMadrid&past_days=1&forecast_days=16';
     const d = await cargarJSON(url);
     if (!d || !d.current) { $('#tiempo').textContent = 'Almonaster la Real'; return; }
+    estado.tiempo = d;
+    const i = d.daily.time.indexOf(hoyISO());
     const [ico, txt] = WMO(d.current.weather_code);
-    const max = Math.round(d.daily.temperature_2m_max[0]), min = Math.round(d.daily.temperature_2m_min[0]);
+    const max = Math.round(d.daily.temperature_2m_max[i]), min = Math.round(d.daily.temperature_2m_min[i]);
     $('#tiempo').textContent = `${ico} ${Math.round(d.current.temperature_2m)}° ${txt} · ${min}°/${max}° en la casa`;
-    d.daily.time.forEach((f, i) => {
+    d.daily.time.forEach((f, k) => {
       estado.pronostico[f] = {
-        icono: WMO(d.daily.weather_code[i])[0],
-        max: Math.round(d.daily.temperature_2m_max[i]), min: Math.round(d.daily.temperature_2m_min[i]),
-        lluvia: d.daily.precipitation_probability_max ? d.daily.precipitation_probability_max[i] : null
+        icono: WMO(d.daily.weather_code[k])[0],
+        max: Math.round(d.daily.temperature_2m_max[k]), min: Math.round(d.daily.temperature_2m_min[k]),
+        lluvia: d.daily.precipitation_probability_max ? d.daily.precipitation_probability_max[k] : null
       };
     });
-    if (estado.tab === 'eventos') pintarLista();
+    if (estado.tab === 'hoy') pintarTodo(false);
+  }
+
+  // Situación de hoy para sugerir planes y fotos
+  function situacionHoy() {
+    const d = estado.tiempo;
+    if (!d) return null;
+    const hoy = hoyISO(), i = d.daily.time.indexOf(hoy);
+    const horaAhora = new Date().getHours();
+    const idxHora = d.hourly.time.findIndex((t) => t.startsWith(hoy) && +t.slice(11, 13) === horaAhora);
+    const atardecer = d.daily.sunset[i], amanecer = d.daily.sunrise[i];
+    const hAtard = +atardecer.slice(11, 13);
+    const idxAtard = d.hourly.time.findIndex((t) => t.startsWith(hoy) && +t.slice(11, 13) === hAtard);
+    const llueveAhora = d.current.weather_code >= 51;
+    const probLluvia = idxHora >= 0 ? Math.max(...d.hourly.precipitation_probability.slice(idxHora, idxHora + 4).map((x) => x || 0)) : 0;
+    const lluviaAyer = i > 0 ? d.daily.precipitation_sum[i - 1] : 0;
+    const nieblaHoy = d.hourly.weather_code.slice(Math.max(0, idxHora - 2), idxHora + 3).some((c) => c === 45 || c === 48);
+    return {
+      lluvioso: llueveAhora || probLluvia >= 60,
+      nubesAtardecer: idxAtard >= 0 ? d.hourly.cloud_cover[idxAtard] : d.current.cloud_cover,
+      nubesAhora: d.current.cloud_cover,
+      lluviaAyer, nieblaHoy, amanecer, atardecer,
+      esDeDia: !!d.current.is_day,
+      despejadoNoche: d.daily.weather_code[i] <= 1
+    };
+  }
+
+  // Consejo de fotografía de hoy (hora dorada / azul y tipo de luz)
+  function consejoFoto(s) {
+    const doradaIni = sumarMin(s.atardecer, -50), azulFin = sumarMin(s.atardecer, 30);
+    const doradaMan = sumarMin(s.amanecer, 50);
+    let luz, tipos;
+    if (s.nieblaHoy || (s.lluviaAyer >= 2 && s.nubesAhora < 80)) {
+      luz = 'Niebla o humedad tras la lluvia: pueblos y castillos entre brumas y bosques de castaños con ambiente.';
+      tipos = ['Castillo', 'Mirador', 'Fortaleza', 'Monasterio', 'Cumbre'];
+    } else if (s.lluvioso) {
+      luz = 'Día de lluvia: reflejos en calles empedradas, fuentes y cascadas con caudal, y retratos con luz suave.';
+      tipos = ['Fuente', 'Cascada', 'Puente histórico', 'Molino de agua', 'Monumento'];
+    } else if (s.nubesAtardecer >= 20 && s.nubesAtardecer <= 70) {
+      luz = 'Nubes sueltas a la hora de la puesta: buen cielo con color. Busca un mirador orientado al oeste.';
+      tipos = ['Mirador', 'Cumbre', 'Castillo'];
+    } else if (s.nubesAtardecer > 70) {
+      luz = 'Cielo cubierto: luz suave y sin sombras duras, ideal para bosque, agua y detalles.';
+      tipos = ['Cascada', 'Fuente', 'Cueva', 'Puente histórico', 'Ruinas'];
+    } else {
+      luz = 'Cielo limpio: luz dura a mediodía, mejor en la hora dorada. Noche despejada para estrellas (Reserva Starlight de Sierra Morena).';
+      tipos = ['Mirador', 'Cumbre', 'Castillo', 'Ruinas'];
+    }
+    return {
+      texto: `🌅 Hora dorada ${hhmm(s.amanecer)}–${doradaMan} y ${doradaIni}–${hhmm(s.atardecer)} · 🌆 hora azul ${hhmm(s.atardecer)}–${azulFin}`,
+      luz, tipos
+    };
   }
 
   // ---------- datos ----------
@@ -108,29 +204,55 @@
     const conDist = (p) => (p.lat != null && p.lon != null) ? Object.assign(p, { km: distancia(CASA, p) }) : Object.assign(p, { km: null });
 
     estado.siempre = ((s && s.planes) || []).concat(((m && m.planes) || []).map((p, i) => Object.assign({
-      id: 'manual-p' + i, categoria: 'visitar', tipo: 'Plan añadido a mano', fuente: 'Añadido a mano'
-    }, p))).filter((p) => p.lat != null).map(conDist);
+      id: 'manual-p' + i, categoria: 'visitar', tipo: 'Añadido a mano', fuente: 'Añadido a mano', manual: true
+    }, p, { manual: true }))).filter((p) => p.lat != null).map(conDist);
 
     const hoy = hoyISO();
     estado.eventos = ((e && e.eventos) || []).concat(((m && m.eventos) || []).map((p, i) => Object.assign({
       id: 'manual-e' + i, fuente: 'Añadido a mano'
-    }, p))).filter((ev) => ev.inicio && (ev.fin || ev.inicio).slice(0, 10) >= hoy).map(conDist)
+    }, p, { manual: true }))).filter((ev) => ev.inicio && (ev.fin || ev.inicio).slice(0, 10) >= hoy).map(conDist)
       .sort((a, b) => a.inicio.localeCompare(b.inicio));
-    estado.anuales = ((e && e.anuales) || []).map((a) => Object.assign(a, { anual: true })).map(conDist);
 
-    estado.actualizado = { siempre: s && s.actualizado, eventos: e && e.actualizado };
+    estado.especiales = ((e && e.especiales) || []).filter((ev) => ev.inicio && (ev.fin || ev.inicio).slice(0, 10) >= hoy).map(conDist);
+    estado.actualizado = { siempre: s && s.actualizado, hoy: e && e.actualizado };
     pintarTodo(false);
   }
 
-  // ---------- filtrado ----------
-  function visibles() {
-    if (estado.tab === 'siempre') {
-      return estado.siempre.filter((p) => p.km <= estado.km && (estado.cat === 'todo' || p.categoria === estado.cat))
-        .sort((a, b) => a.km - b.km);
+  // ---------- qué se ve en cada pestaña ----------
+  const dentro = (p) => p.km == null || p.km <= estado.km;
+
+  function eventosHoy() {
+    const hoy = hoyISO(), fin = finDeFinde();
+    const proximos = [], masAdelante = [];
+    estado.eventos.filter(dentro).forEach((ev) => {
+      (ev.inicio.slice(0, 10) <= fin ? proximos : masAdelante).push(ev);
+    });
+    return { proximos, masAdelante, hoy, fin };
+  }
+
+  // Planes de "Siempre" que encajan hoy: según el tiempo y si están abiertos
+  function sugerencias(s) {
+    const cerca = estado.siempre.filter((p) => p.km <= estado.km && abiertoAhora(p.horario) !== false);
+    const elegir = (filtro, n) => cerca.filter(filtro).sort((a, b) => a.km - b.km).slice(0, n);
+    const lluvia = s && s.lluvioso;
+    const grupos = lluvia
+      ? [['Con lluvia, bajo techo', elegir((p) => p.categoria === 'museo' || /Cueva|Monasterio|Templo|Mina/.test(p.tipo), 4)]]
+      : [['Para visitar', elegir((p) => p.categoria === 'museo' || ['Castillo', 'Fortaleza', 'Monasterio', 'Yacimiento arqueológico', 'Lugar de interés'].includes(p.tipo), 3)],
+         ['Para andar', elegir((p) => p.categoria === 'ruta' || ['Mirador', 'Cascada', 'Espacio natural', 'Área de picnic'].includes(p.tipo), 3)]];
+    grupos.push(['Para comer', elegir((p) => p.categoria === 'comer' && p.tipo === 'Restaurante', 3)]);
+    return grupos.filter(([, l]) => l.length);
+  }
+
+  function sitiosFoto(consejo) {
+    const cand = estado.siempre.filter((p) => p.km <= estado.km && consejo.tipos.includes(p.tipo));
+    // variedad: uno de cada tipo, lo más cerca posible
+    const vistos = new Set(), out = [];
+    for (const p of cand.sort((a, b) => a.km - b.km)) {
+      if (vistos.has(p.tipo) && out.length < 2) continue;
+      vistos.add(p.tipo); out.push(p);
+      if (out.length >= 3) break;
     }
-    // eventos sin coordenadas se muestran igualmente (son de la zona)
-    return estado.eventos.filter((ev) => ev.km == null || ev.km <= estado.km)
-      .concat(estado.anuales.filter((a) => a.km <= estado.km));
+    return out;
   }
 
   // ---------- pintar ----------
@@ -152,44 +274,40 @@
 
   function pintarCuentas() {
     $('#n-siempre').textContent = estado.siempre.filter((p) => p.km <= estado.km).length || '';
-    $('#n-eventos').textContent = (estado.eventos.filter((ev) => ev.km == null || ev.km <= estado.km).length +
-      estado.anuales.filter((a) => a.km <= estado.km).length) || '';
+    $('#n-hoy').textContent = eventosHoy().proximos.length || '';
   }
 
-  function pintarMapa(lista) {
+  function pintarMapa(puntos) {
     capa.clearLayers();
     marcadores.clear();
-    lista.forEach((p) => {
-      if (p.lat == null) return;
-      const color = p.anual ? COLORES.anual : estado.tab === 'eventos' ? COLORES.evento : (COLORES[p.categoria] || COLORES.visitar);
+    puntos.forEach(({ p, color, sub }) => {
+      if (p.lat == null || marcadores.has(p.id)) return;
       const m = L.circleMarker([p.lat, p.lon], { radius: 6, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
-      const titulo = p.nombre || p.titulo;
-      const sub = p.anual ? 'Suele ser en ' + p.mes : estado.tab === 'eventos' ? nombreDia(p.inicio.slice(0, 10)) + (p.todo_el_dia || p.inicio.length < 11 ? '' : ' · ' + p.inicio.slice(11, 16)) : p.tipo;
-      m.bindPopup(`<b>${esc(titulo)}</b><br>${esc(sub)} · ${fmtKm(p.km)}`);
+      m.bindPopup(`<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ' · ' + fmtKm(p.km) : ''}`);
       m.on('click', () => seleccionar(p.id, false));
       m.addTo(capa);
       marcadores.set(p.id, m);
     });
   }
 
-  function enlaceLlegar(p) {
-    return p.lat != null ? `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}` : null;
-  }
+  const enlaceLlegar = (p) => p.lat != null ? `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}` : null;
 
-  function tarjetaSiempre(p) {
-    const color = COLORES[p.categoria] || COLORES.visitar;
+  function tarjetaSiempre(p, extra) {
+    const color = extra && extra.color || COLORES[p.categoria] || COLORES.visitar;
     const det = [];
+    if (extra && extra.nota) det.push(extra.nota);
     if (p.descripcion) det.push(esc(p.descripcion));
-    if (p.horario) det.push('🕒 ' + esc(p.horario));
+    const ab = abiertoAhora(p.horario);
+    if (p.horario) det.push((ab === true ? '<b class="abierto">Abierto ahora</b> · ' : '') + '🕒 ' + esc(p.horario));
     if (p.cocina) det.push('🍽️ ' + esc(p.cocina.replace(/;/g, ', ').replace(/_/g, ' ')));
     if (p.distancia_ruta) det.push('🥾 ' + esc(p.distancia_ruta) + (/km/i.test(p.distancia_ruta) ? '' : ' km'));
     if (p.altura) det.push('⛰️ ' + esc(p.altura) + ' m');
     const acc = [];
     const ll = enlaceLlegar(p); if (ll) acc.push(`<a href="${ll}" target="_blank" rel="noopener">Cómo llegar</a>`);
-    const web = urlSegura(p.web); if (web) acc.push(`<a href="${esc(web)}" target="_blank" rel="noopener">Web</a>`);
+    const web = urlSegura(p.web || (p.manual && p.url)); if (web) acc.push(`<a href="${esc(web)}" target="_blank" rel="noopener">Web</a>`);
     if (p.telefono) acc.push(`<a href="tel:${esc(p.telefono.split(/[;,]/)[0].replace(/\s/g, ''))}">Llamar</a>`);
     if (p.wikipedia) { const [lang, t] = p.wikipedia.includes(':') ? p.wikipedia.split(/:(.+)/) : ['es', p.wikipedia]; acc.push(`<a href="https://${esc(lang)}.wikipedia.org/wiki/${encodeURIComponent(t)}" target="_blank" rel="noopener">Wikipedia</a>`); }
-    const fuente = urlSegura(p.fuente_url) ? `<a href="${esc(p.fuente_url)}" target="_blank" rel="noopener">${esc(p.fuente)}</a>` : esc(p.fuente || '');
+    const fuente = urlSegura(p.fuente_url, p.manual) ? `<a href="${esc(p.fuente_url)}" target="_blank" rel="noopener">${esc(p.fuente)}</a>` : esc(p.fuente || '');
     return `<article class="plan" data-id="${esc(p.id)}" style="--c:${color}">
       <div class="fila"><h3>${esc(p.nombre)}</h3><span class="km">${fmtKm(p.km)}</span></div>
       <div class="meta">${esc(p.tipo || '')}${p.localidad ? ' · ' + esc(p.localidad) : ''}</div>
@@ -199,71 +317,106 @@
     </article>`;
   }
 
-  function tarjetaEvento(ev) {
-    const dia = ev.inicio.slice(0, 10);
+  function tarjetaEvento(ev, color) {
+    const dia = ev.inicio.slice(0, 10), hoy = hoyISO();
     const hora = ev.todo_el_dia || ev.inicio.length < 11 ? 'Todo el día' : ev.inicio.slice(11, 16) + (ev.fin && ev.fin.length > 10 && ev.fin.slice(0, 10) === dia ? '–' + ev.fin.slice(11, 16) : '');
-    const varios = ev.fin && ev.fin.slice(0, 10) !== dia ? ` · hasta el ${fechaCorta(ev.fin)}` : '';
-    const p = estado.pronostico[dia < hoyISO() ? hoyISO() : dia];
+    const varios = ev.fin && ev.fin.slice(0, 10) !== dia ? (dia < hoy ? ` · hasta el ${fechaCorta(ev.fin)}` : ` · hasta el ${fechaCorta(ev.fin)}`) : '';
+    const p = estado.pronostico[dia < hoy ? hoy : dia];
     const pron = p ? `<span class="pron">${p.icono} ${p.min}°/${p.max}°${p.lluvia != null && p.lluvia >= 30 ? ' · 💧' + p.lluvia + '%' : ''}</span>` : '';
     const acc = [];
     const ll = enlaceLlegar(ev); if (ll) acc.push(`<a href="${ll}" target="_blank" rel="noopener">Cómo llegar</a>`);
-    const u = urlSegura(ev.url); if (u) acc.push(`<a href="${esc(u)}" target="_blank" rel="noopener">Más información</a>`);
-    const fuente = urlSegura(ev.fuente_url) ? `<a href="${esc(ev.fuente_url)}" target="_blank" rel="noopener">${esc(ev.fuente)}</a>` : esc(ev.fuente || '');
-    return `<article class="plan" data-id="${esc(ev.id)}" style="--c:${COLORES.evento}">
+    const u = urlSegura(ev.url, ev.manual); if (u) acc.push(`<a href="${esc(u)}" target="_blank" rel="noopener">Más información</a>`);
+    const fuente = urlSegura(ev.fuente_url, ev.manual) ? `<a href="${esc(ev.fuente_url)}" target="_blank" rel="noopener">${esc(ev.fuente)}</a>` : esc(ev.fuente || '');
+    return `<article class="plan" data-id="${esc(ev.id)}" style="--c:${color || COLORES.evento}">
       <div class="fila"><h3>${esc(ev.titulo)}</h3>${ev.km != null ? `<span class="km">${fmtKm(ev.km)}</span>` : ''}</div>
-      <div class="fila"><div class="meta">${esc(hora)}${varios}${ev.municipio ? ' · ' + esc(ev.municipio) : ''}</div>${pron}</div>
+      <div class="fila"><div class="meta">${color ? esc(nombreDia(dia < hoy ? hoy : dia)) + ' · ' : ''}${esc(hora)}${varios}${ev.municipio ? ' · ' + esc(ev.municipio) : ''}</div>${pron}</div>
       ${ev.lugar && ev.lugar !== ev.municipio ? `<div class="meta">📍 ${esc(ev.lugar)}</div>` : ''}
       ${ev.descripcion ? `<div class="detalle">${esc(ev.descripcion)}</div>` : ''}
+      ${ev.por_que ? `<div class="detalle">✨ <b>${esc(ev.por_que)}</b></div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
       <div class="fuente">Fuente: ${fuente} · verificado ${fechaCorta(ev.verificado)}</div>
     </article>`;
   }
 
-  function tarjetaAnual(a) {
-    const acc = [];
-    const ll = enlaceLlegar(a); if (ll) acc.push(`<a href="${ll}" target="_blank" rel="noopener">Cómo llegar</a>`);
-    const u = urlSegura(a.url); if (u) acc.push(`<a href="${esc(u)}" target="_blank" rel="noopener">Más información</a>`);
-    const aprox = new Date(a.proxima_aprox + 'T12:00:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long' });
-    return `<article class="plan" data-id="${esc(a.id)}" style="--c:${COLORES.anual}">
-      <div class="fila"><h3>${esc(a.titulo)}</h3><span class="km">${fmtKm(a.km)}</span></div>
-      <div class="meta">Suele ser en <b>${esc(a.mes)}</b> (hacia el ${esc(aprox)}${a.dias > 1 ? ', ' + a.dias + ' días' : ''}) · fecha por confirmar${a.municipio ? ' · ' + esc(a.municipio) : ''}</div>
-      ${a.descripcion ? `<div class="detalle">${esc(a.descripcion)}</div>` : ''}
-      ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
-      <div class="fuente">Fuente: <a href="${esc(a.fuente_url)}" target="_blank" rel="noopener">${esc(a.fuente)}</a> · verificado ${fechaCorta(a.verificado)}</div>
-    </article>`;
+  function listaPorDias(lista, desde) {
+    let html = '', diaActual = '';
+    lista.forEach((ev) => {
+      const d = ev.inicio.slice(0, 10) < desde ? desde : ev.inicio.slice(0, 10);
+      if (d !== diaActual) { diaActual = d; html += `<div class="dia">${esc(nombreDia(d))}</div>`; }
+      html += tarjetaEvento(ev);
+    });
+    return html;
+  }
+
+  function pintarHoy() {
+    const { proximos, masAdelante, hoy, fin } = eventosHoy();
+    const s = situacionHoy();
+    const puntos = [];
+    let html = '';
+    const esFinde = [0, 5, 6].includes(new Date().getDay());
+    html += `<h2 class="seccion">${esFinde ? 'Hoy y este fin de semana' : 'Hoy y hasta el domingo'}</h2>`;
+    if (proximos.length) {
+      html += listaPorDias(proximos, hoy);
+      proximos.forEach((ev) => puntos.push({ p: ev, color: COLORES.evento, sub: nombreDia(ev.inicio.slice(0, 10) < hoy ? hoy : ev.inicio.slice(0, 10)) }));
+    } else {
+      html += '<p class="vacio">No hay eventos publicados para estos días. Aquí tienes planes que encajan con hoy 👇</p>';
+    }
+
+    // lo excepcional, aunque esté a 100 km
+    const especiales = estado.especiales || [];
+    if (especiales.length) {
+      html += '<h2 class="seccion">✨ Merece el viaje</h2><p class="nota">Algo especial a menos de 100 km, aunque quede fuera de tu radio.</p>';
+      html += especiales.map((ev) => tarjetaEvento(ev, COLORES.especial)).join('');
+      especiales.forEach((ev) => puntos.push({ p: ev, color: COLORES.especial, sub: '✨ Merece el viaje · ' + nombreDia(ev.inicio.slice(0, 10) < hoy ? hoy : ev.inicio.slice(0, 10)) }));
+    }
+
+    // rincón del fotógrafo
+    if (s) {
+      const c = consejoFoto(s);
+      const sitios = sitiosFoto(c);
+      html += `<h2 class="seccion">📷 Fotos hoy</h2><div class="foto"><div>${esc(c.texto)}</div><div class="meta">${esc(c.luz)}</div></div>`;
+      html += sitios.map((p) => tarjetaSiempre(p, { color: COLORES.foto, nota: '📷 <b>Buen sitio para fotos hoy</b>' })).join('');
+      sitios.forEach((p) => puntos.push({ p, color: COLORES.foto, sub: '📷 Fotos hoy · ' + p.tipo }));
+    }
+
+    // planes que encajan hoy
+    const grupos = sugerencias(s);
+    if (grupos.length) {
+      html += `<h2 class="seccion">Planes para hoy${s && s.lluvioso ? ' (con lluvia)' : ''}</h2>`;
+      grupos.forEach(([titulo, lista]) => {
+        html += `<div class="dia">${esc(titulo)}</div>` + lista.map((p) => tarjetaSiempre(p)).join('');
+        lista.forEach((p) => puntos.push({ p, color: COLORES[p.categoria] || COLORES.visitar, sub: p.tipo }));
+      });
+    }
+
+    if (masAdelante.length) {
+      html += `<details class="despues"><summary>Más adelante (${masAdelante.length})</summary>${listaPorDias(masAdelante, masDias(fin, 1))}</details>`;
+    }
+    html += `<a class="anadir" href="${URL_ANADIR}" target="_blank" rel="noopener">＋ Añadir un plan que he visto</a>`;
+    $('#lista').innerHTML = html;
+    return puntos;
+  }
+
+  function pintarSiempre() {
+    const lista = estado.siempre.filter((p) => p.km <= estado.km && (estado.cat === 'todo' || p.categoria === estado.cat)).sort((a, b) => a.km - b.km);
+    $('#lista').innerHTML = !lista.length
+      ? '<p class="vacio">Cargando planes…</p>'
+      : lista.slice(0, estado.mostrados).map((p) => tarjetaSiempre(p)).join('') +
+        (lista.length > estado.mostrados ? `<button class="mas" id="mas">Ver más (${lista.length - estado.mostrados})</button>` : '');
+    return lista.map((p) => ({ p, color: COLORES[p.categoria] || COLORES.visitar, sub: p.tipo }));
+  }
+
+  function pintarPie() {
+    const act = estado.actualizado[estado.tab];
+    $('#pie').innerHTML = (act ? `Datos revisados el ${fechaCorta(act)} · se actualizan cada jueves. ` : '') +
+      (estado.tab === 'siempre' ? 'Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.' : 'Agendas oficiales, prensa y lo que añades tú.') +
+      ' Tiempo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.';
   }
 
   function pintarLista() {
-    const lista = visibles();
-    const cont = $('#lista');
-    if (!lista.length) {
-      cont.innerHTML = estado.tab === 'siempre'
-        ? '<p class="vacio">Todavía no hay planes descargados. Se cargan solos en unos minutos.</p>'
-        : '<p class="vacio">Ahora mismo no hay eventos publicados en las agendas oficiales de la zona para las próximas semanas.<br>Se revisan cada jueves por la mañana.</p>';
-    } else if (estado.tab === 'siempre') {
-      cont.innerHTML = lista.slice(0, estado.mostrados).map(tarjetaSiempre).join('') +
-        (lista.length > estado.mostrados ? `<button class="mas" id="mas">Ver más (${lista.length - estado.mostrados})</button>` : '');
-    } else {
-      let html = '', diaActual = '';
-      const hoy = hoyISO();
-      const conFecha = lista.filter((x) => !x.anual), anuales = lista.filter((x) => x.anual);
-      if (!conFecha.length) html += '<p class="vacio">No hay eventos con fecha publicados para las próximas semanas.</p>';
-      conFecha.forEach((ev) => {
-        const d = ev.inicio.slice(0, 10) < hoy ? hoy : ev.inicio.slice(0, 10);
-        if (d !== diaActual) { diaActual = d; html += `<div class="dia">${esc(nombreDia(d))}</div>`; }
-        html += tarjetaEvento(ev);
-      });
-      if (anuales.length) {
-        html += '<div class="dia">Fiestas y ferias del año</div><p class="nota">Se celebran cada año. La fecha es la habitual: confírmala antes de ir.</p>';
-        html += anuales.map(tarjetaAnual).join('');
-      }
-      cont.innerHTML = html;
-    }
-    const act = estado.actualizado[estado.tab];
-    $('#pie').innerHTML = (act ? `Datos revisados el ${fechaCorta(act)} · se actualizan cada jueves. ` : '') +
-      (estado.tab === 'siempre' ? 'Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.' : 'Agendas oficiales de ayuntamientos y turismo.') +
-      ' Tiempo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.';
-    return lista;
+    const puntos = estado.tab === 'hoy' ? pintarHoy() : pintarSiempre();
+    pintarPie();
+    return puntos;
   }
 
   function pintarTodo(ajustar) {
@@ -271,20 +424,18 @@
     pintarControles();
     pintarCuentas();
     dibujarRadio(ajustar);
-    const lista = pintarLista();
-    pintarMapa(lista);
+    pintarMapa(pintarLista());
   }
 
   function seleccionar(id, desdeLista) {
-    estado.sel = id;
     document.querySelectorAll('.plan.sel').forEach((e) => e.classList.remove('sel'));
     let el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`);
-    if (!el && !desdeLista) {
-      // está más abajo de lo mostrado: ampliar la lista
-      const i = visibles().findIndex((p) => p.id === id);
+    if (!el && !desdeLista && estado.tab === 'siempre') {
+      const i = estado.siempre.filter((p) => p.km <= estado.km && (estado.cat === 'todo' || p.categoria === estado.cat)).sort((a, b) => a.km - b.km).findIndex((p) => p.id === id);
       if (i >= 0) { estado.mostrados = i + 20; pintarLista(); el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`); }
     }
     if (el) {
+      const det = el.closest('details'); if (det) det.open = true;
       el.classList.add('sel');
       if (!desdeLista) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
@@ -306,10 +457,10 @@
     estado.cat = b.dataset.cat; $('#lista').scrollTop = 0; pintarTodo(false);
   });
   $('#lista').addEventListener('click', (e) => {
-    if (e.target.closest('a')) return;
+    if (e.target.closest('a, summary')) return;
     if (e.target.id === 'mas') {
       estado.mostrados += POR_PAGINA;
-      const y = $('#lista').scrollTop; pintarLista(); $('#lista').scrollTop = y; return;
+      const y = $('#lista').scrollTop; pintarMapa(pintarLista()); $('#lista').scrollTop = y; return;
     }
     const t = e.target.closest('.plan'); if (t) seleccionar(t.dataset.id, true);
   });

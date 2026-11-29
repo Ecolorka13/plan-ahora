@@ -9,6 +9,7 @@ Genera datos/eventos.json y datos/informe_eventos.json (qué fuente funcionó y 
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -313,6 +314,225 @@ def gemini(texto_pagina, url):
     return eventos
 
 
+import threading
+CANDADO_GEMINI = threading.Lock()
+DIAS_BUSQUEDA = 11  # de jueves a domingo de la semana siguiente
+
+
+def llamar_gemini(instruccion, buscar=False):
+    """Llama a Gemini (capa gratuita). Con buscar=True usa la búsqueda de Google y devuelve también
+    las páginas que ha consultado. Devuelve (texto, [(url, titulo), ...])."""
+    with CANDADO_GEMINI:
+        espera = 7 - (time.time() - ULTIMA_GEMINI[0])  # respetar el límite gratuito por minuto
+        if espera > 0:
+            time.sleep(espera)
+        ULTIMA_GEMINI[0] = time.time()
+        cuerpo = {"contents": [{"parts": [{"text": instruccion}]}], "generationConfig": {"temperature": 0}}
+        if buscar:
+            cuerpo["tools"] = [{"google_search": {}}]
+        else:
+            cuerpo["generationConfig"]["responseMimeType"] = "application/json"
+        r = pedir(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODELO}:generateContent?key={GEMINI_KEY}",
+                  datos=json.dumps(cuerpo), cabeceras={"Content-Type": "application/json"}, timeout=120)
+    cand = json.loads(r)["candidates"][0]
+    texto = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
+    paginas = [(c["web"].get("uri", ""), c["web"].get("title", ""))
+               for c in (cand.get("groundingMetadata") or {}).get("groundingChunks", []) if c.get("web")]
+    return texto, paginas
+
+
+def json_de_texto(texto):
+    m = re.search(r"```(?:json)?\s*(.*?)```", texto, re.S)
+    bruto = m.group(1) if m else texto[texto.find("["): texto.rfind("]") + 1]
+    try:
+        datos = json.loads(bruto)
+    except json.JSONDecodeError:
+        return []
+    if isinstance(datos, dict):
+        datos = datos.get("eventos") or datos.get("events") or []
+    return [d for d in datos if isinstance(d, dict)]
+
+
+def a_evento(e, url_defecto, extra=None):
+    ini, todo = parse_fecha(e.get("inicio"))
+    fin, _ = parse_fecha(e.get("fin"))
+    url = e.get("url") or url_defecto
+    if not url or not permitido(url):
+        url = url_defecto
+    ev = {
+        "titulo": limpiar(e.get("titulo"), 140), "inicio": ini, "fin": fin, "todo_el_dia": bool(todo),
+        "lugar": limpiar(" · ".join(x for x in (e.get("lugar"), e.get("municipio")) if x), 140),
+        "descripcion": limpiar(e.get("descripcion")), "url": url, "geo": None, "via_gemini": True,
+    }
+    ev.update(extra or {})
+    return ev
+
+
+INSTRUCCION_EVENTOS = (
+    "Solo eventos reales con fecha concreta (fiestas populares, ferias, mercados, conciertos, teatro, cine, "
+    "rutas guiadas, jornadas gastronómicas, belenes, carreras, exposiciones...). No inventes nada: si no estás "
+    "seguro de la fecha o de que se celebre, no lo incluyas. Responde SOLO con un bloque ```json con una lista "
+    "de objetos con las claves: titulo, inicio (YYYY-MM-DD o YYYY-MM-DDTHH:MM), fin (igual o null), lugar, "
+    "municipio, descripcion (una frase), url (la página donde se anuncia, o null)."
+)
+
+
+# Pueblos portugueses dentro de los 50 km (OpenStreetMap no dice el país en los nodos de lugar)
+PORTUGAL = {"barrancos", "safara", "santo aleixo da restauracao", "sobral da adica", "vila verde de ficalho",
+            "minas de aparis", "vale de vargo", "a-do-pinto", "amareleja", "pias", "serpa", "moura"}
+TAM_GRUPO = 10
+
+
+def es_portugal(nombre):
+    n = sin_acentos(nombre)
+    return n in PORTUGAL or bool(re.search(r"\baldeia\b", n))
+
+
+def grupos_de_pueblos(municipios):
+    """TODOS los pueblos a 50 km (OpenStreetMap), en grupos vecinos de ~10. Las aldeas pequeñas
+    van con su pueblo más cercano. Portugal va aparte, para preguntar en portugués."""
+    principales = [m for m in municipios if m.get("tipo") in ("town", "village")]
+    if not principales:
+        return [], []
+    aldeas = {m["nombre"]: [] for m in principales}
+    for m in municipios:
+        if m in principales:
+            continue
+        cerca = min(principales, key=lambda p: km((p["lat"], p["lon"]), (m["lat"], m["lon"])))
+        aldeas[cerca["nombre"]].append(m["nombre"])
+
+    def rumbo(m):  # ángulo desde la casa, para que cada grupo sean pueblos vecinos
+        return math.atan2(m["lat"] - CASA[0], m["lon"] - CASA[1])
+
+    def etiqueta(m):
+        a = aldeas[m["nombre"]]
+        return m["nombre"] + (f" (y sus aldeas: {', '.join(a[:8])})" if a else "")
+
+    es = sorted((m for m in principales if not es_portugal(m["nombre"])), key=rumbo)
+    pt = [m for m in principales if es_portugal(m["nombre"])]
+    grupos_es = [[etiqueta(m) for m in es[i:i + TAM_GRUPO]] for i in range(0, len(es), TAM_GRUPO)]
+    grupos_pt = [[etiqueta(m) for m in pt[i:i + TAM_GRUPO]] for i in range(0, len(pt), TAM_GRUPO)]
+    return grupos_es, grupos_pt
+
+
+def preguntar_grupo(pregunta, nota, nombre_grupo, eventos, extra=None):
+    try:
+        texto, paginas = llamar_gemini(pregunta, buscar=True)
+        lista = json_de_texto(texto)
+        # la fuente es la página que indique el propio evento o, si no, la primera que consultó Google
+        defecto = paginas[0][0] if paginas else None
+        titulo_fuente = ", ".join(sorted({t for _, t in paginas if t})[:3])
+        for e in lista:
+            d = {"fuente_web": e.get("url") or defecto, "fuente_detalle": titulo_fuente}
+            d.update(extra(e) if extra else {})
+            eventos.append(a_evento(e, defecto, d))
+        nota["intentos"].append({"url": nombre_grupo, "ok": True, "eventos": len(lista),
+                                 "paginas": [t for _, t in paginas][:8]})
+    except Exception as e:  # noqa: BLE001
+        nota["intentos"].append({"url": nombre_grupo, "ok": False, "error": str(e)[:160]})
+
+
+def fuente_busqueda(f, municipios):
+    """Pregunta a Gemini, con búsqueda de Google, qué hay en TODOS los pueblos a 50 km (también los
+    portugueses) entre hoy y el domingo de la semana que viene. Así aparecen eventos anunciados en
+    webs y prensa aunque nacieran en redes sociales."""
+    nota = {"nombre": f["nombre"], "intentos": [], "eventos": 0, "metodo": "Gemini + Google"}
+    if not GEMINI_KEY:
+        nota["intentos"].append({"url": "-", "ok": False, "error": "falta GEMINI_API_KEY"})
+        return nota, []
+    hasta = HOY + timedelta(days=DIAS_BUSQUEDA)
+    grupos_es, grupos_pt = grupos_de_pueblos(municipios)
+    eventos = []
+    for grupo in grupos_es:
+        pregunta = (
+            f"Hoy es {HOY.isoformat()}. Busca en Internet qué eventos hay entre el {HOY.isoformat()} y el "
+            f"{hasta.isoformat()} en estos pueblos de la Sierra de Huelva y alrededores (provincias de Huelva, "
+            f"Sevilla y Badajoz, España): {'; '.join(grupo)}. Mira webs de ayuntamientos, turismo, Diputación, "
+            "prensa local y agendas culturales. " + INSTRUCCION_EVENTOS)
+        preguntar_grupo(pregunta, nota, "grupo: " + "; ".join(grupo), eventos)
+    for grupo in grupos_pt:
+        pregunta = (
+            f"Hoje é {HOY.isoformat()}. Pesquisa na Internet que eventos há entre {HOY.isoformat()} e "
+            f"{hasta.isoformat()} nestas localidades do Alentejo (Portugal), junto à fronteira: {'; '.join(grupo)}. "
+            "Procura nos sites das câmaras municipais e juntas de freguesia, turismo do Alentejo, imprensa "
+            "regional e agendas culturais (festas, feiras, mercados, concertos, touradas, festivais...). "
+            "Escreve o titulo e a descricao em espanhol. " + INSTRUCCION_EVENTOS)
+        preguntar_grupo(pregunta, nota, "Portugal: " + "; ".join(grupo), eventos)
+    nota["eventos"] = len(eventos)
+    return nota, eventos
+
+
+DIAS_ESPECIALES = 18  # hasta el domingo de dentro de dos semanas, para poder organizarse
+
+
+def fuente_especiales():
+    """'Merece el viaje': 1-3 eventos de verdad excepcionales a menos de ~100 km (Portugal incluido)."""
+    nota = {"nombre": "Merece el viaje", "intentos": [], "eventos": 0, "metodo": "Gemini + Google"}
+    if not GEMINI_KEY:
+        nota["intentos"].append({"url": "-", "ok": False, "error": "falta GEMINI_API_KEY"})
+        return nota, []
+    hasta = HOY + timedelta(days=DIAS_ESPECIALES)
+    pregunta = (
+        f"Hoy es {HOY.isoformat()}. Estoy en Almonaster la Real (Sierra de Aracena, Huelva). Busca en Internet "
+        f"si entre el {HOY.isoformat()} y el {hasta.isoformat()} hay algún evento REALMENTE EXCEPCIONAL a menos de "
+        "100 km en coche: provincia de Huelva (también la costa), norte de Sevilla, sur de Badajoz y el Alentejo "
+        "portugués (Moura, Serpa, Mértola, Beja, Mourão, Barrancos...). Me refiero a lo que merece el viaje: fiestas de "
+        "interés turístico, grandes festivales, ferias famosas, recreaciones históricas, fenómenos naturales "
+        "(berrea, floración, migraciones), conciertos de primer nivel o eventos únicos que no se repiten. "
+        "Como mucho 3, ordenados de más a menos especial. Si no hay nada de verdad especial, devuelve una lista "
+        "vacía []. " + INSTRUCCION_EVENTOS.replace(
+            "url (la página donde se anuncia, o null).",
+            "url (la página donde se anuncia, o null), lat y lon (coordenadas del pueblo), "
+            "por_que (una frase de por qué merece el viaje)."))
+    eventos = []
+
+    def extra(e):
+        try:
+            return {"geo": (float(e["lat"]), float(e["lon"])), "por_que": limpiar(e.get("por_que"), 200)}
+        except (KeyError, TypeError, ValueError):
+            return {"por_que": limpiar(e.get("por_que"), 200)}
+
+    preguntar_grupo(pregunta, nota, "eventos especiales a 100 km", eventos, extra)
+    nota["eventos"] = len(eventos)
+    return nota, eventos[:3]
+
+
+def fuente_rss(f, nombres_zona):
+    """Prensa local: se leen las noticias recientes que nombran algún pueblo de la zona y Gemini
+    extrae los eventos con fecha que anuncian."""
+    nota = {"nombre": f["nombre"], "intentos": [], "eventos": 0, "metodo": "RSS + Gemini"}
+    try:
+        xml = pedir(f["url"], timeout=30)
+    except Exception as e:  # noqa: BLE001
+        nota["intentos"].append({"url": f["url"], "ok": False, "error": str(e)[:120]})
+        return nota, []
+    items = re.findall(r"<item\b.*?</item>", xml, re.S | re.I)
+    elegidas = []
+    for it in items:
+        def campo(n):
+            m = re.search(rf"<{n}[^>]*>(.*?)</{n}>", it, re.S | re.I)
+            return limpiar(re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1)), 600) if m else ""
+        titulo, desc, enlace = campo("title"), campo("description"), campo("link")
+        texto = sin_acentos(titulo + " " + desc)
+        if any(re.search(r"\b" + re.escape(n) + r"\b", texto) for n in nombres_zona):
+            elegidas.append({"titulo": titulo, "resumen": desc[:400], "url": enlace, "fecha": campo("pubDate")})
+    nota["intentos"].append({"url": f["url"], "ok": True, "noticias": len(items), "de_la_zona": len(elegidas)})
+    if not elegidas or not GEMINI_KEY:
+        return nota, []
+    pregunta = (f"Hoy es {HOY.isoformat()}. Estas son noticias recientes de la prensa local de Huelva. Extrae los "
+                f"eventos que anuncian y que ocurran entre {HOY.isoformat()} y {LIMITE.isoformat()}. Usa como url "
+                "la de la noticia. " + INSTRUCCION_EVENTOS.replace("Responde SOLO con un bloque ```json con", "Responde con")
+                + "\n\n" + json.dumps(elegidas[:40], ensure_ascii=False))
+    try:
+        texto, _ = llamar_gemini(pregunta)
+        eventos = [a_evento(e, None, {"fuente_web": e.get("url")}) for e in json_de_texto(texto)]
+    except Exception as e:  # noqa: BLE001
+        nota["intentos"].append({"url": "Gemini", "ok": False, "error": str(e)[:160]})
+        return nota, []
+    nota["eventos"] = len(eventos)
+    return nota, eventos
+
+
 def texto_visible(htm):
     htm = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", htm, flags=re.S | re.I)
     htm = re.sub(r"<(br|p|div|li|h\d|tr)[^>]*>", "\n", htm, flags=re.I)
@@ -530,8 +750,16 @@ def main():
     # nombres largos primero para que "Minas de Riotinto" gane a "Riotinto"
     nombres = sorted(por_nombre, key=len, reverse=True)
 
+    zona = [n for n in nombres if len(n) > 4]  # pueblos de la zona, para filtrar la prensa
+
     def correr(f):
-        return fuente_andalucia(f) if f["tipo"] == "andalucia" else probar_fuente(f)
+        if f["tipo"] == "andalucia":
+            return fuente_andalucia(f)
+        if f["tipo"] == "busqueda":
+            return fuente_busqueda(f, municipios)
+        if f["tipo"] == "rss":
+            return fuente_rss(f, zona)
+        return probar_fuente(f)
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         resultados = list(pool.map(correr, config["fuentes"]))
@@ -572,7 +800,8 @@ def main():
                 "todo_el_dia": e.get("todo_el_dia", False),
                 "lugar": e.get("lugar") or "", "municipio": muni or "",
                 "descripcion": e.get("descripcion") or "", "url": e.get("url") if e.get("url") and permitido(e["url"]) else e.get("fuente_web"),
-                "fuente": f["nombre"] + (" (leído con Gemini)" if e.get("via_gemini") else ""),
+                "fuente": (f["nombre"] + (" · " + e["fuente_detalle"] if e.get("fuente_detalle") else "")
+                           + (" (leído con Gemini)" if e.get("via_gemini") and f["tipo"] != "busqueda" else "")),
                 "fuente_url": e.get("fuente_web"), "verificado": fecha,
             }
             if geo:
@@ -581,13 +810,45 @@ def main():
             eventos.append(ev)
 
     eventos.sort(key=lambda e: e["inicio"])
+
+    # "Merece el viaje": hasta ~100 km, fuera del filtro de 50 km
+    nota_esp, lista_esp = fuente_especiales()
+    resultados.append((nota_esp, lista_esp))
+    especiales = []
+    for e in lista_esp:
+        if not e.get("titulo") or not e.get("inicio"):
+            continue
+        ini = date.fromisoformat(e["inicio"][:10])
+        fin = date.fromisoformat(e["fin"][:10]) if e.get("fin") else ini
+        if fin < HOY or ini > HOY + timedelta(days=DIAS_ESPECIALES + 1):
+            continue
+        geo = e.get("geo")
+        if not geo:
+            texto = sin_acentos(" ".join([e.get("lugar", ""), e["titulo"]]))
+            geo = next((por_nombre[n][:2] for n in nombres if re.search(r"\b" + re.escape(n) + r"\b", texto)), None)
+        d = round(km(CASA, geo), 1) if geo else None
+        if d is not None and d > 115:
+            continue  # Gemini se ha ido demasiado lejos
+        ev = {
+            "id": "es-" + hashlib.sha1((e["titulo"] + e["inicio"]).encode()).hexdigest()[:12],
+            "titulo": e["titulo"], "inicio": e["inicio"], "fin": e.get("fin"),
+            "todo_el_dia": e.get("todo_el_dia", False), "lugar": e.get("lugar") or "",
+            "descripcion": e.get("descripcion") or "", "por_que": e.get("por_que") or "",
+            "url": e.get("url") if e.get("url") and permitido(e["url"]) else e.get("fuente_web"),
+            "fuente": "Búsqueda web" + (" · " + e["fuente_detalle"] if e.get("fuente_detalle") else ""),
+            "fuente_url": e.get("fuente_web"), "verificado": fecha,
+        }
+        if geo:
+            ev["lat"], ev["lon"], ev["km_casa"] = round(geo[0], 5), round(geo[1], 5), d
+        especiales.append(ev)
+
     anterior = leer_json("eventos.json", {}) or {}
     if not eventos and anterior.get("eventos"):
         # si todo falla, conservar los eventos aún vigentes de la semana anterior
         eventos = [e for e in anterior["eventos"] if e.get("lat") and (e.get("fin") or e["inicio"])[:10] >= fecha]
         print("Aviso: ninguna fuente dio eventos; mantengo los vigentes anteriores.", file=sys.stderr)
 
-    guardar_json("eventos.json", {"actualizado": fecha, "eventos": eventos, "anuales": anuales(eventos, por_nombre, nombres)})
+    guardar_json("eventos.json", {"actualizado": fecha, "eventos": eventos, "especiales": especiales, "anuales": anuales(eventos, por_nombre, nombres)})
     guardar_json("informe_eventos.json", {
         "actualizado": fecha, "gemini_activo": bool(GEMINI_KEY),
         "fuentes": [n for n, _ in resultados],

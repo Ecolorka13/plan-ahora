@@ -1,5 +1,5 @@
 // Service worker mínimo: guarda la página para que abra rápido y sin conexión.
-const CACHE = 'plan-ahora-v3';
+const CACHE = 'plan-ahora-v5';
 const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'app.js', 'estilos.css', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css'];
 
 self.addEventListener('install', e => {

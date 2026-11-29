@@ -1,6 +1,35 @@
 {
-  "_ayuda": "Fuentes oficiales de eventos. 'web' = el script prueba solo iCal, The Events Calendar (WordPress) y schema.org; si hay GEMINI_API_KEY, usa Gemini en las páginas de agenda desordenadas. 'ical' y 'jsonld' = URL directa. Nunca Instagram ni Facebook. 'andalucia' = agenda oficial de andalucia.org leída desde su sitemap (schema.org).",
+  "_ayuda": "Fuentes oficiales de eventos. 'web' = el script prueba solo iCal, The Events Calendar (WordPress) y schema.org; si hay GEMINI_API_KEY, usa Gemini en las páginas de agenda desordenadas. 'ical' y 'jsonld' = URL directa. Nunca Instagram ni Facebook. 'andalucia' = agenda oficial de andalucia.org leída desde su sitemap (schema.org). 'busqueda' = Gemini con búsqueda de Google por grupos de pueblos. 'rss' = prensa local; Gemini extrae los eventos de las noticias que nombran pueblos de la zona.",
   "fuentes": [
+    {
+      "tipo": "busqueda",
+      "nombre": "Búsqueda web"
+    },
+    {
+      "tipo": "rss",
+      "nombre": "Huelva Información",
+      "url": "https://www.huelvainformacion.es/rss/provincia/"
+    },
+    {
+      "tipo": "rss",
+      "nombre": "Huelva24",
+      "url": "https://huelva24.com/feed/"
+    },
+    {
+      "tipo": "rss",
+      "nombre": "Huelva Buenas Noticias",
+      "url": "https://www.huelvabuenasnoticias.com/feed/"
+    },
+    {
+      "tipo": "rss",
+      "nombre": "Vivir Ediciones",
+      "url": "https://vivirediciones.es/feed/"
+    },
+    {
+      "tipo": "rss",
+      "nombre": "Huelva Hoy",
+      "url": "https://huelvahoy.com/feed/"
+    },
     {
       "tipo": "andalucia",
       "nombre": "Andalucía Turismo (Junta de Andalucía)",
