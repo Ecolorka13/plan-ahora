@@ -217,6 +217,31 @@ def parse_jsonld(texto, base):
     return eventos
 
 
+# ---------- listados de las webs de la Diputación de Huelva y sus ayuntamientos (OpenCms) ----------
+
+PATRON_OPENCMS = re.compile(
+    r'<time[^>]*datetime="(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})[^"]*"[^>]*>(?:(?!<time).){0,1500}?'
+    r'class="title-element[^"]*"[^>]*>\s*<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>(.{0,900})',
+    re.S | re.I)
+
+
+def parse_opencms(texto, base):
+    eventos = []
+    for dia, hora, href, titulo, resto in PATRON_OPENCMS.findall(texto):
+        if not re.search(r"evento|agenda|actividad", href, re.I):
+            continue  # en la misma página hay listados de noticias: se ignoran
+        falsa_hora = 'datetime="1970' in resto.split("title-element", 1)[0] or hora in ("00:00", "14:00")
+        resto = resto.split("title-element", 1)[0]
+        lugares = [limpiar(x, 80) for x in re.findall(r'municipio-element[^>]*>(?:\s*<span[^>]*></span>)?\s*(?:<span[^>]*>)?([^<]+)', resto)]
+        eventos.append({
+            "titulo": limpiar(titulo, 140),
+            "inicio": dia if falsa_hora else f"{dia}T{hora}", "fin": None, "todo_el_dia": falsa_hora,
+            "lugar": " · ".join(x for x in lugares if x), "descripcion": "",
+            "url": urljoin(base, html.unescape(href)), "geo": None,
+        })
+    return eventos
+
+
 # ---------- WordPress The Events Calendar ----------
 
 def parse_tribe(texto, base):
@@ -347,6 +372,8 @@ def probar_fuente(f):
                 ruta = dest[len(base_ok):] if dest.startswith(base_ok) else None
                 if ruta and ruta not in paginas:
                     paginas.append(ruta)
+        # primero las páginas que suelen ser la agenda de verdad
+        paginas.sort(key=lambda r: 0 if re.search(r"evento-detalle|/agenda/?$|calendario|actividades-y-eventos", r) else 1)
         if not paginas:
             paginas = ["/agenda", "/eventos", "/es/agenda"]
         htmls = [(base_ok + "/", portada)]
@@ -370,6 +397,11 @@ def probar_fuente(f):
                 encontrados += [dict(e, fuente_web=u) for e in ev]
         if encontrados:
             return {**nota, "metodo": "schema.org", "eventos": len(encontrados)}, encontrados
+        # 3b) listados de eventos de la plataforma de la Diputación (OpenCms)
+        for u, t in htmls:
+            encontrados += [dict(e, fuente_web=u) for e in parse_opencms(t, u)]
+        if encontrados:
+            return {**nota, "metodo": "listado municipal", "eventos": len(encontrados)}, encontrados
         # 4) Gemini en la página de agenda (si hay clave)
         agendas = [(u, t) for u, t in htmls[1:] if re.search(r"agenda|evento|actividad", texto_visible(t), re.I)]
         if GEMINI_KEY and agendas:

@@ -200,15 +200,13 @@
     },
     {
       "tipo": "web",
-      "nombre": "Turismo de Huelva (Diputación)",
-      "municipio": "",
-      "dominio": "turismohuelva.org"
-    },
-    {
-      "tipo": "web",
       "nombre": "Diputación de Huelva",
       "municipio": "",
-      "dominio": "diphuelva.es"
+      "dominio": "diphuelva.es",
+      "paginas": [
+        "/agenda/",
+        "/cultura/agenda/"
+      ]
     },
     {
       "tipo": "web",
