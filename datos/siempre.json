@@ -10,20 +10,6 @@
  },
  "planes": [
   {
-   "id": "osm-n1241311388",
-   "nombre": "El Cabezo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.895467,
-   "lon": -6.811826,
-   "km_casa": 1.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241311388",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-01-16",
-   "altura": "757"
-  },
-  {
    "id": "osm-w180391375",
    "nombre": "Castillo de Cortegana",
    "categoria": "visitar",
@@ -148,34 +134,6 @@
    "editado_osm": "2023-04-24"
   },
   {
-   "id": "osm-n1241349077",
-   "nombre": "El Risco Jurado",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.923247,
-   "lon": -6.797087,
-   "km_casa": 2.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241349077",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "689"
-  },
-  {
-   "id": "osm-n1241309741",
-   "nombre": "Cerro de Juan de Soria",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.902618,
-   "lon": -6.82575,
-   "km_casa": 2.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241309741",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-01-16",
-   "altura": "777"
-  },
-  {
    "id": "osm-n9091058317",
    "nombre": "Sierra Luz",
    "categoria": "comer",
@@ -201,76 +159,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2024-09-20",
    "altura": "913"
-  },
-  {
-   "id": "osm-n1241314636",
-   "nombre": "Cabezo del Hornillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.92218,
-   "lon": -6.814365,
-   "km_casa": 2.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241314636",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "738"
-  },
-  {
-   "id": "osm-n1241324877",
-   "nombre": "Cerro Castillejos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.896772,
-   "lon": -6.829346,
-   "km_casa": 2.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241324877",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "762"
-  },
-  {
-   "id": "osm-n1241315844",
-   "nombre": "Alto de las Llanadas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.891027,
-   "lon": -6.828757,
-   "km_casa": 3.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241315844",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-01-16",
-   "altura": "743"
-  },
-  {
-   "id": "osm-n1241316814",
-   "nombre": "Risco Luengo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.87525,
-   "lon": -6.810888,
-   "km_casa": 3.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241316814",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "650"
-  },
-  {
-   "id": "osm-n1241335607",
-   "nombre": "El Picote",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.872995,
-   "lon": -6.798526,
-   "km_casa": 3.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241335607",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-01-16",
-   "altura": "725"
   },
   {
    "id": "osm-n2059914558",
@@ -392,20 +280,6 @@
    "editado_osm": "2023-04-18"
   },
   {
-   "id": "osm-n1241322854",
-   "nombre": "Cabezo del Cojo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.895707,
-   "lon": -6.836292,
-   "km_casa": 3.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241322854",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "796"
-  },
-  {
    "id": "osm-n9090871117",
    "nombre": "Micro museo El buscador de Setas",
    "categoria": "museo",
@@ -445,20 +319,6 @@
    "editado_osm": "2026-07-14"
   },
   {
-   "id": "osm-n1241309507",
-   "nombre": "Cerro del Lomo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.874455,
-   "lon": -6.775172,
-   "km_casa": 3.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241309507",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-01-16",
-   "altura": "714"
-  },
-  {
    "id": "osm-w504524420",
    "nombre": "La Tenería",
    "categoria": "visitar",
@@ -472,18 +332,17 @@
    "editado_osm": "2025-03-17"
   },
   {
-   "id": "osm-n1241353616",
-   "nombre": "Risco Gordo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.868379,
-   "lon": -6.783619,
-   "km_casa": 3.8,
+   "id": "osm-w1155456991",
+   "nombre": "Era de la cuesta",
+   "categoria": "visitar",
+   "tipo": "Lugar de interés",
+   "lat": 37.870189,
+   "lon": -6.783395,
+   "km_casa": 3.7,
    "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241353616",
+   "fuente_url": "https://www.openstreetmap.org/way/1155456991",
    "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "625"
+   "editado_osm": "2023-03-19"
   },
   {
    "id": "osm-n4117334933",
@@ -499,20 +358,6 @@
    "editado_osm": "2016-04-12"
   },
   {
-   "id": "osm-n1241305931",
-   "nombre": "Cerro de los Calares",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.924807,
-   "lon": -6.830127,
-   "km_casa": 3.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241305931",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "710"
-  },
-  {
    "id": "osm-n11425563440",
    "nombre": "Bar Camacho",
    "categoria": "comer",
@@ -524,20 +369,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/11425563440",
    "verificado": "2026-11-29",
    "editado_osm": "2025-12-07"
-  },
-  {
-   "id": "osm-n1241301687",
-   "nombre": "Cerro del Papa",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.937364,
-   "lon": -6.80724,
-   "km_casa": 4.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241301687",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "588"
   },
   {
    "id": "osm-r2731158",
@@ -568,48 +399,6 @@
    "distancia_ruta": "8.4"
   },
   {
-   "id": "osm-n1241314914",
-   "nombre": "Cerro de la Cueva",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.939996,
-   "lon": -6.785454,
-   "km_casa": 4.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241314914",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "494"
-  },
-  {
-   "id": "osm-n1241319911",
-   "nombre": "Cerro Talavera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.902015,
-   "lon": -6.847295,
-   "km_casa": 4.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241319911",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "704"
-  },
-  {
-   "id": "osm-n1241325453",
-   "nombre": "Cerro de Sierra Morena",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.866078,
-   "lon": -6.774012,
-   "km_casa": 4.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241325453",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "596"
-  },
-  {
    "id": "osm-r17016137",
    "nombre": "La Nava a Cortegana",
    "categoria": "ruta",
@@ -623,76 +412,6 @@
    "editado_osm": "2026-09-03",
    "web": "https://www.fedamon.com/senderos/prs/huelva/Folleto-PR-A-3_Cortegana_La-Nava%281%29.pdf",
    "distancia_ruta": "10"
-  },
-  {
-   "id": "osm-n1241303334",
-   "nombre": "Cerro de la Víbora",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.936216,
-   "lon": -6.764979,
-   "km_casa": 4.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241303334",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "587"
-  },
-  {
-   "id": "osm-n1241326156",
-   "nombre": "Cerro del Cotorro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.886234,
-   "lon": -6.744879,
-   "km_casa": 4.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241326156",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "633"
-  },
-  {
-   "id": "osm-n1241348311",
-   "nombre": "Cerro Mosquito",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.864197,
-   "lon": -6.829991,
-   "km_casa": 5.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241348311",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "549"
-  },
-  {
-   "id": "osm-n945668494",
-   "nombre": "El Risquillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.918877,
-   "lon": -6.743053,
-   "km_casa": 5.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/945668494",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "728"
-  },
-  {
-   "id": "osm-n1241299883",
-   "nombre": "Risco Blanco",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.866303,
-   "lon": -6.760545,
-   "km_casa": 5.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241299883",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "619"
   },
   {
    "id": "osm-r16634783",
@@ -723,34 +442,6 @@
    "editado_osm": "2013-01-30"
   },
   {
-   "id": "osm-n1241305311",
-   "nombre": "Cerro de la Cabeza",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.853733,
-   "lon": -6.81825,
-   "km_casa": 5.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241305311",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "489"
-  },
-  {
-   "id": "osm-n1241299736",
-   "nombre": "Cerro de la Vuelta",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.847164,
-   "lon": -6.815789,
-   "km_casa": 6.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241299736",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "393"
-  },
-  {
    "id": "osm-w203524431",
    "nombre": "El Cruce",
    "categoria": "comer",
@@ -764,34 +455,6 @@
    "editado_osm": "2025-10-10",
    "telefono": "+34 959 122333",
    "localidad": "Santa Ana la Real"
-  },
-  {
-   "id": "osm-n1241318927",
-   "nombre": "Cerros de Casa Rubio",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.845348,
-   "lon": -6.809646,
-   "km_casa": 6.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241318927",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "459"
-  },
-  {
-   "id": "osm-n1241334111",
-   "nombre": "Cabezo Antona",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.853265,
-   "lon": -6.758112,
-   "km_casa": 6.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241334111",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "510"
   },
   {
    "id": "osm-n2277742198",
@@ -833,20 +496,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/12398649404",
    "verificado": "2026-11-29",
    "editado_osm": "2024-12-05"
-  },
-  {
-   "id": "osm-n1241349466",
-   "nombre": "Cerro de las Mesas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.866584,
-   "lon": -6.738492,
-   "km_casa": 6.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241349466",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "639"
   },
   {
    "id": "osm-n2202464027",
@@ -919,76 +568,6 @@
    "editado_osm": "2023-05-30"
   },
   {
-   "id": "osm-n1241315620",
-   "nombre": "Cabeza Gorda",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.846036,
-   "lon": -6.7732,
-   "km_casa": 6.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241315620",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "536"
-  },
-  {
-   "id": "osm-n1241321745",
-   "nombre": "Cerro de las Camorras",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.924958,
-   "lon": -6.867152,
-   "km_casa": 6.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241321745",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "665"
-  },
-  {
-   "id": "osm-n1241325958",
-   "nombre": "Cerro de Buesna",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.945833,
-   "lon": -6.743902,
-   "km_casa": 6.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241325958",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "656"
-  },
-  {
-   "id": "osm-n1241345035",
-   "nombre": "Alto de Jabaca",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.926743,
-   "lon": -6.868565,
-   "km_casa": 6.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241345035",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "665"
-  },
-  {
-   "id": "osm-n14134536034",
-   "nombre": "Cerro de la Pica",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.959936,
-   "lon": -6.823045,
-   "km_casa": 6.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14134536034",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "765"
-  },
-  {
    "id": "osm-n14144744299",
    "nombre": "Horno de cal de Antonio el de Urbana",
    "categoria": "visitar",
@@ -1000,34 +579,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/14144744299",
    "verificado": "2026-11-29",
    "editado_osm": "2026-09-03"
-  },
-  {
-   "id": "osm-n945669359",
-   "nombre": "Alto de los Rebollares",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.83525,
-   "lon": -6.785424,
-   "km_casa": 7.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/945669359",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "625"
-  },
-  {
-   "id": "osm-n1241310034",
-   "nombre": "Cabezo del Rodeo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.917288,
-   "lon": -6.715624,
-   "km_casa": 7.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241310034",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-04-01",
-   "altura": "654"
   },
   {
    "id": "osm-n14144847046",
@@ -1163,6 +714,19 @@
    "editado_osm": "2026-09-03"
   },
   {
+   "id": "osm-w870947440",
+   "nombre": "Plaza de Toros de Castaño de Robledo",
+   "categoria": "visitar",
+   "tipo": "Lugar de interés",
+   "lat": 37.89338,
+   "lon": -6.707283,
+   "km_casa": 7.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/870947440",
+   "verificado": "2026-11-29",
+   "editado_osm": "2025-12-14"
+  },
+  {
    "id": "osm-n5260529381",
    "nombre": "Chorro del Joyoarancón",
    "categoria": "naturaleza",
@@ -1187,20 +751,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/14144744296",
    "verificado": "2026-11-29",
    "editado_osm": "2026-09-03"
-  },
-  {
-   "id": "osm-n1241303516",
-   "nombre": "Castillejo de las Cornicabras",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.860257,
-   "lon": -6.721153,
-   "km_casa": 8.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241303516",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-04-01",
-   "altura": "729"
   },
   {
    "id": "osm-r2731217",
@@ -1309,20 +859,6 @@
    "distancia_ruta": "17"
   },
   {
-   "id": "osm-n1241323116",
-   "nombre": "Cerro de la Garrapata",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.931004,
-   "lon": -6.885126,
-   "km_casa": 8.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241323116",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "620"
-  },
-  {
    "id": "osm-n2267524961",
    "nombre": "Casa Encarna",
    "categoria": "comer",
@@ -1334,20 +870,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/2267524961",
    "verificado": "2026-11-29",
    "editado_osm": "2023-07-28"
-  },
-  {
-   "id": "osm-n1241331982",
-   "nombre": "Cerro del Membrillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.829268,
-   "lon": -6.829003,
-   "km_casa": 8.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241331982",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "369"
   },
   {
    "id": "osm-n8025348297",
@@ -1389,20 +911,6 @@
    "editado_osm": "2023-07-28"
   },
   {
-   "id": "osm-n1241321279",
-   "nombre": "Cabezo del Estozo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.902596,
-   "lon": -6.901061,
-   "km_casa": 9.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241321279",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-05",
-   "altura": "618"
-  },
-  {
    "id": "osm-r2731183",
    "nombre": "Aroche-Cortegana",
    "categoria": "ruta",
@@ -1429,20 +937,6 @@
    "editado_osm": "2025-10-18",
    "web": "https://www.fedamon.com/senderos/prs/huelva/Folleto_PR-A%20375_V7.pdf",
    "distancia_ruta": "9.9"
-  },
-  {
-   "id": "osm-n1241312085",
-   "nombre": "Cumbre de las Monas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.98335,
-   "lon": -6.810344,
-   "km_casa": 9.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241312085",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "610"
   },
   {
    "id": "osm-n14144744298",
@@ -1472,34 +966,6 @@
    "altura": "959.70"
   },
   {
-   "id": "osm-n1241339333",
-   "nombre": "Cerro del Troncadal",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.972678,
-   "lon": -6.854967,
-   "km_casa": 9.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241339333",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "701"
-  },
-  {
-   "id": "osm-n1241302802",
-   "nombre": "Cerro de las Cardenchas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.815646,
-   "lon": -6.787338,
-   "km_casa": 9.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241302802",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "509"
-  },
-  {
    "id": "osm-n5168893097",
    "nombre": "Fuente de la Teja",
    "categoria": "naturaleza",
@@ -1513,34 +979,6 @@
    "editado_osm": "2020-07-31"
   },
   {
-   "id": "osm-n1241344492",
-   "nombre": "Cabezo de Lillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.905688,
-   "lon": -6.908903,
-   "km_casa": 9.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241344492",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-05",
-   "altura": "611"
-  },
-  {
-   "id": "osm-n1241330550",
-   "nombre": "Risco del Fraile",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.97869,
-   "lon": -6.735659,
-   "km_casa": 10.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241330550",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "561"
-  },
-  {
    "id": "osm-n5292213874",
    "nombre": "Las Cañadas",
    "categoria": "visitar",
@@ -1552,48 +990,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/5292213874",
    "verificado": "2026-11-29",
    "editado_osm": "2017-12-18"
-  },
-  {
-   "id": "osm-n1241325791",
-   "nombre": "Cerro de los Quejigales",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.940119,
-   "lon": -6.904207,
-   "km_casa": 10.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241325791",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "489"
-  },
-  {
-   "id": "osm-n1241299896",
-   "nombre": "El Montón de Trigo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.975599,
-   "lon": -6.723454,
-   "km_casa": 10.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241299896",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "571"
-  },
-  {
-   "id": "osm-n1241323169",
-   "nombre": "Cabezo del Hombre",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.828925,
-   "lon": -6.713792,
-   "km_casa": 10.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241323169",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "385"
   },
   {
    "id": "osm-n4768156021",
@@ -1620,34 +1016,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/477267491",
    "verificado": "2026-11-29",
    "editado_osm": "2017-02-26"
-  },
-  {
-   "id": "osm-n1241315748",
-   "nombre": "Monte Quemado",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.99206,
-   "lon": -6.740858,
-   "km_casa": 11.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241315748",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "424"
-  },
-  {
-   "id": "osm-n1241310846",
-   "nombre": "Cabezo del Quejigal",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.943613,
-   "lon": -6.915088,
-   "km_casa": 11.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241310846",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "410"
   },
   {
    "id": "osm-n12073823142",
@@ -1767,34 +1135,6 @@
    "editado_osm": "2022-08-06"
   },
   {
-   "id": "osm-n1241318597",
-   "nombre": "Cerro del Águila",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.994828,
-   "lon": -6.860328,
-   "km_casa": 11.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241318597",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "642"
-  },
-  {
-   "id": "osm-n1241341102",
-   "nombre": "Cabezo de la Ceña",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.964979,
-   "lon": -6.905127,
-   "km_casa": 11.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241341102",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "432"
-  },
-  {
    "id": "osm-n7999164104",
    "nombre": "Restaurante El Barrio",
    "categoria": "comer",
@@ -1806,20 +1146,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/7999164104",
    "verificado": "2026-11-29",
    "editado_osm": "2020-10-12"
-  },
-  {
-   "id": "osm-n1249948624",
-   "nombre": "Cerro Pizarro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.004272,
-   "lon": -6.761481,
-   "km_casa": 11.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249948624",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "500"
   },
   {
    "id": "osm-n1987559128",
@@ -2186,48 +1512,6 @@
    "editado_osm": "2024-07-27"
   },
   {
-   "id": "osm-n1241354157",
-   "nombre": "Cerro de la Pastora",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.92649,
-   "lon": -6.657813,
-   "km_casa": 12.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241354157",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "674"
-  },
-  {
-   "id": "osm-n14137620431",
-   "nombre": "Pico del Águila",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.00163,
-   "lon": -6.862894,
-   "km_casa": 12.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14137620431",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "579"
-  },
-  {
-   "id": "osm-n11780962320",
-   "nombre": "Valle de las Rozas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.943392,
-   "lon": -6.662486,
-   "km_casa": 12.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/11780962320",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-04-02",
-   "altura": "783"
-  },
-  {
    "id": "osm-r2534588",
    "nombre": "LOS MADROÑEROS",
    "categoria": "ruta",
@@ -2241,20 +1525,6 @@
    "editado_osm": "2025-09-19"
   },
   {
-   "id": "osm-n1241335520",
-   "nombre": "Buenavista",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.864636,
-   "lon": -6.656116,
-   "km_casa": 13.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241335520",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-01-16",
-   "altura": "535"
-  },
-  {
    "id": "osm-w1304250690",
    "nombre": "Casa del Cañón",
    "categoria": "visitar",
@@ -2266,48 +1536,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/1304250690",
    "verificado": "2026-11-29",
    "editado_osm": "2024-07-28"
-  },
-  {
-   "id": "osm-n1241324625",
-   "nombre": "Pico Teja",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.994885,
-   "lon": -6.889827,
-   "km_casa": 13.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241324625",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "591"
-  },
-  {
-   "id": "osm-n1249944096",
-   "nombre": "Cerro del Castaño",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.015063,
-   "lon": -6.84701,
-   "km_casa": 13.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249944096",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "670"
-  },
-  {
-   "id": "osm-n1241302324",
-   "nombre": "Alto de las Cruces",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.947838,
-   "lon": -6.94001,
-   "km_casa": 13.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241302324",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "469"
   },
   {
    "id": "osm-n11353561829",
@@ -2349,20 +1577,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2025-04-05",
    "distancia_ruta": "6.9"
-  },
-  {
-   "id": "osm-n1241330502",
-   "nombre": "El Cabezo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.863562,
-   "lon": -6.649634,
-   "km_casa": 13.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241330502",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-01-16",
-   "altura": "524"
   },
   {
    "id": "osm-n4531816867",
@@ -2419,62 +1633,6 @@
    "distancia_ruta": "11.7"
   },
   {
-   "id": "osm-n1241353953",
-   "nombre": "Pico del Monje",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.026744,
-   "lon": -6.805043,
-   "km_casa": 14.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241353953",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "476"
-  },
-  {
-   "id": "osm-n1241305483",
-   "nombre": "Cerro Piqueso",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.948823,
-   "lon": -6.946247,
-   "km_casa": 14.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241305483",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "439"
-  },
-  {
-   "id": "osm-n1241299416",
-   "nombre": "Cerro Boyero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.016299,
-   "lon": -6.727991,
-   "km_casa": 14.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241299416",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "475"
-  },
-  {
-   "id": "osm-n1241333321",
-   "nombre": "Cabezo del Hospital",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.991885,
-   "lon": -6.910606,
-   "km_casa": 14.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241333321",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "450"
-  },
-  {
    "id": "osm-n8222613607",
    "nombre": "Charco Azul",
    "categoria": "naturaleza",
@@ -2513,20 +1671,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2026-09-03",
    "altura": "890"
-  },
-  {
-   "id": "osm-n1241318860",
-   "nombre": "Cabezo del Castillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.990514,
-   "lon": -6.915061,
-   "km_casa": 14.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241318860",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "465"
   },
   {
    "id": "osm-n6881453985",
@@ -2569,20 +1713,6 @@
    "distancia_ruta": "51,72"
   },
   {
-   "id": "osm-n1241345929",
-   "nombre": "Cerro de la Horca",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.026001,
-   "lon": -6.750273,
-   "km_casa": 14.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241345929",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "541"
-  },
-  {
    "id": "osm-n7004159485",
    "nombre": "Mesón San Mamés",
    "categoria": "comer",
@@ -2597,20 +1727,6 @@
    "cocina": "barbecue;spanish;steak_house;regional;coffee_shop;local;grill"
   },
   {
-   "id": "osm-n1241353597",
-   "nombre": "Cabezo Verde",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.999601,
-   "lon": -6.90787,
-   "km_casa": 14.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241353597",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "583"
-  },
-  {
    "id": "osm-n6881453686",
    "nombre": "Colección Arqueológica Municipal",
    "categoria": "museo",
@@ -2622,20 +1738,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/6881453686",
    "verificado": "2026-11-29",
    "editado_osm": "2025-10-23"
-  },
-  {
-   "id": "osm-n1241331077",
-   "nombre": "Monte de Arriba",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.996927,
-   "lon": -6.681278,
-   "km_casa": 14.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241331077",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "505"
   },
   {
    "id": "osm-w188520252",
@@ -2664,48 +1766,6 @@
    "editado_osm": "2023-06-22"
   },
   {
-   "id": "osm-n1241319986",
-   "nombre": "Alto del Corchadillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.982893,
-   "lon": -6.659649,
-   "km_casa": 15.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241319986",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "609"
-  },
-  {
-   "id": "osm-n1241344936",
-   "nombre": "Monte Álvarez",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.861585,
-   "lon": -6.632358,
-   "km_casa": 15.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241344936",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-01-16",
-   "altura": "548"
-  },
-  {
-   "id": "osm-n1249943821",
-   "nombre": "Cumbre de las Cañas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.013044,
-   "lon": -6.694881,
-   "km_casa": 15.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249943821",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "562"
-  },
-  {
    "id": "osm-n4344278605",
    "nombre": "Ciudad romana de Turóbriga",
    "categoria": "visitar",
@@ -2717,20 +1777,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/4344278605",
    "verificado": "2026-11-29",
    "editado_osm": "2016-08-10"
-  },
-  {
-   "id": "osm-n1241347028",
-   "nombre": "Cabezo de Malos Pasos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.99727,
-   "lon": -6.923464,
-   "km_casa": 15.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241347028",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "584"
   },
   {
    "id": "osm-n3933101211",
@@ -2801,20 +1847,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2016-01-30",
    "web": "http://cortelazor.com/cortelazor-la-real/index.php?option=com_content&view=category&layout=blog&id=114&Itemid=78"
-  },
-  {
-   "id": "osm-n1241304532",
-   "nombre": "Cerro de la Merlina",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.994517,
-   "lon": -6.664652,
-   "km_casa": 15.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304532",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "629"
   },
   {
    "id": "osm-n1987677118",
@@ -2928,20 +1960,6 @@
    "cocina": "traditional"
   },
   {
-   "id": "osm-n12099229819",
-   "nombre": "Alto del Naranjo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.945027,
-   "lon": -6.966826,
-   "km_casa": 15.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/12099229819",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-08-08",
-   "altura": "498"
-  },
-  {
    "id": "osm-w1185889179",
    "nombre": "Paseo Murales de la Sierra",
    "categoria": "visitar",
@@ -2997,48 +2015,6 @@
    "editado_osm": "2022-11-29"
   },
   {
-   "id": "osm-n1249957631",
-   "nombre": "Pico del Álamo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.039496,
-   "lon": -6.75626,
-   "km_casa": 15.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249957631",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "662"
-  },
-  {
-   "id": "osm-n1241309557",
-   "nombre": "El Risquillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.902121,
-   "lon": -6.616118,
-   "km_casa": 15.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241309557",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "753"
-  },
-  {
-   "id": "osm-n1249950679",
-   "nombre": "Cerro del Cebollar",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.044216,
-   "lon": -6.798538,
-   "km_casa": 15.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249950679",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "424"
-  },
-  {
    "id": "osm-n12291482465",
    "nombre": "Manantial del Tío Cano",
    "categoria": "naturaleza",
@@ -3050,20 +2026,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/12291482465",
    "verificado": "2026-11-29",
    "editado_osm": "2024-10-27"
-  },
-  {
-   "id": "osm-n1241321484",
-   "nombre": "Alto de la Sierra Pelada",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.841393,
-   "lon": -6.96595,
-   "km_casa": 16.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241321484",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-05",
-   "altura": "652"
   },
   {
    "id": "osm-n6882181485",
@@ -3096,20 +2058,6 @@
    "editado_osm": "2020-10-28"
   },
   {
-   "id": "osm-n12099229818",
-   "nombre": "Alto de la Morera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.945736,
-   "lon": -6.975774,
-   "km_casa": 16.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/12099229818",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-08-08",
-   "altura": "555"
-  },
-  {
    "id": "osm-n13850386001",
    "nombre": "Mina san miguel",
    "categoria": "visitar",
@@ -3134,90 +2082,6 @@
    "fuente_url": "https://www.openstreetmap.org/relation/10507816",
    "verificado": "2026-11-29",
    "editado_osm": "2025-09-19"
-  },
-  {
-   "id": "osm-n1241327863",
-   "nombre": "Cerro de los Cabezos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.827008,
-   "lon": -6.635012,
-   "km_casa": 16.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241327863",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "461"
-  },
-  {
-   "id": "osm-n2100410587",
-   "nombre": "Perotonera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.841665,
-   "lon": -6.623716,
-   "km_casa": 16.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/2100410587",
-   "verificado": "2026-11-29",
-   "editado_osm": "2014-09-12",
-   "altura": "564.50"
-  },
-  {
-   "id": "osm-n1241328201",
-   "nombre": "Cerro Zancejo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.991127,
-   "lon": -6.645256,
-   "km_casa": 16.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241328201",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "704"
-  },
-  {
-   "id": "osm-n1241313726",
-   "nombre": "Alto de la Barquera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.91993,
-   "lon": -6.606923,
-   "km_casa": 16.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241313726",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "775"
-  },
-  {
-   "id": "osm-n1241345948",
-   "nombre": "Monte de Pedro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.98239,
-   "lon": -6.634819,
-   "km_casa": 16.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241345948",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "616"
-  },
-  {
-   "id": "osm-n1241304701",
-   "nombre": "Monte de los Prietos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.963022,
-   "lon": -6.620551,
-   "km_casa": 17.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304701",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "442"
   },
   {
    "id": "osm-w1553430609",
@@ -3248,20 +2112,6 @@
    "distancia_ruta": "6.5"
   },
   {
-   "id": "osm-n1241325242",
-   "nombre": "Cerro de la Cuadrada",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.975976,
-   "lon": -6.621888,
-   "km_casa": 17.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241325242",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "540"
-  },
-  {
    "id": "osm-r2534525",
    "nombre": "Aracena - Linares de la Sierra",
    "categoria": "ruta",
@@ -3275,104 +2125,6 @@
    "editado_osm": "2025-09-19"
   },
   {
-   "id": "osm-n1241353604",
-   "nombre": "Cerro de la Serrana",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.027295,
-   "lon": -6.674104,
-   "km_casa": 17.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241353604",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "785"
-  },
-  {
-   "id": "osm-n12099229820",
-   "nombre": "Alto del Pantano",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.943298,
-   "lon": -6.992275,
-   "km_casa": 17.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/12099229820",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-08-08",
-   "altura": "405"
-  },
-  {
-   "id": "osm-n1241316053",
-   "nombre": "Cerro de las Cabezas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.997689,
-   "lon": -6.959792,
-   "km_casa": 17.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241316053",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "575"
-  },
-  {
-   "id": "osm-n1241320495",
-   "nombre": "Cerro de las Molinillas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.875696,
-   "lon": -6.596582,
-   "km_casa": 17.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241320495",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "734"
-  },
-  {
-   "id": "osm-n1241353530",
-   "nombre": "Cerro del Valle de la Cal",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.981802,
-   "lon": -6.619118,
-   "km_casa": 18.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241353530",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "619"
-  },
-  {
-   "id": "osm-n1241332062",
-   "nombre": "Cerro Bravo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.038555,
-   "lon": -6.685474,
-   "km_casa": 18.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241332062",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "642"
-  },
-  {
-   "id": "osm-n1249945406",
-   "nombre": "Pico Valdemontoso",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.054746,
-   "lon": -6.725994,
-   "km_casa": 18.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249945406",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "668"
-  },
-  {
    "id": "osm-w1303887037",
    "nombre": "Cortijo del Demedero",
    "categoria": "visitar",
@@ -3384,20 +2136,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/1303887037",
    "verificado": "2026-11-29",
    "editado_osm": "2024-07-26"
-  },
-  {
-   "id": "osm-n1249956557",
-   "nombre": "Cerro Macholero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.050934,
-   "lon": -6.709281,
-   "km_casa": 18.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249956557",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "568"
   },
   {
    "id": "osm-n945668192",
@@ -3427,34 +2165,6 @@
    "editado_osm": "2011-07-30"
   },
   {
-   "id": "osm-n1241304057",
-   "nombre": "Alto del Mojonato",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.850914,
-   "lon": -6.996627,
-   "km_casa": 18.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304057",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "606"
-  },
-  {
-   "id": "osm-n1241331227",
-   "nombre": "Peña Vaquera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.014939,
-   "lon": -6.645111,
-   "km_casa": 18.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241331227",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "726"
-  },
-  {
    "id": "osm-n14135123642",
    "nombre": "Ermita de San Ginés",
    "categoria": "visitar",
@@ -3466,76 +2176,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/14135123642",
    "verificado": "2026-11-29",
    "editado_osm": "2026-08-30"
-  },
-  {
-   "id": "osm-n14133322749",
-   "nombre": "Cerro del Macareno",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.05306,
-   "lon": -6.887126,
-   "km_casa": 18.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14133322749",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "417"
-  },
-  {
-   "id": "osm-n1249944502",
-   "nombre": "Pico de la Estrella",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.066201,
-   "lon": -6.836666,
-   "km_casa": 18.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249944502",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "405"
-  },
-  {
-   "id": "osm-n1241329911",
-   "nombre": "Cumbre de la Canaleja",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.945713,
-   "lon": -6.590729,
-   "km_casa": 18.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241329911",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "545"
-  },
-  {
-   "id": "osm-n1241307719",
-   "nombre": "Cerro del Madroñal",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.932451,
-   "lon": -6.585157,
-   "km_casa": 18.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241307719",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "573"
-  },
-  {
-   "id": "osm-n1241317902",
-   "nombre": "Cerro Giraldo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.041751,
-   "lon": -6.676511,
-   "km_casa": 18.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241317902",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "612"
   },
   {
    "id": "osm-n10831769949",
@@ -3564,20 +2204,6 @@
    "editado_osm": "2023-04-22"
   },
   {
-   "id": "osm-n12099229821",
-   "nombre": "Cerro de las Tapias",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.968936,
-   "lon": -6.996034,
-   "km_casa": 19.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/12099229821",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-08-08",
-   "altura": "341"
-  },
-  {
    "id": "osm-w1303323004",
    "nombre": "Cortijo del Semedero Alto",
    "categoria": "visitar",
@@ -3589,76 +2215,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/1303323004",
    "verificado": "2026-11-29",
    "editado_osm": "2024-07-26"
-  },
-  {
-   "id": "osm-n1241303046",
-   "nombre": "Altos del Carrizo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.803762,
-   "lon": -6.617779,
-   "km_casa": 19.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241303046",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "542"
-  },
-  {
-   "id": "osm-n1241328236",
-   "nombre": "Monte Loza",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.072664,
-   "lon": -6.802701,
-   "km_casa": 19.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241328236",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "458"
-  },
-  {
-   "id": "osm-n1249946670",
-   "nombre": "Cerro de la Cantera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.061198,
-   "lon": -6.717155,
-   "km_casa": 19.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249946670",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "642"
-  },
-  {
-   "id": "osm-n14133322896",
-   "nombre": "Cerro Naranjero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.033162,
-   "lon": -6.936641,
-   "km_casa": 19.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14133322896",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "652"
-  },
-  {
-   "id": "osm-n1241305540",
-   "nombre": "Cerro Reluengo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.87666,
-   "lon": -6.578029,
-   "km_casa": 19.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241305540",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "650"
   },
   {
    "id": "osm-r18946526",
@@ -3674,34 +2230,6 @@
    "editado_osm": "2025-04-05",
    "web": "https://www.retocima.es/hul06.htm",
    "distancia_ruta": "26.5"
-  },
-  {
-   "id": "osm-n1241300967",
-   "nombre": "Cerro Campanero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.052654,
-   "lon": -6.684932,
-   "km_casa": 19.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241300967",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "554"
-  },
-  {
-   "id": "osm-n14133322764",
-   "nombre": "Cerro del Escobo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.052921,
-   "lon": -6.908754,
-   "km_casa": 19.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14133322764",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "423"
   },
   {
    "id": "osm-w1304686487",
@@ -3757,20 +2285,6 @@
    "cocina": "regional"
   },
   {
-   "id": "osm-n1241319099",
-   "nombre": "Cerro de la Vieja",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.022004,
-   "lon": -6.630433,
-   "km_casa": 19.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241319099",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "760"
-  },
-  {
    "id": "osm-n5021723543",
    "nombre": "Sidrería El Amparo",
    "categoria": "comer",
@@ -3784,20 +2298,6 @@
    "editado_osm": "2017-08-08"
   },
   {
-   "id": "osm-n1241337833",
-   "nombre": "Cerro Casquete",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.057963,
-   "lon": -6.685152,
-   "km_casa": 20.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241337833",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "554"
-  },
-  {
    "id": "osm-n3939380459",
    "nombre": "Bar la Molinilla",
    "categoria": "comer",
@@ -3809,20 +2309,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/3939380459",
    "verificado": "2026-11-29",
    "editado_osm": "2016-03-01"
-  },
-  {
-   "id": "osm-n12096891337",
-   "nombre": "Montero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.935634,
-   "lon": -7.021595,
-   "km_casa": 20.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/12096891337",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-08-07",
-   "altura": "442"
   },
   {
    "id": "osm-n3934491351",
@@ -3863,20 +2349,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/411848295",
    "verificado": "2026-11-29",
    "editado_osm": "2016-04-20"
-  },
-  {
-   "id": "osm-n1249953784",
-   "nombre": "Cerro de la Alcornocosa",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.080872,
-   "lon": -6.76415,
-   "km_casa": 20.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249953784",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "592"
   },
   {
    "id": "osm-n2019425948",
@@ -4067,20 +2539,6 @@
    "editado_osm": "2023-06-19"
   },
   {
-   "id": "osm-n1241325141",
-   "nombre": "Cabeza Navarro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.019988,
-   "lon": -6.620817,
-   "km_casa": 20.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241325141",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "769"
-  },
-  {
    "id": "osm-n1313415635",
    "nombre": "Gruta de las Maravillas",
    "categoria": "naturaleza",
@@ -4224,20 +2682,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2017-07-15",
    "telefono": "+34 627 20 55 31"
-  },
-  {
-   "id": "osm-n1241316638",
-   "nombre": "Cerro de la Ermita",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.028694,
-   "lon": -6.630106,
-   "km_casa": 20.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241316638",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "784"
   },
   {
    "id": "osm-n3926018081",
@@ -4455,20 +2899,6 @@
    "editado_osm": "2024-03-29"
   },
   {
-   "id": "osm-n1241348790",
-   "nombre": "Cerro del Breño",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.07931,
-   "lon": -6.860227,
-   "km_casa": 20.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241348790",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "471"
-  },
-  {
    "id": "osm-n3934387432",
    "nombre": "Los Cinco Balcones",
    "categoria": "comer",
@@ -4549,20 +2979,6 @@
    "cocina": "sushi;regional;sandwich;tapas"
   },
   {
-   "id": "osm-n14137536301",
-   "nombre": "Cerro de las Mohosas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.058736,
-   "lon": -6.92203,
-   "km_casa": 20.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14137536301",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "452"
-  },
-  {
    "id": "osm-w112758208",
    "nombre": "Castillo de Aracena",
    "categoria": "visitar",
@@ -4588,34 +3004,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/404691536",
    "verificado": "2026-11-29",
    "editado_osm": "2025-08-25"
-  },
-  {
-   "id": "osm-n1241354011",
-   "nombre": "Cumbre de las Lagunillas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.980172,
-   "lon": -6.582966,
-   "km_casa": 20.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241354011",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "641"
-  },
-  {
-   "id": "osm-n1241354237",
-   "nombre": "Cerro Bailones",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.086592,
-   "lon": -6.813172,
-   "km_casa": 20.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241354237",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "562"
   },
   {
    "id": "osm-n1313548839",
@@ -4987,20 +3375,6 @@
    "telefono": "+34959603684"
   },
   {
-   "id": "osm-n1241326636",
-   "nombre": "Cerro Tosillar",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.93033,
-   "lon": -6.560811,
-   "km_casa": 21.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241326636",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "526"
-  },
-  {
    "id": "osm-n3995217486",
    "nombre": "Bar Chotela",
    "categoria": "comer",
@@ -5054,20 +3428,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/4027046891",
    "verificado": "2026-11-29",
    "editado_osm": "2021-10-23"
-  },
-  {
-   "id": "osm-n14133250810",
-   "nombre": "Cerro Morante",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.077036,
-   "lon": -6.711071,
-   "km_casa": 21.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14133250810",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "604"
   },
   {
    "id": "osm-n14134510509",
@@ -5190,20 +3550,6 @@
    "editado_osm": "2024-10-28"
   },
   {
-   "id": "osm-n1249954510",
-   "nombre": "Cabezo de los Delgados",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.002606,
-   "lon": -7.003917,
-   "km_casa": 21.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249954510",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-08-09",
-   "altura": "633"
-  },
-  {
    "id": "osm-w398608344",
    "nombre": "Finca Valbono",
    "categoria": "comer",
@@ -5219,34 +3565,6 @@
    "telefono": "+34 959127711"
   },
   {
-   "id": "osm-n1241304934",
-   "nombre": "Cerro de Breña",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.084473,
-   "lon": -6.872007,
-   "km_casa": 21.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304934",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "471"
-  },
-  {
-   "id": "osm-n1241306440",
-   "nombre": "Cerro del Águila",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.802669,
-   "lon": -6.588245,
-   "km_casa": 21.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241306440",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "403"
-  },
-  {
    "id": "osm-n4013633762",
    "nombre": "Fuente de la Herrumbre",
    "categoria": "naturaleza",
@@ -5258,20 +3576,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/4013633762",
    "verificado": "2026-11-29",
    "editado_osm": "2016-02-19"
-  },
-  {
-   "id": "osm-n1241353743",
-   "nombre": "Cerro Centiane",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.050418,
-   "lon": -6.638935,
-   "km_casa": 21.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241353743",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "645"
   },
   {
    "id": "osm-n5111089822",
@@ -5299,20 +3603,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/14133250813",
    "verificado": "2026-11-29",
    "editado_osm": "2026-08-29"
-  },
-  {
-   "id": "osm-n1241321113",
-   "nombre": "Cerro Florentino",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.853073,
-   "lon": -6.557437,
-   "km_casa": 21.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241321113",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "553"
   },
   {
    "id": "osm-n11470413077",
@@ -5354,34 +3644,6 @@
    "editado_osm": "2024-04-29"
   },
   {
-   "id": "osm-n1241314586",
-   "nombre": "Cerro del Provisor",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.86957,
-   "lon": -6.550456,
-   "km_casa": 21.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241314586",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "616"
-  },
-  {
-   "id": "osm-n14137468156",
-   "nombre": "el Bravo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.083134,
-   "lon": -6.896379,
-   "km_casa": 22.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14137468156",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "492"
-  },
-  {
    "id": "osm-r15530482",
    "nombre": "Cumbres Mayores - Calidad por Naturaleza",
    "categoria": "ruta",
@@ -5395,20 +3657,6 @@
    "editado_osm": "2025-09-19",
    "web": "https://www.fedamon.com/senderos/prs/huelva/Folleto%20PR-A%20447%20Cumbres%20Mayores%20-%20Calidad%20por%20Naturaleza.pdf",
    "distancia_ruta": "16.1"
-  },
-  {
-   "id": "osm-n1241353841",
-   "nombre": "Cabezo del Madroñal",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.000755,
-   "lon": -6.57859,
-   "km_casa": 22.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241353841",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-01",
-   "altura": "607"
   },
   {
    "id": "osm-n2107269708",
@@ -5449,20 +3697,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2026-06-17",
    "wikipedia": "es:Parque natural de Sierra de Aracena y Picos de Aroche"
-  },
-  {
-   "id": "osm-n1241314651",
-   "nombre": "Cerro del Venado",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.088392,
-   "lon": -6.88609,
-   "km_casa": 22.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241314651",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "478"
   },
   {
    "id": "osm-n2054561835",
@@ -5640,20 +3874,6 @@
    "editado_osm": "2024-06-19"
   },
   {
-   "id": "osm-n1241320042",
-   "nombre": "Alto de la Estaca",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.970644,
-   "lon": -6.557909,
-   "km_casa": 22.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241320042",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "539"
-  },
-  {
    "id": "osm-n2107269686",
    "nombre": "Pub Rubio",
    "categoria": "comer",
@@ -5665,20 +3885,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/2107269686",
    "verificado": "2026-11-29",
    "editado_osm": "2024-06-19"
-  },
-  {
-   "id": "osm-n1241323727",
-   "nombre": "Cerro de la Verruga",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.948898,
-   "lon": -6.548381,
-   "km_casa": 22.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241323727",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "483"
   },
   {
    "id": "osm-n2107609363",
@@ -5721,34 +3927,6 @@
    "editado_osm": "2024-08-07"
   },
   {
-   "id": "osm-n1241319377",
-   "nombre": "Pico del Criado",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.085968,
-   "lon": -6.906534,
-   "km_casa": 22.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241319377",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "467"
-  },
-  {
-   "id": "osm-n1241577210",
-   "nombre": "Pico Soria",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.096381,
-   "lon": -6.713195,
-   "km_casa": 22.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241577210",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "446"
-  },
-  {
    "id": "osm-r3724796",
    "nombre": "Vía Verde del Odiel",
    "categoria": "ruta",
@@ -5761,48 +3939,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2025-07-20",
    "web": "https://www.viasverdes.com/itinerarios/itinerario.asp?id=65"
-  },
-  {
-   "id": "osm-n1241309542",
-   "nombre": "El Peñón",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.056826,
-   "lon": -6.625188,
-   "km_casa": 23.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241309542",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "616"
-  },
-  {
-   "id": "osm-n1241331920",
-   "nombre": "Cabeza del Gato",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.876043,
-   "lon": -6.536912,
-   "km_casa": 23.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241331920",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-01",
-   "altura": "684"
-  },
-  {
-   "id": "osm-n12100971908",
-   "nombre": "Cerro de Umbrizo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.000472,
-   "lon": -7.028217,
-   "km_casa": 23.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/12100971908",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-04-23",
-   "altura": "545"
   },
   {
    "id": "osm-r18530428",
@@ -5833,34 +3969,6 @@
    "editado_osm": "2018-03-03",
    "descripcion": "Centro de Interpretación del yacimiento celta de Capote",
    "localidad": "Higuera la Real"
-  },
-  {
-   "id": "osm-n1241321054",
-   "nombre": "Las Torres",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.917132,
-   "lon": -6.524846,
-   "km_casa": 24.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241321054",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "655"
-  },
-  {
-   "id": "osm-n14133322789",
-   "nombre": "Cerro Palomo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.052893,
-   "lon": -6.991975,
-   "km_casa": 24.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14133322789",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "452"
   },
   {
    "id": "osm-r18946527",
@@ -5919,34 +4027,6 @@
    "editado_osm": "2016-09-08"
   },
   {
-   "id": "osm-n945668151",
-   "nombre": "la Mancha",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.875227,
-   "lon": -6.520974,
-   "km_casa": 24.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/945668151",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "729"
-  },
-  {
-   "id": "osm-n11771951199",
-   "nombre": "Peña San Sixto",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.116723,
-   "lon": -6.847518,
-   "km_casa": 24.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/11771951199",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-03-29",
-   "altura": "333"
-  },
-  {
    "id": "osm-n12100820282",
    "nombre": "Fuente del Campanero",
    "categoria": "naturaleza",
@@ -6000,21 +4080,6 @@
    "web": "https://www.andalucia.org/es/espacios-naturales-sierra-pelada-y-rivera-del-aserrador"
   },
   {
-   "id": "osm-n5584336993",
-   "nombre": "Pico das Escovas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.023753,
-   "lon": -7.035261,
-   "km_casa": 24.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5584336993",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 584m; Proeminência: 67m; Dominância: 11,5%; Isolamento: 2,956Km; Dif. Abertura Topo.: 12°. 1551ª proem. de PT continental; 79ª Beja (distr.); 10ª Moura (conc.). 1609ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "584"
-  },
-  {
    "id": "osm-n6474046135",
    "nombre": "La Cazuela",
    "categoria": "comer",
@@ -6026,34 +4091,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/6474046135",
    "verificado": "2026-11-29",
    "editado_osm": "2022-11-20"
-  },
-  {
-   "id": "osm-n14137536337",
-   "nombre": "Cerro Burejo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.049349,
-   "lon": -6.58435,
-   "km_casa": 24.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14137536337",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "774"
-  },
-  {
-   "id": "osm-n1241312122",
-   "nombre": "Picos del Cuervo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.094574,
-   "lon": -6.943233,
-   "km_casa": 25.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241312122",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "421"
   },
   {
    "id": "osm-n3855336522",
@@ -6150,20 +4187,6 @@
    "descripcion": "1882"
   },
   {
-   "id": "osm-n12085119791",
-   "nombre": "Alto de las Peñas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.920702,
-   "lon": -7.085971,
-   "km_casa": 25.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/12085119791",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-07-31",
-   "altura": "486"
-  },
-  {
    "id": "osm-n2485732040",
    "nombre": "Restaurante Javier",
    "categoria": "comer",
@@ -6204,34 +4227,6 @@
    "editado_osm": "2023-07-31"
   },
   {
-   "id": "osm-n1241321472",
-   "nombre": "Pico de las Castillas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.131871,
-   "lon": -6.839752,
-   "km_casa": 25.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241321472",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "384"
-  },
-  {
-   "id": "osm-n1241346370",
-   "nombre": "Cerro de la Cruz",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.127967,
-   "lon": -6.866258,
-   "km_casa": 25.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241346370",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "481"
-  },
-  {
    "id": "osm-r16834242",
    "nombre": "La Senda del Tintillo Un Viaje a Marte",
    "categoria": "ruta",
@@ -6247,34 +4242,6 @@
    "distancia_ruta": "10.1"
   },
   {
-   "id": "osm-n1249813039",
-   "nombre": "Peña Garrucha",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.136508,
-   "lon": -6.779405,
-   "km_casa": 26.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249813039",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "663"
-  },
-  {
-   "id": "osm-n1249952396",
-   "nombre": "Cerro Cruz del Gallego",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.007241,
-   "lon": -7.064916,
-   "km_casa": 26.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249952396",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-08-09",
-   "altura": "512"
-  },
-  {
    "id": "osm-n5221117042",
    "nombre": "Los árboles de cobre",
    "categoria": "visitar",
@@ -6286,34 +4253,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/5221117042",
    "verificado": "2026-11-29",
    "editado_osm": "2025-06-25"
-  },
-  {
-   "id": "osm-n14136475105",
-   "nombre": "Sierra Herrera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.104723,
-   "lon": -6.949866,
-   "km_casa": 26.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14136475105",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "464"
-  },
-  {
-   "id": "osm-n1241338947",
-   "nombre": "Cerro de la Cañada",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.004615,
-   "lon": -6.525214,
-   "km_casa": 26.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241338947",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "529"
   },
   {
    "id": "osm-n4546330215",
@@ -6340,20 +4279,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/4546330235",
    "verificado": "2026-11-29",
    "editado_osm": "2016-12-09"
-  },
-  {
-   "id": "osm-n1241299141",
-   "nombre": "Cerro de la Golondrina",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.872504,
-   "lon": -6.495251,
-   "km_casa": 26.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241299141",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "659"
   },
   {
    "id": "osm-n4121749783",
@@ -6408,34 +4333,6 @@
    "editado_osm": "2023-10-21"
   },
   {
-   "id": "osm-n1241318608",
-   "nombre": "Cerro de las Cabezas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.87373,
-   "lon": -6.49239,
-   "km_casa": 26.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241318608",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "656"
-  },
-  {
-   "id": "osm-n1241314848",
-   "nombre": "Cerro del Monte",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.859744,
-   "lon": -6.494552,
-   "km_casa": 27.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241314848",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "649"
-  },
-  {
    "id": "osm-n5883264859",
    "nombre": "Bar Oren Lorito",
    "categoria": "comer",
@@ -6460,20 +4357,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/5883299291",
    "verificado": "2026-11-29",
    "editado_osm": "2022-11-23"
-  },
-  {
-   "id": "osm-n1241321221",
-   "nombre": "Cerro de la Lapa",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.123552,
-   "lon": -6.929183,
-   "km_casa": 27.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241321221",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "397"
   },
   {
    "id": "osm-w415085630",
@@ -6515,48 +4398,6 @@
    "editado_osm": "2026-08-17"
   },
   {
-   "id": "osm-n1241323694",
-   "nombre": "Cerro de Garay",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.897484,
-   "lon": -6.485244,
-   "km_casa": 27.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241323694",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "539"
-  },
-  {
-   "id": "osm-n1241325847",
-   "nombre": "Cerro de la Angostura",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.867834,
-   "lon": -6.488376,
-   "km_casa": 27.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241325847",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "635"
-  },
-  {
-   "id": "osm-n1241332403",
-   "nombre": "Cerro del Corralillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.860379,
-   "lon": -6.489407,
-   "km_casa": 27.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241332403",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "654"
-  },
-  {
    "id": "osm-w1088183084",
    "nombre": "Fuente Pilar de las Indias",
    "categoria": "naturaleza",
@@ -6568,48 +4409,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/1088183084",
    "verificado": "2026-11-29",
    "editado_osm": "2026-08-17"
-  },
-  {
-   "id": "osm-n576623861",
-   "nombre": "Cerro Limoneso de la Atalaya",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.739081,
-   "lon": -6.560849,
-   "km_casa": 27.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/576623861",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "674"
-  },
-  {
-   "id": "osm-n1241315826",
-   "nombre": "Pico del Fraile",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.148675,
-   "lon": -6.802907,
-   "km_casa": 27.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241315826",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "539"
-  },
-  {
-   "id": "osm-n1241349204",
-   "nombre": "Risco de Valdejudío",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.87711,
-   "lon": -6.485212,
-   "km_casa": 27.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241349204",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "668"
   },
   {
    "id": "osm-n2171701011",
@@ -6719,20 +4518,6 @@
    "editado_osm": "2018-01-23"
   },
   {
-   "id": "osm-n1241567419",
-   "nombre": "Cerro Timón",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.08055,
-   "lon": -6.578641,
-   "km_casa": 27.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241567419",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "671"
-  },
-  {
    "id": "osm-n12673469941",
    "nombre": "Mirador de El Puerto",
    "categoria": "naturaleza",
@@ -6771,20 +4556,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/4120753429",
    "verificado": "2026-11-29",
    "editado_osm": "2023-03-13"
-  },
-  {
-   "id": "osm-n1241304171",
-   "nombre": "Cerro del Torrejón",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.990565,
-   "lon": -7.095703,
-   "km_casa": 28.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304171",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-08-09",
-   "altura": "344"
   },
   {
    "id": "osm-n1283650605",
@@ -6828,20 +4599,6 @@
    "distancia_ruta": "10.5"
   },
   {
-   "id": "osm-n1241309983",
-   "nombre": "Cerro de las Hoyas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.149346,
-   "lon": -6.862299,
-   "km_casa": 28.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241309983",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "454"
-  },
-  {
    "id": "osm-n5353300239",
    "nombre": "Antiguo Lavadero Municipal",
    "categoria": "visitar",
@@ -6881,20 +4638,6 @@
    "editado_osm": "2022-02-09",
    "telefono": "+34 628801247",
    "cocina": "grill;steak_house;spanish"
-  },
-  {
-   "id": "osm-n1241578259",
-   "nombre": "Alto del Puerto",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.020507,
-   "lon": -6.51047,
-   "km_casa": 28.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241578259",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "698"
   },
   {
    "id": "osm-n5357494218",
@@ -6947,20 +4690,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/866346931",
    "verificado": "2026-11-29",
    "editado_osm": "2026-02-03"
-  },
-  {
-   "id": "osm-n1241305959",
-   "nombre": "Cerro del Parralejo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.871947,
-   "lon": -6.474315,
-   "km_casa": 28.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241305959",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "761"
   },
   {
    "id": "osm-n5357497022",
@@ -7072,48 +4801,6 @@
    "editado_osm": "2018-10-07"
   },
   {
-   "id": "osm-n1241301233",
-   "nombre": "Cerro Cavá",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.152779,
-   "lon": -6.871206,
-   "km_casa": 28.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241301233",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "435"
-  },
-  {
-   "id": "osm-n1241305898",
-   "nombre": "Cerro del Colodrero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.159418,
-   "lon": -6.807244,
-   "km_casa": 28.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241305898",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "589"
-  },
-  {
-   "id": "osm-n1241314650",
-   "nombre": "Alto de Gil Martín",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.888385,
-   "lon": -6.47079,
-   "km_casa": 28.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241314650",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "551"
-  },
-  {
    "id": "osm-n2169683014",
    "nombre": "Casa 21",
    "categoria": "visitar",
@@ -7208,6 +4895,20 @@
    "editado_osm": "2021-05-27"
   },
   {
+   "id": "osm-n10171548944",
+   "nombre": "Pozo Maestro de Peña del Hierro",
+   "categoria": "visitar",
+   "tipo": "Pozo minero",
+   "lat": 37.725093,
+   "lon": -6.555838,
+   "km_casa": 28.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10171548944",
+   "verificado": "2026-11-29",
+   "editado_osm": "2025-10-22",
+   "wikipedia": "es:Malacate del Pozo Maestro de Peña del Hierro"
+  },
+  {
    "id": "osm-w500398622",
    "nombre": "Mesón Casa Pedro",
    "categoria": "comer",
@@ -7247,20 +4948,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/3846958362",
    "verificado": "2026-11-29",
    "editado_osm": "2016-03-15"
-  },
-  {
-   "id": "osm-n945667563",
-   "nombre": "Padre Caro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.729683,
-   "lon": -6.547238,
-   "km_casa": 29.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/945667563",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "697"
   },
   {
    "id": "osm-n2167551997",
@@ -7383,20 +5070,6 @@
    "editado_osm": "2022-12-11"
   },
   {
-   "id": "osm-n1241340364",
-   "nombre": "Cerro del Patrimonio",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.944214,
-   "lon": -6.468398,
-   "km_casa": 29.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241340364",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "493"
-  },
-  {
    "id": "osm-n2169683013",
    "nombre": "La Fábrica",
    "categoria": "comer",
@@ -7451,6 +5124,19 @@
    "editado_osm": "2022-11-13"
   },
   {
+   "id": "osm-w1112664274",
+   "nombre": "Fuente-Lavadero",
+   "categoria": "visitar",
+   "tipo": "Lugar de interés",
+   "lat": 37.767361,
+   "lon": -6.510996,
+   "km_casa": 29.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/1112664274",
+   "verificado": "2026-11-29",
+   "editado_osm": "2022-11-13"
+  },
+  {
    "id": "osm-n3783176557",
    "nombre": "Bar Avenida",
    "categoria": "comer",
@@ -7476,34 +5162,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2024-02-09",
    "web": "http://extremambiente.gobex.es/index.php?option=com_content&task=view&id=179&Itemid=91"
-  },
-  {
-   "id": "osm-n1241304665",
-   "nombre": "Alto del Maillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.803627,
-   "lon": -6.485741,
-   "km_casa": 29.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304665",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "558"
-  },
-  {
-   "id": "osm-n1241555112",
-   "nombre": "Cerro del Cuervo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.163092,
-   "lon": -6.754642,
-   "km_casa": 29.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241555112",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "611"
   },
   {
    "id": "osm-n4473073034",
@@ -7547,20 +5205,6 @@
    "distancia_ruta": "10.1"
   },
   {
-   "id": "osm-n1241318906",
-   "nombre": "Cerro de Pedro Chico",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.97515,
-   "lon": -6.474506,
-   "km_casa": 29.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241318906",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "585"
-  },
-  {
    "id": "osm-n9106279402",
    "nombre": "Baloiço Cansa Lobo",
    "categoria": "visitar",
@@ -7572,34 +5216,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/9106279402",
    "verificado": "2026-11-29",
    "editado_osm": "2023-02-27"
-  },
-  {
-   "id": "osm-n1241332967",
-   "nombre": "Cerro Letrado",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.006884,
-   "lon": -6.487991,
-   "km_casa": 29.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241332967",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "512"
-  },
-  {
-   "id": "osm-n1241327153",
-   "nombre": "El Cerro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.865088,
-   "lon": -6.460806,
-   "km_casa": 29.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241327153",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "707"
   },
   {
    "id": "osm-n3909605378",
@@ -7639,20 +5255,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/387714851",
    "verificado": "2026-11-29",
    "editado_osm": "2015-12-25"
-  },
-  {
-   "id": "osm-n1241349744",
-   "nombre": "Cerro de Sierra Gorda",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.836328,
-   "lon": -6.466537,
-   "km_casa": 29.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241349744",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-03",
-   "altura": "644"
   },
   {
    "id": "osm-n3909605376",
@@ -7749,34 +5351,6 @@
    "editado_osm": "2015-04-17"
   },
   {
-   "id": "osm-n1249944264",
-   "nombre": "Alto de Matarrocines",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.820907,
-   "lon": -6.467514,
-   "km_casa": 30.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249944264",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-03-29",
-   "altura": "583"
-  },
-  {
-   "id": "osm-n1241320937",
-   "nombre": "Cerro Herrezuelos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.999543,
-   "lon": -6.474181,
-   "km_casa": 30.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241320937",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "481"
-  },
-  {
    "id": "osm-n9106279404",
    "nombre": "Baloiço da Ferrenha",
    "categoria": "visitar",
@@ -7788,36 +5362,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/9106279404",
    "verificado": "2026-11-29",
    "editado_osm": "2023-02-27"
-  },
-  {
-   "id": "osm-n1241575145",
-   "nombre": "Cerro Verdejo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.175793,
-   "lon": -6.78676,
-   "km_casa": 30.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241575145",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "559"
-  },
-  {
-   "id": "osm-n5618045423",
-   "nombre": "Colorada",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.139702,
-   "lon": -6.970479,
-   "km_casa": 30.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5618045423",
-   "verificado": "2026-11-29",
-   "editado_osm": "2021-05-30",
-   "web": "http://valentim.org/cume/27055",
-   "descripcion": "Altitude: 393m; Proeminência: 74m; Dominância: 18,8%; Isolamento: 1,504Km; Dif. Abertura Topo.: 16°. 1300ª proem. de PT continental; 56ª Beja (distr.); 4ª Barrancos (conc.). 2507ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "393"
   },
   {
    "id": "osm-n6137932920",
@@ -7872,20 +5416,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2025-04-06",
    "altura": "773"
-  },
-  {
-   "id": "osm-n1241341564",
-   "nombre": "Cerro de los Naranjeros",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.996117,
-   "lon": -6.465778,
-   "km_casa": 30.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241341564",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-28",
-   "altura": "487"
   },
   {
    "id": "osm-n4179288627",
@@ -7954,20 +5484,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/914307545",
    "verificado": "2026-11-29",
    "editado_osm": "2021-03-14"
-  },
-  {
-   "id": "osm-n1241300016",
-   "nombre": "Cerro de la Iglesia",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.991079,
-   "lon": -6.460536,
-   "km_casa": 31.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241300016",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-01",
-   "altura": "508"
   },
   {
    "id": "osm-w462073670",
@@ -8401,20 +5917,6 @@
    "editado_osm": "2020-08-24"
   },
   {
-   "id": "osm-n1241331186",
-   "nombre": "Alto del Boñigal",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.829646,
-   "lon": -6.446053,
-   "km_casa": 31.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241331186",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "599"
-  },
-  {
    "id": "osm-n4575055000",
    "nombre": "Vitamina",
    "categoria": "comer",
@@ -8467,20 +5969,6 @@
    "editado_osm": "2022-11-09"
   },
   {
-   "id": "osm-n1241324554",
-   "nombre": "Cerro Centeno",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.161537,
-   "lon": -6.94995,
-   "km_casa": 31.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241324554",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "343"
-  },
-  {
    "id": "osm-n5351629570",
    "nombre": "La Bodeguilla",
    "categoria": "comer",
@@ -8492,21 +5980,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/5351629570",
    "verificado": "2026-11-29",
    "editado_osm": "2018-02-05"
-  },
-  {
-   "id": "osm-n5618050752",
-   "nombre": "Cabeço do Pereiro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.000196,
-   "lon": -7.138948,
-   "km_casa": 31.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5618050752",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 466m; Proeminência: 56m; Dominância: 12%; Isolamento: 5,041Km; Dif. Abertura Topo.: 15°. 2206ª proem. de PT continental; 127ª Beja (distr.); 11ª Moura (conc.). 2110ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "466"
   },
   {
    "id": "osm-w555481539",
@@ -8611,20 +6084,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/553616478",
    "verificado": "2026-11-29",
    "editado_osm": "2018-10-07"
-  },
-  {
-   "id": "osm-n1249814367",
-   "nombre": "Cerro del Baladrón",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.186508,
-   "lon": -6.86538,
-   "km_casa": 32.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249814367",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "548"
   },
   {
    "id": "osm-n5351629564",
@@ -8785,90 +6244,6 @@
    "altura": "589"
   },
   {
-   "id": "osm-n1241304294",
-   "nombre": "Monte Acosta",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.934157,
-   "lon": -6.428798,
-   "km_casa": 32.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304294",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "475"
-  },
-  {
-   "id": "osm-n1241339164",
-   "nombre": "Cerro de Antón Pérez",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.182917,
-   "lon": -6.894799,
-   "km_casa": 32.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241339164",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "482"
-  },
-  {
-   "id": "osm-n1241339489",
-   "nombre": "Cerro de Valdevilano",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.919483,
-   "lon": -6.427165,
-   "km_casa": 32.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241339489",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "471"
-  },
-  {
-   "id": "osm-n1249949738",
-   "nombre": "Cerro Limones",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.181332,
-   "lon": -6.903448,
-   "km_casa": 32.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249949738",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "496"
-  },
-  {
-   "id": "osm-n1249957948",
-   "nombre": "Pico de Padre Caro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.72479,
-   "lon": -6.50233,
-   "km_casa": 32.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249957948",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "653"
-  },
-  {
-   "id": "osm-n1249959976",
-   "nombre": "Peña Charneca",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.641796,
-   "lon": -6.628199,
-   "km_casa": 32.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249959976",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "358"
-  },
-  {
    "id": "osm-n5351629575",
    "nombre": "Nito",
    "categoria": "comer",
@@ -8933,20 +6308,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2023-06-01",
    "wikipedia": "es:Plaza de toros de Fregenal de la Sierra"
-  },
-  {
-   "id": "osm-n945667325",
-   "nombre": "Cumbre de la Dehesa",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.776237,
-   "lon": -6.461923,
-   "km_casa": 32.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/945667325",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "601"
   },
   {
    "id": "osm-n5310113825",
@@ -9029,20 +6390,6 @@
    "altura": "851"
   },
   {
-   "id": "osm-n1241334649",
-   "nombre": "Alto de Maigrana",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.863626,
-   "lon": -6.428097,
-   "km_casa": 32.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241334649",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "562"
-  },
-  {
    "id": "osm-n5343615159",
    "nombre": "Fuente de María Miguel",
    "categoria": "naturaleza",
@@ -9084,34 +6431,6 @@
    "cocina": "spanish"
   },
   {
-   "id": "osm-n1241555078",
-   "nombre": "Cerro de los Pavos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.194557,
-   "lon": -6.759747,
-   "km_casa": 32.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241555078",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "633"
-  },
-  {
-   "id": "osm-n1249960955",
-   "nombre": "Pico Lucido",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.174468,
-   "lon": -6.939694,
-   "km_casa": 32.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249960955",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "329"
-  },
-  {
    "id": "osm-n5387703161",
    "nombre": "La Fuentecita",
    "categoria": "naturaleza",
@@ -9123,21 +6442,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/5387703161",
    "verificado": "2026-11-29",
    "editado_osm": "2018-02-04"
-  },
-  {
-   "id": "osm-n5618049973",
-   "nombre": "Gata",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.109982,
-   "lon": -7.064099,
-   "km_casa": 32.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5618049973",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 325m; Proeminência: 45m; Dominância: 13,8%; Isolamento: 3,015Km; Dif. Abertura Topo.: 9°. 3435ª proem. de PT continental; 261ª Beja (distr.); 17ª Barrancos (conc.). 3036ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "325"
   },
   {
    "id": "osm-n11771043353",
@@ -9166,20 +6470,6 @@
    "editado_osm": "2018-01-15"
   },
   {
-   "id": "osm-n1241310163",
-   "nombre": "Pico de la Cebada",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.171527,
-   "lon": -6.955876,
-   "km_casa": 33.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241310163",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "291"
-  },
-  {
    "id": "osm-n5340857940",
    "nombre": "Centro de Interpretación \"Fray Daniel\"",
    "categoria": "museo",
@@ -9204,48 +6494,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/1341659179",
    "verificado": "2026-11-29",
    "editado_osm": "2024-12-11"
-  },
-  {
-   "id": "osm-n1241327872",
-   "nombre": "Cerro del Palomar",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.929271,
-   "lon": -6.420367,
-   "km_casa": 33.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241327872",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-05",
-   "altura": "457"
-  },
-  {
-   "id": "osm-n1249949375",
-   "nombre": "Cerro del Membrillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.638656,
-   "lon": -6.614809,
-   "km_casa": 33.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249949375",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "374"
-  },
-  {
-   "id": "osm-n1241350608",
-   "nombre": "Alto de la Toba",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.011175,
-   "lon": -6.442273,
-   "km_casa": 33.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241350608",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "758"
   },
   {
    "id": "osm-n5339253361",
@@ -9313,34 +6561,6 @@
    "editado_osm": "2018-01-15"
   },
   {
-   "id": "osm-n576114571",
-   "nombre": "Cerro de Las Santas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.198624,
-   "lon": -6.73235,
-   "km_casa": 33.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/576114571",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "655"
-  },
-  {
-   "id": "osm-n1241329279",
-   "nombre": "Cerro Romero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.87867,
-   "lon": -6.415014,
-   "km_casa": 33.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241329279",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "416"
-  },
-  {
    "id": "osm-w553271249",
    "nombre": "La Teja",
    "categoria": "comer",
@@ -9391,48 +6611,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/553129630",
    "verificado": "2026-11-29",
    "editado_osm": "2018-01-14"
-  },
-  {
-   "id": "osm-n1241316204",
-   "nombre": "Alto Urbano",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.844531,
-   "lon": -6.419378,
-   "km_casa": 33.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241316204",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "701"
-  },
-  {
-   "id": "osm-n1241316415",
-   "nombre": "Alto de Gimón Pérez",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.892686,
-   "lon": -6.412038,
-   "km_casa": 33.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241316415",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "482"
-  },
-  {
-   "id": "osm-n1241547234",
-   "nombre": "Cerro del Cotarro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.203319,
-   "lon": -6.841989,
-   "km_casa": 33.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241547234",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "551"
   },
   {
    "id": "osm-n5340857159",
@@ -9604,34 +6782,6 @@
    "editado_osm": "2018-01-15"
   },
   {
-   "id": "osm-n1241566921",
-   "nombre": "Cerro de Enmedio",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.201634,
-   "lon": -6.876948,
-   "km_casa": 34.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241566921",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "463"
-  },
-  {
-   "id": "osm-n1249815857",
-   "nombre": "Alto del Chocolatero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.10367,
-   "lon": -6.505599,
-   "km_casa": 34.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249815857",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-15",
-   "altura": "785"
-  },
-  {
    "id": "osm-n5339253337",
    "nombre": "Fuente de Santa María",
    "categoria": "naturaleza",
@@ -9656,20 +6806,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/5339364268",
    "verificado": "2026-11-29",
    "editado_osm": "2018-01-14"
-  },
-  {
-   "id": "osm-n1241347848",
-   "nombre": "Cerro de la Española",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.872852,
-   "lon": -6.40797,
-   "km_casa": 34.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241347848",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "405"
   },
   {
    "id": "osm-n10810936020",
@@ -9711,122 +6847,6 @@
    "editado_osm": "2024-06-10"
   },
   {
-   "id": "osm-n1249813691",
-   "nombre": "Alto de Angelita",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.21163,
-   "lon": -6.744847,
-   "km_casa": 34.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249813691",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "575"
-  },
-  {
-   "id": "osm-n5618045422",
-   "nombre": "Colebras",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.184675,
-   "lon": -6.967125,
-   "km_casa": 34.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5618045422",
-   "verificado": "2026-11-29",
-   "editado_osm": "2021-05-30",
-   "web": "http://valentim.org/cume/27074",
-   "descripcion": "Altitude: 367m; Proeminência: 67m; Dominância: 18,3%; Isolamento: 1,193Km; Dif. Abertura Topo.: 13°. 1551ª proem. de PT continental; 79ª Beja (distr.); 8ª Barrancos (conc.). 2691ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "367"
-  },
-  {
-   "id": "osm-n1241550039",
-   "nombre": "Cerro Centinela",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.200478,
-   "lon": -6.918665,
-   "km_casa": 34.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241550039",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "379"
-  },
-  {
-   "id": "osm-n1249958882",
-   "nombre": "Alto del Ruar",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.002736,
-   "lon": -6.421161,
-   "km_casa": 34.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249958882",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "789"
-  },
-  {
-   "id": "osm-n1241315293",
-   "nombre": "Alto de Villarejos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.930205,
-   "lon": -6.400288,
-   "km_casa": 35.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241315293",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "546"
-  },
-  {
-   "id": "osm-n1241331391",
-   "nombre": "Cerro de Valdemaría",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.843145,
-   "lon": -6.405864,
-   "km_casa": 35.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241331391",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "705"
-  },
-  {
-   "id": "osm-n1241331437",
-   "nombre": "Cerro de la Loba",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.891183,
-   "lon": -6.3989,
-   "km_casa": 35.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241331437",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "389"
-  },
-  {
-   "id": "osm-n5584336579",
-   "nombre": "Boticas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.169161,
-   "lon": -7.010149,
-   "km_casa": 35.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5584336579",
-   "verificado": "2026-11-29",
-   "editado_osm": "2021-05-30",
-   "web": "http://valentim.org/cume/27089",
-   "descripcion": "Altitude: 301m; Proeminência: 61m; Dominância: 20,3%; Isolamento: 1,947Km; Dif. Abertura Topo.: 16°. 1863ª proem. de PT continental; 105ª Beja (distr.); 11ª Barrancos (conc.). 3233ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "301"
-  },
-  {
    "id": "osm-n10777394177",
    "nombre": "Fuente de Las Adelfillas",
    "categoria": "naturaleza",
@@ -9853,20 +6873,6 @@
    "editado_osm": "2023-04-01"
   },
   {
-   "id": "osm-n8225174729",
-   "nombre": "La Toleda",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.179168,
-   "lon": -6.605423,
-   "km_casa": 35.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/8225174729",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "622"
-  },
-  {
    "id": "osm-n10777394176",
    "nombre": "Fuente El Cerrejón",
    "categoria": "naturaleza",
@@ -9878,20 +6884,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/10777394176",
    "verificado": "2026-11-29",
    "editado_osm": "2023-04-01"
-  },
-  {
-   "id": "osm-n1241305139",
-   "nombre": "Alto de Jabata",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.964592,
-   "lon": -6.401514,
-   "km_casa": 35.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241305139",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "762"
   },
   {
    "id": "osm-n1249817454",
@@ -9908,34 +6900,6 @@
    "altura": "861"
   },
   {
-   "id": "osm-n1241571643",
-   "nombre": "Cabezo de los Santos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.17639,
-   "lon": -6.591746,
-   "km_casa": 35.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241571643",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "653"
-  },
-  {
-   "id": "osm-n1249812061",
-   "nombre": "Alto de los Villares",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.108992,
-   "lon": -6.487936,
-   "km_casa": 35.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249812061",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-15",
-   "altura": "742"
-  },
-  {
    "id": "osm-n4471951689",
    "nombre": "Mesón Rural Virgen de Los Remedios",
    "categoria": "comer",
@@ -9949,20 +6913,6 @@
    "editado_osm": "2016-10-30"
   },
   {
-   "id": "osm-n1241568613",
-   "nombre": "Altos de la Cierva",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.209091,
-   "lon": -6.914784,
-   "km_casa": 35.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241568613",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "262"
-  },
-  {
    "id": "osm-n10777394175",
    "nombre": "Fuente El Solo",
    "categoria": "naturaleza",
@@ -9974,20 +6924,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/10777394175",
    "verificado": "2026-11-29",
    "editado_osm": "2023-04-01"
-  },
-  {
-   "id": "osm-n1241330961",
-   "nombre": "Cerro Bermeja",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.0024,
-   "lon": -6.408362,
-   "km_casa": 35.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241330961",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "703"
   },
   {
    "id": "osm-n6832947985",
@@ -10031,34 +6967,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/10777394174",
    "verificado": "2026-11-29",
    "editado_osm": "2023-04-01"
-  },
-  {
-   "id": "osm-n1241320127",
-   "nombre": "Cerro de la Barbacana",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.80418,
-   "lon": -6.403486,
-   "km_casa": 36.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241320127",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "494"
-  },
-  {
-   "id": "osm-n1249818563",
-   "nombre": "Alto de Pajares",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.215872,
-   "lon": -6.691026,
-   "km_casa": 36.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249818563",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "674"
   },
   {
    "id": "osm-n2831301404",
@@ -10228,7 +7136,7 @@
    "id": "osm-w374355235",
    "nombre": "Igreja de Santo Aleixo",
    "categoria": "visitar",
-   "tipo": "Iglesia histórica",
+   "tipo": "Templo histórico",
    "lat": 38.068259,
    "lon": -7.152764,
    "km_casa": 36.3,
@@ -10345,18 +7253,17 @@
    "editado_osm": "2022-07-25"
   },
   {
-   "id": "osm-n1241321865",
-   "nombre": "Cerro del Almendro",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.939004,
-   "lon": -6.381964,
-   "km_casa": 36.7,
+   "id": "osm-w1158921245",
+   "nombre": "Chimenea de los Silillos",
+   "categoria": "visitar",
+   "tipo": "Lugar de interés",
+   "lat": 37.577384,
+   "lon": -6.724029,
+   "km_casa": 36.6,
    "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241321865",
+   "fuente_url": "https://www.openstreetmap.org/way/1158921245",
    "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "492"
+   "editado_osm": "2023-04-01"
   },
   {
    "id": "osm-n7282290894",
@@ -10383,6 +7290,19 @@
    "fuente_url": "https://www.openstreetmap.org/node/9909939758",
    "verificado": "2026-11-29",
    "editado_osm": "2022-07-25"
+  },
+  {
+   "id": "osm-w338666580",
+   "nombre": "Moinho do Porto da Vinha",
+   "categoria": "visitar",
+   "tipo": "Molino de agua",
+   "lat": 38.16472,
+   "lon": -7.050022,
+   "km_casa": 36.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/338666580",
+   "verificado": "2026-11-29",
+   "editado_osm": "2024-12-11"
   },
   {
    "id": "osm-n4357573693",
@@ -10442,20 +7362,6 @@
    "localidad": "Santa Bárbara de Casa"
   },
   {
-   "id": "osm-n1241560367",
-   "nombre": "Cerro Centinela",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.22706,
-   "lon": -6.711216,
-   "km_casa": 37.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241560367",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "655"
-  },
-  {
    "id": "osm-n1241345905",
    "nombre": "Alto de Castillejo",
    "categoria": "naturaleza",
@@ -10482,76 +7388,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2026-09-04",
    "altura": "868"
-  },
-  {
-   "id": "osm-n1241304338",
-   "nombre": "Cerro de los Labradillos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.817347,
-   "lon": -6.386194,
-   "km_casa": 37.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304338",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "487"
-  },
-  {
-   "id": "osm-n1241312319",
-   "nombre": "Cerro de los Bonetes",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.918799,
-   "lon": -6.372748,
-   "km_casa": 37.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241312319",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "575"
-  },
-  {
-   "id": "osm-n1241340709",
-   "nombre": "Alto de la Osa",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.882231,
-   "lon": -6.372564,
-   "km_casa": 37.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241340709",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "479"
-  },
-  {
-   "id": "osm-n1241353911",
-   "nombre": "Cerro del Pozo Nuevo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.974054,
-   "lon": -7.212491,
-   "km_casa": 37.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241353911",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-01",
-   "altura": "276"
-  },
-  {
-   "id": "osm-n1249949407",
-   "nombre": "Risco del Chavo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.592267,
-   "lon": -6.632967,
-   "km_casa": 37.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249949407",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "436"
   },
   {
    "id": "osm-r12481482",
@@ -10581,49 +7417,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2026-09-04",
    "altura": "837"
-  },
-  {
-   "id": "osm-n1249961365",
-   "nombre": "Alto de Peña",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.611908,
-   "lon": -6.574289,
-   "km_casa": 37.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249961365",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "423"
-  },
-  {
-   "id": "osm-n948342410",
-   "nombre": "Alto de la Culebra o de Cinco Lindes",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.240812,
-   "lon": -6.783232,
-   "km_casa": 37.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/948342410",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-04-06",
-   "altura": "505"
-  },
-  {
-   "id": "osm-n5584336582",
-   "nombre": "Coitadinha",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.172382,
-   "lon": -7.057118,
-   "km_casa": 37.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5584336582",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 286m; Proeminência: 97m; Dominância: 33,9%; Isolamento: 2,301Km; Dif. Abertura Topo.: 18°. 758ª proem. de PT continental; 24ª Beja (distr.); 1ª Barrancos (conc.). 3338ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "286"
   },
   {
    "id": "osm-n10777394179",
@@ -10731,21 +7524,6 @@
    "editado_osm": "2023-04-01"
   },
   {
-   "id": "osm-n5658491902",
-   "nombre": "Travessa",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.140947,
-   "lon": -7.10842,
-   "km_casa": 38.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5658491902",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 310m; Proeminência: 36m; Dominância: 11,6%; Isolamento: 5,084Km; Dif. Abertura Topo.: 12°.",
-   "altura": "310"
-  },
-  {
    "id": "osm-n3457912377",
    "nombre": "Fonte da Figueira",
    "categoria": "naturaleza",
@@ -10801,20 +7579,6 @@
    "altura": "851"
   },
   {
-   "id": "osm-n1268534731",
-   "nombre": "Collado del Mapo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.241114,
-   "lon": -6.879108,
-   "km_casa": 38.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1268534731",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-12",
-   "altura": "381"
-  },
-  {
    "id": "osm-n6833068885",
    "nombre": "Entrada Ruta Dólmenes Los Gabrieles",
    "categoria": "visitar",
@@ -10866,20 +7630,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2026-11-24",
    "horario": "Oct 01-Mar 31 Tu-Su 10:00-16:30; Apr 01-Aug 30 Tu-Su 10:00-17:30"
-  },
-  {
-   "id": "osm-n1241337945",
-   "nombre": "Cerro del Parentero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.863736,
-   "lon": -6.359355,
-   "km_casa": 38.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241337945",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "311"
   },
   {
    "id": "osm-w405153920",
@@ -11077,20 +7827,6 @@
    "editado_osm": "2018-01-04"
   },
   {
-   "id": "osm-n1241303307",
-   "nombre": "Cabezo del Águila",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.771441,
-   "lon": -7.210069,
-   "km_casa": 39.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241303307",
-   "verificado": "2026-11-29",
-   "editado_osm": "2019-07-18",
-   "altura": "302"
-  },
-  {
    "id": "osm-n5321850820",
    "nombre": "San Benito",
    "categoria": "comer",
@@ -11102,48 +7838,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/5321850820",
    "verificado": "2026-11-29",
    "editado_osm": "2018-01-05"
-  },
-  {
-   "id": "osm-n1241314622",
-   "nombre": "Cabezo de Caña Lengua",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.769028,
-   "lon": -7.213238,
-   "km_casa": 39.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241314622",
-   "verificado": "2026-11-29",
-   "editado_osm": "2019-07-18",
-   "altura": "262"
-  },
-  {
-   "id": "osm-n1241319237",
-   "nombre": "Cerro del Cucharero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.87878,
-   "lon": -6.349669,
-   "km_casa": 39.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241319237",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "473"
-  },
-  {
-   "id": "osm-n1249816407",
-   "nombre": "Pico del Águila",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.217771,
-   "lon": -6.999304,
-   "km_casa": 39.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249816407",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-12",
-   "altura": "297"
   },
   {
    "id": "osm-r20816314",
@@ -11215,20 +7909,6 @@
    "altura": "1038"
   },
   {
-   "id": "osm-n1249819029",
-   "nombre": "Alto de la Sierra de la Huella",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.255047,
-   "lon": -6.849551,
-   "km_casa": 39.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249819029",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "396"
-  },
-  {
    "id": "osm-n948328528",
    "nombre": "Gama",
    "categoria": "naturaleza",
@@ -11241,20 +7921,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2025-04-06",
    "altura": "438"
-  },
-  {
-   "id": "osm-n1241335441",
-   "nombre": "Alto de la Cucharera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.91197,
-   "lon": -6.343792,
-   "km_casa": 39.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241335441",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "678"
   },
   {
    "id": "osm-n10777394188",
@@ -11283,20 +7949,6 @@
    "editado_osm": "2023-04-01"
   },
   {
-   "id": "osm-n1241315551",
-   "nombre": "Cerro de Santa Julia",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.000166,
-   "lon": -6.358989,
-   "km_casa": 40.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241315551",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "697"
-  },
-  {
    "id": "osm-n12328537222",
    "nombre": "Mirador Pajarrón",
    "categoria": "naturaleza",
@@ -11308,20 +7960,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/12328537222",
    "verificado": "2026-11-29",
    "editado_osm": "2024-11-10"
-  },
-  {
-   "id": "osm-n945667306",
-   "nombre": "Cerro de la Cabeza",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.727436,
-   "lon": -6.393245,
-   "km_casa": 40.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/945667306",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-04-23",
-   "altura": "549"
   },
   {
    "id": "osm-n1241304281",
@@ -11390,20 +8028,6 @@
    "editado_osm": "2023-03-11"
   },
   {
-   "id": "osm-n1249816616",
-   "nombre": "Alto de Gallopito",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.267833,
-   "lon": -6.753464,
-   "km_casa": 40.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249816616",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "335"
-  },
-  {
    "id": "osm-n11896818169",
    "nombre": "Los Benitos",
    "categoria": "comer",
@@ -11431,20 +8055,6 @@
    "editado_osm": "2026-03-22"
   },
   {
-   "id": "osm-n1249812865",
-   "nombre": "Alto de la Torre",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.270216,
-   "lon": -6.788274,
-   "km_casa": 41.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249812865",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "357"
-  },
-  {
    "id": "osm-n2228761699",
    "nombre": "Bonales Occidental",
    "categoria": "naturaleza",
@@ -11457,63 +8067,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2013-03-27",
    "altura": "1053"
-  },
-  {
-   "id": "osm-n1249947863",
-   "nombre": "Pico del Pimpollar",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.599714,
-   "lon": -6.526109,
-   "km_casa": 41.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249947863",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "273"
-  },
-  {
-   "id": "osm-n5618049247",
-   "nombre": "Botefa",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.159481,
-   "lon": -7.132905,
-   "km_casa": 41.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5618049247",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 283m; Proeminência: 53m; Dominância: 18,7%; Isolamento: 2,245Km; Dif. Abertura Topo.: 13°. 2495ª proem. de PT continental; 154ª Beja (distr.); 12ª Barrancos (conc.). 3369ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "283"
-  },
-  {
-   "id": "osm-n1241569193",
-   "nombre": "Cerro del Castillejo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.258699,
-   "lon": -6.923425,
-   "km_casa": 41.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241569193",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-12",
-   "altura": "366"
-  },
-  {
-   "id": "osm-n1249817554",
-   "nombre": "Cumbres Salinas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.272202,
-   "lon": -6.82119,
-   "km_casa": 41.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249817554",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "462"
   },
   {
    "id": "osm-n2228761705",
@@ -11530,104 +8083,6 @@
    "altura": "1059"
   },
   {
-   "id": "osm-n8222624124",
-   "nombre": "Cerro Burrero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.268917,
-   "lon": -6.86728,
-   "km_casa": 41.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/8222624124",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-12",
-   "altura": "431"
-  },
-  {
-   "id": "osm-n8222624125",
-   "nombre": "Cerro García",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.205532,
-   "lon": -7.067941,
-   "km_casa": 41.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/8222624125",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-12",
-   "altura": "253"
-  },
-  {
-   "id": "osm-n1241301244",
-   "nombre": "Cerro de Sancho Calvo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.765573,
-   "lon": -6.357494,
-   "km_casa": 41.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241301244",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "515"
-  },
-  {
-   "id": "osm-n12512402679",
-   "nombre": "La Nava",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.237985,
-   "lon": -7.001327,
-   "km_casa": 41.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/12512402679",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-01-18",
-   "altura": "329"
-  },
-  {
-   "id": "osm-n1249951329",
-   "nombre": "Pico del Aguila",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.577828,
-   "lon": -6.558628,
-   "km_casa": 41.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249951329",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "259"
-  },
-  {
-   "id": "osm-n1241323203",
-   "nombre": "Cerro de Santa Catalina",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.858466,
-   "lon": -6.324939,
-   "km_casa": 41.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241323203",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "392"
-  },
-  {
-   "id": "osm-n1249814233",
-   "nombre": "Alto de las Mesas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.089824,
-   "lon": -6.385862,
-   "km_casa": 41.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249814233",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-15",
-   "altura": "754"
-  },
-  {
    "id": "osm-n11362162070",
    "nombre": "Ruinas del Cortijo de Villa Emilia",
    "categoria": "visitar",
@@ -11639,76 +8094,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/11362162070",
    "verificado": "2026-11-29",
    "editado_osm": "2023-11-19"
-  },
-  {
-   "id": "osm-n1241323060",
-   "nombre": "Alto de Sierra del Rombo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.890434,
-   "lon": -6.320279,
-   "km_casa": 41.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241323060",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "506"
-  },
-  {
-   "id": "osm-n1241324527",
-   "nombre": "Cerro de la Carbonera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.785883,
-   "lon": -6.341962,
-   "km_casa": 42.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241324527",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "452"
-  },
-  {
-   "id": "osm-n1241323353",
-   "nombre": "Cerro Campanero",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.825637,
-   "lon": -6.3277,
-   "km_casa": 42.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241323353",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "424"
-  },
-  {
-   "id": "osm-n1249816860",
-   "nombre": "Alto de Gigonza",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.151943,
-   "lon": -6.436878,
-   "km_casa": 42.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249816860",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-15",
-   "altura": "738"
-  },
-  {
-   "id": "osm-n1249960091",
-   "nombre": "Cerro del Águila",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.575704,
-   "lon": -6.551372,
-   "km_casa": 42.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249960091",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "278"
   },
   {
    "id": "osm-n11362162071",
@@ -11793,20 +8178,6 @@
    "editado_osm": "2021-07-07"
   },
   {
-   "id": "osm-n1241606403",
-   "nombre": "Cerro de Miguel",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.754967,
-   "lon": -6.348074,
-   "km_casa": 42.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241606403",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "518"
-  },
-  {
    "id": "osm-n8309571812",
    "nombre": "Bar Rufino",
    "categoria": "comer",
@@ -11832,20 +8203,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2025-04-06",
    "altura": "339"
-  },
-  {
-   "id": "osm-n1249813570",
-   "nombre": "Alto de Llanitos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.285532,
-   "lon": -6.818916,
-   "km_casa": 42.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249813570",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "494"
   },
   {
    "id": "osm-n7090530387",
@@ -11957,20 +8314,6 @@
    "editado_osm": "2021-04-24"
   },
   {
-   "id": "osm-n948326234",
-   "nombre": "Capazo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.271732,
-   "lon": -6.933904,
-   "km_casa": 42.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/948326234",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-04-06",
-   "altura": "400"
-  },
-  {
    "id": "osm-n8189038223",
    "nombre": "Bar Martín Las Madronas",
    "categoria": "comer",
@@ -12008,20 +8351,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/8304500394",
    "verificado": "2026-11-29",
    "editado_osm": "2021-04-04"
-  },
-  {
-   "id": "osm-n1241353070",
-   "nombre": "Alto de la Parrita",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.872732,
-   "lon": -6.308311,
-   "km_casa": 43.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241353070",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "416"
   },
   {
    "id": "osm-n5368678378",
@@ -12233,34 +8562,6 @@
    "editado_osm": "2023-06-05"
   },
   {
-   "id": "osm-n1241563144",
-   "nombre": "Alto de Conejera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.272805,
-   "lon": -6.653729,
-   "km_casa": 43.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241563144",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "542"
-  },
-  {
-   "id": "osm-n1249813475",
-   "nombre": "Alto de la Centinela",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.28821,
-   "lon": -6.846274,
-   "km_casa": 43.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249813475",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "482"
-  },
-  {
    "id": "osm-n8304500393",
    "nombre": "Complejo La Encina",
    "categoria": "comer",
@@ -12287,77 +8588,6 @@
    "editado_osm": "2024-12-08"
   },
   {
-   "id": "osm-n1249814588",
-   "nombre": "Alto del Piojo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.282202,
-   "lon": -6.692536,
-   "km_casa": 43.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249814588",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "441"
-  },
-  {
-   "id": "osm-n5584336996",
-   "nombre": "Ficalho",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.964419,
-   "lon": -7.284303,
-   "km_casa": 43.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5584336996",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 523m; Proeminência: 243m; Dominância: 46,5%; Isolamento: 20,089Km; Dif. Abertura Topo.: 16°. 101ª proem. de PT continental; 1ª Beja (distr.); 1ª Moura (conc.). 1826ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "523"
-  },
-  {
-   "id": "osm-n1241303320",
-   "nombre": "Cerro del Cuervo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.935689,
-   "lon": -6.304618,
-   "km_casa": 43.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241303320",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "749"
-  },
-  {
-   "id": "osm-n1241547843",
-   "nombre": "Cerro el Brimbón",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.021543,
-   "lon": -6.326177,
-   "km_casa": 43.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241547843",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "790"
-  },
-  {
-   "id": "osm-n1241575575",
-   "nombre": "Cerro de la Campana",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.272284,
-   "lon": -6.642179,
-   "km_casa": 43.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241575575",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "534"
-  },
-  {
    "id": "osm-n8189038080",
    "nombre": "Bar Robert",
    "categoria": "comer",
@@ -12382,34 +8612,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/8192443233",
    "verificado": "2026-11-29",
    "editado_osm": "2020-12-04"
-  },
-  {
-   "id": "osm-n948342965",
-   "nombre": "Alto de los Llanos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.291148,
-   "lon": -6.834636,
-   "km_casa": 43.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/948342965",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-04-06",
-   "altura": "493"
-  },
-  {
-   "id": "osm-n1241302858",
-   "nombre": "Cerro de la Sarna",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.926695,
-   "lon": -6.302831,
-   "km_casa": 43.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241302858",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "755"
   },
   {
    "id": "osm-n6537226499",
@@ -12634,20 +8836,6 @@
    "horario": "Mo-Su 08:00-23:00"
   },
   {
-   "id": "osm-n1249814079",
-   "nombre": "Alto de la Cabeza Gorda",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.299135,
-   "lon": -6.782718,
-   "km_casa": 44.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249814079",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "449"
-  },
-  {
    "id": "osm-n3906373564",
    "nombre": "Nova Era",
    "categoria": "comer",
@@ -12674,20 +8862,6 @@
    "editado_osm": "2019-07-11"
   },
   {
-   "id": "osm-n8225174730",
-   "nombre": "Cerro Laguna",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.276738,
-   "lon": -6.970003,
-   "km_casa": 44.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/8225174730",
-   "verificado": "2026-11-29",
-   "editado_osm": "2021-06-19",
-   "altura": "345"
-  },
-  {
    "id": "osm-w739265465",
    "nombre": "La Reserva del Castillo de las Guardas",
    "categoria": "visitar",
@@ -12702,20 +8876,6 @@
    "web": "https://www.reserva-andalucia.com",
    "telefono": "+34 955 95 25 68;+34 955 95 25 73",
    "horario": "Mo-Su 10:30-17:00"
-  },
-  {
-   "id": "osm-n1241304344",
-   "nombre": "Cerro de la Arenilla",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.934885,
-   "lon": -6.291833,
-   "km_casa": 44.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304344",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "751"
   },
   {
    "id": "osm-w1222044106",
@@ -12748,48 +8908,6 @@
    "distancia_ruta": "10.3"
   },
   {
-   "id": "osm-n1249813178",
-   "nombre": "Alto de Valuengo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.29177,
-   "lon": -6.681966,
-   "km_casa": 44.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249813178",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "442"
-  },
-  {
-   "id": "osm-n1249953892",
-   "nombre": "Alto de los Gatos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.522835,
-   "lon": -6.620944,
-   "km_casa": 44.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249953892",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "326"
-  },
-  {
-   "id": "osm-n1241331233",
-   "nombre": "Cerro de Milano",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.893318,
-   "lon": -6.28519,
-   "km_casa": 44.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241331233",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "544"
-  },
-  {
    "id": "osm-n10767898680",
    "nombre": "Restaurante El Lago",
    "categoria": "comer",
@@ -12801,76 +8919,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/10767898680",
    "verificado": "2026-11-29",
    "editado_osm": "2023-03-28"
-  },
-  {
-   "id": "osm-n1249961566",
-   "nombre": "Cerro de las Piletas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.550556,
-   "lon": -6.542383,
-   "km_casa": 45.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249961566",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "325"
-  },
-  {
-   "id": "osm-n1241550010",
-   "nombre": "Cerro Colmenar",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.30319,
-   "lon": -6.874567,
-   "km_casa": 45.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241550010",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-12",
-   "altura": "487"
-  },
-  {
-   "id": "osm-n1241548984",
-   "nombre": "Cerro de las Vacas",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.287652,
-   "lon": -6.62917,
-   "km_casa": 45.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241548984",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "462"
-  },
-  {
-   "id": "osm-n948342997",
-   "nombre": "Alto de los Tocinillos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.261398,
-   "lon": -6.551097,
-   "km_casa": 45.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/948342997",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-04-06",
-   "altura": "591"
-  },
-  {
-   "id": "osm-n1241333341",
-   "nombre": "Cerro de la Vicaría",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.786817,
-   "lon": -6.299695,
-   "km_casa": 45.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241333341",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-30",
-   "altura": "598"
   },
   {
    "id": "osm-n4682191461",
@@ -12885,49 +8933,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2025-01-04",
    "wikipedia": "pt:Lapiás"
-  },
-  {
-   "id": "osm-n5618048986",
-   "nombre": "Molinos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.081988,
-   "lon": -7.264198,
-   "km_casa": 45.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5618048986",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 235m; Proeminência: 40m; Dominância: 17%; Isolamento: 4,289Km; Dif. Abertura Topo.: 8°. 4315ª proem. de PT continental; 371ª Beja (distr.); 16ª Moura (conc.). 3741ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "235"
-  },
-  {
-   "id": "osm-n1241321199",
-   "nombre": "La Atalaya",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.9497,
-   "lon": -6.277719,
-   "km_casa": 45.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241321199",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "661"
-  },
-  {
-   "id": "osm-n1241578599",
-   "nombre": "Cerro de San Gil",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.313635,
-   "lon": -6.819991,
-   "km_casa": 45.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241578599",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "456"
   },
   {
    "id": "osm-n5714952449",
@@ -12956,34 +8961,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/899162512",
    "verificado": "2026-11-29",
    "editado_osm": "2021-01-23"
-  },
-  {
-   "id": "osm-n1249818718",
-   "nombre": "Alto de la Albuera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.314529,
-   "lon": -6.804448,
-   "km_casa": 46.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249818718",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "462"
-  },
-  {
-   "id": "osm-n8222624127",
-   "nombre": "Cerro Peñón",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.258821,
-   "lon": -7.06136,
-   "km_casa": 46.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/8222624127",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-12",
-   "altura": "318"
   },
   {
    "id": "osm-n5322628137",
@@ -13050,20 +9027,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/899162501",
    "verificado": "2026-11-29",
    "editado_osm": "2021-01-23"
-  },
-  {
-   "id": "osm-n1241319077",
-   "nombre": "Cerro de Juan Pérez",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.968645,
-   "lon": -6.275982,
-   "km_casa": 46.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241319077",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "573"
   },
   {
    "id": "osm-n5322628140",
@@ -13155,21 +9118,6 @@
    "fuente_url": "https://www.openstreetmap.org/way/551123726",
    "verificado": "2026-11-29",
    "editado_osm": "2018-01-05"
-  },
-  {
-   "id": "osm-n5584336998",
-   "nombre": "Adiça",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.008108,
-   "lon": -7.309282,
-   "km_casa": 46.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5584336998",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 479m; Proeminência: 179m; Dominância: 37,4%; Isolamento: 4,852Km; Dif. Abertura Topo.: 21°. 208ª proem. de PT continental; 5ª Beja (distr.); 2ª Moura (conc.). 2037ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "479"
   },
   {
    "id": "osm-n6740153407",
@@ -13290,20 +9238,6 @@
    "wikipedia": "es:Castillo de Jerez de los Caballeros"
   },
   {
-   "id": "osm-n948326847",
-   "nombre": "Alto de San Benito",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.317435,
-   "lon": -6.735931,
-   "km_casa": 46.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/948326847",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-04-06",
-   "altura": "599"
-  },
-  {
    "id": "osm-n7089452386",
    "nombre": "Bar Kapi",
    "categoria": "comer",
@@ -13407,20 +9341,6 @@
    "fuente_url": "https://www.openstreetmap.org/relation/12221666",
    "verificado": "2026-11-29",
    "editado_osm": "2021-01-22"
-  },
-  {
-   "id": "osm-n1249815671",
-   "nombre": "Pico Bravo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.317518,
-   "lon": -6.724236,
-   "km_casa": 46.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249815671",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "453"
   },
   {
    "id": "osm-n7089453600",
@@ -13582,20 +9502,6 @@
    "editado_osm": "2024-07-28"
   },
   {
-   "id": "osm-n1241318813",
-   "nombre": "Alto del Cerrado",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.956388,
-   "lon": -6.267702,
-   "km_casa": 46.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241318813",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-29",
-   "altura": "615"
-  },
-  {
    "id": "osm-n7089487685",
    "nombre": "Oasis",
    "categoria": "comer",
@@ -13607,62 +9513,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/7089487685",
    "verificado": "2026-11-29",
    "editado_osm": "2023-10-26"
-  },
-  {
-   "id": "osm-n11780962359",
-   "nombre": "El Viso",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.907593,
-   "lon": -6.262302,
-   "km_casa": 46.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/11780962359",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-04-02",
-   "altura": "798"
-  },
-  {
-   "id": "osm-n1249811805",
-   "nombre": "Alto de Buenavista",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.321687,
-   "lon": -6.743474,
-   "km_casa": 47.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249811805",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "588"
-  },
-  {
-   "id": "osm-n1249813587",
-   "nombre": "Alto del Catalino",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.123283,
-   "lon": -6.340489,
-   "km_casa": 47.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249813587",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-15",
-   "altura": "735"
-  },
-  {
-   "id": "osm-n1249945687",
-   "nombre": "Cerro del Campillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.605233,
-   "lon": -7.179629,
-   "km_casa": 47.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249945687",
-   "verificado": "2026-11-29",
-   "editado_osm": "2025-09-28",
-   "altura": "271"
   },
   {
    "id": "osm-n7089487785",
@@ -13718,20 +9568,6 @@
    "editado_osm": "2021-01-22"
   },
   {
-   "id": "osm-n1249816987",
-   "nombre": "Alto del Rincón",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.292851,
-   "lon": -6.582851,
-   "km_casa": 47.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249816987",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-15",
-   "altura": "513"
-  },
-  {
    "id": "osm-n3339317689",
    "nombre": "Menhir Palanca del Moro",
    "categoria": "visitar",
@@ -13745,21 +9581,6 @@
    "editado_osm": "2023-07-15"
   },
   {
-   "id": "osm-n5618049974",
-   "nombre": "Preguiça",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.046631,
-   "lon": -7.305473,
-   "km_casa": 47.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5618049974",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 372m; Proeminência: 44m; Dominância: 11,8%; Isolamento: 1,391Km; Dif. Abertura Topo.: 18°. 3589ª proem. de PT continental; 281ª Beja (distr.); 15ª Moura (conc.). 2645ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "372"
-  },
-  {
    "id": "osm-n7089528386",
    "nombre": "Mijina",
    "categoria": "comer",
@@ -13771,34 +9592,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/7089528386",
    "verificado": "2026-11-29",
    "editado_osm": "2019-12-27"
-  },
-  {
-   "id": "osm-n1249814979",
-   "nombre": "El Cabezo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.327883,
-   "lon": -6.763974,
-   "km_casa": 47.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249814979",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "528"
-  },
-  {
-   "id": "osm-n1249813968",
-   "nombre": "Alto de la Manchada",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.328968,
-   "lon": -6.801312,
-   "km_casa": 47.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249813968",
-   "verificado": "2026-11-29",
-   "editado_osm": "2020-12-13",
-   "altura": "542"
   },
   {
    "id": "osm-n7634424026",
@@ -13827,35 +9620,6 @@
    "editado_osm": "2026-06-04"
   },
   {
-   "id": "osm-n1249819180",
-   "nombre": "Alto del Recio",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.098727,
-   "lon": -6.312336,
-   "km_casa": 47.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249819180",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-15",
-   "altura": "768"
-  },
-  {
-   "id": "osm-n5584336997",
-   "nombre": "Álamo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.028269,
-   "lon": -7.320042,
-   "km_casa": 48.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5584336997",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 425m; Proeminência: 95m; Dominância: 22,4%; Isolamento: 2,028Km; Dif. Abertura Topo.: 19°. 779ª proem. de PT continental; 25ª Beja (distr.); 4ª Moura (conc.). 2311ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "425"
-  },
-  {
    "id": "osm-n11416623529",
    "nombre": "Álamo",
    "categoria": "visitar",
@@ -13869,18 +9633,17 @@
    "editado_osm": "2023-12-14"
   },
   {
-   "id": "osm-n1241328206",
-   "nombre": "Alto del Colmenarejo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.878206,
-   "lon": -6.250463,
-   "km_casa": 48.1,
+   "id": "osm-w956670121",
+   "nombre": "Atalaia da Adiça",
+   "categoria": "visitar",
+   "tipo": "Lugar de interés",
+   "lat": 38.02825,
+   "lon": -7.320038,
+   "km_casa": 48.0,
    "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241328206",
+   "fuente_url": "https://www.openstreetmap.org/way/956670121",
    "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "509"
+   "editado_osm": "2024-07-03"
   },
   {
    "id": "osm-n1249814876",
@@ -13908,20 +9671,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/7634508067",
    "verificado": "2026-11-29",
    "editado_osm": "2023-07-15"
-  },
-  {
-   "id": "osm-n1241556159",
-   "nombre": "Cerro Gordo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.279491,
-   "lon": -7.065237,
-   "km_casa": 48.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241556159",
-   "verificado": "2026-11-29",
-   "editado_osm": "2024-04-22",
-   "altura": "317"
   },
   {
    "id": "osm-w488382517",
@@ -14018,20 +9767,6 @@
    "altura": "1079"
   },
   {
-   "id": "osm-n1249818307",
-   "nombre": "Cerro de la Cerca Vieja",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.304421,
-   "lon": -6.583264,
-   "km_casa": 48.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1249818307",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-15",
-   "altura": "404"
-  },
-  {
    "id": "osm-w180359149",
    "nombre": "El Castillo de las Guardas",
    "categoria": "visitar",
@@ -14058,20 +9793,6 @@
    "editado_osm": "2021-08-30"
   },
   {
-   "id": "osm-n1241311018",
-   "nombre": "Cerro de las Baterías",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.942021,
-   "lon": -6.24054,
-   "km_casa": 49.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241311018",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-02",
-   "altura": "556"
-  },
-  {
    "id": "osm-n1249817695",
    "nombre": "Alto de Sierra Cruz",
    "categoria": "naturaleza",
@@ -14084,21 +9805,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2026-05-15",
    "altura": "923"
-  },
-  {
-   "id": "osm-n5584336994",
-   "nombre": "Savos",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.999412,
-   "lon": -7.344384,
-   "km_casa": 49.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/5584336994",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-05-09",
-   "descripcion": "Altitude: 357m; Proeminência: 67m; Dominância: 18,8%; Isolamento: 2,636Km; Dif. Abertura Topo.: 13°. 1551ª proem. de PT continental; 79ª Beja (distr.); 3ª Serpa (conc.). 2781ª elevação entre os cumes c/ proem. >= 40m.",
-   "altura": "357"
   },
   {
    "id": "osm-n8596193805",
@@ -14166,34 +9872,6 @@
    "verificado": "2026-11-29",
    "editado_osm": "2026-04-07",
    "wikipedia": "es:Castillo de Valencia del Ventoso"
-  },
-  {
-   "id": "osm-n1241325863",
-   "nombre": "Cerro del Realeño",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.811845,
-   "lon": -6.246711,
-   "km_casa": 49.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241325863",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-09-04",
-   "altura": "499"
-  },
-  {
-   "id": "osm-n1241348584",
-   "nombre": "La Torre",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.764815,
-   "lon": -6.261429,
-   "km_casa": 49.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241348584",
-   "verificado": "2026-11-29",
-   "editado_osm": "2026-08-31",
-   "altura": "327"
   },
   {
    "id": "osm-n1249818908",

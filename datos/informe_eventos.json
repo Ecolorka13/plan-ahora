@@ -7,34 +7,96 @@
    "intentos": [
     {
      "url": "https://www.almonasterlareal.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://almonasterlareal.es/",
+     "url": "https://www.almonasterlareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.almonasterlareal.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.almonasterlareal.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.almonasterlareal.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.almonasterlareal.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.almonasterlareal.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.almonasterlareal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Aracena",
    "intentos": [
     {
      "url": "https://www.aracena.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://aracena.es/",
+     "url": "https://www.aracena.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.aracena.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.aracena.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.aracena.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.aracena.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.aracena.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.aracena.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Aroche",
@@ -89,17 +151,48 @@
    "intentos": [
     {
      "url": "https://www.cortegana.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cortegana.es/",
+     "url": "https://www.cortegana.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortegana.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortegana.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortegana.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortegana.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortegana.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortegana.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Jabugo",
@@ -156,51 +249,144 @@
    "intentos": [
     {
      "url": "https://www.galaroza.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://galaroza.es/",
+     "url": "https://www.galaroza.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.galaroza.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.galaroza.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.galaroza.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.galaroza.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.galaroza.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.galaroza.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Alájar",
    "intentos": [
     {
      "url": "https://www.alajar.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://alajar.es/",
+     "url": "https://www.alajar.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.alajar.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.alajar.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.alajar.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.alajar.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.alajar.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.alajar.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Fuenteheridos",
    "intentos": [
     {
      "url": "https://www.fuenteheridos.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://fuenteheridos.es/",
+     "url": "https://www.fuenteheridos.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fuenteheridos.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fuenteheridos.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fuenteheridos.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fuenteheridos.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fuenteheridos.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fuenteheridos.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Castaño del Robledo",
@@ -255,34 +441,96 @@
    "intentos": [
     {
      "url": "https://www.linaresdelasierra.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://linaresdelasierra.es/",
+     "url": "https://www.linaresdelasierra.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Santa Ana la Real",
    "intentos": [
     {
      "url": "https://www.santaanalareal.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://santaanalareal.es/",
+     "url": "https://www.santaanalareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.santaanalareal.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.santaanalareal.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.santaanalareal.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.santaanalareal.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.santaanalareal.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.santaanalareal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Minas de Riotinto",
@@ -306,51 +554,144 @@
    "intentos": [
     {
      "url": "https://www.nerva.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://nerva.es/",
+     "url": "https://www.nerva.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.nerva.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.nerva.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.nerva.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.nerva.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.nerva.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.nerva.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. El Campillo",
    "intentos": [
     {
      "url": "https://www.elcampillo.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://elcampillo.es/",
+     "url": "https://www.elcampillo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcampillo.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcampillo.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcampillo.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcampillo.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcampillo.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcampillo.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Zalamea la Real",
    "intentos": [
     {
      "url": "https://www.zalamealareal.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://zalamealareal.es/",
+     "url": "https://www.zalamealareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.zalamealareal.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.zalamealareal.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.zalamealareal.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.zalamealareal.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.zalamealareal.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.zalamealareal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Valverde del Camino",
@@ -374,119 +715,336 @@
    "intentos": [
     {
      "url": "https://www.calanas.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://calanas.es/",
+     "url": "https://www.calanas.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.calanas.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.calanas.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.calanas.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.calanas.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.calanas.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.calanas.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Cabezas Rubias",
    "intentos": [
     {
      "url": "https://www.cabezasrubias.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cabezasrubias.es/",
+     "url": "https://www.cabezasrubias.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cabezasrubias.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cabezasrubias.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cabezasrubias.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cabezasrubias.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cabezasrubias.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cabezasrubias.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Encinasola",
    "intentos": [
     {
      "url": "https://www.encinasola.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://encinasola.es/",
+     "url": "https://www.encinasola.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.encinasola.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.encinasola.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.encinasola.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.encinasola.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.encinasola.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.encinasola.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Cumbres Mayores",
    "intentos": [
     {
      "url": "https://www.cumbresmayores.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cumbresmayores.es/",
+     "url": "https://www.cumbresmayores.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cumbresmayores.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cumbresmayores.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cumbresmayores.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cumbresmayores.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cumbresmayores.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cumbresmayores.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Higuera de la Sierra",
    "intentos": [
     {
      "url": "https://www.higueradelasierra.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://higueradelasierra.es/",
+     "url": "https://www.higueradelasierra.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.higueradelasierra.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.higueradelasierra.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.higueradelasierra.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.higueradelasierra.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.higueradelasierra.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.higueradelasierra.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Los Marines",
    "intentos": [
     {
      "url": "https://www.losmarines.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://losmarines.es/",
+     "url": "https://www.losmarines.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.losmarines.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.losmarines.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.losmarines.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.losmarines.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.losmarines.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.losmarines.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Cortelazor",
    "intentos": [
     {
      "url": "https://www.cortelazor.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cortelazor.es/",
+     "url": "https://www.cortelazor.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortelazor.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortelazor.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortelazor.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortelazor.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortelazor.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortelazor.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Corteconcepción",
@@ -544,17 +1102,48 @@
    "intentos": [
     {
      "url": "https://www.puertomoral.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://puertomoral.es/",
+     "url": "https://www.puertomoral.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.puertomoral.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.puertomoral.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.puertomoral.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.puertomoral.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.puertomoral.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.puertomoral.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Campofrío",
@@ -609,131 +1198,281 @@
    "intentos": [
     {
      "url": "https://www.lagranadaderiotinto.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://lagranadaderiotinto.es/",
+     "url": "https://www.lagranadaderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. La Nava",
    "intentos": [
     {
      "url": "https://www.lanava.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://lanava.es/",
+     "url": "https://www.lanava.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lanava.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lanava.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lanava.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lanava.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lanava.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lanava.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Cala",
    "intentos": [
     {
      "url": "https://www.cala.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cala.es/",
+     "url": "https://www.cala.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cala.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cala.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cala.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cala.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cala.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cala.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. Berrocal",
    "intentos": [
     {
      "url": "https://www.berrocal.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://berrocal.es/",
+     "url": "https://www.berrocal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.berrocal.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.berrocal.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.berrocal.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.berrocal.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.berrocal.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.berrocal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Ayto. El Cerro de Andévalo",
    "intentos": [
     {
      "url": "https://www.elcerrodeandevalo.es/",
-     "ok": false,
-     "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://elcerrodeandevalo.es/",
+     "url": "https://www.elcerrodeandevalo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/eventos",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/agenda-cultural",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/actividades",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
    "eventos": 0,
-   "metodo": null
+   "metodo": null,
+   "agenda_sin_formato": []
   },
   {
    "nombre": "Parque Minero de Riotinto",
    "intentos": [
     {
      "url": "https://www.parquemineroderiotinto.es/",
-     "ok": false,
-     "error": "<urlopen error timed out>"
-    },
-    {
-     "url": "https://parquemineroderiotinto.es/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://parquemineroderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
+     "url": "https://www.parquemineroderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://parquemineroderiotinto.es/agenda",
+     "url": "https://www.parquemineroderiotinto.es/agenda",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://parquemineroderiotinto.es/eventos",
+     "url": "https://www.parquemineroderiotinto.es/eventos",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://parquemineroderiotinto.es/agenda-cultural",
-     "ok": false,
-     "error": "<urlopen error timed out>"
-    },
-    {
-     "url": "https://parquemineroderiotinto.es/actividades",
+     "url": "https://www.parquemineroderiotinto.es/agenda-cultural",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://parquemineroderiotinto.es/es/agenda",
+     "url": "https://www.parquemineroderiotinto.es/actividades",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://parquemineroderiotinto.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "url": "https://www.parquemineroderiotinto.es/es/agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.parquemineroderiotinto.es/?post_type=tribe_events&ical=1&eventDisplay=list",
      "ok": true,
      "eventos": 0
     }
