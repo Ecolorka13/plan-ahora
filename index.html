@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PLAN AHORA</title>
+  <meta name="theme-color" content="#2f6b3a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="PLAN AHORA">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <style>
+    :root {
+      --verde: #2f6b3a;
+      --fondo: #ffffff;
+      --texto: #1d1d1f;
+      --suave: #6e6e73;
+      --linea: #e5e5ea;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--fondo);
+      color: var(--texto);
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: calc(env(safe-area-inset-top) + 10px) 16px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--linea);
+    }
+    h1 { font-size: 18px; margin: 0; color: var(--verde); letter-spacing: .5px; }
+    .radios { display: flex; gap: 6px; }
+    .radios button {
+      border: 1px solid var(--linea);
+      background: #fff;
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 13px;
+      color: var(--texto);
+      cursor: pointer;
+    }
+    .radios button.activo { background: var(--verde); border-color: var(--verde); color: #fff; }
+    #mapa { flex: 1 1 55%; min-height: 240px; }
+    nav.pestanas { display: flex; border-bottom: 1px solid var(--linea); }
+    nav.pestanas button {
+      flex: 1;
+      padding: 12px;
+      border: 0;
+      background: none;
+      font-size: 15px;
+      color: var(--suave);
+      border-bottom: 3px solid transparent;
+      cursor: pointer;
+    }
+    nav.pestanas button.activo { color: var(--verde); border-bottom-color: var(--verde); font-weight: 600; }
+    main {
+      flex: 1 1 45%;
+      overflow-y: auto;
+      padding: 16px 16px calc(env(safe-area-inset-bottom) + 16px);
+    }
+    .vacio { color: var(--suave); text-align: center; margin-top: 24px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PLAN AHORA</h1>
+    <div class="radios" role="group" aria-label="Distancia">
+      <button data-km="30" class="activo">30 km</button>
+      <button data-km="40">40 km</button>
+      <button data-km="50">50 km</button>
+    </div>
+  </header>
+
+  <div id="mapa" aria-label="Mapa"></div>
+
+  <nav class="pestanas">
+    <button data-tab="siempre" class="activo">Siempre</button>
+    <button data-tab="eventos">Eventos</button>
+  </nav>
+
+  <main>
+    <section id="siempre">
+      <p class="vacio">Aquí aparecerán las visitas, rutas, sitios para comer y museos cercanos.</p>
+    </section>
+    <section id="eventos" hidden>
+      <p class="vacio">Aquí aparecerán los eventos con fecha y hora.</p>
+    </section>
+  </main>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script>
+    // Casas Rurales Antigua Estación (Almonaster la Real, Huelva)
+    const CASA = [37.90125, -6.79731];
+
+    const mapa = L.map('mapa', { zoomControl: false }).setView(CASA, 10);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; OpenStreetMap'
+    }).addTo(mapa);
+
+    L.marker(CASA).addTo(mapa).bindPopup('Casas Rurales Antigua Estación');
+
+    let circulo = null;
+    function ponerRadio(km) {
+      if (circulo) circulo.remove();
+      circulo = L.circle(CASA, {
+        radius: km * 1000,
+        color: '#2f6b3a',
+        weight: 2,
+        fillOpacity: 0.06
+      }).addTo(mapa);
+      mapa.fitBounds(circulo.getBounds(), { padding: [10, 10] });
+    }
+    ponerRadio(30);
+
+    document.querySelectorAll('.radios button').forEach(b => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('.radios button').forEach(x => x.classList.remove('activo'));
+        b.classList.add('activo');
+        ponerRadio(Number(b.dataset.km));
+      });
+    });
+
+    document.querySelectorAll('nav.pestanas button').forEach(b => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('nav.pestanas button').forEach(x => x.classList.remove('activo'));
+        b.classList.add('activo');
+        document.getElementById('siempre').hidden = b.dataset.tab !== 'siempre';
+        document.getElementById('eventos').hidden = b.dataset.tab !== 'eventos';
+      });
+    });
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
