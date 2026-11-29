@@ -45,6 +45,6 @@ jobs:
             echo "Sin cambios"
           else
             git commit -m "Datos actualizados $(date -u +%Y-%m-%d)"
-            git pull --rebase origin main
+            git pull --rebase -X theirs origin main  # si hubo otra ejecución, gana la más reciente
             git push
           fi
