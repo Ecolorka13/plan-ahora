@@ -30,17 +30,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.almonasterlareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.almonasterlareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -50,7 +40,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.almonasterlareal.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.almonasterlareal.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.almonasterlareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/Fiesta-del-Pirulito/",
      "ok": true,
      "eventos": 0
     },
@@ -60,15 +60,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.almonasterlareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.almonasterlareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 18,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Aracena",
@@ -89,6 +82,16 @@
      "eventos": 0
     },
     {
+     "url": "https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.aracena.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
      "url": "https://www.aracena.es/es/areas-tematicas/cultura/",
      "ok": true,
      "eventos": 0
@@ -99,30 +102,13 @@
      "eventos": 0
     },
     {
-     "url": "https://www.aracena.es/es/areas-tematicas/cultura/Sala-expo/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.aracena.es/es/areas-tematicas/cultura/Aula-musica/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.aracena.es/?post_type=tribe_events&ical=1&eventDisplay=list",
      "ok": true,
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.aracena.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.aracena.es/es/areas-tematicas/cultura/",
-    "https://www.aracena.es/es/areas-tematicas/cultura/teatro-sierra/",
-    "https://www.aracena.es/es/areas-tematicas/cultura/Sala-expo/",
-    "https://www.aracena.es/es/areas-tematicas/cultura/Aula-musica/"
-   ]
+   "eventos": 12,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Aroche",
@@ -174,11 +160,6 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.cortegana.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.cortegana.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
      "ok": true,
      "eventos": 0
@@ -194,6 +175,11 @@
      "eventos": 0
     },
     {
+     "url": "https://www.cortegana.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
      "url": "https://www.cortegana.es/es/municipio/que-hacer/rutas-y-actividades/",
      "ok": true,
      "eventos": 0
@@ -204,15 +190,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.cortegana.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.cortegana.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.cortegana.es/es/areas-tematicas/deportes/actividades-y-eventos/",
-    "https://www.cortegana.es/es/municipio/que-hacer/calendario-de-eventos/",
-    "https://www.cortegana.es/es/municipio/que-hacer/rutas-y-actividades/"
-   ]
+   "eventos": 2,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Jabugo",
@@ -273,22 +252,22 @@
      "eventos": 0
     },
     {
-     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.galaroza.es/es/areas-tematicas/deportes/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/",
+     "url": "https://www.galaroza.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -298,15 +277,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.galaroza.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
-    "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/"
-   ]
+   "eventos": 20,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Alájar",
@@ -322,12 +294,17 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/",
+     "url": "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/evento-detalle/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/evento-detalle/",
+     "url": "https://www.alajar.es/es/Ciudadania/Deportes/actividades-y-eventos-00001/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/",
      "ok": true,
      "eventos": 0
     },
@@ -342,25 +319,13 @@
      "eventos": 0
     },
     {
-     "url": "https://www.alajar.es/es/Turismo/cultura/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.alajar.es/?post_type=tribe_events&ical=1&eventDisplay=list",
      "ok": true,
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/",
-    "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.alajar.es/es/Turismo/senderosyrutas/rutas-y-actividades/",
-    "https://www.alajar.es/es/Turismo/senderosyrutas/patrimonio-natural-y-cultural/",
-    "https://www.alajar.es/es/Turismo/cultura/"
-   ]
+   "eventos": 26,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Fuenteheridos",
@@ -376,17 +341,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.fuenteheridos.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.fuenteheridos.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -396,7 +351,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.fuenteheridos.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.fuenteheridos.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fuenteheridos.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -406,15 +371,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.fuenteheridos.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.fuenteheridos.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 20,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Castaño del Robledo",
@@ -466,17 +424,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.linaresdelasierra.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.linaresdelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -486,7 +434,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -496,15 +454,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.linaresdelasierra.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.linaresdelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 3,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Santa Ana la Real",
@@ -520,17 +471,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.santaanalareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.santaanalareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -540,7 +481,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.santaanalareal.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.santaanalareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -550,15 +501,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.santaanalareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.santaanalareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 5,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Minas de Riotinto",
@@ -606,12 +550,12 @@
      "eventos": 0
     },
     {
-     "url": "https://www.nerva.es/es/areas-tematicas/centros-municipales/centros-culturales/",
+     "url": "https://www.nerva.es/es/municipio/que-hacer/calendario-de-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.nerva.es/es/municipio/fiestas-populares/",
+     "url": "https://www.nerva.es/es/areas-tematicas/centros-municipales/centros-culturales/",
      "ok": true,
      "eventos": 0
     },
@@ -621,15 +565,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.nerva.es/es/ayuntamiento/evento-detalle/",
-    "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-culturales/",
-    "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-deportivos/",
-    "https://www.nerva.es/es/areas-tematicas/centros-municipales/centros-culturales/",
-    "https://www.nerva.es/es/municipio/fiestas-populares/"
-   ]
+   "eventos": 30,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. El Campillo",
@@ -650,22 +587,22 @@
      "eventos": 0
     },
     {
-     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.elcampillo.es/es/areas-tematicas/deportes/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/",
+     "url": "https://www.elcampillo.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -675,15 +612,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.elcampillo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
-    "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/"
-   ]
+   "eventos": 6,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Zalamea la Real",
@@ -699,17 +629,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.zalamealareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.zalamealareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -719,7 +639,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.zalamealareal.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.zalamealareal.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.zalamealareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -729,15 +659,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.zalamealareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.zalamealareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 19,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Valverde del Camino",
@@ -775,22 +698,22 @@
      "eventos": 0
     },
     {
-     "url": "https://www.calanas.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.calanas.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.calanas.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.calanas.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -800,15 +723,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.calanas.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.calanas.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 31,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Cabezas Rubias",
@@ -824,17 +740,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.cabezasrubias.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.cabezasrubias.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -844,7 +750,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.cabezasrubias.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cabezasrubias.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cabezasrubias.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -854,15 +770,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.cabezasrubias.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.cabezasrubias.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 3,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Encinasola",
@@ -878,17 +787,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.encinasola.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.encinasola.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -898,7 +797,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.encinasola.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.encinasola.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.encinasola.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -908,15 +817,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.encinasola.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.encinasola.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 7,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Cumbres Mayores",
@@ -937,22 +839,22 @@
      "eventos": 0
     },
     {
-     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.cumbresmayores.es/es/areas-tematicas/deportes/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/",
+     "url": "https://www.cumbresmayores.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -962,15 +864,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.cumbresmayores.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
-    "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/"
-   ]
+   "eventos": 23,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Higuera de la Sierra",
@@ -991,22 +886,22 @@
      "eventos": 0
     },
     {
-     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/atencion-al-ciudadano/",
+     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/ocio-y-cultura/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/atencion-al-ciudadano/informacion-general/",
+     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/deportes/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/educacion/",
+     "url": "https://www.higueradelasierra.es/es/disfruta-higuera/que-hacer/calendario-de-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/educacion/centros-educativos/",
+     "url": "https://www.higueradelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/CABALGATA-DE-REYES-MAGOS-00001/",
      "ok": true,
      "eventos": 0
     },
@@ -1016,15 +911,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.higueradelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.higueradelasierra.es/es/servicios-y-actividades/atencion-al-ciudadano/",
-    "https://www.higueradelasierra.es/es/servicios-y-actividades/atencion-al-ciudadano/informacion-general/",
-    "https://www.higueradelasierra.es/es/servicios-y-actividades/educacion/",
-    "https://www.higueradelasierra.es/es/servicios-y-actividades/educacion/centros-educativos/"
-   ]
+   "eventos": 2,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Los Marines",
@@ -1045,22 +933,22 @@
      "eventos": 0
     },
     {
-     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.losmarines.es/es/areas-tematicas/deportes/actividades-y-eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/",
+     "url": "https://www.losmarines.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -1070,15 +958,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.losmarines.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
-    "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/"
-   ]
+   "eventos": 22,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Cortelazor",
@@ -1094,17 +975,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.cortelazor.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.cortelazor.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -1114,7 +985,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.cortelazor.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortelazor.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortelazor.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -1124,15 +1005,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.cortelazor.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.cortelazor.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 19,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Corteconcepción",
@@ -1189,17 +1063,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.puertomoral.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.puertomoral.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -1209,7 +1073,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.puertomoral.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.puertomoral.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.puertomoral.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -1219,15 +1093,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.puertomoral.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.puertomoral.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 4,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Campofrío",
@@ -1281,17 +1148,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.lagranadaderiotinto.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.lagranadaderiotinto.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -1301,7 +1158,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.lagranadaderiotinto.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -1311,15 +1178,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.lagranadaderiotinto.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.lagranadaderiotinto.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 5,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. La Nava",
@@ -1335,17 +1195,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.lanava.es/es/ayuntamiento/saluda-alcaldesa/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.lanava.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -1355,7 +1205,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.lanava.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lanava.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lanava.es/es/ayuntamiento/saluda-alcaldesa/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -1365,15 +1225,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.lanava.es/es/ayuntamiento/saluda-alcaldesa/agenda-del-alcalde/",
-    "https://www.lanava.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 19,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Cala",
@@ -1389,17 +1242,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.cala.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.cala.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -1409,7 +1252,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.cala.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cala.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cala.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
      "ok": true,
      "eventos": 0
     },
@@ -1419,15 +1272,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.cala.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.cala.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 31,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Berrocal",
@@ -1443,17 +1289,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.berrocal.es/es/ayuntamiento/alcaldia/agenda-de-la-alcaldia/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.berrocal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -1463,7 +1299,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.berrocal.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.berrocal.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.berrocal.es/es/ayuntamiento/alcaldia/agenda-de-la-alcaldia/",
      "ok": true,
      "eventos": 0
     },
@@ -1473,15 +1319,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.berrocal.es/es/ayuntamiento/alcaldia/agenda-de-la-alcaldia/",
-    "https://www.berrocal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 27,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. El Cerro de Andévalo",
@@ -1497,17 +1336,7 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.elcerrodeandevalo.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
      "url": "https://www.elcerrodeandevalo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/",
      "ok": true,
      "eventos": 0
     },
@@ -1517,7 +1346,17 @@
      "eventos": 0
     },
     {
-     "url": "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "url": "https://www.elcerrodeandevalo.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/Plazo-de-Admision-y-Reserva-Escuela-Infantil-Los-Pitufos/",
      "ok": true,
      "eventos": 0
     },
@@ -1527,15 +1366,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.elcerrodeandevalo.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
-    "https://www.elcerrodeandevalo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
-    "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/",
-    "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
-    "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
-   ]
+   "eventos": 15,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Parque Minero de Riotinto",
@@ -1576,48 +1408,6 @@
    "agenda_sin_formato": []
   },
   {
-   "nombre": "Turismo de Huelva (Diputación)",
-   "intentos": [
-    {
-     "url": "https://www.turismohuelva.org/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.turismohuelva.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
-     "ok": false,
-     "error": "HTTP Error 404: 404"
-    },
-    {
-     "url": "https://www.turismohuelva.org/eventos/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.turismohuelva.org/productos-turisticos/Cultura-00001/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.turismohuelva.org/blog/articulos/Agosto-en-Huelva-fiestas-tradiciones-y-pueblos-que-viven-el-verano-con-identidad/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.turismohuelva.org/?post_type=tribe_events&ical=1&eventDisplay=list",
-     "ok": true,
-     "eventos": 0
-    }
-   ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.turismohuelva.org/eventos/",
-    "https://www.turismohuelva.org/productos-turisticos/Cultura-00001/",
-    "https://www.turismohuelva.org/blog/articulos/Agosto-en-Huelva-fiestas-tradiciones-y-pueblos-que-viven-el-verano-con-identidad/"
-   ]
-  },
-  {
    "nombre": "Diputación de Huelva",
    "intentos": [
     {
@@ -1629,6 +1419,16 @@
      "url": "https://www.diphuelva.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
      "error": "HTTP Error 404: 404"
+    },
+    {
+     "url": "https://www.diphuelva.es/agenda/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.diphuelva.es/cultura/agenda/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.diphuelva.es/agricultura/",
@@ -1646,12 +1446,12 @@
      "eventos": 0
     },
     {
-     "url": "https://www.diphuelva.es/agenda/",
+     "url": "https://www.diphuelva.es/agenda/Presentacion-del-libro-Motin-en-el-aeropuerto-de-Valencia-de-Jose-Prieto-Escaso/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.diphuelva.es/agenda/Presentacion-del-libro-Motin-en-el-aeropuerto-de-Valencia-de-Jose-Prieto-Escaso/",
+     "url": "https://www.diphuelva.es/prensa/Punta-Umbria-hace-suya-la-Navidad-con-una-programacion-que-invita-a-vivirla-y-compartirla-entre-todos/",
      "ok": true,
      "eventos": 0
     },
@@ -1661,15 +1461,8 @@
      "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.diphuelva.es/agricultura/",
-    "https://www.diphuelva.es/cultura/",
-    "https://www.diphuelva.es/AgendaUrbana/",
-    "https://www.diphuelva.es/agenda/",
-    "https://www.diphuelva.es/agenda/Presentacion-del-libro-Motin-en-el-aeropuerto-de-Valencia-de-Jose-Prieto-Escaso/"
-   ]
+   "eventos": 6,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Turismo de Aracena",
