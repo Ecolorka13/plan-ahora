@@ -458,6 +458,69 @@ def fuente_andalucia(f):
     return nota, lista
 
 
+# ---------- fiestas y ferias que se repiten cada año ----------
+
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+         "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def anuales(eventos_con_fecha, por_nombre, nombres):
+    """Fiestas y ferias de la zona que están en la agenda oficial de Andalucía Turismo pero cuya
+    próxima edición aún no tiene fecha publicada. Se muestran con su fecha habitual (la de la
+    última edición publicada), indicando siempre que hay que confirmarla."""
+    cache = leer_json("cache_andalucia.json", {}) or {}
+    ya = {re.sub(r"[^a-z0-9]", "", sin_acentos(e["titulo"]))[:35] for e in eventos_con_fecha}
+    salida, vistos = [], set()
+    for u, c in cache.items():
+        e = c.get("e")
+        if not e or not e.get("inicio") or not e.get("titulo"):
+            continue
+        clave = re.sub(r"[^a-z0-9]", "", sin_acentos(e["titulo"]))[:35]
+        if clave in ya or clave in vistos:
+            continue
+        try:
+            ini = date.fromisoformat(e["inicio"][:10])
+            fin = date.fromisoformat((e.get("fin") or e["inicio"])[:10])
+        except ValueError:
+            continue
+        if (fin - ini).days > 45:
+            continue  # exposiciones largas, no son fiestas
+        if fin >= HOY and ini <= LIMITE:
+            continue  # ya sale en la lista con fecha
+        # próxima edición estimada: mismo día del año siguiente a la última publicada
+        try:
+            prox = ini.replace(year=HOY.year)
+        except ValueError:
+            prox = ini.replace(year=HOY.year, day=28)
+        while prox < HOY:
+            try:
+                prox = prox.replace(year=prox.year + 1)
+            except ValueError:  # 29 de febrero
+                prox = prox.replace(year=prox.year + 1, day=28)
+        if prox > HOY + timedelta(days=400):
+            continue
+        vistos.add(clave)
+        geo = tuple(e["geo"])
+        muni = ""
+        texto = sin_acentos(" ".join([e.get("lugar", ""), e["titulo"]]))
+        for n in nombres:
+            if re.search(r"\b" + re.escape(n) + r"\b", texto):
+                muni = por_nombre[n][2]
+                break
+        salida.append({
+            "id": "an-" + hashlib.sha1(u.encode()).hexdigest()[:12],
+            "titulo": e["titulo"], "municipio": muni, "lugar": e.get("lugar", ""),
+            "descripcion": e.get("descripcion", ""),
+            "mes": MESES[prox.month - 1], "proxima_aprox": prox.isoformat(),
+            "dias": (fin - ini).days + 1,
+            "lat": round(geo[0], 5), "lon": round(geo[1], 5), "km_casa": round(km(CASA, geo), 1),
+            "url": u, "fuente": "Andalucía Turismo (Junta de Andalucía)", "fuente_url": u,
+            "verificado": hoy(),
+        })
+    salida.sort(key=lambda a: a["proxima_aprox"])
+    return salida
+
+
 # ---------- principal ----------
 
 def main():
@@ -524,7 +587,7 @@ def main():
         eventos = [e for e in anterior["eventos"] if e.get("lat") and (e.get("fin") or e["inicio"])[:10] >= fecha]
         print("Aviso: ninguna fuente dio eventos; mantengo los vigentes anteriores.", file=sys.stderr)
 
-    guardar_json("eventos.json", {"actualizado": fecha, "eventos": eventos})
+    guardar_json("eventos.json", {"actualizado": fecha, "eventos": eventos, "anuales": anuales(eventos, por_nombre, nombres)})
     guardar_json("informe_eventos.json", {
         "actualizado": fecha, "gemini_activo": bool(GEMINI_KEY),
         "fuentes": [n for n, _ in resultados],

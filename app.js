@@ -4,7 +4,7 @@
 
   const CASA = { lat: 37.90125, lon: -6.79731, nombre: 'Casas Rurales Antigua Estación' };
   const COLORES = {
-    visitar: '#b5542d', comer: '#c8901a', ruta: '#2f6b3a', museo: '#6a4fa3', naturaleza: '#2f7fa8', evento: '#d23a5a'
+    visitar: '#b5542d', comer: '#c8901a', ruta: '#2f6b3a', museo: '#6a4fa3', naturaleza: '#2f7fa8', evento: '#d23a5a', anual: '#e58aa0'
   };
   const NOMBRES_CAT = { todo: 'Todo', visitar: 'Visitar', comer: 'Comer', ruta: 'Rutas', museo: 'Museos', naturaleza: 'Naturaleza' };
   const POR_PAGINA = 60;
@@ -15,6 +15,7 @@
     cat: 'todo',
     siempre: [],
     eventos: [],
+    anuales: [],
     actualizado: {},
     pronostico: {},   // fecha -> {icono, max, min}
     mostrados: POR_PAGINA,
@@ -115,6 +116,7 @@
       id: 'manual-e' + i, fuente: 'Añadido a mano'
     }, p))).filter((ev) => ev.inicio && (ev.fin || ev.inicio).slice(0, 10) >= hoy).map(conDist)
       .sort((a, b) => a.inicio.localeCompare(b.inicio));
+    estado.anuales = ((e && e.anuales) || []).map((a) => Object.assign(a, { anual: true })).map(conDist);
 
     estado.actualizado = { siempre: s && s.actualizado, eventos: e && e.actualizado };
     pintarTodo(false);
@@ -127,7 +129,8 @@
         .sort((a, b) => a.km - b.km);
     }
     // eventos sin coordenadas se muestran igualmente (son de la zona)
-    return estado.eventos.filter((ev) => ev.km == null || ev.km <= estado.km);
+    return estado.eventos.filter((ev) => ev.km == null || ev.km <= estado.km)
+      .concat(estado.anuales.filter((a) => a.km <= estado.km));
   }
 
   // ---------- pintar ----------
@@ -149,7 +152,8 @@
 
   function pintarCuentas() {
     $('#n-siempre').textContent = estado.siempre.filter((p) => p.km <= estado.km).length || '';
-    $('#n-eventos').textContent = estado.eventos.filter((ev) => ev.km == null || ev.km <= estado.km).length || '';
+    $('#n-eventos').textContent = (estado.eventos.filter((ev) => ev.km == null || ev.km <= estado.km).length +
+      estado.anuales.filter((a) => a.km <= estado.km).length) || '';
   }
 
   function pintarMapa(lista) {
@@ -157,10 +161,10 @@
     marcadores.clear();
     lista.forEach((p) => {
       if (p.lat == null) return;
-      const color = estado.tab === 'eventos' ? COLORES.evento : (COLORES[p.categoria] || COLORES.visitar);
+      const color = p.anual ? COLORES.anual : estado.tab === 'eventos' ? COLORES.evento : (COLORES[p.categoria] || COLORES.visitar);
       const m = L.circleMarker([p.lat, p.lon], { radius: 6, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
       const titulo = p.nombre || p.titulo;
-      const sub = estado.tab === 'eventos' ? nombreDia(p.inicio.slice(0, 10)) + (p.todo_el_dia || p.inicio.length < 11 ? '' : ' · ' + p.inicio.slice(11, 16)) : p.tipo;
+      const sub = p.anual ? 'Suele ser en ' + p.mes : estado.tab === 'eventos' ? nombreDia(p.inicio.slice(0, 10)) + (p.todo_el_dia || p.inicio.length < 11 ? '' : ' · ' + p.inicio.slice(11, 16)) : p.tipo;
       m.bindPopup(`<b>${esc(titulo)}</b><br>${esc(sub)} · ${fmtKm(p.km)}`);
       m.on('click', () => seleccionar(p.id, false));
       m.addTo(capa);
@@ -215,6 +219,20 @@
     </article>`;
   }
 
+  function tarjetaAnual(a) {
+    const acc = [];
+    const ll = enlaceLlegar(a); if (ll) acc.push(`<a href="${ll}" target="_blank" rel="noopener">Cómo llegar</a>`);
+    const u = urlSegura(a.url); if (u) acc.push(`<a href="${esc(u)}" target="_blank" rel="noopener">Más información</a>`);
+    const aprox = new Date(a.proxima_aprox + 'T12:00:00').toLocaleDateString('es-ES', { day: 'numeric', month: 'long' });
+    return `<article class="plan" data-id="${esc(a.id)}" style="--c:${COLORES.anual}">
+      <div class="fila"><h3>${esc(a.titulo)}</h3><span class="km">${fmtKm(a.km)}</span></div>
+      <div class="meta">Suele ser en <b>${esc(a.mes)}</b> (hacia el ${esc(aprox)}${a.dias > 1 ? ', ' + a.dias + ' días' : ''}) · fecha por confirmar${a.municipio ? ' · ' + esc(a.municipio) : ''}</div>
+      ${a.descripcion ? `<div class="detalle">${esc(a.descripcion)}</div>` : ''}
+      ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
+      <div class="fuente">Fuente: <a href="${esc(a.fuente_url)}" target="_blank" rel="noopener">${esc(a.fuente)}</a> · verificado ${fechaCorta(a.verificado)}</div>
+    </article>`;
+  }
+
   function pintarLista() {
     const lista = visibles();
     const cont = $('#lista');
@@ -228,11 +246,17 @@
     } else {
       let html = '', diaActual = '';
       const hoy = hoyISO();
-      lista.forEach((ev) => {
+      const conFecha = lista.filter((x) => !x.anual), anuales = lista.filter((x) => x.anual);
+      if (!conFecha.length) html += '<p class="vacio">No hay eventos con fecha publicados para las próximas semanas.</p>';
+      conFecha.forEach((ev) => {
         const d = ev.inicio.slice(0, 10) < hoy ? hoy : ev.inicio.slice(0, 10);
         if (d !== diaActual) { diaActual = d; html += `<div class="dia">${esc(nombreDia(d))}</div>`; }
         html += tarjetaEvento(ev);
       });
+      if (anuales.length) {
+        html += '<div class="dia">Fiestas y ferias del año</div><p class="nota">Se celebran cada año. La fecha es la habitual: confírmala antes de ir.</p>';
+        html += anuales.map(tarjetaAnual).join('');
+      }
       cont.innerHTML = html;
     }
     const act = estado.actualizado[estado.tab];
