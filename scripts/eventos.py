@@ -1,0 +1,427 @@
+"""Capa "Eventos": recoge eventos con fecha de agendas oficiales.
+
+Formatos: iCal, WordPress The Events Calendar, schema.org (JSON-LD) y, si existe la
+variable GEMINI_API_KEY, Gemini (gratis) para páginas de agenda desordenadas.
+Nunca se consulta Instagram ni Facebook.
+
+Genera datos/eventos.json y datos/informe_eventos.json (qué fuente funcionó y cuál no).
+"""
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
+from urllib.parse import urljoin, urlparse
+
+from comun import CASA, RADIO_KM, guardar_json, hoy, km, leer_json, pedir
+
+try:
+    from zoneinfo import ZoneInfo
+    MADRID = ZoneInfo("Europe/Madrid")
+except Exception:  # noqa: BLE001
+    MADRID = timezone(timedelta(hours=1))
+
+RAIZ_SCRIPTS = os.path.dirname(os.path.abspath(__file__))
+DIAS_VISTA = 90
+PROHIBIDOS = ("instagram.com", "facebook.com", "fb.com", "fb.me")
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODELO = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+
+HOY = date.fromisoformat(hoy())
+LIMITE = HOY + timedelta(days=DIAS_VISTA)
+
+
+# ---------- utilidades ----------
+
+def sin_acentos(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+
+
+def limpiar(txt, maximo=300):
+    if not txt:
+        return ""
+    txt = re.sub(r"<[^>]+>", " ", str(txt))
+    txt = html.unescape(txt)
+    txt = re.sub(r"\s+", " ", txt).strip()
+    return txt[:maximo] + ("…" if len(txt) > maximo else "")
+
+
+def permitido(url):
+    return not any(p in (urlparse(url).netloc or "").lower() for p in PROHIBIDOS)
+
+
+def a_local(dt):
+    """datetime -> texto ISO en hora de Madrid (sin zona)."""
+    if dt.tzinfo is not None:
+        dt = dt.astimezone(MADRID)
+    return dt.strftime("%Y-%m-%dT%H:%M")
+
+
+def parse_fecha(valor):
+    """Interpreta fechas ISO / schema.org. Devuelve (texto_iso, todo_el_dia) o (None, None)."""
+    if not valor:
+        return None, None
+    v = str(valor).strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", v):
+        return v, True
+    v2 = v.replace("Z", "+00:00")
+    if re.fullmatch(r".*[+-]\d{4}$", v2):
+        v2 = v2[:-2] + ":" + v2[-2:]
+    try:
+        dt = datetime.fromisoformat(v2)
+        return a_local(dt), False
+    except ValueError:
+        pass
+    m = re.match(r"(\d{4}-\d{2}-\d{2})", v)
+    return (m.group(1), True) if m else (None, None)
+
+
+# ---------- iCal ----------
+
+def parse_ical(texto):
+    texto = re.sub(r"\r?\n[ \t]", "", texto)  # desplegar líneas
+    eventos = []
+    for bloque in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", texto, re.S):
+        campos = {}
+        for linea in bloque.strip().splitlines():
+            if ":" not in linea:
+                continue
+            izq, valor = linea.split(":", 1)
+            nombre, *params = izq.split(";")
+            campos[nombre.upper()] = (valor, params)
+
+        def fecha(clave):
+            if clave not in campos:
+                return None, None
+            valor, params = campos[clave]
+            valor = valor.strip()
+            if re.fullmatch(r"\d{8}", valor):
+                return f"{valor[:4]}-{valor[4:6]}-{valor[6:]}", True
+            m = re.fullmatch(r"(\d{8})T(\d{6})(Z?)", valor)
+            if not m:
+                return None, None
+            dt = datetime.strptime(m.group(1) + m.group(2), "%Y%m%d%H%M%S")
+            if m.group(3):
+                dt = dt.replace(tzinfo=timezone.utc)
+            else:
+                tz = next((p.split("=", 1)[1] for p in params if p.upper().startswith("TZID=")), None)
+                try:
+                    dt = dt.replace(tzinfo=ZoneInfo(tz)) if tz else dt
+                except Exception:  # noqa: BLE001
+                    pass
+            return a_local(dt), False
+
+        def txt(clave):
+            v = campos.get(clave, ("", []))[0]
+            return v.replace("\\n", " ").replace("\\,", ",").replace("\\;", ";")
+
+        ini, todo = fecha("DTSTART")
+        fin, _ = fecha("DTEND")
+        if todo and fin:  # en iCal el DTEND de días completos es exclusivo
+            fin = (date.fromisoformat(fin) - timedelta(days=1)).isoformat()
+        geo = None
+        if "GEO" in campos:
+            try:
+                la, lo = campos["GEO"][0].split(";")
+                geo = (float(la), float(lo))
+            except ValueError:
+                pass
+        eventos.append({
+            "titulo": limpiar(txt("SUMMARY"), 140), "inicio": ini, "fin": fin, "todo_el_dia": bool(todo),
+            "lugar": limpiar(txt("LOCATION"), 140), "descripcion": limpiar(txt("DESCRIPTION")),
+            "url": txt("URL").strip(), "geo": geo,
+        })
+    return eventos
+
+
+# ---------- schema.org JSON-LD ----------
+
+def nodos_jsonld(obj):
+    if isinstance(obj, list):
+        for x in obj:
+            yield from nodos_jsonld(x)
+    elif isinstance(obj, dict):
+        yield obj
+        for clave in ("@graph", "itemListElement", "item", "subEvent", "event", "events"):
+            if clave in obj:
+                yield from nodos_jsonld(obj[clave])
+
+
+def es_evento(n):
+    t = n.get("@type", "")
+    t = " ".join(t) if isinstance(t, list) else str(t)
+    return "Event" in t or t in ("Festival", "TheaterEvent", "MusicEvent")
+
+
+def parse_jsonld(texto, base):
+    eventos = []
+    for bloque in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', texto, re.S | re.I):
+        try:
+            datos = json.loads(html.unescape(bloque.strip()))
+        except json.JSONDecodeError:
+            continue
+        for n in nodos_jsonld(datos):
+            if not es_evento(n):
+                continue
+            ini, todo = parse_fecha(n.get("startDate"))
+            fin, _ = parse_fecha(n.get("endDate"))
+            loc = n.get("location") or {}
+            if isinstance(loc, list):
+                loc = loc[0] if loc else {}
+            lugar, geo = "", None
+            if isinstance(loc, dict):
+                dire = loc.get("address")
+                if isinstance(dire, dict):
+                    dire = " ".join(str(dire.get(k, "")) for k in ("streetAddress", "addressLocality"))
+                lugar = " · ".join(x for x in (loc.get("name"), dire) if x)
+                g = loc.get("geo") or {}
+                try:
+                    geo = (float(g["latitude"]), float(g["longitude"]))
+                except (KeyError, TypeError, ValueError):
+                    geo = None
+            elif isinstance(loc, str):
+                lugar = loc
+            url = n.get("url") or base
+            if isinstance(url, dict):
+                url = url.get("@id", base)
+            eventos.append({
+                "titulo": limpiar(n.get("name"), 140), "inicio": ini, "fin": fin, "todo_el_dia": bool(todo),
+                "lugar": limpiar(lugar, 140), "descripcion": limpiar(n.get("description")),
+                "url": urljoin(base, str(url)), "geo": geo,
+            })
+    return eventos
+
+
+# ---------- WordPress The Events Calendar ----------
+
+def parse_tribe(texto, base):
+    datos = json.loads(texto)
+    eventos = []
+    for e in datos.get("events", []):
+        v = e.get("venue") or {}
+        if isinstance(v, list):
+            v = v[0] if v else {}
+        geo = None
+        try:
+            geo = (float(v["geo_lat"]), float(v["geo_lng"]))
+        except (KeyError, TypeError, ValueError):
+            pass
+        todo = bool(e.get("all_day"))
+        ini = (e.get("start_date") or "").replace(" ", "T")[:16]
+        fin = (e.get("end_date") or "").replace(" ", "T")[:16]
+        if todo:
+            ini, fin = ini[:10], fin[:10]
+        eventos.append({
+            "titulo": limpiar(e.get("title"), 140), "inicio": ini or None, "fin": fin or None, "todo_el_dia": todo,
+            "lugar": limpiar(" · ".join(x for x in (v.get("venue"), v.get("city")) if x), 140),
+            "descripcion": limpiar(e.get("excerpt") or e.get("description")),
+            "url": e.get("url") or base, "geo": geo,
+        })
+    return eventos
+
+
+# ---------- Gemini (opcional) ----------
+
+ULTIMA_GEMINI = [0.0]
+
+
+def gemini(texto_pagina, url):
+    if not GEMINI_KEY:
+        return []
+    espera = 7 - (time.time() - ULTIMA_GEMINI[0])  # respetar el límite gratuito
+    if espera > 0:
+        time.sleep(espera)
+    ULTIMA_GEMINI[0] = time.time()
+    instruccion = (
+        f"Hoy es {HOY.isoformat()}. Del siguiente texto de una web oficial ({url}), extrae SOLO eventos "
+        "con fecha concreta (conciertos, fiestas, ferias, rutas guiadas, teatro, mercados, etc.) que ocurran "
+        f"entre {HOY.isoformat()} y {LIMITE.isoformat()}. No inventes nada: si no hay fecha clara, no lo incluyas. "
+        "Responde solo con JSON: una lista de objetos con las claves titulo, inicio (YYYY-MM-DD o "
+        "YYYY-MM-DDTHH:MM), fin (igual o null), lugar, municipio, descripcion (una frase), url (o null).\n\n"
+        + texto_pagina[:30000]
+    )
+    cuerpo = json.dumps({
+        "contents": [{"parts": [{"text": instruccion}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0},
+    })
+    r = pedir(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODELO}:generateContent?key={GEMINI_KEY}",
+              datos=cuerpo, cabeceras={"Content-Type": "application/json"}, timeout=90)
+    salida = json.loads(r)["candidates"][0]["content"]["parts"][0]["text"]
+    lista = json.loads(salida)
+    if isinstance(lista, dict):
+        lista = lista.get("eventos") or lista.get("events") or []
+    eventos = []
+    for e in lista:
+        ini, todo = parse_fecha(e.get("inicio"))
+        fin, _ = parse_fecha(e.get("fin"))
+        eventos.append({
+            "titulo": limpiar(e.get("titulo"), 140), "inicio": ini, "fin": fin, "todo_el_dia": bool(todo),
+            "lugar": limpiar(" · ".join(x for x in (e.get("lugar"), e.get("municipio")) if x), 140),
+            "descripcion": limpiar(e.get("descripcion")), "url": urljoin(url, e.get("url") or url), "geo": None,
+            "via_gemini": True,
+        })
+    return eventos
+
+
+def texto_visible(htm):
+    htm = re.sub(r"<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", htm, flags=re.S | re.I)
+    htm = re.sub(r"<(br|p|div|li|h\d|tr)[^>]*>", "\n", htm, flags=re.I)
+    return re.sub(r"[ \t]+", " ", html.unescape(re.sub(r"<[^>]+>", " ", htm))).strip()
+
+
+# ---------- recorrer una fuente ----------
+
+def bases(dominio):
+    return [f"https://www.{dominio}", f"https://{dominio}"] if not dominio.startswith("www.") else [f"https://{dominio}"]
+
+
+def probar_fuente(f):
+    nota = {"nombre": f["nombre"], "intentos": [], "eventos": 0, "metodo": None}
+    encontrados = []
+
+    def intento(url, como):
+        try:
+            if not permitido(url):
+                raise ValueError("dominio prohibido")
+            t = pedir(url, timeout=20)
+            ev = como(t, url)
+            nota["intentos"].append({"url": url, "ok": True, "eventos": len(ev)})
+            return t, ev
+        except Exception as e:  # noqa: BLE001
+            nota["intentos"].append({"url": url, "ok": False, "error": str(e)[:120]})
+            return None, []
+
+    if f["tipo"] == "ical":
+        _, ev = intento(f["url"], lambda t, u: parse_ical(t))
+        encontrados, nota["metodo"] = ev, "ical"
+    elif f["tipo"] == "jsonld":
+        _, ev = intento(f["url"], parse_jsonld)
+        encontrados, nota["metodo"] = ev, "schema.org"
+    else:
+        base_ok = None
+        for b in bases(f["dominio"]):
+            t, _ = intento(b + "/", lambda t, u: [])
+            if t is not None:
+                base_ok, portada = b, t
+                break
+        if base_ok is None:
+            return nota, []
+        # 1) WordPress The Events Calendar
+        _, ev = intento(base_ok + f"/wp-json/tribe/events/v1/events?per_page=50&start_date={HOY.isoformat()}", parse_tribe)
+        if ev:
+            return {**nota, "metodo": "The Events Calendar", "eventos": len(ev)}, [dict(e, fuente_web=base_ok) for e in ev]
+        # 2) enlaces iCal visibles en la portada o en la agenda
+        paginas = f.get("paginas") or ["/agenda", "/eventos", "/agenda-cultural", "/actividades", "/es/agenda"]
+        htmls = [(base_ok + "/", portada)]
+        for p in paginas:
+            t, _ = intento(base_ok + p, lambda t, u: [])
+            if t:
+                htmls.append((base_ok + p, t))
+        icals = set()
+        for u, t in htmls:
+            for m in re.findall(r'href=["\']([^"\']+(?:\.ics|ical=1|outlook-ical=1|format=ical)[^"\']*)', t, re.I):
+                icals.add(urljoin(u, html.unescape(m)))
+        icals.add(base_ok + "/?post_type=tribe_events&ical=1&eventDisplay=list")
+        for u in list(icals)[:4]:
+            _, ev = intento(u, lambda t, u: parse_ical(t))
+            if ev:
+                return {**nota, "metodo": "iCal", "eventos": len(ev)}, [dict(e, fuente_web=u) for e in ev]
+        # 3) schema.org
+        for u, t in htmls:
+            ev = parse_jsonld(t, u)
+            if ev:
+                encontrados += [dict(e, fuente_web=u) for e in ev]
+        if encontrados:
+            return {**nota, "metodo": "schema.org", "eventos": len(encontrados)}, encontrados
+        # 4) Gemini en la página de agenda (si hay clave)
+        agendas = [(u, t) for u, t in htmls[1:] if re.search(r"agenda|evento|actividad", texto_visible(t), re.I)]
+        if GEMINI_KEY and agendas:
+            u, t = agendas[0]
+            try:
+                ev = gemini(texto_visible(t), u)
+                nota["intentos"].append({"url": u, "ok": True, "gemini": len(ev)})
+                return {**nota, "metodo": "Gemini", "eventos": len(ev)}, [dict(e, fuente_web=u) for e in ev]
+            except Exception as e:  # noqa: BLE001
+                nota["intentos"].append({"url": u, "ok": False, "error": "Gemini: " + str(e)[:120]})
+        nota["agenda_sin_formato"] = [u for u, _ in agendas]
+    nota["eventos"] = len(encontrados)
+    return nota, encontrados
+
+
+# ---------- principal ----------
+
+def main():
+    config = json.load(open(os.path.join(RAIZ_SCRIPTS, "fuentes_eventos.json"), encoding="utf-8"))
+    municipios = (leer_json("municipios.json", {}) or {}).get("municipios", [])
+    por_nombre = {sin_acentos(m["nombre"]): (m["lat"], m["lon"], m["nombre"]) for m in municipios}
+    # nombres largos primero para que "Minas de Riotinto" gane a "Riotinto"
+    nombres = sorted(por_nombre, key=len, reverse=True)
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        resultados = list(pool.map(probar_fuente, config["fuentes"]))
+
+    fecha = hoy()
+    eventos, vistos = [], set()
+    for f, (nota, lista) in zip(config["fuentes"], resultados):
+        for e in lista:
+            if not e.get("titulo") or not e.get("inicio"):
+                continue
+            ini = date.fromisoformat(e["inicio"][:10])
+            fin = date.fromisoformat(e["fin"][:10]) if e.get("fin") else ini
+            if fin < HOY or ini > LIMITE or (fin - ini).days > 60:
+                continue
+            geo, muni = e.get("geo"), None
+            texto = sin_acentos(" ".join([e.get("lugar", ""), e["titulo"], e.get("descripcion", "")]))
+            for n in nombres:
+                if re.search(r"\b" + re.escape(n) + r"\b", texto):
+                    la, lo, muni = por_nombre[n]
+                    geo = geo or (la, lo)
+                    break
+            if not muni and f.get("municipio"):
+                muni = f["municipio"]
+                m = por_nombre.get(sin_acentos(muni))
+                if m and not geo:
+                    geo = (m[0], m[1])
+            if geo and km(CASA, geo) > RADIO_KM + 2:
+                continue
+            clave = (sin_acentos(e["titulo"])[:60], e["inicio"][:10])
+            if clave in vistos:
+                continue
+            vistos.add(clave)
+            ev = {
+                "id": "ev-" + hashlib.sha1(("|".join(clave)).encode()).hexdigest()[:12],
+                "titulo": e["titulo"], "inicio": e["inicio"], "fin": e.get("fin"),
+                "todo_el_dia": e.get("todo_el_dia", False),
+                "lugar": e.get("lugar") or "", "municipio": muni or "",
+                "descripcion": e.get("descripcion") or "", "url": e.get("url") if e.get("url") and permitido(e["url"]) else e.get("fuente_web"),
+                "fuente": f["nombre"] + (" (leído con Gemini)" if e.get("via_gemini") else ""),
+                "fuente_url": e.get("fuente_web"), "verificado": fecha,
+            }
+            if geo:
+                ev["lat"], ev["lon"] = round(geo[0], 5), round(geo[1], 5)
+                ev["km_casa"] = round(km(CASA, geo), 1)
+            eventos.append(ev)
+
+    eventos.sort(key=lambda e: e["inicio"])
+    anterior = leer_json("eventos.json", {}) or {}
+    if not eventos and anterior.get("eventos"):
+        # si todo falla, conservar los eventos aún vigentes de la semana anterior
+        eventos = [e for e in anterior["eventos"] if (e.get("fin") or e["inicio"])[:10] >= fecha]
+        print("Aviso: ninguna fuente dio eventos; mantengo los vigentes anteriores.", file=sys.stderr)
+
+    guardar_json("eventos.json", {"actualizado": fecha, "eventos": eventos})
+    guardar_json("informe_eventos.json", {
+        "actualizado": fecha, "gemini_activo": bool(GEMINI_KEY),
+        "fuentes": [n for n, _ in resultados],
+    })
+    ok = [n["nombre"] + f" ({n['metodo']}: {n['eventos']})" for n, _ in resultados if n.get("eventos")]
+    print(f"Eventos: {len(eventos)} · fuentes con datos: {', '.join(ok) or 'ninguna'} · Gemini: {'sí' if GEMINI_KEY else 'no'}")
+
+
+if __name__ == "__main__":
+    main()
