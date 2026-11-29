@@ -20,7 +20,8 @@ CONSULTA = f"""
 [out:json][timeout:240];
 (
   nwr({A})["tourism"~"^(attraction|viewpoint|museum|gallery|picnic_site|zoo|theme_park)$"]["name"];
-  nwr({A})["historic"~"^(castle|monument|archaeological_site|ruins|fort|mine|manor|tower|city_gate|monastery|aqueduct|bridge|church|dolmen|tomb|building)$"]["name"];
+  nwr({A})["historic"]["historic"!~"^(boundary_stone|milestone|wayside_cross|wayside_shrine|memorial|yes|district|railway|pillory|marker)$"]["name"];
+  nwr({A})["amenity"="place_of_worship"]["heritage"]["name"];
   nwr({A})["amenity"~"^(restaurant|cafe|bar|pub|biergarten)$"]["name"];
   nwr({A})["natural"~"^(peak|waterfall|cave_entrance|spring|gorge)$"]["name"];
   nwr({A})["leisure"~"^(nature_reserve|swimming_area|bird_hide)$"]["name"];
@@ -66,6 +67,13 @@ def tipo_legible(t):
         ("historic", "aqueduct"): "Acueducto", ("historic", "bridge"): "Puente histórico",
         ("historic", "church"): "Iglesia histórica", ("historic", "dolmen"): "Dolmen",
         ("historic", "tomb"): "Tumba histórica", ("historic", "building"): "Edificio histórico",
+        ("historic", "mosque"): "Mezquita histórica", ("historic", "chapel"): "Ermita histórica",
+        ("historic", "palace"): "Palacio", ("historic", "house"): "Casa histórica",
+        ("historic", "mill"): "Molino histórico", ("historic", "watermill"): "Molino de agua",
+        ("historic", "lime_kiln"): "Horno de cal", ("historic", "castle_wall"): "Muralla",
+        ("historic", "citywalls"): "Muralla", ("historic", "bullring"): "Plaza de toros",
+        ("historic", "industrial"): "Patrimonio industrial", ("historic", "mine_shaft"): "Pozo minero",
+        ("amenity", "place_of_worship"): "Templo histórico",
         ("amenity", "restaurant"): "Restaurante", ("amenity", "cafe"): "Cafetería",
         ("amenity", "bar"): "Bar", ("amenity", "pub"): "Pub", ("amenity", "biergarten"): "Terraza",
         ("natural", "peak"): "Cumbre", ("natural", "waterfall"): "Cascada",
@@ -117,6 +125,12 @@ def main():
             continue
         if t.get("amenity") in ("restaurant", "cafe", "bar", "pub") and t.get("disused") == "yes":
             continue
+        if t.get("natural") == "peak" and not (t.get("wikidata") or t.get("wikipedia") or t.get("tourism")):
+            try:
+                if float(str(t.get("ele", "0")).replace(",", ".").split()[0]) < 800:
+                    continue  # solo cumbres destacadas, para no llenar la lista de picos
+            except ValueError:
+                continue
         cat = categoria(t)
         clave = (nombre.lower(), cat, round(lat, 2), round(lon, 2))
         if clave in vistos:

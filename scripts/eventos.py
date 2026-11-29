@@ -387,7 +387,9 @@ def main():
                 m = por_nombre.get(sin_acentos(muni))
                 if m and not geo:
                     geo = (m[0], m[1])
-            if geo and km(CASA, geo) > RADIO_KM + 2:
+            if not geo:
+                continue  # sin lugar reconocible en la zona: no se puede situar a 30/40/50 km
+            if km(CASA, geo) > RADIO_KM + 2:
                 continue
             clave = (sin_acentos(e["titulo"])[:60], e["inicio"][:10])
             if clave in vistos:

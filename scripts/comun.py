@@ -3,6 +3,7 @@ import json
 import math
 import os
 import ssl
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone, timedelta
 
@@ -34,12 +35,18 @@ def pedir(url, datos=None, cabeceras=None, timeout=25):
     if isinstance(datos, str):
         datos = datos.encode("utf-8")
     req = urllib.request.Request(url, data=datos, headers=h)
-    ctx = ssl.create_default_context()
     try:
-        r = urllib.request.urlopen(req, timeout=timeout, context=ctx)
-    except ssl.SSLError:
-        # Algunas webs municipales tienen certificados mal configurados.
+        r = urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context())
+    except urllib.error.URLError as e:
+        if not isinstance(getattr(e, "reason", None), ssl.SSLError):
+            raise
+        # Muchas webs municipales tienen la cadena de certificados incompleta:
+        # solo se leen datos públicos, así que se reintenta sin verificar.
         ctx = ssl._create_unverified_context()
+        try:
+            ctx.set_ciphers("DEFAULT@SECLEVEL=1")
+        except ssl.SSLError:
+            pass
         r = urllib.request.urlopen(req, timeout=timeout, context=ctx)
     with r:
         crudo = r.read(6_000_000)
