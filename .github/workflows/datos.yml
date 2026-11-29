@@ -20,7 +20,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -34,6 +34,7 @@ jobs:
       - name: Capa Eventos (agendas oficiales)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_FICHAS_ANDALUCIA: "900"
         run: python scripts/eventos.py
 
       - name: Guardar datos
