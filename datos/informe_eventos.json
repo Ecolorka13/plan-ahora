@@ -3,14 +3,90 @@
  "gemini_activo": false,
  "fuentes": [
   {
+   "nombre": "Búsqueda web",
+   "intentos": [
+    {
+     "url": "-",
+     "ok": false,
+     "error": "falta GEMINI_API_KEY"
+    }
+   ],
+   "eventos": 0,
+   "metodo": "Gemini + Google"
+  },
+  {
+   "nombre": "Huelva Información",
+   "intentos": [
+    {
+     "url": "https://www.huelvainformacion.es/rss/provincia/",
+     "ok": true,
+     "noticias": 20,
+     "de_la_zona": 3
+    }
+   ],
+   "eventos": 0,
+   "metodo": "RSS + Gemini"
+  },
+  {
+   "nombre": "Huelva24",
+   "intentos": [
+    {
+     "url": "https://huelva24.com/feed/",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    }
+   ],
+   "eventos": 0,
+   "metodo": "RSS + Gemini"
+  },
+  {
+   "nombre": "Huelva Buenas Noticias",
+   "intentos": [
+    {
+     "url": "https://www.huelvabuenasnoticias.com/feed/",
+     "ok": true,
+     "noticias": 20,
+     "de_la_zona": 2
+    }
+   ],
+   "eventos": 0,
+   "metodo": "RSS + Gemini"
+  },
+  {
+   "nombre": "Vivir Ediciones",
+   "intentos": [
+    {
+     "url": "https://vivirediciones.es/feed/",
+     "ok": true,
+     "noticias": 10,
+     "de_la_zona": 0
+    }
+   ],
+   "eventos": 0,
+   "metodo": "RSS + Gemini"
+  },
+  {
+   "nombre": "Huelva Hoy",
+   "intentos": [
+    {
+     "url": "https://huelvahoy.com/feed/",
+     "ok": true,
+     "noticias": 20,
+     "de_la_zona": 0
+    }
+   ],
+   "eventos": 0,
+   "metodo": "RSS + Gemini"
+  },
+  {
    "nombre": "Andalucía Turismo (Junta de Andalucía)",
    "intentos": [
     {
      "url": "sitemap.xml",
      "ok": true,
      "fichas": 2729,
-     "pendientes": 479,
-     "a_descargar": 479
+     "pendientes": 0,
+     "a_descargar": 0
     }
    ],
    "eventos": 16,
@@ -673,7 +749,7 @@
     {
      "url": "https://valverdedelcamino.es/",
      "ok": false,
-     "error": "<urlopen error [Errno 104] Connection reset by peer>"
+     "error": "<urlopen error [Errno 111] Connection refused>"
     }
    ],
    "eventos": 0,
@@ -1480,6 +1556,18 @@
    ],
    "eventos": 0,
    "metodo": null
+  },
+  {
+   "nombre": "Merece el viaje",
+   "intentos": [
+    {
+     "url": "-",
+     "ok": false,
+     "error": "falta GEMINI_API_KEY"
+    }
+   ],
+   "eventos": 0,
+   "metodo": "Gemini + Google"
   }
  ]
 }
