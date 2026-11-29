@@ -36,6 +36,6 @@
     {"tipo": "web", "nombre": "Turismo de Huelva (Diputación)", "municipio": "", "dominio": "turismohuelva.org"},
     {"tipo": "web", "nombre": "Diputación de Huelva", "municipio": "", "dominio": "diphuelva.es"},
     {"tipo": "web", "nombre": "Turismo de Aracena", "municipio": "Aracena", "dominio": "turismoaracena.es"},
-    {"tipo": "web", "nombre": "Andalucía Turismo (Junta)", "municipio": "", "dominio": "andalucia.org", "paginas": ["/es/agenda", "/es/eventos"]}
+    {"tipo": "web", "nombre": "Andalucía Turismo (Junta)", "municipio": "", "dominio": "andalucia.org", "paginas": ["/es/agenda", "/es/aracena-agenda", "/en/aracena-events-calendar", "/es/almonaster-la-real-agenda", "/en/almonaster-la-real-events-calendar", "/es/cortegana-agenda", "/en/cortegana-events-calendar", "/es/aroche-agenda", "/en/aroche-events-calendar", "/es/jabugo-agenda", "/en/jabugo-events-calendar", "/es/galaroza-agenda", "/en/galaroza-events-calendar"]}
   ]
 }

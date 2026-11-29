@@ -316,9 +316,21 @@ def probar_fuente(f):
         if ev:
             return {**nota, "metodo": "The Events Calendar", "eventos": len(ev)}, [dict(e, fuente_web=base_ok) for e in ev]
         # 2) enlaces iCal visibles en la portada o en la agenda
-        paginas = f.get("paginas") or ["/agenda", "/eventos", "/agenda-cultural", "/actividades", "/es/agenda"]
+        paginas = list(f.get("paginas") or [])
+        # descubrir en la portada los enlaces a la agenda (cada web los llama distinto)
+        host = urlparse(base_ok).netloc
+        for href, texto in re.findall(r'<a[^>]+href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', portada, re.S | re.I):
+            dest = urljoin(base_ok + "/", html.unescape(href))
+            if urlparse(dest).netloc != host or re.search(r"\.(pdf|jpe?g|png|docx?)$", dest, re.I):
+                continue
+            if re.search(r"agenda|evento|actividades|programaci|fiestas|cultura", sin_acentos(href + " " + limpiar(texto, 80))):
+                ruta = dest[len(base_ok):] if dest.startswith(base_ok) else None
+                if ruta and ruta not in paginas:
+                    paginas.append(ruta)
+        if not paginas:
+            paginas = ["/agenda", "/eventos", "/es/agenda"]
         htmls = [(base_ok + "/", portada)]
-        for p in paginas:
+        for p in paginas[:len(f.get("paginas") or []) + 5]:
             t, _ = intento(base_ok + p, lambda t, u: [])
             if t:
                 htmls.append((base_ok + p, t))
@@ -413,7 +425,7 @@ def main():
     anterior = leer_json("eventos.json", {}) or {}
     if not eventos and anterior.get("eventos"):
         # si todo falla, conservar los eventos aún vigentes de la semana anterior
-        eventos = [e for e in anterior["eventos"] if (e.get("fin") or e["inicio"])[:10] >= fecha]
+        eventos = [e for e in anterior["eventos"] if e.get("lat") and (e.get("fin") or e["inicio"])[:10] >= fecha]
         print("Aviso: ninguna fuente dio eventos; mantengo los vigentes anteriores.", file=sys.stderr)
 
     guardar_json("eventos.json", {"actualizado": fecha, "eventos": eventos})
