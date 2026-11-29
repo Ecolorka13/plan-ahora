@@ -1,0 +1,947 @@
+{
+ "actualizado": "2026-11-29",
+ "municipios": [
+  {
+   "nombre": "Acebuche",
+   "lat": 37.88849,
+   "lon": -6.81304,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Aguafria",
+   "lat": 37.88489,
+   "lon": -6.73912,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Almonaster la Real",
+   "lat": 37.87218,
+   "lon": -6.7866,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Alosno",
+   "lat": 37.54967,
+   "lon": -7.1158,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Alto de la Mesa",
+   "lat": 37.69562,
+   "lon": -6.58904,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Alájar",
+   "lat": 37.87461,
+   "lon": -6.66506,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Aracena",
+   "lat": 37.89494,
+   "lon": -6.56245,
+   "tipo": "town"
+  },
+  {
+   "nombre": "Archidona",
+   "lat": 37.7145,
+   "lon": -6.28732,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Aroche",
+   "lat": 37.94362,
+   "lon": -6.95396,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Arroyomolinos de León",
+   "lat": 38.02357,
+   "lon": -6.42249,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Barrancos",
+   "lat": 38.13159,
+   "lon": -6.97799,
+   "tipo": "town"
+  },
+  {
+   "nombre": "Berrocal",
+   "lat": 37.6088,
+   "lon": -6.54222,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Bodonal de la Sierra",
+   "lat": 38.14665,
+   "lon": -6.56107,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Cabeza la Vaca",
+   "lat": 38.08562,
+   "lon": -6.42076,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Cabezas Rubias",
+   "lat": 37.72591,
+   "lon": -7.08678,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Cala",
+   "lat": 37.97192,
+   "lon": -6.31683,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Calabazares",
+   "lat": 37.86129,
+   "lon": -6.75203,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Calañas",
+   "lat": 37.65451,
+   "lon": -6.87863,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Calera de León",
+   "lat": 38.10615,
+   "lon": -6.33624,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Campofrío",
+   "lat": 37.76556,
+   "lon": -6.5767,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Carboneras",
+   "lat": 37.91839,
+   "lon": -6.54429,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Castaño del Robledo",
+   "lat": 37.89542,
+   "lon": -6.7054,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Castañuelos",
+   "lat": 37.93663,
+   "lon": -6.58076,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Cañaveral de León",
+   "lat": 38.01484,
+   "lon": -6.52853,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Cerro Pajarito",
+   "lat": 38.2373,
+   "lon": -6.98061,
+   "tipo": "locality"
+  },
+  {
+   "nombre": "Corteconcepción",
+   "lat": 37.89633,
+   "lon": -6.50733,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Cortegana",
+   "lat": 37.9093,
+   "lon": -6.81962,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Cortelazor",
+   "lat": 37.93559,
+   "lon": -6.62457,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Corterrangel",
+   "lat": 37.93778,
+   "lon": -6.60067,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Cueva de la Mora",
+   "lat": 37.78022,
+   "lon": -6.80202,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Cumbres Mayores",
+   "lat": 38.06232,
+   "lon": -6.64662,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Cumbres de Enmedio",
+   "lat": 38.07312,
+   "lon": -6.69351,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Cumbres de San Bartolomé",
+   "lat": 38.07718,
+   "lon": -6.74323,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Dehesa",
+   "lat": 37.78888,
+   "lon": -6.7881,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Arroyo",
+   "lat": 37.89296,
+   "lon": -6.80526,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Buitrón",
+   "lat": 37.63954,
+   "lon": -6.73859,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Cabezuelo",
+   "lat": 37.86858,
+   "lon": -6.68071,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Calabacino",
+   "lat": 37.87521,
+   "lon": -6.67731,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Campillo",
+   "lat": 37.69343,
+   "lon": -6.62917,
+   "tipo": "village"
+  },
+  {
+   "nombre": "El Castillo de las Guardas",
+   "lat": 37.69362,
+   "lon": -6.31391,
+   "tipo": "village"
+  },
+  {
+   "nombre": "El Cerro de Andévalo",
+   "lat": 37.7335,
+   "lon": -6.93849,
+   "tipo": "village"
+  },
+  {
+   "nombre": "El Collado",
+   "lat": 37.87116,
+   "lon": -6.67443,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Madroño",
+   "lat": 37.64574,
+   "lon": -6.5119,
+   "tipo": "village"
+  },
+  {
+   "nombre": "El Peralejo",
+   "lat": 37.71551,
+   "lon": -6.41365,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Pozuelo",
+   "lat": 37.61145,
+   "lon": -6.67724,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Puerto",
+   "lat": 37.97378,
+   "lon": -6.87694,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Quejigo",
+   "lat": 37.898,
+   "lon": -6.73536,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Repilado",
+   "lat": 37.92713,
+   "lon": -6.77082,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Villar",
+   "lat": 37.6938,
+   "lon": -6.73906,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "El Álamo",
+   "lat": 37.63538,
+   "lon": -6.43343,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Encinasola",
+   "lat": 38.13692,
+   "lon": -6.87181,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Escalada",
+   "lat": 37.84471,
+   "lon": -6.76111,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Estación de Almonaster",
+   "lat": 37.90207,
+   "lon": -6.79706,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Estación de Buitrón",
+   "lat": 37.68227,
+   "lon": -6.64901,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Fregenal de la Sierra",
+   "lat": 38.1664,
+   "lon": -6.65257,
+   "tipo": "town"
+  },
+  {
+   "nombre": "Fuente Pinar Alto",
+   "lat": 37.69172,
+   "lon": -6.36394,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Fuente Pinar Bajo",
+   "lat": 37.69218,
+   "lon": -6.36601,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Fuente de la Corcha",
+   "lat": 37.4852,
+   "lon": -6.86002,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Fuente del Oro",
+   "lat": 37.87144,
+   "lon": -6.74007,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Fuenteheridos",
+   "lat": 37.90349,
+   "lon": -6.66174,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Fuentes de León",
+   "lat": 38.06813,
+   "lon": -6.54022,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Galaroza",
+   "lat": 37.92628,
+   "lon": -6.70873,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Gil Márquez",
+   "lat": 37.84941,
+   "lon": -6.84712,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Higuera de la Sierra",
+   "lat": 37.83652,
+   "lon": -6.44789,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Higuera la Real",
+   "lat": 38.14266,
+   "lon": -6.68957,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Hinojales",
+   "lat": 38.00792,
+   "lon": -6.58822,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Jabugo",
+   "lat": 37.91681,
+   "lon": -6.72916,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Jabuguillo",
+   "lat": 37.85929,
+   "lon": -6.51599,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Jerez de los Caballeros",
+   "lat": 38.3202,
+   "lon": -6.77134,
+   "tipo": "town"
+  },
+  {
+   "nombre": "Juan Antón",
+   "lat": 37.65673,
+   "lon": -6.45015,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Juan Gallego",
+   "lat": 37.66302,
+   "lon": -6.45678,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Alcornocosa",
+   "lat": 37.73605,
+   "lon": -6.2929,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Aulaga",
+   "lat": 37.68495,
+   "lon": -6.39922,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Bazana",
+   "lat": 38.27574,
+   "lon": -6.74554,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Bujarda (Yacimiento del Castillo de la Algaba)",
+   "lat": 37.9668,
+   "lon": -6.70162,
+   "tipo": "locality"
+  },
+  {
+   "nombre": "La Caba",
+   "lat": 37.55138,
+   "lon": -6.48161,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Canaleja",
+   "lat": 37.90135,
+   "lon": -6.78086,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Corte",
+   "lat": 37.95291,
+   "lon": -6.83129,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Corte",
+   "lat": 37.85878,
+   "lon": -6.7364,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Dehesa",
+   "lat": 37.71428,
+   "lon": -6.58181,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Florida",
+   "lat": 37.52395,
+   "lon": -6.70466,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Granada de Río-Tinto",
+   "lat": 37.76896,
+   "lon": -6.50866,
+   "tipo": "village"
+  },
+  {
+   "nombre": "La Joya",
+   "lat": 37.75371,
+   "lon": -6.69849,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Juliana",
+   "lat": 37.79668,
+   "lon": -6.81521,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Nava",
+   "lat": 37.96314,
+   "lon": -6.74438,
+   "tipo": "village"
+  },
+  {
+   "nombre": "La Pica",
+   "lat": 37.95599,
+   "lon": -6.8202,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Presa",
+   "lat": 37.86542,
+   "lon": -6.71759,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Umbría",
+   "lat": 37.86098,
+   "lon": -6.45917,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "La Zarza",
+   "lat": 37.71504,
+   "lon": -6.85598,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Las Cefiñas",
+   "lat": 37.96689,
+   "lon": -6.85767,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Las Chinas",
+   "lat": 37.93271,
+   "lon": -6.72507,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Las Chinas",
+   "lat": 37.93206,
+   "lon": -6.72432,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Las Cortecillas",
+   "lat": 37.74359,
+   "lon": -6.37342,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Las Delgadas",
+   "lat": 37.65881,
+   "lon": -6.57594,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Las Veredas",
+   "lat": 37.88512,
+   "lon": -6.83003,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Linares de la Sierra",
+   "lat": 37.87959,
+   "lon": -6.62107,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Lomero",
+   "lat": 37.80525,
+   "lon": -6.92661,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Los Andreses",
+   "lat": 37.96478,
+   "lon": -6.84781,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Los Bravos",
+   "lat": 37.96119,
+   "lon": -6.84481,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Los Campillos",
+   "lat": 37.58433,
+   "lon": -6.77566,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Los Humeros",
+   "lat": 37.73835,
+   "lon": -6.28604,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Los Madroñeros",
+   "lat": 37.86598,
+   "lon": -6.64808,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Los Marines",
+   "lat": 37.90382,
+   "lon": -6.62119,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Los Pinos",
+   "lat": 37.5201,
+   "lon": -6.78948,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Los Romeros",
+   "lat": 37.89368,
+   "lon": -6.74933,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Los Viejos",
+   "lat": 37.9582,
+   "lon": -6.85022,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Marigenta",
+   "lat": 37.62339,
+   "lon": -6.58188,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Membrillo Alto",
+   "lat": 37.63701,
+   "lon": -6.64392,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Mina Concepción",
+   "lat": 37.77617,
+   "lon": -6.6757,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Minas de Aparis",
+   "lat": 38.12527,
+   "lon": -7.07742,
+   "tipo": "locality"
+  },
+  {
+   "nombre": "Minas de Cala",
+   "lat": 37.95555,
+   "lon": -6.34965,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Minas de Riotinto",
+   "lat": 37.69346,
+   "lon": -6.59578,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Minas del Castillo de las Guardas",
+   "lat": 37.69851,
+   "lon": -6.36324,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Molares",
+   "lat": 37.87377,
+   "lon": -6.7537,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Monte Sorromero",
+   "lat": 37.6721,
+   "lon": -6.57846,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Montes de San Benito",
+   "lat": 37.68161,
+   "lon": -7.07286,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Navahermosa",
+   "lat": 37.49297,
+   "lon": -6.78554,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Navahermosa",
+   "lat": 37.93055,
+   "lon": -6.66955,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Nerva",
+   "lat": 37.69508,
+   "lon": -6.55048,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Oliva de la Frontera",
+   "lat": 38.27699,
+   "lon": -6.91843,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Patrás",
+   "lat": 37.8019,
+   "lon": -6.70379,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Peroamigo",
+   "lat": 37.7335,
+   "lon": -6.38081,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Perrunal",
+   "lat": 37.71005,
+   "lon": -6.87199,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Pinos de Trigueros",
+   "lat": 37.45809,
+   "lon": -6.86444,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Presa de Aracena",
+   "lat": 37.9107,
+   "lon": -6.45814,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Puerto Blanco",
+   "lat": 37.55563,
+   "lon": -6.77317,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Puerto Gil",
+   "lat": 37.89228,
+   "lon": -6.49864,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Puerto Lucía",
+   "lat": 37.96142,
+   "lon": -6.80353,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Puerto Moral",
+   "lat": 37.89174,
+   "lon": -6.4796,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Rosal de la Frontera",
+   "lat": 37.96791,
+   "lon": -7.22047,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Safara",
+   "lat": 38.10869,
+   "lon": -7.21848,
+   "tipo": "village"
+  },
+  {
+   "nombre": "San Telmo",
+   "lat": 37.79504,
+   "lon": -6.96738,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Santa Ana la Real",
+   "lat": 37.86392,
+   "lon": -6.72443,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Santa Bárbara de Casa",
+   "lat": 37.79567,
+   "lon": -7.18858,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Santa Eulalia",
+   "lat": 37.80989,
+   "lon": -6.66789,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Santa Olalla del Cala",
+   "lat": 37.90666,
+   "lon": -6.22932,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Santo Aleixo da Restauração",
+   "lat": 38.06821,
+   "lon": -7.15216,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Segura de León",
+   "lat": 38.12017,
+   "lon": -6.52874,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Sobral da Adiça",
+   "lat": 38.02295,
+   "lon": -7.25976,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Sotiel Coronada",
+   "lat": 37.60209,
+   "lon": -6.85254,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Tharsis",
+   "lat": 37.60049,
+   "lon": -7.12009,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Traslasierra",
+   "lat": 37.6997,
+   "lon": -6.65865,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Valdeflores",
+   "lat": 37.7315,
+   "lon": -6.34896,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Valdelamusa",
+   "lat": 37.78745,
+   "lon": -6.87963,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Valdelarco",
+   "lat": 37.95078,
+   "lon": -6.68309,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Valdezufre",
+   "lat": 37.86565,
+   "lon": -6.49377,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Valencia del Mombuey",
+   "lat": 38.24227,
+   "lon": -7.11885,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Valencia del Ventoso",
+   "lat": 38.26593,
+   "lon": -6.47365,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Valuengo",
+   "lat": 38.30309,
+   "lon": -6.71275,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Valverde del Camino",
+   "lat": 37.57396,
+   "lon": -6.75436,
+   "tipo": "town"
+  },
+  {
+   "nombre": "Ventas de Arriba",
+   "lat": 37.7663,
+   "lon": -6.61734,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Vila Verde de Ficalho",
+   "lat": 37.94724,
+   "lon": -7.30039,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Villanueva de las Cruces",
+   "lat": 37.62782,
+   "lon": -7.02407,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Villargordo",
+   "lat": 37.66021,
+   "lon": -6.43423,
+   "tipo": "hamlet"
+  },
+  {
+   "nombre": "Zahínos",
+   "lat": 38.33054,
+   "lon": -6.95467,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Zalamea la Real",
+   "lat": 37.67937,
+   "lon": -6.66057,
+   "tipo": "village"
+  },
+  {
+   "nombre": "Zufre",
+   "lat": 37.8339,
+   "lon": -6.33887,
+   "tipo": "village"
+  }
+ ]
+}
