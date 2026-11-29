@@ -1,6 +1,6 @@
 // Service worker mínimo: guarda la página para que abra rápido y sin conexión.
-const CACHE = 'plan-ahora-v1';
-const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css'];
+const CACHE = 'plan-ahora-v2';
+const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'app.js', 'estilos.css', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)));
