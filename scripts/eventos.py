@@ -431,7 +431,7 @@ def fuente_andalucia(f):
         xml = ""
     entradas = re.findall(r"<loc>(https://www\.andalucia\.org/event/[^<]+)</loc>\s*(?:<lastmod>([^<]+)</lastmod>)?", xml)
     if entradas:
-        corte = (HOY - timedelta(days=400)).isoformat()
+        corte = ""  # se leen todas una vez; luego solo las nuevas o cambiadas
         vigentes = {u: (lm or "")[:10] for u, lm in entradas}
         cache = {u: c for u, c in cache.items() if u in vigentes}  # olvidar las que ya no existen
         pendientes = [u for u, lm in vigentes.items()
