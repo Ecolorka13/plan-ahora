@@ -656,6 +656,12 @@
    "tipo": "hamlet"
   },
   {
+   "nombre": "Minas de Aparis",
+   "lat": 38.12527,
+   "lon": -7.07742,
+   "tipo": "locality"
+  },
+  {
    "nombre": "Minas de Cala",
    "lat": 37.95555,
    "lon": -6.34965,

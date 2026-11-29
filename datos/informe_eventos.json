@@ -3,6 +3,20 @@
  "gemini_activo": false,
  "fuentes": [
   {
+   "nombre": "Andalucía Turismo (Junta de Andalucía)",
+   "intentos": [
+    {
+     "url": "sitemap.xml",
+     "ok": true,
+     "fichas": 2729,
+     "pendientes": 2729,
+     "a_descargar": 450
+    }
+   ],
+   "eventos": 7,
+   "metodo": "schema.org (sitemap)"
+  },
+  {
    "nombre": "Ayto. Almonaster la Real",
    "intentos": [
     {
@@ -1534,22 +1548,22 @@
     {
      "url": "https://www.parquemineroderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "Expecting value: line 1 column 1 (char 0)"
+     "error": "HTTP Error 404: Not Found"
     },
     {
      "url": "https://www.parquemineroderiotinto.es/agenda",
-     "ok": true,
-     "eventos": 0
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     },
     {
      "url": "https://www.parquemineroderiotinto.es/eventos",
-     "ok": true,
-     "eventos": 0
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     },
     {
      "url": "https://www.parquemineroderiotinto.es/es/agenda",
-     "ok": true,
-     "eventos": 0
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     },
     {
      "url": "https://www.parquemineroderiotinto.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1673,118 +1687,6 @@
    ],
    "eventos": 0,
    "metodo": null
-  },
-  {
-   "nombre": "Andalucía Turismo (Junta)",
-   "intentos": [
-    {
-     "url": "https://www.andalucia.org/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.andalucia.org/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/es/aracena-agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/en/aracena-events-calendar",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/es/almonaster-la-real-agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/en/almonaster-la-real-events-calendar",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/es/cortegana-agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/en/cortegana-events-calendar",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/es/aroche-agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/en/aroche-events-calendar",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/es/jabugo-agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/en/jabugo-events-calendar",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/es/galaroza-agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/en/galaroza-events-calendar",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.andalucia.org/actividades-y-atracciones/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.andalucia.org/lugares-para-visitar/almeria/actividades-y-atracciones/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.andalucia.org/lugares-para-visitar/almeria/eventos/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.andalucia.org/lugares-para-visitar/cadiz/actividades-y-atracciones/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.andalucia.org/lugares-para-visitar/cadiz/eventos/",
-     "ok": true,
-     "eventos": 0
-    },
-    {
-     "url": "https://www.andalucia.org/?post_type=tribe_events&ical=1&eventDisplay=list",
-     "ok": true,
-     "eventos": 0
-    }
-   ],
-   "eventos": 18,
-   "metodo": "schema.org"
   }
  ]
 }
