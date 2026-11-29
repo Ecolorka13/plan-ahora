@@ -81,6 +81,25 @@ def parse_fecha(valor):
     return (m.group(1), True) if m else (None, None)
 
 
+def ajustar_recurrente(ini, fin):
+    """Algunas agendas publican eventos anuales con el inicio de la primera edición y el fin de la
+    última (p. ej. 2025-12-04 → 2026-12-05). Si al llevar el día de inicio al año del fin cae antes
+    del fin, esa es la edición actual."""
+    if not ini or not fin:
+        return ini
+    try:
+        a, b = date.fromisoformat(ini[:10]), date.fromisoformat(fin[:10])
+        if (b - a).days > 60:
+            nuevo = a.replace(year=b.year)
+            if nuevo > b:
+                nuevo = a.replace(year=b.year - 1)
+            if a < nuevo <= b and (b - nuevo).days <= 60:
+                return nuevo.isoformat() + ini[10:]
+    except ValueError:
+        pass
+    return ini
+
+
 # ---------- iCal ----------
 
 def parse_ical(texto):
@@ -170,6 +189,7 @@ def parse_jsonld(texto, base):
                 continue
             ini, todo = parse_fecha(n.get("startDate"))
             fin, _ = parse_fecha(n.get("endDate"))
+            ini = ajustar_recurrente(ini, fin)
             loc = n.get("location") or {}
             if isinstance(loc, list):
                 loc = loc[0] if loc else {}
@@ -365,6 +385,47 @@ def probar_fuente(f):
     return nota, encontrados
 
 
+# ---------- andalucia.org (Turismo Andaluz, Junta) ----------
+
+def fuente_andalucia(f):
+    """Lee el sitemap oficial, descarga solo las fichas de evento nuevas o cambiadas (respetando el
+    Crawl-delay de 2 s de su robots.txt) y guarda una caché para no repetir el trabajo cada semana."""
+    nota = {"nombre": f["nombre"], "intentos": [], "eventos": 0, "metodo": "schema.org (sitemap)"}
+    cache = leer_json("cache_andalucia.json", {}) or {}
+    try:
+        xml = pedir("https://www.andalucia.org/sitemap.xml", timeout=60)
+    except Exception as e:  # noqa: BLE001
+        nota["intentos"].append({"url": "sitemap.xml", "ok": False, "error": str(e)[:120]})
+        xml = ""
+    entradas = re.findall(r"<loc>(https://www\.andalucia\.org/event/[^<]+)</loc>\s*(?:<lastmod>([^<]+)</lastmod>)?", xml)
+    if entradas:
+        corte = (HOY - timedelta(days=400)).isoformat()
+        vigentes = {u: (lm or "")[:10] for u, lm in entradas}
+        cache = {u: c for u, c in cache.items() if u in vigentes}  # olvidar las que ya no existen
+        pendientes = [u for u, lm in vigentes.items()
+                      if lm >= corte and (u not in cache or cache[u].get("lastmod") != lm)]
+        pendientes.sort(key=lambda u: vigentes[u], reverse=True)
+        maximo = int(os.environ.get("MAX_FICHAS_ANDALUCIA", "450"))
+        nota["intentos"].append({"url": "sitemap.xml", "ok": True, "fichas": len(entradas),
+                                 "pendientes": len(pendientes), "a_descargar": min(len(pendientes), maximo)})
+        for u in pendientes[:maximo]:
+            time.sleep(2)
+            try:
+                evs = parse_jsonld(pedir(u, timeout=25), u)
+            except Exception as e:  # noqa: BLE001
+                nota["intentos"].append({"url": u, "ok": False, "error": str(e)[:80]})
+                continue
+            e = next((x for x in evs if x.get("geo")), None)
+            if e and km(CASA, e["geo"]) <= RADIO_KM + 2:
+                cache[u] = {"lastmod": vigentes[u], "e": e}
+            else:
+                cache[u] = {"lastmod": vigentes[u]}  # lejos o sin datos: no volver a descargar
+        guardar_json("cache_andalucia.json", cache)
+    lista = [dict(c["e"], fuente_web=u, geo=tuple(c["e"]["geo"])) for u, c in cache.items() if c.get("e")]
+    nota["eventos"] = len(lista)
+    return nota, lista
+
+
 # ---------- principal ----------
 
 def main():
@@ -374,8 +435,11 @@ def main():
     # nombres largos primero para que "Minas de Riotinto" gane a "Riotinto"
     nombres = sorted(por_nombre, key=len, reverse=True)
 
+    def correr(f):
+        return fuente_andalucia(f) if f["tipo"] == "andalucia" else probar_fuente(f)
+
     with ThreadPoolExecutor(max_workers=6) as pool:
-        resultados = list(pool.map(probar_fuente, config["fuentes"]))
+        resultados = list(pool.map(correr, config["fuentes"]))
 
     fecha = hoy()
     eventos, vistos = [], set()
@@ -385,7 +449,7 @@ def main():
                 continue
             ini = date.fromisoformat(e["inicio"][:10])
             fin = date.fromisoformat(e["fin"][:10]) if e.get("fin") else ini
-            if fin < HOY or ini > LIMITE or (fin - ini).days > 60:
+            if fin < HOY or ini > LIMITE or (fin - ini).days > 200:
                 continue
             geo, muni = e.get("geo"), None
             texto = sin_acentos(" ".join([e.get("lugar", ""), e["titulo"], e.get("descripcion", "")]))
