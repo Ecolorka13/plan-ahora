@@ -307,7 +307,7 @@ def gemini(texto_pagina, url):
         fin, _ = parse_fecha(e.get("fin"))
         eventos.append({
             "titulo": limpiar(e.get("titulo"), 140), "inicio": ini, "fin": fin, "todo_el_dia": bool(todo),
-            "lugar": limpiar(" · ".join(x for x in (e.get("lugar"), e.get("municipio")) if x), 140),
+            "lugar": limpiar(" · ".join(dict.fromkeys(x for x in (e.get("lugar"), e.get("municipio")) if x)), 140),
             "descripcion": limpiar(e.get("descripcion")), "url": urljoin(url, e.get("url") or url), "geo": None,
             "via_gemini": True,
         })
@@ -361,7 +361,7 @@ def a_evento(e, url_defecto, extra=None):
         url = url_defecto
     ev = {
         "titulo": limpiar(e.get("titulo"), 140), "inicio": ini, "fin": fin, "todo_el_dia": bool(todo),
-        "lugar": limpiar(" · ".join(x for x in (e.get("lugar"), e.get("municipio")) if x), 140),
+        "lugar": limpiar(" · ".join(dict.fromkeys(x for x in (e.get("lugar"), e.get("municipio")) if x)), 140),
         "descripcion": limpiar(e.get("descripcion")), "url": url, "geo": None, "via_gemini": True,
     }
     ev.update(extra or {})
