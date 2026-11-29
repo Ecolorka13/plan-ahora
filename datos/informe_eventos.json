@@ -16,29 +16,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.almonasterlareal.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.almonasterlareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.almonasterlareal.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.almonasterlareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.almonasterlareal.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.almonasterlareal.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.almonasterlareal.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.almonasterlareal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -48,7 +48,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.almonasterlareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.almonasterlareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Aracena",
@@ -64,29 +70,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.aracena.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.aracena.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.aracena.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.aracena.es/es/areas-tematicas/cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.aracena.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.aracena.es/es/areas-tematicas/cultura/teatro-sierra/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.aracena.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.aracena.es/es/areas-tematicas/cultura/Sala-expo/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.aracena.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.aracena.es/es/areas-tematicas/cultura/Aula-musica/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.aracena.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -96,7 +102,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.aracena.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.aracena.es/es/areas-tematicas/cultura/",
+    "https://www.aracena.es/es/areas-tematicas/cultura/teatro-sierra/",
+    "https://www.aracena.es/es/areas-tematicas/cultura/Sala-expo/",
+    "https://www.aracena.es/es/areas-tematicas/cultura/Aula-musica/"
+   ]
   },
   {
    "nombre": "Ayto. Aroche",
@@ -112,29 +124,14 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.aroche.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.aroche.es/index.php?item=23&subg=1&l=E",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.aroche.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.aroche.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.aroche.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.aroche.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.aroche.es/index.php?item=23&l=E",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.aroche.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -144,7 +141,10 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.aroche.es/index.php?item=23&subg=1&l=E",
+    "https://www.aroche.es/index.php?item=23&l=E"
+   ]
   },
   {
    "nombre": "Ayto. Cortegana",
@@ -160,29 +160,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.cortegana.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortegana.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cortegana.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortegana.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cortegana.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortegana.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cortegana.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortegana.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cortegana.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortegana.es/es/municipio/que-hacer/rutas-y-actividades/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.cortegana.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -192,7 +192,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.cortegana.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.cortegana.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.cortegana.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+    "https://www.cortegana.es/es/municipio/que-hacer/calendario-de-eventos/",
+    "https://www.cortegana.es/es/municipio/que-hacer/rutas-y-actividades/"
+   ]
   },
   {
    "nombre": "Ayto. Jabugo",
@@ -216,16 +222,6 @@
      "url": "https://www.jabugo.es/eventos",
      "ok": true,
      "eventos": 0
-    },
-    {
-     "url": "https://www.jabugo.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.jabugo.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
     },
     {
      "url": "https://www.jabugo.es/es/agenda",
@@ -258,29 +254,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.galaroza.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.galaroza.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.galaroza.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.galaroza.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.galaroza.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.galaroza.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.galaroza.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -290,7 +286,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.galaroza.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+    "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/"
+   ]
   },
   {
    "nombre": "Ayto. Alájar",
@@ -306,29 +308,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.alajar.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.alajar.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.alajar.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.alajar.es/es/Turismo/senderosyrutas/rutas-y-actividades/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.alajar.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.alajar.es/es/Turismo/senderosyrutas/patrimonio-natural-y-cultural/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.alajar.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.alajar.es/es/Turismo/cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.alajar.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -338,7 +340,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/",
+    "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.alajar.es/es/Turismo/senderosyrutas/rutas-y-actividades/",
+    "https://www.alajar.es/es/Turismo/senderosyrutas/patrimonio-natural-y-cultural/",
+    "https://www.alajar.es/es/Turismo/cultura/"
+   ]
   },
   {
    "nombre": "Ayto. Fuenteheridos",
@@ -354,29 +362,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.fuenteheridos.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.fuenteheridos.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.fuenteheridos.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.fuenteheridos.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.fuenteheridos.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.fuenteheridos.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.fuenteheridos.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.fuenteheridos.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -386,7 +394,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.fuenteheridos.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.fuenteheridos.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Castaño del Robledo",
@@ -402,29 +416,14 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.castanodelrobledo.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.castanodelrobledo.es/index.php?item=22&subg=1&l=E",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.castanodelrobledo.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.castanodelrobledo.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.castanodelrobledo.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.castanodelrobledo.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.castanodelrobledo.es/index.php?item=22&l=E",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.castanodelrobledo.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -434,7 +433,10 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.castanodelrobledo.es/index.php?item=22&subg=1&l=E",
+    "https://www.castanodelrobledo.es/index.php?item=22&l=E"
+   ]
   },
   {
    "nombre": "Ayto. Linares de la Sierra",
@@ -450,29 +452,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.linaresdelasierra.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.linaresdelasierra.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.linaresdelasierra.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.linaresdelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.linaresdelasierra.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.linaresdelasierra.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.linaresdelasierra.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.linaresdelasierra.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -482,7 +484,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.linaresdelasierra.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.linaresdelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Santa Ana la Real",
@@ -498,29 +506,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.santaanalareal.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.santaanalareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.santaanalareal.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.santaanalareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.santaanalareal.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.santaanalareal.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.santaanalareal.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.santaanalareal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -530,7 +538,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.santaanalareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.santaanalareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Minas de Riotinto",
@@ -563,29 +577,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.nerva.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.nerva.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-culturales/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.nerva.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-deportivos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.nerva.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.nerva.es/es/areas-tematicas/centros-municipales/centros-culturales/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.nerva.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.nerva.es/es/municipio/fiestas-populares/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.nerva.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -595,7 +609,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.nerva.es/es/ayuntamiento/evento-detalle/",
+    "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-culturales/",
+    "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-deportivos/",
+    "https://www.nerva.es/es/areas-tematicas/centros-municipales/centros-culturales/",
+    "https://www.nerva.es/es/municipio/fiestas-populares/"
+   ]
   },
   {
    "nombre": "Ayto. El Campillo",
@@ -611,29 +631,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.elcampillo.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcampillo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.elcampillo.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.elcampillo.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.elcampillo.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.elcampillo.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.elcampillo.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -643,7 +663,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.elcampillo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+    "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/"
+   ]
   },
   {
    "nombre": "Ayto. Zalamea la Real",
@@ -659,29 +685,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.zalamealareal.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.zalamealareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.zalamealareal.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.zalamealareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.zalamealareal.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.zalamealareal.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.zalamealareal.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.zalamealareal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -691,7 +717,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.zalamealareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.zalamealareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Valverde del Camino",
@@ -724,29 +756,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.calanas.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.calanas.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.calanas.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.calanas.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.calanas.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.calanas.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.calanas.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.calanas.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -756,7 +788,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.calanas.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.calanas.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Cabezas Rubias",
@@ -772,29 +810,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.cabezasrubias.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cabezasrubias.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cabezasrubias.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cabezasrubias.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cabezasrubias.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cabezasrubias.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cabezasrubias.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.cabezasrubias.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -804,7 +842,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.cabezasrubias.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.cabezasrubias.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Encinasola",
@@ -820,29 +864,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.encinasola.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.encinasola.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.encinasola.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.encinasola.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.encinasola.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.encinasola.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.encinasola.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.encinasola.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -852,7 +896,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.encinasola.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.encinasola.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Cumbres Mayores",
@@ -868,29 +918,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.cumbresmayores.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cumbresmayores.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cumbresmayores.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cumbresmayores.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cumbresmayores.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cumbresmayores.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.cumbresmayores.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -900,7 +950,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.cumbresmayores.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+    "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/"
+   ]
   },
   {
    "nombre": "Ayto. Higuera de la Sierra",
@@ -916,29 +972,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.higueradelasierra.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.higueradelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.higueradelasierra.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/atencion-al-ciudadano/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.higueradelasierra.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/atencion-al-ciudadano/informacion-general/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.higueradelasierra.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/educacion/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.higueradelasierra.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/educacion/centros-educativos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.higueradelasierra.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -948,7 +1004,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.higueradelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.higueradelasierra.es/es/servicios-y-actividades/atencion-al-ciudadano/",
+    "https://www.higueradelasierra.es/es/servicios-y-actividades/atencion-al-ciudadano/informacion-general/",
+    "https://www.higueradelasierra.es/es/servicios-y-actividades/educacion/",
+    "https://www.higueradelasierra.es/es/servicios-y-actividades/educacion/centros-educativos/"
+   ]
   },
   {
    "nombre": "Ayto. Los Marines",
@@ -964,29 +1026,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.losmarines.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.losmarines.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.losmarines.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.losmarines.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.losmarines.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.losmarines.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.losmarines.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -996,7 +1058,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.losmarines.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+    "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/centros-culturales/"
+   ]
   },
   {
    "nombre": "Ayto. Cortelazor",
@@ -1012,29 +1080,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.cortelazor.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortelazor.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cortelazor.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortelazor.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cortelazor.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cortelazor.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cortelazor.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.cortelazor.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1044,7 +1112,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.cortelazor.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.cortelazor.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Corteconcepción",
@@ -1066,16 +1140,6 @@
     },
     {
      "url": "https://www.corteconcepcion.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.corteconcepcion.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.corteconcepcion.es/actividades",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1111,29 +1175,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.puertomoral.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.puertomoral.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.puertomoral.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.puertomoral.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.puertomoral.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.puertomoral.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.puertomoral.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.puertomoral.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1143,7 +1207,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.puertomoral.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.puertomoral.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Campofrío",
@@ -1165,16 +1235,6 @@
     },
     {
      "url": "https://www.campofrio.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.campofrio.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.campofrio.es/actividades",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1207,29 +1267,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.lagranadaderiotinto.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lagranadaderiotinto.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.lagranadaderiotinto.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lagranadaderiotinto.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.lagranadaderiotinto.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.lagranadaderiotinto.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.lagranadaderiotinto.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.lagranadaderiotinto.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1239,7 +1299,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.lagranadaderiotinto.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.lagranadaderiotinto.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. La Nava",
@@ -1255,29 +1321,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.lanava.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lanava.es/es/ayuntamiento/saluda-alcaldesa/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.lanava.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lanava.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.lanava.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.lanava.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.lanava.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.lanava.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1287,7 +1353,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.lanava.es/es/ayuntamiento/saluda-alcaldesa/agenda-del-alcalde/",
+    "https://www.lanava.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Cala",
@@ -1303,29 +1375,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.cala.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cala.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cala.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cala.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cala.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cala.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.cala.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.cala.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1335,7 +1407,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.cala.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.cala.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. Berrocal",
@@ -1351,29 +1429,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.berrocal.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.berrocal.es/es/ayuntamiento/alcaldia/agenda-de-la-alcaldia/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.berrocal.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.berrocal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.berrocal.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.berrocal.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.berrocal.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.berrocal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1383,7 +1461,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.berrocal.es/es/ayuntamiento/alcaldia/agenda-de-la-alcaldia/",
+    "https://www.berrocal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Ayto. El Cerro de Andévalo",
@@ -1399,29 +1483,29 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.elcerrodeandevalo.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcerrodeandevalo.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.elcerrodeandevalo.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcerrodeandevalo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.elcerrodeandevalo.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.elcerrodeandevalo.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.elcerrodeandevalo.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "url": "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.elcerrodeandevalo.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1431,7 +1515,13 @@
    ],
    "eventos": 0,
    "metodo": null,
-   "agenda_sin_formato": []
+   "agenda_sin_formato": [
+    "https://www.elcerrodeandevalo.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+    "https://www.elcerrodeandevalo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+    "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/",
+    "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+    "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/asociaciones-y-grupos/"
+   ]
   },
   {
    "nombre": "Parque Minero de Riotinto",
@@ -1444,32 +1534,22 @@
     {
      "url": "https://www.parquemineroderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-29",
      "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
      "url": "https://www.parquemineroderiotinto.es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.parquemineroderiotinto.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.parquemineroderiotinto.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
-    },
-    {
-     "url": "https://www.parquemineroderiotinto.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.parquemineroderiotinto.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.parquemineroderiotinto.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1495,29 +1575,19 @@
      "error": "HTTP Error 404: 404"
     },
     {
-     "url": "https://www.turismohuelva.org/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: 404"
-    },
-    {
-     "url": "https://www.turismohuelva.org/eventos",
+     "url": "https://www.turismohuelva.org/eventos/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.turismohuelva.org/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: 404"
+     "url": "https://www.turismohuelva.org/productos-turisticos/Cultura-00001/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.turismohuelva.org/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: 404"
-    },
-    {
-     "url": "https://www.turismohuelva.org/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: 404"
+     "url": "https://www.turismohuelva.org/blog/articulos/Agosto-en-Huelva-fiestas-tradiciones-y-pueblos-que-viven-el-verano-con-identidad/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.turismohuelva.org/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1528,7 +1598,9 @@
    "eventos": 0,
    "metodo": null,
    "agenda_sin_formato": [
-    "https://www.turismohuelva.org/eventos"
+    "https://www.turismohuelva.org/eventos/",
+    "https://www.turismohuelva.org/productos-turisticos/Cultura-00001/",
+    "https://www.turismohuelva.org/blog/articulos/Agosto-en-Huelva-fiestas-tradiciones-y-pueblos-que-viven-el-verano-con-identidad/"
    ]
   },
   {
@@ -1545,29 +1617,29 @@
      "error": "HTTP Error 404: 404"
     },
     {
-     "url": "https://www.diphuelva.es/agenda",
+     "url": "https://www.diphuelva.es/agricultura/",
      "ok": true,
      "eventos": 0
     },
     {
-     "url": "https://www.diphuelva.es/eventos",
-     "ok": false,
-     "error": "HTTP Error 404: 404"
+     "url": "https://www.diphuelva.es/cultura/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.diphuelva.es/agenda-cultural",
-     "ok": false,
-     "error": "HTTP Error 404: 404"
+     "url": "https://www.diphuelva.es/AgendaUrbana/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.diphuelva.es/actividades",
-     "ok": false,
-     "error": "HTTP Error 404: 404"
+     "url": "https://www.diphuelva.es/agenda/",
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://www.diphuelva.es/es/agenda",
-     "ok": false,
-     "error": "HTTP Error 404: 404"
+     "url": "https://www.diphuelva.es/agenda/Presentacion-del-libro-Motin-en-el-aeropuerto-de-Valencia-de-Jose-Prieto-Escaso/",
+     "ok": true,
+     "eventos": 0
     },
     {
      "url": "https://www.diphuelva.es/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -1578,7 +1650,11 @@
    "eventos": 0,
    "metodo": null,
    "agenda_sin_formato": [
-    "https://www.diphuelva.es/agenda"
+    "https://www.diphuelva.es/agricultura/",
+    "https://www.diphuelva.es/cultura/",
+    "https://www.diphuelva.es/AgendaUrbana/",
+    "https://www.diphuelva.es/agenda/",
+    "https://www.diphuelva.es/agenda/Presentacion-del-libro-Motin-en-el-aeropuerto-de-Valencia-de-Jose-Prieto-Escaso/"
    ]
   },
   {
@@ -1617,7 +1693,87 @@
      "error": "HTTP Error 404: Not Found"
     },
     {
-     "url": "https://www.andalucia.org/es/eventos",
+     "url": "https://www.andalucia.org/es/aracena-agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/en/aracena-events-calendar",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/es/almonaster-la-real-agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/en/almonaster-la-real-events-calendar",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/es/cortegana-agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/en/cortegana-events-calendar",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/es/aroche-agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/en/aroche-events-calendar",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/es/jabugo-agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/en/jabugo-events-calendar",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/es/galaroza-agenda",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/en/galaroza-events-calendar",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.andalucia.org/actividades-y-atracciones/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.andalucia.org/lugares-para-visitar/almeria/actividades-y-atracciones/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.andalucia.org/lugares-para-visitar/almeria/eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.andalucia.org/lugares-para-visitar/cadiz/actividades-y-atracciones/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.andalucia.org/lugares-para-visitar/cadiz/eventos/",
      "ok": true,
      "eventos": 0
     },
@@ -1627,7 +1783,7 @@
      "eventos": 0
     }
    ],
-   "eventos": 37,
+   "eventos": 18,
    "metodo": "schema.org"
   }
  ]
