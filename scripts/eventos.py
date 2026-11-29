@@ -499,7 +499,7 @@ def main():
                 continue  # sin lugar reconocible en la zona: no se puede situar a 30/40/50 km
             if km(CASA, geo) > RADIO_KM + 2:
                 continue
-            clave = (sin_acentos(e["titulo"])[:60], e["inicio"][:10])
+            clave = (re.sub(r"[^a-z0-9]", "", sin_acentos(e["titulo"]))[:35], e["inicio"][:10])
             if clave in vistos:
                 continue
             vistos.add(clave)
