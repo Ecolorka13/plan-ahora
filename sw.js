@@ -1,5 +1,5 @@
 // Service worker mínimo: guarda la página para que abra rápido y sin conexión.
-const CACHE = 'plan-ahora-v5';
+const CACHE = 'plan-ahora-v6';
 const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'app.js?v=5', 'estilos.css?v=5', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css'];
 
 self.addEventListener('install', e => {
@@ -16,7 +16,7 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request)
+    fetch(e.request, { cache: 'no-cache' })
       .then(r => { const copia = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copia)); return r; })
       .catch(() => caches.match(e.request))
   );
