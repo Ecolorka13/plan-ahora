@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 5 * * 4"   # jueves por la mañana (05:00 UTC)
   workflow_dispatch:       # botón manual en la pestaña Actions
+    inputs:
+      solo_siempre:
+        description: "Solo la capa Siempre (OpenStreetMap), sin eventos"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -32,6 +37,7 @@ jobs:
         run: python scripts/siempre.py
 
       - name: Capa Eventos (agendas oficiales)
+        if: ${{ !inputs.solo_siempre }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_FICHAS_ANDALUCIA: "900"
@@ -46,6 +52,6 @@ jobs:
             echo "Sin cambios"
           else
             git commit -m "Datos actualizados $(date -u +%Y-%m-%d)"
-            git pull --rebase -X theirs origin main  # si hubo otra ejecución, gana la más reciente
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"  # si hubo otra ejecución, gana la más reciente
             git push
           fi

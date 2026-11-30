@@ -3,6 +3,7 @@
 Genera datos/siempre.json y datos/municipios.json.
 """
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -24,7 +25,14 @@ CONSULTA = f"""
   nwr({A})["amenity"="place_of_worship"]["heritage"]["name"];
   nwr({A})["amenity"~"^(restaurant|cafe|bar|pub|biergarten)$"]["name"];
   nwr({A})["natural"~"^(peak|waterfall|cave_entrance|spring|gorge)$"]["name"];
-  nwr({A})["leisure"~"^(nature_reserve|swimming_area|bird_hide)$"]["name"];
+  nwr({A})["leisure"~"^(nature_reserve|swimming_area|bird_hide|bathing_place)$"]["name"];
+  nwr({A})["natural"="beach"]["name"];
+  nwr({A})["natural"="water"]["water"~"^(reservoir|lake|river)$"]["name"];
+  nwr({A})["leisure"="swimming_pool"]["access"~"^(yes|public|permissive)$"]["name"];
+  nwr({A})["shop"~"^(cheese|butcher|deli|farm|honey|wine)$"]["name"];
+  nwr({A})["craft"~"^(cheese_maker|beekeeper|winery|distillery|confectionery)$"]["name"];
+  nwr({A})["shop"]["name"~"jam[oó]n|ib[eé]ric|embutid|chacin|secadero|queso|miel",i];
+  nwr({A})["dog"~"^(yes|leashed|unleashed)$"]["name"];
   relation({A})["route"~"^(hiking|foot|bicycle|mtb)$"]["name"];
   node({A})["place"~"^(town|village|hamlet)$"]["name"];
 );
@@ -37,10 +45,25 @@ CATEGORIAS = {
     "comer": "Comer",
     "ruta": "Rutas",
     "naturaleza": "Naturaleza",
+    "agua": "Agua y baño",
+    "productor": "Productores",
 }
+
+PRODUCTO = re.compile(r"jam[oó]n|ib[eé]ric|embutid|chacin|secadero|queso|miel", re.I)
+SHOPS_PRODUCTOR = ("cheese", "butcher", "deli", "farm", "honey", "wine")
+CRAFTS_PRODUCTOR = ("cheese_maker", "beekeeper", "winery", "distillery", "confectionery")
+
+
+def es_productor(t):
+    return (t.get("shop") in SHOPS_PRODUCTOR or t.get("craft") in CRAFTS_PRODUCTOR
+            or (t.get("shop") and PRODUCTO.search(t.get("name", ""))))
 
 
 def categoria(t):
+    if es_productor(t) and not t.get("amenity"):
+        return "productor"
+    if t.get("leisure") in ("swimming_area", "bathing_place", "swimming_pool") or t.get("natural") in ("beach", "water"):
+        return "agua"
     if t.get("tourism") in ("museum", "gallery"):
         return "museo"
     if t.get("amenity") in ("restaurant", "cafe", "bar", "pub", "biergarten"):
@@ -82,8 +105,25 @@ def tipo_legible(t):
         ("leisure", "swimming_area"): "Zona de baño", ("leisure", "bird_hide"): "Observatorio de aves",
         ("route", "hiking"): "Ruta de senderismo", ("route", "foot"): "Ruta a pie",
         ("route", "bicycle"): "Ruta en bici", ("route", "mtb"): "Ruta en bici de montaña",
+        ("leisure", "bathing_place"): "Zona de baño", ("leisure", "swimming_pool"): "Piscina",
+        ("natural", "beach"): "Playa fluvial",
+        ("shop", "cheese"): "Quesería", ("shop", "butcher"): "Carnicería y chacinas",
+        ("shop", "deli"): "Productos de la tierra", ("shop", "farm"): "Venta directa en granja",
+        ("shop", "honey"): "Miel", ("shop", "wine"): "Vinos",
+        ("craft", "cheese_maker"): "Quesería artesana", ("craft", "beekeeper"): "Apicultor",
+        ("craft", "winery"): "Bodega", ("craft", "distillery"): "Destilería",
+        ("craft", "confectionery"): "Dulces artesanos",
     }
-    for clave in ("tourism", "amenity", "route", "historic", "natural", "leisure"):
+    if t.get("natural") == "water":
+        return {"reservoir": "Embalse", "lake": "Lago", "river": "Río"}.get(t.get("water"), "Agua")
+    if t.get("shop") and not t.get("amenity") and ("shop", t["shop"]) not in mapa:
+        n = t.get("name", "")
+        if re.search(r"queso", n, re.I):
+            return "Quesería"
+        if re.search(r"miel", n, re.I):
+            return "Miel"
+        return "Jamones e ibéricos"
+    for clave in ("shop", "craft", "tourism", "amenity", "route", "historic", "natural", "leisure"):
         if clave in t and (clave, t[clave]) in mapa:
             return mapa[(clave, t[clave])]
     return "Lugar de interés"
@@ -160,6 +200,82 @@ def veterinarios(fecha):
     print(f"Veterinarios: {len(lista)} a menos de {RADIO_VET_KM} km")
 
 
+# Portugal y escapadas: lo notable (con ficha en Wikidata) hasta RADIO_ESC_KM, separado por país.
+# En Portugal entra todo, aunque esté cerca; en España solo lo que queda fuera del radio de 50 km.
+RADIO_ESC_KM = 110
+
+
+def consulta_escapadas(pais):
+    z = f"(area.p)(around:{RADIO_ESC_KM * 1000},{CASA[0]},{CASA[1]})"
+    return f"""
+[out:json][timeout:240];
+area["ISO3166-1"="{pais}"][admin_level=2]->.p;
+(
+  nwr{z}["tourism"~"^(attraction|museum|viewpoint|theme_park|zoo)$"]["name"]["wikidata"];
+  nwr{z}["historic"~"^(castle|fort|archaeological_site|monastery|mine|aqueduct|city_gate|citywalls|palace|bridge)$"]["name"]["wikidata"];
+  nwr{z}["leisure"="nature_reserve"]["name"]["wikidata"];
+  nwr{z}["natural"~"^(cave_entrance|waterfall)$"]["name"]["wikidata"];
+  nwr{z}["leisure"~"^(swimming_area|bathing_place)$"]["name"];
+  nwr{z}["natural"="beach"]["name"];
+);
+out center tags;
+"""
+
+
+def escapadas(fecha):
+    lugares, vistos = [], set()
+    for pais in ("PT", "ES"):
+        try:
+            datos = consultar(consulta_escapadas(pais))
+        except SystemExit as e:
+            print(f"Escapadas {pais}: Overpass no responde, mantengo el archivo anterior:", e, file=sys.stderr)
+            return
+        for el in datos.get("elements", []):
+            t = el.get("tags", {})
+            lat = el.get("lat", el.get("center", {}).get("lat"))
+            lon = el.get("lon", el.get("center", {}).get("lon"))
+            nombre = (t.get("name:es") or t.get("name") or "").strip()
+            if lat is None or not nombre:
+                continue
+            dist = km(CASA, (lat, lon))
+            if pais == "ES" and dist <= RADIO_KM:
+                continue
+            clave = (nombre.lower(), round(lat, 2), round(lon, 2))
+            if clave in vistos:
+                continue
+            vistos.add(clave)
+            lugar = {
+                "id": f"esc-{el['type'][0]}{el['id']}",
+                "nombre": nombre,
+                "pais": pais,
+                "categoria": categoria(t),
+                "tipo": tipo_legible(t),
+                "lat": round(lat, 6), "lon": round(lon, 6),
+                "km_casa": round(dist, 1),
+                "web": t.get("website") or t.get("contact:website"),
+                "telefono": telefono(t),
+                "horario": t.get("opening_hours"),
+                "wikipedia": t.get("wikipedia"),
+                "wikidata": t.get("wikidata"),
+                "localidad": t.get("addr:city"),
+                "fuente": "OpenStreetMap",
+                "fuente_url": f"https://www.openstreetmap.org/{el['type']}/{el['id']}",
+                "verificado": fecha,
+            }
+            lugares.append({k: v for k, v in lugar.items() if v})
+    if len(lugares) < 10:
+        print(f"Escapadas: solo {len(lugares)} lugares, mantengo el archivo anterior", file=sys.stderr)
+        return
+    lugares.sort(key=lambda x: x["km_casa"])
+    guardar_json("escapadas.json", {
+        "actualizado": fecha,
+        "radio_km": RADIO_ESC_KM,
+        "fuente": "OpenStreetMap (Overpass API) · © colaboradores de OpenStreetMap, ODbL",
+        "lugares": lugares,
+    })
+    print(f"Escapadas: {sum(x['pais'] == 'PT' for x in lugares)} en Portugal, {sum(x['pais'] == 'ES' for x in lugares)} en España")
+
+
 def consultar(consulta=CONSULTA):
     ultimo = None
     for intento in range(3):
@@ -194,7 +310,7 @@ def main():
         if t.get("place"):
             municipios.append({"nombre": nombre, "lat": round(lat, 5), "lon": round(lon, 5), "tipo": t["place"]})
             continue
-        if t.get("amenity") in ("restaurant", "cafe", "bar", "pub") and t.get("disused") == "yes":
+        if (t.get("amenity") or t.get("shop") or t.get("craft")) and t.get("disused") == "yes":
             continue
         if t.get("natural") == "peak" and not (t.get("wikidata") or t.get("wikipedia") or t.get("tourism")):
             try:
@@ -234,8 +350,13 @@ def main():
             "localidad": t.get("addr:city") or t.get("is_in:municipality"),
             "distancia_ruta": t.get("distance"),
             "altura": t.get("ele") if t.get("natural") == "peak" else None,
+            "perros": {"yes": "si", "leashed": "atado", "unleashed": "si", "no": "no"}.get(t.get("dog")),
+            "terraza": t.get("outdoor_seating") == "yes" or t.get("amenity") == "biergarten",
+            "orientacion": t.get("direction") if t.get("tourism") == "viewpoint" else None,
+            "temporada": t.get("seasonal") if t.get("seasonal") not in (None, "no") else None,
+            "de_pago": {"yes": True, "no": False}.get(t.get("fee")),
         }
-        plan.update({k: v for k, v in extra.items() if v})
+        plan.update({k: v for k, v in extra.items() if v or v is False and k == "de_pago"})
         planes.append(plan)
 
     if len(planes) < 50:
@@ -255,6 +376,7 @@ def main():
         resumen[p["categoria"]] = resumen.get(p["categoria"], 0) + 1
     print(f"Siempre: {len(planes)} planes {resumen}; {len(municipios)} municipios")
     veterinarios(fecha)
+    escapadas(fecha)
 
 
 if __name__ == "__main__":
