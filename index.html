@@ -13,7 +13,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilos.css?v=5">
+  <link rel="stylesheet" href="estilos.css?v=6">
 </head>
 <body>
   <header>
@@ -21,6 +21,7 @@
       <h1>PLAN AHORA</h1>
       <span id="tiempo" class="tiempo" aria-live="polite"></span>
     </div>
+    <button id="btn-vets" class="btn-vets" aria-label="Veterinarios cercanos" title="Veterinarios cercanos">🐾</button>
     <div class="radios" role="group" aria-label="Distancia máxima">
       <button data-km="30">30 km</button>
       <button data-km="40">40 km</button>
@@ -47,7 +48,12 @@
     </div>
   </div>
 
+  <dialog id="vets" class="hoja" aria-label="Veterinarios cercanos">
+    <div class="hoja-cab"><h2>🐾 Veterinarios cercanos</h2><button id="vets-cerrar" aria-label="Cerrar">✕</button></div>
+    <div id="vets-lista"></div>
+  </dialog>
+
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

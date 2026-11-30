@@ -89,13 +89,84 @@ def tipo_legible(t):
     return "Lugar de interés"
 
 
-def consultar():
+# Veterinarios: radio mayor, porque una urgencia puede merecer ir a Huelva, Sevilla o Badajoz
+RADIO_VET_KM = 100
+CONSULTA_VET = f"""
+[out:json][timeout:180];
+nwr(around:{RADIO_VET_KM * 1000},{CASA[0]},{CASA[1]})["amenity"="veterinary"];
+out center tags meta;
+"""
+
+
+def telefono(t):
+    return t.get("phone") or t.get("contact:phone") or t.get("contact:mobile") or t.get("mobile")
+
+
+def direccion(t):
+    calle = " ".join(x for x in (t.get("addr:street"), t.get("addr:housenumber")) if x)
+    return ", ".join(x for x in (calle, t.get("addr:city")) if x) or None
+
+
+def veterinarios(fecha):
+    """Clínicas y hospitales veterinarios a menos de RADIO_VET_KM, con teléfono y horario si OSM los tiene."""
+    try:
+        datos = consultar(CONSULTA_VET)
+    except SystemExit as e:
+        print("Veterinarios: Overpass no responde, mantengo el archivo anterior:", e, file=sys.stderr)
+        return
+    lista, vistos = [], set()
+    for el in datos.get("elements", []):
+        t = el.get("tags", {})
+        lat = el.get("lat", el.get("center", {}).get("lat"))
+        lon = el.get("lon", el.get("center", {}).get("lon"))
+        if lat is None or t.get("disused") == "yes":
+            continue
+        nombre = (t.get("name") or "").strip()
+        clave = (nombre.lower(), round(lat, 3), round(lon, 3))
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        texto = " ".join([nombre, t.get("description", ""), t.get("healthcare:speciality", "")]).lower()
+        horario = t.get("opening_hours")
+        v = {
+            "id": f"vet-{el['type'][0]}{el['id']}",
+            "nombre": nombre or "Clínica veterinaria",
+            "lat": round(lat, 6), "lon": round(lon, 6),
+            "km_casa": round(km(CASA, (lat, lon)), 1),
+            "telefono": telefono(t),
+            "telefono_urgencias": t.get("emergency:phone"),
+            "horario": horario,
+            "web": t.get("website") or t.get("contact:website"),
+            "direccion": direccion(t),
+            "localidad": t.get("addr:city"),
+            "urgencias": t.get("emergency") == "yes" or bool(horario and "24/7" in horario)
+                         or "urgencia" in texto or "24 h" in texto or "24h" in texto,
+            "hospital": "hospital" in texto,
+            "fuente": "OpenStreetMap",
+            "fuente_url": f"https://www.openstreetmap.org/{el['type']}/{el['id']}",
+            "verificado": fecha,
+        }
+        lista.append({k: x for k, x in v.items() if x not in (None, "", False)})
+    if not lista:
+        print("Veterinarios: 0 resultados, mantengo el archivo anterior", file=sys.stderr)
+        return
+    lista.sort(key=lambda v: v["km_casa"])
+    guardar_json("veterinarios.json", {
+        "actualizado": fecha,
+        "radio_km": RADIO_VET_KM,
+        "fuente": "OpenStreetMap (Overpass API) · © colaboradores de OpenStreetMap, ODbL",
+        "veterinarios": lista,
+    })
+    print(f"Veterinarios: {len(lista)} a menos de {RADIO_VET_KM} km")
+
+
+def consultar(consulta=CONSULTA):
     ultimo = None
     for intento in range(3):
         for url in SERVIDORES:
             try:
                 print("Consultando", url, file=sys.stderr)
-                txt = pedir(url, datos="data=" + urllib.parse.quote(CONSULTA),
+                txt = pedir(url, datos="data=" + urllib.parse.quote(consulta),
                             cabeceras={"Content-Type": "application/x-www-form-urlencoded"}, timeout=300)
                 return json.loads(txt)
             except Exception as e:  # noqa: BLE001
@@ -153,11 +224,13 @@ def main():
             plan["editado_osm"] = el["timestamp"][:10]
         extra = {
             "web": t.get("website") or t.get("contact:website") or t.get("url"),
-            "telefono": t.get("phone") or t.get("contact:phone"),
+            "telefono": telefono(t),
             "horario": t.get("opening_hours"),
             "cocina": t.get("cuisine"),
             "descripcion": t.get("description:es") or t.get("description"),
             "wikipedia": t.get("wikipedia"),
+            "wikidata": t.get("wikidata"),
+            "commons": t.get("wikimedia_commons"),
             "localidad": t.get("addr:city") or t.get("is_in:municipality"),
             "distancia_ruta": t.get("distance"),
             "altura": t.get("ele") if t.get("natural") == "peak" else None,
@@ -181,6 +254,7 @@ def main():
     for p in planes:
         resumen[p["categoria"]] = resumen.get(p["categoria"], 0) + 1
     print(f"Siempre: {len(planes)} planes {resumen}; {len(municipios)} municipios")
+    veterinarios(fecha)
 
 
 if __name__ == "__main__":
