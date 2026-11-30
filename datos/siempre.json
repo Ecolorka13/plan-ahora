@@ -6,7 +6,9 @@
   "visitar": "Visitar",
   "comer": "Comer",
   "ruta": "Rutas",
-  "naturaleza": "Naturaleza"
+  "naturaleza": "Naturaleza",
+  "agua": "Agua y baño",
+  "productor": "Productores"
  },
  "planes": [
   {
@@ -162,6 +164,23 @@
    "altura": "913"
   },
   {
+   "id": "osm-w203218011",
+   "nombre": "Camping Ribera del Chanza",
+   "categoria": "visitar",
+   "tipo": "Lugar de interés",
+   "lat": 37.913567,
+   "lon": -6.828098,
+   "km_casa": 3.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/203218011",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-04-24",
+   "web": "http://campingdecortegana.com/",
+   "telefono": "+34 959 50 79 62",
+   "perros": "si",
+   "de_pago": true
+  },
+  {
    "id": "osm-n2059914558",
    "nombre": "El Rincón de Curro",
    "categoria": "comer",
@@ -254,6 +273,20 @@
    "editado_osm": "2023-04-18"
   },
   {
+   "id": "osm-n6882931285",
+   "nombre": "Jamones La Joya",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.925252,
+   "lon": -6.774703,
+   "km_casa": 3.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/6882931285",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-06-01",
+   "telefono": "+34 959 12 28 50"
+  },
+  {
    "id": "osm-w1049702771",
    "nombre": "Museo Manuel Vázquez Vargas",
    "categoria": "museo",
@@ -279,6 +312,21 @@
    "fuente_url": "https://www.openstreetmap.org/way/1163617645",
    "verificado": "2026-11-30",
    "editado_osm": "2023-04-18"
+  },
+  {
+   "id": "osm-n6882922586",
+   "nombre": "Industrias Reunidas Jabugo",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.925827,
+   "lon": -6.773894,
+   "km_casa": 3.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/6882922586",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-06-01",
+   "web": "https://www.industriasreunidas.es",
+   "telefono": "+34 959 12 28 71"
   },
   {
    "id": "osm-n9090871117",
@@ -469,7 +517,8 @@
    "fuente_url": "https://www.openstreetmap.org/node/2277742198",
    "verificado": "2026-11-30",
    "editado_osm": "2021-03-29",
-   "cocina": "regional"
+   "cocina": "regional",
+   "terraza": true
   },
   {
    "id": "osm-n5182124322",
@@ -553,7 +602,8 @@
    "editado_osm": "2023-05-30",
    "web": "https://cafebarparadajabugo.wixsite.com/cafe-barparada-1",
    "telefono": "+34 959 12 15 21",
-   "cocina": "regional"
+   "cocina": "regional",
+   "terraza": true
   },
   {
    "id": "osm-n2267522420",
@@ -565,6 +615,19 @@
    "km_casa": 6.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2267522420",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-05-30"
+  },
+  {
+   "id": "osm-n2267522474",
+   "nombre": "Manchao de Jabugo",
+   "categoria": "productor",
+   "tipo": "Productos de la tierra",
+   "lat": 37.916633,
+   "lon": -6.726707,
+   "km_casa": 6.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2267522474",
    "verificado": "2026-11-30",
    "editado_osm": "2023-05-30"
   },
@@ -753,6 +816,34 @@
    "fuente_url": "https://www.openstreetmap.org/node/14144744296",
    "verificado": "2026-11-30",
    "editado_osm": "2026-09-03"
+  },
+  {
+   "id": "osm-n4159749127",
+   "nombre": "El Rincón de Pepe - Ibéricos",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.893995,
+   "lon": -6.705594,
+   "km_casa": 8.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4159749127",
+   "verificado": "2026-11-30",
+   "editado_osm": "2020-11-12"
+  },
+  {
+   "id": "osm-n6882878185",
+   "nombre": "Jamones y Embutidos Hermanos Fernández",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.927243,
+   "lon": -6.710719,
+   "km_casa": 8.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/6882878185",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-07-28",
+   "web": "http://www.jamonesfernandez.es",
+   "telefono": "+34 959 12 31 31"
   },
   {
    "id": "osm-r2731217",
@@ -1139,6 +1230,19 @@
    "editado_osm": "2022-08-06"
   },
   {
+   "id": "osm-n4537657454",
+   "nombre": "Secadero Juan Carlos Navarro",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.874594,
+   "lon": -6.66662,
+   "km_casa": 11.8,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4537657454",
+   "verificado": "2026-11-30",
+   "editado_osm": "2017-10-05"
+  },
+  {
    "id": "osm-n7999164104",
    "nombre": "Restaurante El Barrio",
    "categoria": "comer",
@@ -1351,6 +1455,19 @@
    "editado_osm": "2023-07-03"
   },
   {
+   "id": "osm-n3383175243",
+   "nombre": "Bózquez",
+   "categoria": "productor",
+   "tipo": "Dulces artesanos",
+   "lat": 37.903176,
+   "lon": -6.660826,
+   "km_casa": 12.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3383175243",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-07-03"
+  },
+  {
    "id": "osm-n3383175245",
    "nombre": "Biarritz",
    "categoria": "comer",
@@ -1505,6 +1622,19 @@
    "editado_osm": "2024-05-26"
   },
   {
+   "id": "osm-w188254929",
+   "nombre": "Embalse de la Cueva de La Mora",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.793093,
+   "lon": -6.834204,
+   "km_casa": 12.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/188254929",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-11-23"
+  },
+  {
    "id": "osm-w1304115335",
    "nombre": "Casa del Castañar",
    "categoria": "visitar",
@@ -1516,6 +1646,19 @@
    "fuente_url": "https://www.openstreetmap.org/way/1304115335",
    "verificado": "2026-11-30",
    "editado_osm": "2024-07-27"
+  },
+  {
+   "id": "osm-w275289227",
+   "nombre": "Embalse Monte Félix-Toril",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.787498,
+   "lon": -6.798319,
+   "km_casa": 12.6,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/275289227",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-11-16"
   },
   {
    "id": "osm-r2534588",
@@ -1542,6 +1685,19 @@
    "fuente_url": "https://www.openstreetmap.org/way/1304250690",
    "verificado": "2026-11-30",
    "editado_osm": "2024-07-28"
+  },
+  {
+   "id": "osm-w1008733134",
+   "nombre": "Embalse del Alisal",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.784092,
+   "lon": -6.765302,
+   "km_casa": 13.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/1008733134",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-03-21"
   },
   {
    "id": "osm-n11353561829",
@@ -1772,6 +1928,19 @@
    "editado_osm": "2023-06-22"
   },
   {
+   "id": "osm-w854172291",
+   "nombre": "Piscina Municipal de Aroche",
+   "categoria": "agua",
+   "tipo": "Piscina",
+   "lat": 37.954584,
+   "lon": -6.956454,
+   "km_casa": 15.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/854172291",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-05-14"
+  },
+  {
    "id": "osm-n4344278605",
    "nombre": "Ciudad romana de Turóbriga",
    "categoria": "visitar",
@@ -1906,7 +2075,8 @@
    "fuente_url": "https://www.openstreetmap.org/node/3932909861",
    "verificado": "2026-11-30",
    "editado_osm": "2021-12-30",
-   "localidad": "Cortelazor"
+   "localidad": "Cortelazor",
+   "terraza": true
   },
   {
    "id": "osm-n3932909862",
@@ -2090,6 +2260,32 @@
    "editado_osm": "2025-09-19"
   },
   {
+   "id": "osm-w280079512",
+   "nombre": "Embalse de Electrólisis del Cobre I",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.783204,
+   "lon": -6.67849,
+   "km_casa": 16.8,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/280079512",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-11-25"
+  },
+  {
+   "id": "osm-w102632710",
+   "nombre": "Embalse de Electrólisis del Cobre II",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.779064,
+   "lon": -6.678588,
+   "km_casa": 17.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/102632710",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-06-25"
+  },
+  {
    "id": "osm-w1553430609",
    "nombre": "Castillo de Torres",
    "categoria": "visitar",
@@ -2129,6 +2325,19 @@
    "fuente_url": "https://www.openstreetmap.org/relation/2534525",
    "verificado": "2026-11-30",
    "editado_osm": "2025-09-19"
+  },
+  {
+   "id": "osm-r13514346",
+   "nombre": "Embalse de Sotiel",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.738647,
+   "lon": -6.813434,
+   "km_casa": 18.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/13514346",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-01-25"
   },
   {
    "id": "osm-w1303887037",
@@ -2194,7 +2403,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/10831769949",
    "verificado": "2026-11-30",
-   "editado_osm": "2023-04-22"
+   "editado_osm": "2023-04-22",
+   "orientacion": "350"
   },
   {
    "id": "osm-n10831769948",
@@ -2208,6 +2418,19 @@
    "fuente_url": "https://www.openstreetmap.org/node/10831769948",
    "verificado": "2026-11-30",
    "editado_osm": "2023-04-22"
+  },
+  {
+   "id": "osm-w1029664196",
+   "nombre": "Embalse de Cumbres de San Bartolomé",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.069376,
+   "lon": -6.757043,
+   "km_casa": 19.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/1029664196",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-06-14"
   },
   {
    "id": "osm-w1303323004",
@@ -2261,7 +2484,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/395091592",
    "verificado": "2026-11-30",
-   "editado_osm": "2023-03-11"
+   "editado_osm": "2023-03-11",
+   "terraza": true
   },
   {
    "id": "osm-w1211216661",
@@ -2277,6 +2501,19 @@
    "editado_osm": "2024-03-29"
   },
   {
+   "id": "osm-n4000591284",
+   "nombre": "Jamones Vázquez",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.89672,
+   "lon": -6.571774,
+   "km_casa": 19.8,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4000591284",
+   "verificado": "2026-11-30",
+   "editado_osm": "2016-02-11"
+  },
+  {
    "id": "osm-w390275608",
    "nombre": "Restaurante La Angarilla",
    "categoria": "comer",
@@ -2289,6 +2526,19 @@
    "verificado": "2026-11-30",
    "editado_osm": "2020-06-12",
    "cocina": "regional"
+  },
+  {
+   "id": "osm-w397252649",
+   "nombre": "Niño Manuel",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.885639,
+   "lon": -6.572683,
+   "km_casa": 19.8,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/397252649",
+   "verificado": "2026-11-30",
+   "editado_osm": "2016-02-11"
   },
   {
    "id": "osm-n5021723543",
@@ -2435,7 +2685,8 @@
    "verificado": "2026-11-30",
    "editado_osm": "2023-10-25",
    "web": "https://www.aracena.es/es/municipio/puntos-de-interes/ruta-museos.html",
-   "horario": "24/7"
+   "horario": "24/7",
+   "de_pago": false
   },
   {
    "id": "osm-n3986832744",
@@ -2561,7 +2812,8 @@
    "horario": "Mo-Su 10:00-13:30,15:00-18:00; Dec 24,Dec 25,Dec 31,Jan 01,Jan 06 off",
    "wikipedia": "es:Gruta de las Maravillas",
    "wikidata": "Q5612352",
-   "localidad": "Aracena"
+   "localidad": "Aracena",
+   "de_pago": true
   },
   {
    "id": "osm-n1313419349",
@@ -2610,7 +2862,7 @@
    "id": "osm-n3936779907",
    "nombre": "Jamones y Embutidos Vázquez",
    "categoria": "comer",
-   "tipo": "Cafetería",
+   "tipo": "Carnicería y chacinas",
    "lat": 37.898514,
    "lon": -6.565952,
    "km_casa": 20.3,
@@ -2664,6 +2916,22 @@
    "localidad": "Aracena"
   },
   {
+   "id": "osm-n4395994194",
+   "nombre": "Monte Robledo",
+   "categoria": "productor",
+   "tipo": "Productos de la tierra",
+   "lat": 37.891634,
+   "lon": -6.56664,
+   "km_casa": 20.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4395994194",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-10-25",
+   "web": "https://monterobledo.com/",
+   "telefono": "+34 959 12 89 94",
+   "localidad": "Aracena"
+  },
+  {
    "id": "osm-n4731199231",
    "nombre": "Vita Vinum",
    "categoria": "comer",
@@ -2689,6 +2957,32 @@
    "verificado": "2026-11-30",
    "editado_osm": "2017-07-15",
    "telefono": "+34 627 20 55 31"
+  },
+  {
+   "id": "osm-n6861029806",
+   "nombre": "Jamones y Embutidos Vázquez",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.898281,
+   "lon": -6.565931,
+   "km_casa": 20.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/6861029806",
+   "verificado": "2026-11-30",
+   "editado_osm": "2019-10-08"
+  },
+  {
+   "id": "osm-w202969937",
+   "nombre": "Embalse del Odiel-Perejil",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.792125,
+   "lon": -6.611426,
+   "km_casa": 20.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/202969937",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-08-28"
   },
   {
    "id": "osm-n3926018081",
@@ -2730,6 +3024,22 @@
    "fuente_url": "https://www.openstreetmap.org/node/4001412669",
    "verificado": "2026-11-30",
    "editado_osm": "2016-03-15"
+  },
+  {
+   "id": "osm-w400757426",
+   "nombre": "Cárnicas Segundín",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.897631,
+   "lon": -6.565013,
+   "km_casa": 20.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/400757426",
+   "verificado": "2026-11-30",
+   "editado_osm": "2019-03-22",
+   "web": "https://www.carnicasegundin.com/",
+   "telefono": "+34 959 127 677",
+   "horario": "Mo-Fr 08:00-14:00,16:00-20:00"
   },
   {
    "id": "osm-r6008110",
@@ -2880,6 +3190,19 @@
    "editado_osm": "2024-10-21"
   },
   {
+   "id": "osm-n3995160050",
+   "nombre": "Niño Manuel",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.892637,
+   "lon": -6.563393,
+   "km_casa": 20.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3995160050",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-11-22"
+  },
+  {
    "id": "osm-n5071940883",
    "nombre": "Sala Exposiciones Teatro Sierra de Aracena",
    "categoria": "museo",
@@ -2904,6 +3227,48 @@
    "fuente_url": "https://www.openstreetmap.org/node/11771989916",
    "verificado": "2026-11-30",
    "editado_osm": "2024-03-29"
+  },
+  {
+   "id": "osm-w400756234",
+   "nombre": "Cárnicas Segundín",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.89745,
+   "lon": -6.563208,
+   "km_casa": 20.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/400756234",
+   "verificado": "2026-11-30",
+   "editado_osm": "2019-03-19",
+   "web": "https://www.carnicasegundin.com/",
+   "telefono": "+34 959 127 677",
+   "horario": "Mo-Fr 08:00-14:00,16:00-20:00"
+  },
+  {
+   "id": "osm-r13501351",
+   "nombre": "Embalse de Puerto León",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.71964,
+   "lon": -6.839818,
+   "km_casa": 20.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/13501351",
+   "verificado": "2026-11-30",
+   "editado_osm": "2021-12-03"
+  },
+  {
+   "id": "osm-n3926018085",
+   "nombre": "De Jabugo La Cañada",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.893956,
+   "lon": -6.562159,
+   "km_casa": 20.6,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3926018085",
+   "verificado": "2026-11-30",
+   "editado_osm": "2019-10-08"
   },
   {
    "id": "osm-n3934387432",
@@ -2984,6 +3349,22 @@
    "verificado": "2026-11-30",
    "editado_osm": "2019-08-20",
    "cocina": "sushi;regional;sandwich;tapas"
+  },
+  {
+   "id": "osm-n12757714954",
+   "nombre": "3 Generaciones García",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.897239,
+   "lon": -6.56245,
+   "km_casa": 20.6,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/12757714954",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-04-23",
+   "web": "https://3generacionesgarcia.com/",
+   "telefono": "+34657818892",
+   "localidad": "Aracena"
   },
   {
    "id": "osm-w112758208",
@@ -3082,6 +3463,32 @@
    "editado_osm": "2016-02-12"
   },
   {
+   "id": "osm-n3991273831",
+   "nombre": "Monte Robledo",
+   "categoria": "productor",
+   "tipo": "Productos de la tierra",
+   "lat": 37.893949,
+   "lon": -6.561514,
+   "km_casa": 20.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3991273831",
+   "verificado": "2026-11-30",
+   "editado_osm": "2020-02-23"
+  },
+  {
+   "id": "osm-n3994149488",
+   "nombre": "Setas y Recolectados Sirlache",
+   "categoria": "productor",
+   "tipo": "Productos de la tierra",
+   "lat": 37.893821,
+   "lon": -6.561331,
+   "km_casa": 20.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3994149488",
+   "verificado": "2026-11-30",
+   "editado_osm": "2016-03-02"
+  },
+  {
    "id": "osm-n3996502863",
    "nombre": "El Estribo",
    "categoria": "comer",
@@ -3106,6 +3513,20 @@
    "fuente_url": "https://www.openstreetmap.org/node/3996502864",
    "verificado": "2026-11-30",
    "editado_osm": "2021-12-05"
+  },
+  {
+   "id": "osm-n4017589389",
+   "nombre": "Pablo del de los Pollos",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.892886,
+   "lon": -6.561297,
+   "km_casa": 20.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4017589389",
+   "verificado": "2026-11-30",
+   "editado_osm": "2016-02-21",
+   "telefono": "+34 667259994"
   },
   {
    "id": "osm-n4074272074",
@@ -3248,6 +3669,19 @@
    "web": "http://www.juntadeandalucia.es/medioambiente/servtc5/ventana/mostrarFicha.do?idEquipamiento=19856"
   },
   {
+   "id": "osm-n3995236708",
+   "nombre": "Carnicería Blas",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.894164,
+   "lon": -6.560174,
+   "km_casa": 20.8,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3995236708",
+   "verificado": "2026-11-30",
+   "editado_osm": "2016-02-08"
+  },
+  {
    "id": "osm-n4200213325",
    "nombre": "El Minero (Tasca)",
    "categoria": "comer",
@@ -3316,6 +3750,19 @@
    "verificado": "2026-11-30",
    "editado_osm": "2016-03-04",
    "cocina": "regional"
+  },
+  {
+   "id": "osm-w1010024509",
+   "nombre": "Embalse del Tamujoso",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.729874,
+   "lon": -6.892543,
+   "km_casa": 20.8,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/1010024509",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-03-23"
   },
   {
    "id": "osm-n3934387434",
@@ -3522,6 +3969,22 @@
    "localidad": "Aracena"
   },
   {
+   "id": "osm-n6882837487",
+   "nombre": "Jamones y Embutidos Ibercastaño RBDO, S.L.",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.89093,
+   "lon": -6.557285,
+   "km_casa": 21.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/6882837487",
+   "verificado": "2026-11-30",
+   "editado_osm": "2019-10-15",
+   "web": "http://www.jamon-bellota.es",
+   "telefono": "+34959127197",
+   "horario": "Mo-Fr 09:00-14:00; Sa-Su 09:00-15:00"
+  },
+  {
    "id": "osm-n1990547024",
    "nombre": "Restaurante Venta de Aracena",
    "categoria": "comer",
@@ -3546,6 +4009,19 @@
    "fuente_url": "https://www.openstreetmap.org/node/4031670284",
    "verificado": "2026-11-30",
    "editado_osm": "2016-02-28"
+  },
+  {
+   "id": "osm-n10209374590",
+   "nombre": "El Jamón",
+   "categoria": "productor",
+   "tipo": "Jamones e ibéricos",
+   "lat": 37.890133,
+   "lon": -6.555908,
+   "km_casa": 21.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10209374590",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-11-22"
   },
   {
    "id": "osm-w1218715169",
@@ -3655,6 +4131,34 @@
    "fuente_url": "https://www.openstreetmap.org/node/11865647634",
    "verificado": "2026-11-30",
    "editado_osm": "2024-04-29"
+  },
+  {
+   "id": "osm-n11865647635",
+   "nombre": "La Última Dehesa",
+   "categoria": "productor",
+   "tipo": "Productos de la tierra",
+   "lat": 38.00876,
+   "lon": -6.589276,
+   "km_casa": 21.8,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/11865647635",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-04-29",
+   "web": "https://laultimadehesa.es"
+  },
+  {
+   "id": "osm-n5359226224",
+   "nombre": "Tejavana",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.058715,
+   "lon": -6.644559,
+   "km_casa": 22.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/5359226224",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-06-13",
+   "telefono": "+34 959 89 95 15"
   },
   {
    "id": "osm-r15530482",
@@ -3820,6 +4324,20 @@
    "cocina": "spanish"
   },
   {
+   "id": "osm-n2107269694",
+   "nombre": "Jamones y Embutidos Hermanos Márquez",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.062168,
+   "lon": -6.64468,
+   "km_casa": 22.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2107269694",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-06-19",
+   "telefono": "+34 959 71 01 14;+34 652 95 01 11"
+  },
+  {
    "id": "osm-n2107269699",
    "nombre": "Bar Canales",
    "categoria": "comer",
@@ -3832,6 +4350,35 @@
    "verificado": "2026-11-30",
    "editado_osm": "2024-06-19",
    "cocina": "spanish"
+  },
+  {
+   "id": "osm-n2107269703",
+   "nombre": "Tartessos",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.061012,
+   "lon": -6.643778,
+   "km_casa": 22.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2107269703",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-06-19",
+   "horario": "Tu-Su 10:00-14:00"
+  },
+  {
+   "id": "osm-n3118818635",
+   "nombre": "Ibéricos Vázquez Moya",
+   "categoria": "productor",
+   "tipo": "Productos de la tierra",
+   "lat": 38.062283,
+   "lon": -6.645803,
+   "km_casa": 22.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3118818635",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-12-14",
+   "web": "https://www.ibericosvazquezmoya.com",
+   "telefono": "+34 959 71 01 60"
   },
   {
    "id": "osm-n4039790039",
@@ -3876,6 +4423,19 @@
    "editado_osm": "2024-06-19"
   },
   {
+   "id": "osm-n11992217234",
+   "nombre": "Antonio Castaño Castaño",
+   "categoria": "productor",
+   "tipo": "Productos de la tierra",
+   "lat": 38.061732,
+   "lon": -6.64449,
+   "km_casa": 22.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/11992217234",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-06-19"
+  },
+  {
    "id": "osm-w1293674597",
    "nombre": "Portada del Convento de las Franciscanas Clarisas",
    "categoria": "visitar",
@@ -3900,6 +4460,20 @@
    "fuente_url": "https://www.openstreetmap.org/node/2107269686",
    "verificado": "2026-11-30",
    "editado_osm": "2024-06-19"
+  },
+  {
+   "id": "osm-n11992217225",
+   "nombre": "Jamones y Embutidos Ignacio Castaño Castaño",
+   "categoria": "productor",
+   "tipo": "Productos de la tierra",
+   "lat": 38.062575,
+   "lon": -6.644466,
+   "km_casa": 22.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/11992217225",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-06-19",
+   "telefono": "+34 655 35 87 27;+34 609 08 86 49"
   },
   {
    "id": "osm-n2107609363",
@@ -3943,6 +4517,21 @@
    "editado_osm": "2024-08-07"
   },
   {
+   "id": "osm-n4238990594",
+   "nombre": "Jamones Tartessos",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.064735,
+   "lon": -6.643479,
+   "km_casa": 22.6,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4238990594",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-06-19",
+   "telefono": "+34 959710176;+34 959710187",
+   "horario": "Mo-Fr 09:00-14:00,16:00-19:00"
+  },
+  {
    "id": "osm-r3724796",
    "nombre": "Vía Verde del Odiel",
    "categoria": "ruta",
@@ -3955,6 +4544,19 @@
    "verificado": "2026-11-30",
    "editado_osm": "2025-07-20",
    "web": "https://www.viasverdes.com/itinerarios/itinerario.asp?id=65"
+  },
+  {
+   "id": "osm-w217749671",
+   "nombre": "Embalse del Sillo",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.096001,
+   "lon": -6.702927,
+   "km_casa": 23.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/217749671",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-06-14"
   },
   {
    "id": "osm-r18530428",
@@ -4186,7 +4788,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/11078546338",
    "verificado": "2026-11-30",
-   "editado_osm": "2023-07-31"
+   "editado_osm": "2023-07-31",
+   "orientacion": "90"
   },
   {
    "id": "osm-n4947460326",
@@ -4243,6 +4846,19 @@
    "editado_osm": "2023-07-31"
   },
   {
+   "id": "osm-w1204298435",
+   "nombre": "Embalse de la Joya",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.753408,
+   "lon": -7.025836,
+   "km_casa": 25.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/1204298435",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-09-01"
+  },
+  {
    "id": "osm-r16834242",
    "nombre": "La Senda del Tintillo Un Viaje a Marte",
    "categoria": "ruta",
@@ -4256,6 +4872,19 @@
    "editado_osm": "2025-09-19",
    "web": "https://www.fedamon.com/senderos/sl/huelva/PR-A%20478%20FOLLETO%20%282023%29.pdf",
    "distancia_ruta": "10.1"
+  },
+  {
+   "id": "osm-n9368655818",
+   "nombre": "Jamones Eíriz",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.893157,
+   "lon": -6.498828,
+   "km_casa": 26.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/9368655818",
+   "verificado": "2026-11-30",
+   "editado_osm": "2021-12-26"
   },
   {
    "id": "osm-n5221117042",
@@ -4412,6 +5041,21 @@
    "fuente_url": "https://www.openstreetmap.org/way/1550328937",
    "verificado": "2026-11-30",
    "editado_osm": "2026-08-17"
+  },
+  {
+   "id": "osm-n9970133686",
+   "nombre": "El Jamón",
+   "categoria": "productor",
+   "tipo": "Jamones e ibéricos",
+   "lat": 37.680923,
+   "lon": -6.657306,
+   "km_casa": 27.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/9970133686",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-12-06",
+   "web": "https://www.supermercadoseljamon.com",
+   "localidad": "Zalamea la Real"
   },
   {
    "id": "osm-w1088183084",
@@ -4601,6 +5245,19 @@
    "editado_osm": "2023-03-13"
   },
   {
+   "id": "osm-w201385012",
+   "nombre": "Embalse de Tumbanales I",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.733747,
+   "lon": -6.558852,
+   "km_casa": 28.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/201385012",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-08-28"
+  },
+  {
    "id": "osm-r16907866",
    "nombre": "Sendero de Belén",
    "categoria": "ruta",
@@ -4640,6 +5297,34 @@
    "fuente_url": "https://www.openstreetmap.org/node/5357494219",
    "verificado": "2026-11-30",
    "editado_osm": "2018-01-23"
+  },
+  {
+   "id": "osm-w201385014",
+   "nombre": "Embalse de Tumbanales II",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.728405,
+   "lon": -6.561879,
+   "km_casa": 28.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/201385014",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-08-28"
+  },
+  {
+   "id": "osm-r6533464",
+   "nombre": "Embalse de Aracena",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.930981,
+   "lon": -6.478003,
+   "km_casa": 28.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/6533464",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-06-14",
+   "wikipedia": "es:Embalse de Aracena",
+   "wikidata": "Q5830407"
   },
   {
    "id": "osm-n5315102222",
@@ -4751,6 +5436,19 @@
    "telefono": "+34 672 03 35 79",
    "horario": "Tu-Fr 09:00-00:00; Mo,Sa 09:00-00:30; Su 12:00-00:00",
    "cocina": "spanish;chicken;friture;regional;fish;breakfast;local"
+  },
+  {
+   "id": "osm-w496884729",
+   "nombre": "Señorío Extremeño S.A.",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.067452,
+   "lon": -6.549348,
+   "km_casa": 28.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/496884729",
+   "verificado": "2026-11-30",
+   "editado_osm": "2017-05-30"
   },
   {
    "id": "osm-n5357414088",
@@ -4911,7 +5609,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7146498584",
    "verificado": "2026-11-30",
-   "editado_osm": "2021-05-27"
+   "editado_osm": "2021-05-27",
+   "orientacion": "190-350"
   },
   {
    "id": "osm-n10171548944",
@@ -4928,6 +5627,19 @@
    "wikipedia": "es:Malacate del Pozo Maestro de Peña del Hierro",
    "wikidata": "Q98060338",
    "commons": "File:Mina_de_Peña_del_Hierro-Malacate.jpg"
+  },
+  {
+   "id": "osm-w375200934",
+   "nombre": "Embalse de Encinasola",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.155024,
+   "lon": -6.870792,
+   "km_casa": 28.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/375200934",
+   "verificado": "2026-11-30",
+   "editado_osm": "2026-08-31"
   },
   {
    "id": "osm-w500398622",
@@ -5025,6 +5737,19 @@
    "editado_osm": "2022-12-11"
   },
   {
+   "id": "osm-n3788275158",
+   "nombre": "El Banderín",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.06642,
+   "lon": -6.540473,
+   "km_casa": 29.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3788275158",
+   "verificado": "2026-11-30",
+   "editado_osm": "2016-03-15"
+  },
+  {
    "id": "osm-n3988578167",
    "nombre": "Casa Carmona",
    "categoria": "comer",
@@ -5048,7 +5773,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/14170330188",
    "verificado": "2026-11-30",
-   "editado_osm": "2026-09-10"
+   "editado_osm": "2026-09-10",
+   "terraza": true
   },
   {
    "id": "osm-w372747012",
@@ -5119,7 +5845,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2503683336",
    "verificado": "2026-11-30",
-   "editado_osm": "2019-05-16"
+   "editado_osm": "2019-05-16",
+   "terraza": true
   },
   {
    "id": "osm-n3783202557",
@@ -5146,6 +5873,46 @@
    "fuente_url": "https://www.openstreetmap.org/node/10180257019",
    "verificado": "2026-11-30",
    "editado_osm": "2022-11-13"
+  },
+  {
+   "id": "osm-n10180257020",
+   "nombre": "Quesos y Jamones Sierra del Romero",
+   "categoria": "productor",
+   "tipo": "Productos de la tierra",
+   "lat": 37.768392,
+   "lon": -6.509903,
+   "km_casa": 29.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10180257020",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-11-13",
+   "telefono": "+34 605 24 46 53"
+  },
+  {
+   "id": "osm-n11962809284",
+   "nombre": "El Jamón",
+   "categoria": "productor",
+   "tipo": "Jamones e ibéricos",
+   "lat": 37.691445,
+   "lon": -6.59651,
+   "km_casa": 29.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/11962809284",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-02-09"
+  },
+  {
+   "id": "osm-w495915758",
+   "nombre": "Cárdeno",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.068787,
+   "lon": -6.540864,
+   "km_casa": 29.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/495915758",
+   "verificado": "2026-11-30",
+   "editado_osm": "2017-05-25"
   },
   {
    "id": "osm-w1112664274",
@@ -5188,6 +5955,19 @@
    "web": "http://extremambiente.gobex.es/index.php?option=com_content&task=view&id=179&Itemid=91"
   },
   {
+   "id": "osm-w497450423",
+   "nombre": "Cosierra",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.069736,
+   "lon": -6.539571,
+   "km_casa": 29.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/497450423",
+   "verificado": "2026-11-30",
+   "editado_osm": "2017-06-01"
+  },
+  {
    "id": "osm-n4473073034",
    "nombre": "Bar El Nidal",
    "categoria": "comer",
@@ -5212,6 +5992,32 @@
    "fuente_url": "https://www.openstreetmap.org/node/5469298476",
    "verificado": "2026-11-30",
    "editado_osm": "2021-02-22"
+  },
+  {
+   "id": "osm-w422642768",
+   "nombre": "Valle Romero",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.068546,
+   "lon": -6.538035,
+   "km_casa": 29.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/422642768",
+   "verificado": "2026-11-30",
+   "editado_osm": "2016-06-03"
+  },
+  {
+   "id": "osm-w422642836",
+   "nombre": "Grupo Encinares",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.069178,
+   "lon": -6.538131,
+   "km_casa": 29.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/422642836",
+   "verificado": "2026-11-30",
+   "editado_osm": "2016-06-03"
   },
   {
    "id": "osm-r16901273",
@@ -5500,7 +6306,8 @@
    "fuente_url": "https://www.openstreetmap.org/node/9540260153",
    "verificado": "2026-11-30",
    "editado_osm": "2022-11-09",
-   "horario": "Mo-Fr 06:00-15:00"
+   "horario": "Mo-Fr 06:00-15:00",
+   "terraza": true
   },
   {
    "id": "osm-w914307545",
@@ -5514,6 +6321,19 @@
    "fuente_url": "https://www.openstreetmap.org/way/914307545",
    "verificado": "2026-11-30",
    "editado_osm": "2021-03-14"
+  },
+  {
+   "id": "osm-r14861308",
+   "nombre": "Embalse de la Marismilla",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.694961,
+   "lon": -6.558811,
+   "km_casa": 31.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/14861308",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-11-08"
   },
   {
    "id": "osm-w462073670",
@@ -5729,6 +6549,19 @@
    "editado_osm": "2021-10-23"
   },
   {
+   "id": "osm-n7840881836",
+   "nombre": "Cerrado",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 37.695735,
+   "lon": -6.550139,
+   "km_casa": 31.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/7840881836",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-04-17"
+  },
+  {
    "id": "osm-n7840913251",
    "nombre": "Cerveceria La reú",
    "categoria": "comer",
@@ -5812,7 +6645,8 @@
    "wikipedia": "es:Museo Vázquez Díaz",
    "wikidata": "Q98060344",
    "commons": "File:Museo_Vazquez_Díaz_(Nerva,_2018).jpg",
-   "localidad": "Nerva"
+   "localidad": "Nerva",
+   "de_pago": false
   },
   {
    "id": "osm-n4136309454",
@@ -6025,7 +6859,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/555481539",
    "verificado": "2026-11-30",
-   "editado_osm": "2018-02-06"
+   "editado_osm": "2018-02-06",
+   "orientacion": "E"
   },
   {
    "id": "osm-n5351629566",
@@ -6261,6 +7096,22 @@
    "fuente_url": "https://www.openstreetmap.org/node/5882466245",
    "verificado": "2026-11-30",
    "editado_osm": "2018-09-04"
+  },
+  {
+   "id": "osm-n7146413982",
+   "nombre": "El Jamón",
+   "categoria": "productor",
+   "tipo": "Jamones e ibéricos",
+   "lat": 37.692352,
+   "lon": -6.53955,
+   "km_casa": 32.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/7146413982",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-12-06",
+   "web": "https://www.supermercadoseljamon.com",
+   "telefono": "+34 647 676 187",
+   "horario": "Mo-Sa 09:00-21:30"
   },
   {
    "id": "osm-n948342603",
@@ -6557,6 +7408,19 @@
    "editado_osm": "2018-01-15"
   },
   {
+   "id": "osm-r18180530",
+   "nombre": "Embalse del Calabazar",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.607416,
+   "lon": -6.873625,
+   "km_casa": 33.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/18180530",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-10-19"
+  },
+  {
    "id": "osm-n5340857196",
    "nombre": "Laureano",
    "categoria": "comer",
@@ -6726,6 +7590,19 @@
    "editado_osm": "2018-01-15"
   },
   {
+   "id": "osm-w338665167",
+   "nombre": "Albufeira das Mercês",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.148614,
+   "lon": -7.022076,
+   "km_casa": 33.8,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/338665167",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-02-09"
+  },
+  {
    "id": "osm-n5340857201",
    "nombre": "Puerta del Sol",
    "categoria": "comer",
@@ -6883,6 +7760,19 @@
    "editado_osm": "2024-06-10"
   },
   {
+   "id": "osm-w323729959",
+   "nombre": "Pantano de Santa Bárbara de Casa",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.803556,
+   "lon": -7.17524,
+   "km_casa": 34.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/323729959",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-04-24"
+  },
+  {
    "id": "osm-n10777394177",
    "nombre": "Fuente de Las Adelfillas",
    "categoria": "naturaleza",
@@ -6920,6 +7810,19 @@
    "fuente_url": "https://www.openstreetmap.org/node/10777394176",
    "verificado": "2026-11-30",
    "editado_osm": "2023-04-01"
+  },
+  {
+   "id": "osm-w218536590",
+   "nombre": "Embalse de Nerva",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.710374,
+   "lon": -6.476826,
+   "km_casa": 35.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/218536590",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-02-10"
   },
   {
    "id": "osm-n1249817454",
@@ -6960,6 +7863,19 @@
    "fuente_url": "https://www.openstreetmap.org/node/10777394175",
    "verificado": "2026-11-30",
    "editado_osm": "2023-04-01"
+  },
+  {
+   "id": "osm-w323904536",
+   "nombre": "Embalse de Dos Hermanas II",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.764578,
+   "lon": -7.164565,
+   "km_casa": 35.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/323904536",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-04-24"
   },
   {
    "id": "osm-n6832947985",
@@ -7042,7 +7958,8 @@
    "fuente_url": "https://www.openstreetmap.org/node/4356610540",
    "verificado": "2026-11-30",
    "editado_osm": "2016-08-19",
-   "cocina": "spanish"
+   "cocina": "spanish",
+   "terraza": true
   },
   {
    "id": "osm-n4356630193",
@@ -7183,6 +8100,21 @@
    "wikidata": "Q10300190"
   },
   {
+   "id": "osm-r5617607",
+   "nombre": "Embalse del Jarrama",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.672777,
+   "lon": -6.501922,
+   "km_casa": 36.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/5617607",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-11-09",
+   "wikipedia": "es:Embalse del Jarrama",
+   "wikidata": "Q5549571"
+  },
+  {
    "id": "osm-n9700012411",
    "nombre": "Bar Jamón",
    "categoria": "comer",
@@ -7223,6 +8155,19 @@
    "editado_osm": "2021-10-23"
   },
   {
+   "id": "osm-n4355541002",
+   "nombre": "El Jamón",
+   "categoria": "productor",
+   "tipo": "Jamones e ibéricos",
+   "lat": 37.796029,
+   "lon": -7.190764,
+   "km_casa": 36.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4355541002",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-12-06"
+  },
+  {
    "id": "osm-n4355541802",
    "nombre": "Bar El Santo",
    "categoria": "comer",
@@ -7247,7 +8192,23 @@
    "fuente_url": "https://www.openstreetmap.org/node/5101071295",
    "verificado": "2026-11-30",
    "editado_osm": "2017-09-12",
-   "cocina": "spanish"
+   "cocina": "spanish",
+   "terraza": true
+  },
+  {
+   "id": "osm-n7282290887",
+   "nombre": "El Jamón",
+   "categoria": "productor",
+   "tipo": "Jamones e ibéricos",
+   "lat": 37.57499,
+   "lon": -6.748642,
+   "km_casa": 36.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/7282290887",
+   "verificado": "2026-11-30",
+   "editado_osm": "2022-12-06",
+   "web": "https://www.supermercadoseljamon.com",
+   "localidad": "Valverde del Camino"
   },
   {
    "id": "osm-n7282290890",
@@ -7287,7 +8248,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9909939757",
    "verificado": "2026-11-30",
-   "editado_osm": "2022-07-25"
+   "editado_osm": "2022-07-25",
+   "terraza": true
   },
   {
    "id": "osm-w1158921245",
@@ -7326,7 +8288,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9909939758",
    "verificado": "2026-11-30",
-   "editado_osm": "2022-07-25"
+   "editado_osm": "2022-07-25",
+   "terraza": true
   },
   {
    "id": "osm-w338666580",
@@ -7342,6 +8305,19 @@
    "editado_osm": "2024-12-11"
   },
   {
+   "id": "osm-w1264366217",
+   "nombre": "Embalse de Matalaburra",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.605431,
+   "lon": -6.613243,
+   "km_casa": 36.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/1264366217",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-03-20"
+  },
+  {
    "id": "osm-n4357573693",
    "nombre": "El Baldío",
    "categoria": "comer",
@@ -7353,7 +8329,8 @@
    "fuente_url": "https://www.openstreetmap.org/node/4357573693",
    "verificado": "2026-11-30",
    "editado_osm": "2020-04-22",
-   "telefono": "+34 959 10 92 09"
+   "telefono": "+34 959 10 92 09",
+   "terraza": true
   },
   {
    "id": "osm-n10777394194",
@@ -7427,6 +8404,19 @@
    "altura": "868"
   },
   {
+   "id": "osm-w343338982",
+   "nombre": "Albufeira da Negrita",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.026471,
+   "lon": -7.191361,
+   "km_casa": 37.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/343338982",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-03-06"
+  },
+  {
    "id": "osm-r12481482",
    "nombre": "Estação da Biodiversidade do Parque de Natureza de Noudar",
    "categoria": "ruta",
@@ -7454,6 +8444,19 @@
    "verificado": "2026-11-30",
    "editado_osm": "2026-09-04",
    "altura": "837"
+  },
+  {
+   "id": "osm-w323904530",
+   "nombre": "Embalse del Barranco del Pueblo",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.756937,
+   "lon": -7.185657,
+   "km_casa": 37.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/323904530",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-04-24"
   },
   {
    "id": "osm-n10777394179",
@@ -8108,6 +9111,32 @@
    "altura": "1053"
   },
   {
+   "id": "osm-w343328006",
+   "nombre": "Barragem das Tesas",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.130008,
+   "lon": -7.165398,
+   "km_casa": 41.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/343328006",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-03-05"
+  },
+  {
+   "id": "osm-w1021754867",
+   "nombre": "Embalse de Zurita / La Miel",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.719433,
+   "lon": -7.206594,
+   "km_casa": 41.2,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/1021754867",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-04-24"
+  },
+  {
    "id": "osm-n2228761705",
    "nombre": "Bonales Oriental",
    "categoria": "naturaleza",
@@ -8120,6 +9149,32 @@
    "verificado": "2026-11-30",
    "editado_osm": "2013-03-27",
    "altura": "1059"
+  },
+  {
+   "id": "osm-w733249013",
+   "nombre": "Embalse de Campanario",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.529023,
+   "lon": -6.832494,
+   "km_casa": 41.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/733249013",
+   "verificado": "2026-11-30",
+   "editado_osm": "2021-12-21"
+  },
+  {
+   "id": "osm-w878610948",
+   "nombre": "Embalse de Villasirga",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.241406,
+   "lon": -6.996662,
+   "km_casa": 41.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/878610948",
+   "verificado": "2026-11-30",
+   "editado_osm": "2020-12-02"
   },
   {
    "id": "osm-n11362162070",
@@ -8202,6 +9257,39 @@
    "editado_osm": "2023-01-06",
    "telefono": "+351 285 669 204",
    "localidad": "Sobral da Adiça"
+  },
+  {
+   "id": "osm-n13086275692",
+   "nombre": "Jamón Alba Romero",
+   "categoria": "productor",
+   "tipo": "Jamones e ibéricos",
+   "lat": 37.972489,
+   "lon": -6.320744,
+   "km_casa": 42.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/13086275692",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-08-21",
+   "web": "https://jamonalbaromero.com",
+   "telefono": "+34670498114",
+   "horario": "Mo-Fr 07:00-15:00",
+   "localidad": "Cala"
+  },
+  {
+   "id": "osm-r3428381",
+   "nombre": "Embalse de Zufre",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.829519,
+   "lon": -6.321769,
+   "km_casa": 42.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/3428381",
+   "verificado": "2026-11-30",
+   "editado_osm": "2020-12-26",
+   "web": "http://www.embalses.net/pantano-466-zufre.html",
+   "wikipedia": "es:Embalse de Zufre",
+   "wikidata": "Q5830593"
   },
   {
    "id": "osm-n7090549185",
@@ -8394,6 +9482,19 @@
    "editado_osm": "2021-04-04"
   },
   {
+   "id": "osm-w880822488",
+   "nombre": "Bodegas Alaude",
+   "categoria": "productor",
+   "tipo": "Vinos",
+   "lat": 38.276678,
+   "lon": -6.911,
+   "km_casa": 42.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/880822488",
+   "verificado": "2026-11-30",
+   "editado_osm": "2020-12-04"
+  },
+  {
    "id": "osm-n5368678378",
    "nombre": "Luis Avellí Dulcería-Pastelería",
    "categoria": "comer",
@@ -8470,6 +9571,45 @@
    "fuente_url": "https://www.openstreetmap.org/node/8189038230",
    "verificado": "2026-11-30",
    "editado_osm": "2021-01-18"
+  },
+  {
+   "id": "osm-n8192448902",
+   "nombre": "Carnicería Ramona",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.27614,
+   "lon": -6.915653,
+   "km_casa": 43.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/8192448902",
+   "verificado": "2026-11-30",
+   "editado_osm": "2021-03-11"
+  },
+  {
+   "id": "osm-n8192448903",
+   "nombre": "Carnicería Pestorejo",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.27627,
+   "lon": -6.915024,
+   "km_casa": 43.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/8192448903",
+   "verificado": "2026-11-30",
+   "editado_osm": "2021-03-11"
+  },
+  {
+   "id": "osm-n8192448904",
+   "nombre": "Carnicería Mateos Coronado \"El Castellano\"",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.27586,
+   "lon": -6.920546,
+   "km_casa": 43.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/8192448904",
+   "verificado": "2026-11-30",
+   "editado_osm": "2021-01-17"
   },
   {
    "id": "osm-n10958230510",
@@ -8655,6 +9795,32 @@
    "editado_osm": "2020-12-04"
   },
   {
+   "id": "osm-n8192448905",
+   "nombre": "Carnicería Los Candiles",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.279351,
+   "lon": -6.921771,
+   "km_casa": 43.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/8192448905",
+   "verificado": "2026-11-30",
+   "editado_osm": "2021-01-16"
+  },
+  {
+   "id": "osm-n8309571816",
+   "nombre": "Quesos Artesanos Dehesa de Oliva",
+   "categoria": "productor",
+   "tipo": "Quesería",
+   "lat": 38.28002,
+   "lon": -6.91919,
+   "km_casa": 43.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/8309571816",
+   "verificado": "2026-11-30",
+   "editado_osm": "2021-01-10"
+  },
+  {
    "id": "osm-n6537226499",
    "nombre": "O Arcada",
    "categoria": "comer",
@@ -8837,6 +10003,19 @@
    "altura": "882"
   },
   {
+   "id": "osm-n8192443223",
+   "nombre": "Quesos Rufino",
+   "categoria": "productor",
+   "tipo": "Quesería",
+   "lat": 38.285312,
+   "lon": -6.912551,
+   "km_casa": 43.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/8192443223",
+   "verificado": "2026-11-30",
+   "editado_osm": "2020-12-04"
+  },
+  {
    "id": "osm-r11824404",
    "nombre": "Ruta de los Ecosistemas Forestales",
    "categoria": "ruta",
@@ -8889,7 +10068,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3906373564",
    "verificado": "2026-11-30",
-   "editado_osm": "2016-08-22"
+   "editado_osm": "2016-08-22",
+   "terraza": true
   },
   {
    "id": "osm-n1083731350",
@@ -8918,7 +10098,8 @@
    "editado_osm": "2026-05-15",
    "web": "https://www.reserva-andalucia.com",
    "telefono": "+34 955 95 25 68;+34 955 95 25 73",
-   "horario": "Mo-Su 10:30-17:00"
+   "horario": "Mo-Su 10:30-17:00",
+   "de_pago": true
   },
   {
    "id": "osm-w1222044106",
@@ -8964,6 +10145,19 @@
    "editado_osm": "2023-03-28"
   },
   {
+   "id": "osm-w1218719857",
+   "nombre": "Pego do Açude",
+   "categoria": "agua",
+   "tipo": "Río",
+   "lat": 38.038264,
+   "lon": -7.283618,
+   "km_casa": 45.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/1218719857",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-10-27"
+  },
+  {
    "id": "osm-n4682191461",
    "nombre": "Lapiás fossilizado",
    "categoria": "naturaleza",
@@ -9006,6 +10200,19 @@
    "fuente_url": "https://www.openstreetmap.org/way/899162512",
    "verificado": "2026-11-30",
    "editado_osm": "2021-01-23"
+  },
+  {
+   "id": "osm-w362203929",
+   "nombre": "Charca la Albuera",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.31472,
+   "lon": -6.79381,
+   "km_casa": 46.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/362203929",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-04-12"
   },
   {
    "id": "osm-n5322628137",
@@ -9402,6 +10609,19 @@
    "editado_osm": "2019-12-27"
   },
   {
+   "id": "osm-n7089473585",
+   "nombre": "La jamoneria",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.320808,
+   "lon": -6.770569,
+   "km_casa": 46.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/7089473585",
+   "verificado": "2026-11-30",
+   "editado_osm": "2019-12-27"
+  },
+  {
    "id": "osm-n8199289189",
    "nombre": "Restaurante Bar Casa Hermandad",
    "categoria": "comer",
@@ -9589,6 +10809,32 @@
    "altura": "362"
   },
   {
+   "id": "osm-w83077184",
+   "nombre": "Embalse de Valuengo",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.306711,
+   "lon": -6.643037,
+   "km_casa": 47.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/83077184",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-05-15"
+  },
+  {
+   "id": "osm-w218207567",
+   "nombre": "Embalse del Ardila",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.250325,
+   "lon": -6.492054,
+   "km_casa": 47.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/218207567",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-04-19"
+  },
+  {
    "id": "osm-n7332582168",
    "nombre": "Menhir del Rábano",
    "categoria": "visitar",
@@ -9613,6 +10859,33 @@
    "fuente_url": "https://www.openstreetmap.org/relation/12222755",
    "verificado": "2026-11-30",
    "editado_osm": "2021-01-22"
+  },
+  {
+   "id": "osm-n7089487787",
+   "nombre": "Neila",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.326417,
+   "lon": -6.769159,
+   "km_casa": 47.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/7089487787",
+   "verificado": "2026-11-30",
+   "editado_osm": "2019-12-27"
+  },
+  {
+   "id": "osm-r19575866",
+   "nombre": "Embalse de Tentudía",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.091812,
+   "lon": -6.315329,
+   "km_casa": 47.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/19575866",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-09-07",
+   "wikidata": "Q100262375"
   },
   {
    "id": "osm-n3339317689",
@@ -9718,6 +10991,19 @@
    "fuente_url": "https://www.openstreetmap.org/node/7634508067",
    "verificado": "2026-11-30",
    "editado_osm": "2023-07-15"
+  },
+  {
+   "id": "osm-w1236285825",
+   "nombre": "Embalse de Beas",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.469558,
+   "lon": -6.763954,
+   "km_casa": 48.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/1236285825",
+   "verificado": "2026-11-30",
+   "editado_osm": "2024-01-02"
   },
   {
    "id": "osm-w488382517",
@@ -9839,6 +11125,19 @@
    "fuente_url": "https://www.openstreetmap.org/node/9048774730",
    "verificado": "2026-11-30",
    "editado_osm": "2021-08-30"
+  },
+  {
+   "id": "osm-w345732513",
+   "nombre": "Albufeira do Rabo da Lagoa",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 38.130746,
+   "lon": -7.271184,
+   "km_casa": 48.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/345732513",
+   "verificado": "2026-11-30",
+   "editado_osm": "2020-04-29"
   },
   {
    "id": "osm-n1249817695",
@@ -10030,6 +11329,19 @@
    "editado_osm": "2021-04-05"
   },
   {
+   "id": "osm-w926386433",
+   "nombre": "Charcutería Artesanal Lima",
+   "categoria": "productor",
+   "tipo": "Carnicería y chacinas",
+   "lat": 38.330387,
+   "lon": -6.953246,
+   "km_casa": 49.6,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/926386433",
+   "verificado": "2026-11-30",
+   "editado_osm": "2021-04-05"
+  },
+  {
    "id": "osm-w932649094",
    "nombre": "Castillo de Aguafria",
    "categoria": "visitar",
@@ -10067,6 +11379,32 @@
    "fuente_url": "https://www.openstreetmap.org/way/547027692",
    "verificado": "2026-11-30",
    "editado_osm": "2021-04-05"
+  },
+  {
+   "id": "osm-w554569615",
+   "nombre": "Embalse de San Walabonso",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.458414,
+   "lon": -6.717189,
+   "km_casa": 49.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/554569615",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-08-04"
+  },
+  {
+   "id": "osm-w554570792",
+   "nombre": "Tamujoso",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.456764,
+   "lon": -6.743467,
+   "km_casa": 49.7,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/554570792",
+   "verificado": "2026-11-30",
+   "editado_osm": "2025-03-01"
   },
   {
    "id": "osm-w926328200",
@@ -10198,6 +11536,32 @@
    "verificado": "2026-11-30",
    "editado_osm": "2026-03-09",
    "distancia_ruta": "33.2"
+  },
+  {
+   "id": "osm-w211557713",
+   "nombre": "Embalse del Andévalo",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.680461,
+   "lon": -7.310439,
+   "km_casa": 51.3,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/211557713",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-04-26"
+  },
+  {
+   "id": "osm-r5414869",
+   "nombre": "Embalse del Sancho",
+   "categoria": "agua",
+   "tipo": "Embalse",
+   "lat": 37.472356,
+   "lon": -7.02979,
+   "km_casa": 51.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/5414869",
+   "verificado": "2026-11-30",
+   "editado_osm": "2023-05-28"
   },
   {
    "id": "osm-r20082435",
