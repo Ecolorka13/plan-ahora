@@ -13,15 +13,14 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilos.css?v=6">
+  <link rel="stylesheet" href="estilos.css?v=7">
 </head>
-<body>
+<body class="en-inicio">
   <header>
     <div class="marca">
-      <h1>PLAN AHORA</h1>
+      <h1><a href="#" id="logo">PLAN AHORA</a></h1>
       <span id="tiempo" class="tiempo" aria-live="polite"></span>
     </div>
-    <button id="btn-vets" class="btn-vets" aria-label="Veterinarios cercanos" title="Veterinarios cercanos">🐾</button>
     <div class="radios" role="group" aria-label="Distancia máxima">
       <button data-km="30">30 km</button>
       <button data-km="40">40 km</button>
@@ -29,31 +28,29 @@
     </div>
   </header>
 
-  <div class="cuerpo">
+  <!-- Pantalla de inicio: todo lo que ofrece la app de un vistazo -->
+  <section id="inicio" class="inicio" aria-label="Inicio"></section>
+
+  <!-- Cada sección: mapa + lista -->
+  <section id="seccion" class="cuerpo" hidden>
     <div id="mapa" aria-label="Mapa de planes"></div>
-
     <div class="panel">
-      <nav class="pestanas" role="tablist">
-        <button role="tab" data-tab="hoy">Hoy y finde <span id="n-hoy" class="cuenta"></span></button>
-        <button role="tab" data-tab="siempre">Siempre <span id="n-siempre" class="cuenta"></span></button>
-      </nav>
-
+      <div class="cab-seccion">
+        <h2 id="titulo-seccion"></h2>
+      </div>
+      <nav id="subpestanas" class="pestanas" role="tablist"></nav>
       <div id="filtros" class="filtros" role="group" aria-label="Tipo de plan"></div>
-
-      <main id="lista" aria-live="polite">
-        <p class="vacio">Cargando planes…</p>
-      </main>
-
-      <footer id="pie" class="pie"></footer>
+      <main id="lista" aria-live="polite"><p class="vacio">Cargando planes…</p></main>
     </div>
-  </div>
+  </section>
 
-  <dialog id="vets" class="hoja" aria-label="Veterinarios cercanos">
-    <div class="hoja-cab"><h2>🐾 Veterinarios cercanos</h2><button id="vets-cerrar" aria-label="Cerrar">✕</button></div>
-    <div id="vets-lista"></div>
-  </dialog>
+  <!-- Siempre visible: volver a Inicio y el botón independiente -->
+  <nav class="barra" aria-label="Navegación principal">
+    <a href="#" data-ir="inicio" class="b-inicio"><span class="ico">🏠</span><span>Inicio</span></a>
+    <a href="#ahora" data-ir="ahora" class="b-ahora"><span class="ico">⚡</span><span>¿Qué hago ahora?</span></a>
+  </nav>
 
   <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="app.js?v=6"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>

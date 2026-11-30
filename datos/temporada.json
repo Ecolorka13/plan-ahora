@@ -1,0 +1,528 @@
+{
+ "_ayuda": "Calendario de temporada fijo: cosas que pasan todos los años aunque nadie las publique. 'meses' van de 1 (enero) a 12. 'secciones' dice en qué partes de la app sale además de Temporada (foto, perro, agua, comida). 'buscar' abre una búsqueda en Google para ver las fechas de este año. Lo puedes editar a mano.",
+ "actualizado": "2026-11-30",
+ "temporada": [
+  {
+   "id": "t-setas",
+   "icono": "🍄",
+   "titulo": "Setas de otoño",
+   "meses": [
+    10,
+    11,
+    12
+   ],
+   "tipo": "Naturaleza",
+   "secciones": [
+    "comida",
+    "foto"
+   ],
+   "texto": "Tras las primeras lluvias salen tanas, boletus y níscalos en castañares, alcornocales y encinares. En otoño hay jornadas y rutas micológicas en varios pueblos de la Sierra.",
+   "consejo": "Coge solo lo que conozcas con total seguridad y respeta las fincas privadas.",
+   "buscar": "jornadas micológicas Sierra de Aracena",
+   "fuente": "Calendario natural de la Sierra de Aracena",
+   "fuente_url": "https://es.wikipedia.org/wiki/Parque_natural_Sierra_de_Aracena_y_Picos_de_Aroche",
+   "verificado": "2026-11-30",
+   "maps": "restaurante setas"
+  },
+  {
+   "id": "t-gurumelos",
+   "icono": "🍄",
+   "titulo": "Gurumelos",
+   "meses": [
+    3,
+    4
+   ],
+   "tipo": "Gastronomía",
+   "secciones": [
+    "comida"
+   ],
+   "texto": "La seta de primavera de Huelva. En revuelto es un plato de temporada muy buscado en bares y restaurantes de la zona.",
+   "consejo": "Se parece a setas mortales: cómprala o cómela en un restaurante.",
+   "buscar": "gurumelos restaurante Sierra de Aracena",
+   "fuente": "Wikipedia: Amanita ponderosa",
+   "fuente_url": "https://es.wikipedia.org/wiki/Amanita_ponderosa",
+   "verificado": "2026-11-30",
+   "maps": "restaurante gurumelos"
+  },
+  {
+   "id": "t-castanas",
+   "icono": "🌰",
+   "titulo": "Castañas y castañares de colores",
+   "meses": [
+    10,
+    11
+   ],
+   "tipo": "Naturaleza",
+   "secciones": [
+    "foto",
+    "comida"
+   ],
+   "texto": "Los castañares de Fuenteheridos, Castaño del Robledo, Galaroza o Alájar se vuelven amarillos y ocres. Es época de recogida y de castañas asadas por Todos los Santos.",
+   "consejo": "Las mejores fotos: después de llover, con niebla o con el sol bajo de la tarde.",
+   "buscar": "castañares otoño Sierra de Aracena ruta",
+   "fuente": "Wikipedia: Sierra de Aracena",
+   "fuente_url": "https://es.wikipedia.org/wiki/Sierra_de_Aracena",
+   "verificado": "2026-11-30",
+   "maps": "castañas"
+  },
+  {
+   "id": "t-montanera",
+   "icono": "🐖",
+   "titulo": "Montanera: cerdos ibéricos en la dehesa",
+   "meses": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "tipo": "Naturaleza",
+   "secciones": [
+    "comida",
+    "foto"
+   ],
+   "texto": "Los cerdos ibéricos engordan sueltos en la dehesa comiendo bellotas. Se ven desde las carreteras y caminos entre encinas y alcornoques.",
+   "consejo": "No entres en las fincas ni des de comer a los animales.",
+   "buscar": "visita dehesa cerdo ibérico Jabugo",
+   "fuente": "Wikipedia: Montanera",
+   "fuente_url": "https://es.wikipedia.org/wiki/Montanera",
+   "verificado": "2026-11-30",
+   "maps": "visita dehesa cerdo ibérico"
+  },
+  {
+   "id": "t-matanzas",
+   "icono": "🔪",
+   "titulo": "Matanzas tradicionales",
+   "meses": [
+    12,
+    1,
+    2
+   ],
+   "tipo": "Gastronomía",
+   "secciones": [
+    "comida"
+   ],
+   "texto": "En invierno algunos pueblos y fincas organizan matanzas tradicionales y jornadas gastronómicas del ibérico, con degustación de chacinas.",
+   "buscar": "matanza tradicional Huelva sierra",
+   "fuente": "Calendario tradicional de la Sierra",
+   "fuente_url": "https://es.wikipedia.org/wiki/Matanza_del_cerdo",
+   "verificado": "2026-11-30",
+   "maps": "matanza tradicional"
+  },
+  {
+   "id": "t-grullas",
+   "icono": "🕊️",
+   "titulo": "Grullas en las dehesas",
+   "meses": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "tipo": "Naturaleza",
+   "secciones": [
+    "foto"
+   ],
+   "texto": "Las grullas pasan el invierno en las dehesas del suroeste. Al amanecer y al atardecer se oyen y se ven volar en bandos.",
+   "consejo": "Teleobjetivo y paciencia: se asustan si te acercas.",
+   "buscar": "grullas invernada dehesa Huelva Extremadura",
+   "fuente": "Wikipedia: Grus grus",
+   "fuente_url": "https://es.wikipedia.org/wiki/Grus_grus",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-berrea",
+   "icono": "🦌",
+   "titulo": "Berrea del ciervo",
+   "meses": [
+    9,
+    10
+   ],
+   "tipo": "Naturaleza",
+   "secciones": [
+    "foto"
+   ],
+   "texto": "Los ciervos en celo braman al atardecer en Sierra Morena. Hay salidas guiadas para escucharla.",
+   "consejo": "Ve con guía o desde caminos públicos y en silencio.",
+   "buscar": "berrea ciervo Sierra Morena Huelva ruta",
+   "fuente": "Wikipedia: Berrea",
+   "fuente_url": "https://es.wikipedia.org/wiki/Berrea",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-jaras",
+   "icono": "🌼",
+   "titulo": "Jaras en flor y campo verde",
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "tipo": "Naturaleza",
+   "secciones": [
+    "foto"
+   ],
+   "texto": "Las laderas se llenan de jaras blancas y el campo está en su mejor momento para andar y fotografiar.",
+   "buscar": "rutas primavera Sierra de Aracena flores",
+   "fuente": "Wikipedia: Cistus ladanifer",
+   "fuente_url": "https://es.wikipedia.org/wiki/Cistus_ladanifer",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-esparragos",
+   "icono": "🌱",
+   "titulo": "Espárragos trigueros",
+   "meses": [
+    2,
+    3,
+    4
+   ],
+   "tipo": "Gastronomía",
+   "secciones": [
+    "comida"
+   ],
+   "texto": "Temporada de espárragos silvestres: en revuelto o tortilla en muchos bares de la zona.",
+   "buscar": "revuelto de espárragos trigueros Sierra de Aracena",
+   "fuente": "Calendario tradicional de la Sierra",
+   "fuente_url": "https://es.wikipedia.org/wiki/Asparagus_acutifolius",
+   "verificado": "2026-11-30",
+   "maps": "restaurante cocina casera"
+  },
+  {
+   "id": "t-carnaval",
+   "icono": "🎭",
+   "titulo": "Carnaval",
+   "meses": [
+    2,
+    3
+   ],
+   "tipo": "Fiesta",
+   "secciones": [],
+   "texto": "Desfiles y disfraces en los pueblos. Las fechas cambian cada año según la Semana Santa.",
+   "buscar": "carnaval Sierra de Aracena fechas",
+   "fuente": "Calendario festivo",
+   "fuente_url": "https://es.wikipedia.org/wiki/Carnaval",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-cruces",
+   "icono": "✝️",
+   "titulo": "Cruces de Mayo en Almonaster",
+   "meses": [
+    5
+   ],
+   "tipo": "Fiesta",
+   "secciones": [],
+   "texto": "Almonaster la Real vive sus Cruces de Mayo con fandangos, sevillanas y cruces engalanadas. Es la fiesta grande del pueblo de la casa.",
+   "buscar": "Cruces de Mayo Almonaster la Real fechas",
+   "fuente": "Wikipedia: Almonaster la Real",
+   "fuente_url": "https://es.wikipedia.org/wiki/Almonaster_la_Real",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-romerias",
+   "icono": "🐴",
+   "titulo": "Romerías",
+   "meses": [
+    4,
+    5,
+    6,
+    9
+   ],
+   "tipo": "Fiesta",
+   "secciones": [],
+   "texto": "En primavera y a final de verano muchos pueblos de la Sierra y del Andévalo celebran su romería en la ermita del santo patrón.",
+   "buscar": "romería Sierra de Aracena este fin de semana",
+   "fuente": "Calendario festivo",
+   "fuente_url": "https://es.wikipedia.org/wiki/Romer%C3%ADa",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-bano",
+   "icono": "🏊",
+   "titulo": "Baños en ríos y piscinas naturales",
+   "meses": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "tipo": "Agua",
+   "secciones": [
+    "agua",
+    "perro"
+   ],
+   "texto": "Temporada de charcos, ríos, embalses y piscinas municipales. Mira la sección Agua y baño.",
+   "consejo": "Pregunta si se puede bañar: algunos embalses son de agua potable y el baño está prohibido.",
+   "buscar": "piscina natural río Sierra de Aracena",
+   "fuente": "Calendario tradicional de la Sierra",
+   "fuente_url": "https://es.wikipedia.org/wiki/Sierra_de_Aracena",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-cascadas",
+   "icono": "💦",
+   "titulo": "Arroyos y cascadas con agua",
+   "meses": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "tipo": "Agua",
+   "secciones": [
+    "agua",
+    "foto"
+   ],
+   "texto": "Tras las lluvias de invierno los arroyos y cascadas llevan más agua. Es la mejor época para verlos.",
+   "consejo": "Para fotos: velocidad lenta y día nublado.",
+   "buscar": "cascadas Sierra de Aracena ruta",
+   "fuente": "Calendario natural de la Sierra",
+   "fuente_url": "https://es.wikipedia.org/wiki/Parque_natural_Sierra_de_Aracena_y_Picos_de_Aroche",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-niebla",
+   "icono": "🌫️",
+   "titulo": "Nieblas en los valles",
+   "meses": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "tipo": "Fotografía",
+   "secciones": [
+    "foto"
+   ],
+   "texto": "En otoño e invierno, tras noches frías y húmedas, los valles amanecen cubiertos de niebla y los pueblos asoman por encima.",
+   "consejo": "Mira la previsión de niebla en el modo fotógrafo y sube a un mirador antes del amanecer.",
+   "fuente": "Calendario natural de la Sierra",
+   "fuente_url": "https://es.wikipedia.org/wiki/Niebla",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-via-lactea",
+   "icono": "🌌",
+   "titulo": "Temporada de Vía Láctea",
+   "meses": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "tipo": "Fotografía",
+   "secciones": [
+    "foto"
+   ],
+   "texto": "El centro de la Vía Láctea se ve de marzo a octubre: de madrugada en primavera y al anochecer en verano. Busca noches sin luna.",
+   "consejo": "Las noches buenas de esta semana salen en el modo fotógrafo.",
+   "fuente": "Fundación Starlight",
+   "fuente_url": "https://fundacionstarlight.org/",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-perseidas",
+   "icono": "🌠",
+   "titulo": "Perseidas (lágrimas de San Lorenzo)",
+   "meses": [
+    8
+   ],
+   "tipo": "Fotografía",
+   "secciones": [
+    "foto"
+   ],
+   "texto": "La lluvia de estrellas más conocida. El máximo suele ser hacia el 12 y 13 de agosto, de madrugada.",
+   "fuente": "Wikipedia: Perseidas",
+   "fuente_url": "https://es.wikipedia.org/wiki/Perseidas",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-geminidas",
+   "icono": "🌠",
+   "titulo": "Gemínidas",
+   "meses": [
+    12
+   ],
+   "tipo": "Fotografía",
+   "secciones": [
+    "foto"
+   ],
+   "texto": "Lluvia de estrellas con muchas estrellas fugaces. El máximo suele ser hacia el 13 y 14 de diciembre.",
+   "consejo": "Abrígate: en la Sierra hiela de madrugada.",
+   "fuente": "Wikipedia: Gemínidas",
+   "fuente_url": "https://es.wikipedia.org/wiki/Gem%C3%ADnidas",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-cuadrantidas",
+   "icono": "🌠",
+   "titulo": "Cuadrántidas",
+   "meses": [
+    1
+   ],
+   "tipo": "Fotografía",
+   "secciones": [
+    "foto"
+   ],
+   "texto": "Primera lluvia de estrellas del año, con un máximo corto hacia el 3 y 4 de enero.",
+   "fuente": "Wikipedia: Cuadrántidas",
+   "fuente_url": "https://es.wikipedia.org/wiki/Cuadr%C3%A1ntidas",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-navidad",
+   "icono": "🎄",
+   "titulo": "Belenes y Navidad en los pueblos",
+   "meses": [
+    12,
+    1
+   ],
+   "tipo": "Fiesta",
+   "secciones": [],
+   "texto": "Belenes vivientes, zambombas y mercados navideños en varios pueblos de la Sierra.",
+   "buscar": "belén viviente Sierra de Aracena",
+   "fuente": "Calendario festivo",
+   "fuente_url": "https://es.wikipedia.org/wiki/Bel%C3%A9n_viviente",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-cuchara",
+   "icono": "🥘",
+   "titulo": "Cocina de cuchara",
+   "meses": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "tipo": "Gastronomía",
+   "secciones": [
+    "comida"
+   ],
+   "texto": "Época de migas, potajes, cocido serrano y guisos de castañas o de ibérico.",
+   "buscar": "migas cocido serrano restaurante Sierra de Aracena",
+   "fuente": "Cocina tradicional de la Sierra",
+   "fuente_url": "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_la_provincia_de_Huelva",
+   "verificado": "2026-11-30",
+   "maps": "restaurante cocina serrana"
+  },
+  {
+   "id": "t-gazpacho",
+   "icono": "🍅",
+   "titulo": "Cocina fresca de verano",
+   "meses": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "tipo": "Gastronomía",
+   "secciones": [
+    "comida"
+   ],
+   "texto": "Gazpacho, salmorejo y ensaladas con productos de la huerta. Las terrazas de los pueblos están a tope por la noche.",
+   "buscar": "terraza cenar Sierra de Aracena verano",
+   "fuente": "Cocina tradicional andaluza",
+   "fuente_url": "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_la_provincia_de_Huelva",
+   "verificado": "2026-11-30",
+   "maps": "restaurante terraza"
+  },
+  {
+   "id": "t-jamon",
+   "icono": "🍖",
+   "titulo": "Jamón de Jabugo",
+   "meses": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "tipo": "Gastronomía",
+   "secciones": [
+    "comida"
+   ],
+   "texto": "Todo el año. La Denominación de Origen Jabugo cubre la Sierra; muchos secaderos venden directamente y algunos hacen visitas.",
+   "buscar": "visita secadero jamón Jabugo",
+   "fuente": "Wikipedia: Jamón de Jabugo",
+   "fuente_url": "https://es.wikipedia.org/wiki/Denominaci%C3%B3n_de_Origen_Protegida_Jabugo",
+   "verificado": "2026-11-30",
+   "maps": "secadero de jamones"
+  },
+  {
+   "id": "t-procesionaria",
+   "icono": "🐛",
+   "titulo": "Procesionaria del pino",
+   "meses": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "tipo": "Perro",
+   "secciones": [
+    "perro"
+   ],
+   "texto": "Las orugas bajan de los pinos en fila. Son muy peligrosas para los perros si las huelen o lamen.",
+   "consejo": "Evita pinares con nidos blancos en las ramas. Si tu perro babea o se le hincha la lengua, ve al veterinario ya.",
+   "fuente": "Wikipedia: Thaumetopoea pityocampa",
+   "fuente_url": "https://es.wikipedia.org/wiki/Thaumetopoea_pityocampa",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-espigas",
+   "icono": "🌾",
+   "titulo": "Espigas secas",
+   "meses": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "tipo": "Perro",
+   "secciones": [
+    "perro"
+   ],
+   "texto": "Las espigas de las hierbas secas se clavan en orejas, patas y nariz de los perros.",
+   "consejo": "Revisa a tu perro después de cada paseo por el campo.",
+   "fuente": "Consejo veterinario habitual",
+   "fuente_url": "https://es.wikipedia.org/wiki/Arista_(bot%C3%A1nica)",
+   "verificado": "2026-11-30"
+  },
+  {
+   "id": "t-garrapatas",
+   "icono": "🕷️",
+   "titulo": "Garrapatas",
+   "meses": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "tipo": "Perro",
+   "secciones": [
+    "perro"
+   ],
+   "texto": "Abundan en el campo con calor y vegetación alta, sobre todo cerca del ganado.",
+   "consejo": "Antiparasitario al día y revisa a tu perro al volver.",
+   "fuente": "Consejo veterinario habitual",
+   "fuente_url": "https://es.wikipedia.org/wiki/Ixodida",
+   "verificado": "2026-11-30"
+  }
+ ]
+}
