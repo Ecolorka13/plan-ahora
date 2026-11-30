@@ -1,28 +1,53 @@
-/* PLAN AHORA · app sin servidor: lee los JSON del repositorio y calcula tiempo, luz y distancia en el móvil. */
+/* PLAN AHORA · app sin servidor: lee los JSON del repositorio y calcula tiempo, luz, luna y distancia en el móvil. */
 (function () {
   'use strict';
 
   const CASA = { lat: 37.90125, lon: -6.79731, nombre: 'Casas Rurales Antigua Estación' };
   const COLORES = {
     visitar: '#b5542d', comer: '#c8901a', ruta: '#2f6b3a', museo: '#6a4fa3', naturaleza: '#2f7fa8',
-    evento: '#d23a5a', foto: '#e0a100', especial: '#7a3fb0'
+    agua: '#1c8fc4', productor: '#9a5b1e', evento: '#d23a5a', foto: '#e0a100', especial: '#7a3fb0', perro: '#a0522d'
   };
-  const NOMBRES_CAT = { todo: 'Todo', visitar: 'Visitar', comer: 'Comer', ruta: 'Rutas', museo: 'Museos', naturaleza: 'Naturaleza' };
+  const NOMBRES_CAT = {
+    todo: 'Todo', visitar: 'Visitar', comer: 'Comer', ruta: 'Rutas', museo: 'Museos',
+    naturaleza: 'Naturaleza', agua: 'Agua', productor: 'Productores'
+  };
+  const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
   const POR_PAGINA = 60;
   const URL_ANADIR = 'https://github.com/Ecolorka13/plan-ahora/issues/new?template=plan.yml&title=Plan%3A%20';
 
+  // Secciones de la app (en este orden salen en Inicio)
+  const VISTAS = {
+    hoy: { icono: '🎉', titulo: 'Hoy y finde', color: '#d23a5a' },
+    siempre: { icono: '🗺️', titulo: 'Explorar todo', color: '#2f6b3a' },
+    foto: { icono: '📷', titulo: 'Modo fotógrafo', color: '#e0a100' },
+    temporada: { icono: '🍂', titulo: 'Temporada', color: '#b5542d' },
+    perro: { icono: '🐾', titulo: 'Con perro', color: '#a0522d' },
+    agua: { icono: '💧', titulo: 'Agua y baño', color: '#1c8fc4' },
+    comida: { icono: '🧀', titulo: 'Comida de verdad', color: '#c8901a' },
+    escapadas: { icono: '🇵🇹', titulo: 'Portugal y escapadas', color: '#7a3fb0' },
+    ahora: { icono: '⚡', titulo: '¿Qué hago ahora?', color: '#2f6b3a' }
+  };
+
   const estado = {
+    vista: 'inicio',
     km: Number(guardado('km')) || 30,
-    tab: guardado('tab') === 'siempre' ? 'siempre' : 'hoy',
     cat: 'todo',
     siempre: [],
     eventos: [],
-    pueblos: [],       // municipios con nombre, para buscar en Google Maps
-    vets: null,        // veterinarios.json
+    especiales: [],
+    anuales: [],
+    temporada: [],
+    destinos: [],
+    escapadas: [],
+    pueblos: [],
+    vets: null,
     actualizado: {},
-    tiempo: null,      // datos de Open-Meteo
-    pronostico: {},    // fecha -> {icono, max, min, lluvia}
-    mostrados: POR_PAGINA
+    tiempo: null,
+    pronostico: {},
+    mostrados: POR_PAGINA,
+    semilla: 1,
+    vistosAhora: new Set(),
+    listo: false
   };
 
   function guardado(k) { try { return localStorage.getItem('pa-' + k); } catch (e) { return null; } }
@@ -43,11 +68,11 @@
   const hoyISO = () => isoLocal(new Date());
   const masDias = (iso, n) => isoLocal(new Date(Date.parse(iso + 'T12:00:00') + n * 86400000));
   const fechaCorta = (iso) => { if (!iso) return ''; const [y, m, d] = iso.slice(0, 10).split('-'); return `${d}/${m}/${y}`; };
-  // enlaces a redes solo en los planes que añades tú a mano
   const urlSegura = (u, manual) => /^https?:\/\//i.test(u || '') && (manual || !/instagram\.com|facebook\.com/i.test(u)) ? u : null;
   const fmtKm = (k) => (k < 10 ? k.toFixed(1).replace('.', ',') : Math.round(k)) + ' km';
   const hhmm = (iso) => iso ? iso.slice(11, 16) : '';
-  const sumarMin = (iso, m) => { const d = new Date(iso); d.setMinutes(d.getMinutes() + m); return d.toTimeString().slice(0, 5); };
+  const hora = (d) => d ? d.toTimeString().slice(0, 5) : '—';
+  const mesActual = () => new Date().getMonth() + 1;
 
   function nombreDia(iso) {
     const hoy = hoyISO();
@@ -55,11 +80,10 @@
     if (iso === masDias(hoy, 1)) return 'Mañana';
     return new Date(iso + 'T12:00:00').toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
   }
+  const diaSemanaCorto = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('es-ES', { weekday: 'short', day: 'numeric' });
 
-  // último día de "este finde": el domingo que viene (o hoy si es domingo)
   function finDeFinde() {
-    const hoy = new Date();
-    const dia = hoy.getDay(); // 0 domingo
+    const dia = new Date().getDay();
     return masDias(hoyISO(), dia === 0 ? 0 : 7 - dia);
   }
 
@@ -69,6 +93,16 @@
       if (!r.ok) return null;
       return await r.json();
     } catch (e) { return null; }
+  }
+
+  // Generador aleatorio con semilla (para que «Otras 3 ideas» cambie de verdad)
+  function azar(semilla) {
+    let a = semilla >>> 0;
+    return function () {
+      a = (a + 0x6D2B79F5) >>> 0; let t = a;
+      t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
   }
 
   // ---------- horario de OpenStreetMap: ¿abierto ahora? (formatos sencillos) ----------
@@ -103,25 +137,96 @@
     return resultado === null && /^(?:(?:Mo|Tu|We|Th|Fr|Sa|Su)[-,]?)+\s/.test(oh) ? false : resultado;
   }
 
-  // ---------- mapa ----------
-  const mapa = L.map('mapa', { zoomControl: false, attributionControl: true }).setView([CASA.lat, CASA.lon], 10);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap' }).addTo(mapa);
-  const iconoCasa = L.divIcon({
-    className: '', iconSize: [30, 30], iconAnchor: [15, 15],
-    html: '<div style="width:30px;height:30px;border-radius:50%;background:#2f6b3a;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-size:15px">🏡</div>'
-  });
-  L.marker([CASA.lat, CASA.lon], { icon: iconoCasa, zIndexOffset: 1000 }).addTo(mapa).bindPopup('<b>' + CASA.nombre + '</b><br>Almonaster la Real');
-  let circulo = null;
-  const capa = L.layerGroup().addTo(mapa);
-  const marcadores = new Map();
+  // ---------- sol, luna y Vía Láctea (cálculo astronómico sencillo, en el móvil) ----------
+  const RAD = Math.PI / 180, DIA_MS = 864e5, J1970 = 2440588, J2000 = 2451545, OBL = RAD * 23.4397;
+  const aDias = (fecha) => fecha.valueOf() / DIA_MS - 0.5 + J1970 - J2000;
+  const ascRecta = (l, b) => Math.atan2(Math.sin(l) * Math.cos(OBL) - Math.tan(b) * Math.sin(OBL), Math.cos(l));
+  const declinacion = (l, b) => Math.asin(Math.sin(b) * Math.cos(OBL) + Math.cos(b) * Math.sin(OBL) * Math.sin(l));
+  const tiempoSideral = (d, lw) => RAD * (280.16 + 360.9856235 * d) - lw;
+  function coordSol(d) {
+    const M = RAD * (357.5291 + 0.98560028 * d);
+    const L = M + RAD * (1.9148 * Math.sin(M) + 0.02 * Math.sin(2 * M) + 0.0003 * Math.sin(3 * M)) + RAD * 102.9372 + Math.PI;
+    return { dec: declinacion(L, 0), ra: ascRecta(L, 0) };
+  }
+  function coordLuna(d) {
+    const L = RAD * (218.316 + 13.176396 * d), M = RAD * (134.963 + 13.064993 * d), F = RAD * (93.272 + 13.229350 * d);
+    const l = L + RAD * 6.289 * Math.sin(M), b = RAD * 5.128 * Math.sin(F);
+    return { ra: ascRecta(l, b), dec: declinacion(l, b), dist: 385001 - 20905 * Math.cos(M) };
+  }
+  function altura(fecha, c) {
+    const lw = RAD * -CASA.lon, phi = RAD * CASA.lat, d = aDias(fecha);
+    const H = tiempoSideral(d, lw) - c.ra;
+    return Math.asin(Math.sin(phi) * Math.sin(c.dec) + Math.cos(phi) * Math.cos(c.dec) * Math.cos(H)) / RAD;
+  }
+  const alturaSol = (f) => altura(f, coordSol(aDias(f)));
+  const alturaLuna = (f) => altura(f, coordLuna(aDias(f)));
+  // Centro galáctico (Sagitario): AR 17h45m, Dec −29°
+  const alturaViaLactea = (f) => altura(f, { ra: RAD * 266.4, dec: RAD * -29.0 });
 
-  function dibujarRadio(ajustar) {
-    if (circulo) circulo.remove();
-    circulo = L.circle([CASA.lat, CASA.lon], { radius: estado.km * 1000, color: '#2f6b3a', weight: 2, fill: true, fillOpacity: 0.04, interactive: false }).addTo(mapa);
-    if (ajustar) mapa.fitBounds(circulo.getBounds(), { padding: [6, 6] });
+  function iluminacionLuna(fecha) {
+    const d = aDias(fecha), s = coordSol(d), m = coordLuna(d), sdist = 149598000;
+    const phi = Math.acos(Math.sin(s.dec) * Math.sin(m.dec) + Math.cos(s.dec) * Math.cos(m.dec) * Math.cos(s.ra - m.ra));
+    const inc = Math.atan2(sdist * Math.sin(phi), m.dist - sdist * Math.cos(phi));
+    const ang = Math.atan2(Math.cos(s.dec) * Math.sin(s.ra - m.ra), Math.sin(s.dec) * Math.cos(m.dec) - Math.cos(s.dec) * Math.sin(m.dec) * Math.cos(s.ra - m.ra));
+    return { fraccion: (1 + Math.cos(inc)) / 2, fase: 0.5 + 0.5 * inc * (ang < 0 ? -1 : 1) / Math.PI };
+  }
+  function nombreFase(f, ilum) {
+    const crece = f < 0.5;
+    if (ilum == null) ilum = (1 - Math.cos(2 * Math.PI * f)) / 2;
+    if (ilum < 0.03) return ['🌑', 'Luna nueva'];
+    if (ilum > 0.97) return ['🌕', 'Luna llena'];
+    if (ilum < 0.4) return crece ? ['🌒', 'Creciente'] : ['🌘', 'Menguante'];
+    if (ilum <= 0.6) return crece ? ['🌓', 'Cuarto creciente'] : ['🌗', 'Cuarto menguante'];
+    return crece ? ['🌔', 'Gibosa creciente'] : ['🌖', 'Gibosa menguante'];
+  }
+  // Momentos del día en que una altura cruza un umbral (barrido cada 4 minutos)
+  function cruces(funcAltura, isoDia, umbral) {
+    const ini = new Date(isoDia + 'T00:00:00'), sube = [], baja = [];
+    let prev = funcAltura(ini);
+    for (let m = 4; m <= 1440; m += 4) {
+      const t = new Date(ini.getTime() + m * 60000), a = funcAltura(t);
+      if (prev < umbral && a >= umbral) sube.push(new Date(t.getTime() - 4 * 60000 * (a - umbral) / (a - prev)));
+      if (prev >= umbral && a < umbral) baja.push(new Date(t.getTime() - 4 * 60000 * (umbral - a) / (prev - a)));
+      prev = a;
+    }
+    return { sube: sube[0] || null, baja: baja[0] || null };
+  }
+  function luzDelDia(iso) {
+    const sol = cruces(alturaSol, iso, -0.833), dorada = cruces(alturaSol, iso, 6), azul = cruces(alturaSol, iso, -4), civil = cruces(alturaSol, iso, -6);
+    return {
+      amanecer: sol.sube, atardecer: sol.baja,
+      doradaMan: [azul.sube, dorada.sube], doradaTar: [dorada.baja, azul.baja],
+      azulMan: [civil.sube, azul.sube], azulTar: [azul.baja, civil.baja]
+    };
   }
 
-  // ---------- tiempo y luz (Open-Meteo, en el móvil) ----------
+  // ---------- mapa (se crea al abrir la primera sección) ----------
+  let mapa = null, circulo = null, capa = null;
+  const marcadores = new Map();
+  function prepararMapa() {
+    if (mapa) { mapa.invalidateSize(); return; }
+    mapa = L.map('mapa', { zoomControl: false, attributionControl: true }).setView([CASA.lat, CASA.lon], 10);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap' }).addTo(mapa);
+    const iconoCasa = L.divIcon({
+      className: '', iconSize: [30, 30], iconAnchor: [15, 15],
+      html: '<div style="width:30px;height:30px;border-radius:50%;background:#2f6b3a;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-size:15px">🏡</div>'
+    });
+    L.marker([CASA.lat, CASA.lon], { icon: iconoCasa, zIndexOffset: 1000 }).addTo(mapa).bindPopup('<b>' + CASA.nombre + '</b><br>Almonaster la Real');
+    capa = L.layerGroup().addTo(mapa);
+  }
+
+  function dibujarRadio(ajustar, puntos) {
+    if (circulo) { circulo.remove(); circulo = null; }
+    const sinRadio = estado.vista === 'escapadas' || estado.vista === 'ahora';
+    if (!sinRadio) circulo = L.circle([CASA.lat, CASA.lon], { radius: estado.km * 1000, color: '#2f6b3a', weight: 2, fill: true, fillOpacity: 0.04, interactive: false }).addTo(mapa);
+    if (!ajustar) return;
+    if (sinRadio && puntos && puntos.length) {
+      const b = L.latLngBounds([[CASA.lat, CASA.lon]].concat(puntos.filter((x) => x.p.lat != null).map((x) => [x.p.lat, x.p.lon])));
+      mapa.fitBounds(b, { padding: [24, 24], maxZoom: 12 });
+    } else if (circulo) mapa.fitBounds(circulo.getBounds(), { padding: [6, 6] });
+  }
+
+  // ---------- tiempo (Open-Meteo, en el móvil) ----------
   const WMO = (c) => c === 0 ? ['☀️', 'Despejado'] : c <= 2 ? ['🌤️', 'Poco nuboso'] : c === 3 ? ['☁️', 'Nublado']
     : c <= 48 ? ['🌫️', 'Niebla'] : c <= 57 ? ['🌦️', 'Llovizna'] : c <= 67 ? ['🌧️', 'Lluvia'] : c <= 77 ? ['🌨️', 'Nieve']
     : c <= 82 ? ['🌦️', 'Chubascos'] : c <= 86 ? ['🌨️', 'Nieve'] : ['⛈️', 'Tormenta'];
@@ -129,7 +234,7 @@
   async function cargarTiempo() {
     const url = `https://api.open-meteo.com/v1/forecast?latitude=${CASA.lat}&longitude=${CASA.lon}` +
       '&current=temperature_2m,weather_code,cloud_cover,is_day' +
-      '&hourly=cloud_cover,weather_code,precipitation_probability,visibility' +
+      '&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m,cloud_cover,weather_code,precipitation_probability,visibility' +
       '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,sunrise,sunset' +
       '&timezone=Europe%2FMadrid&past_days=1&forecast_days=16';
     const d = await cargarJSON(url);
@@ -146,65 +251,44 @@
         lluvia: d.daily.precipitation_probability_max ? d.daily.precipitation_probability_max[k] : null
       };
     });
-    if (estado.tab === 'hoy') pintarTodo(false);
+    pintar(false);
   }
 
-  // Situación de hoy para sugerir planes y fotos
+  function idxHora(fechaHora) {
+    const d = estado.tiempo; if (!d) return -1;
+    const clave = isoLocal(fechaHora) + 'T' + String(fechaHora.getHours()).padStart(2, '0') + ':00';
+    return d.hourly.time.indexOf(clave);
+  }
+  const datoHora = (campo, fecha) => { const i = idxHora(fecha); return i >= 0 && estado.tiempo.hourly[campo] ? estado.tiempo.hourly[campo][i] : null; };
+
+  // Situación de ahora: lluvia, nubes, temperatura, luz
   function situacionHoy() {
-    const d = estado.tiempo;
-    if (!d) return null;
-    const hoy = hoyISO(), i = d.daily.time.indexOf(hoy);
-    const horaAhora = new Date().getHours();
-    const idxHora = d.hourly.time.findIndex((t) => t.startsWith(hoy) && +t.slice(11, 13) === horaAhora);
-    const atardecer = d.daily.sunset[i], amanecer = d.daily.sunrise[i];
-    const hAtard = +atardecer.slice(11, 13);
-    const idxAtard = d.hourly.time.findIndex((t) => t.startsWith(hoy) && +t.slice(11, 13) === hAtard);
-    const llueveAhora = d.current.weather_code >= 51;
-    const probLluvia = idxHora >= 0 ? Math.max(...d.hourly.precipitation_probability.slice(idxHora, idxHora + 4).map((x) => x || 0)) : 0;
-    const lluviaAyer = i > 0 ? d.daily.precipitation_sum[i - 1] : 0;
-    const nieblaHoy = d.hourly.weather_code.slice(Math.max(0, idxHora - 2), idxHora + 3).some((c) => c === 45 || c === 48);
-    return {
-      lluvioso: llueveAhora || probLluvia >= 60,
-      nubesAtardecer: idxAtard >= 0 ? d.hourly.cloud_cover[idxAtard] : d.current.cloud_cover,
-      nubesAhora: d.current.cloud_cover,
-      lluviaAyer, nieblaHoy, amanecer, atardecer,
-      esDeDia: !!d.current.is_day,
-      despejadoNoche: d.daily.weather_code[i] <= 1
-    };
-  }
-
-  // Consejo de fotografía de hoy (hora dorada / azul y tipo de luz)
-  function consejoFoto(s) {
-    const doradaIni = sumarMin(s.atardecer, -50), azulFin = sumarMin(s.atardecer, 30);
-    const doradaMan = sumarMin(s.amanecer, 50);
-    let luz, tipos;
-    if (s.nieblaHoy || (s.lluviaAyer >= 2 && s.nubesAhora < 80)) {
-      luz = 'Niebla o humedad tras la lluvia: pueblos y castillos entre brumas y bosques de castaños con ambiente.';
-      tipos = ['Castillo', 'Mirador', 'Fortaleza', 'Monasterio', 'Cumbre'];
-    } else if (s.lluvioso) {
-      luz = 'Día de lluvia: reflejos en calles empedradas, fuentes y cascadas con caudal, y retratos con luz suave.';
-      tipos = ['Fuente', 'Cascada', 'Puente histórico', 'Molino de agua', 'Monumento'];
-    } else if (s.nubesAtardecer >= 20 && s.nubesAtardecer <= 70) {
-      luz = 'Nubes sueltas a la hora de la puesta: buen cielo con color. Busca un mirador orientado al oeste.';
-      tipos = ['Mirador', 'Cumbre', 'Castillo'];
-    } else if (s.nubesAtardecer > 70) {
-      luz = 'Cielo cubierto: luz suave y sin sombras duras, ideal para bosque, agua y detalles.';
-      tipos = ['Cascada', 'Fuente', 'Cueva', 'Puente histórico', 'Ruinas'];
-    } else {
-      luz = 'Cielo limpio: luz dura a mediodía, mejor en la hora dorada. Noche despejada para estrellas (Reserva Starlight de Sierra Morena).';
-      tipos = ['Mirador', 'Cumbre', 'Castillo', 'Ruinas'];
-    }
-    return {
-      texto: `🌅 Hora dorada ${hhmm(s.amanecer)}–${doradaMan} y ${doradaIni}–${hhmm(s.atardecer)} · 🌆 hora azul ${hhmm(s.atardecer)}–${azulFin}`,
-      luz, tipos
-    };
+    const d = estado.tiempo, ahora = new Date(), hoy = hoyISO(), luz = luzDelDia(hoy);
+    const s = { ahora, luz, amanecer: luz.amanecer, atardecer: luz.atardecer, temp: null, max: null, lluvioso: false, nubesAhora: null, nubesAtardecer: null, lluviaAyer: 0, nieblaHoy: false };
+    if (!d) return s;
+    const i = d.daily.time.indexOf(hoy);
+    const iH = idxHora(ahora);
+    const prob = iH >= 0 ? Math.max(...d.hourly.precipitation_probability.slice(iH, iH + 3).map((x) => x || 0)) : 0;
+    s.temp = d.current.temperature_2m;
+    s.max = d.daily.temperature_2m_max[i];
+    s.lluvioso = d.current.weather_code >= 51 || prob >= 60;
+    s.nubesAhora = d.current.cloud_cover;
+    s.nubesAtardecer = luz.atardecer ? datoHora('cloud_cover', luz.atardecer) : null;
+    s.lluviaAyer = i > 0 ? d.daily.precipitation_sum[i - 1] : 0;
+    s.nieblaHoy = iH >= 0 && d.hourly.weather_code.slice(Math.max(0, iH - 2), iH + 3).some((c) => c === 45 || c === 48);
+    return s;
   }
 
   // ---------- datos ----------
+  const conDist = (p) => (p.lat != null && p.lon != null) ? Object.assign(p, { km: distancia(CASA, p) }) : Object.assign(p, { km: null });
+
   async function cargarDatos() {
-    const [s, e, m, mu] = await Promise.all([cargarJSON('datos/siempre.json'), cargarJSON('datos/eventos.json'), cargarJSON('datos/manual.json'), cargarJSON('datos/municipios.json')]);
+    const [s, e, m, mu, t, de, es] = await Promise.all([
+      cargarJSON('datos/siempre.json'), cargarJSON('datos/eventos.json'), cargarJSON('datos/manual.json'),
+      cargarJSON('datos/municipios.json'), cargarJSON('datos/temporada.json'), cargarJSON('datos/destinos.json'),
+      cargarJSON('datos/escapadas.json')
+    ]);
     estado.pueblos = ((mu && mu.municipios) || []).filter((x) => x.tipo !== 'hamlet');
-    const conDist = (p) => (p.lat != null && p.lon != null) ? Object.assign(p, { km: distancia(CASA, p) }) : Object.assign(p, { km: null });
 
     estado.siempre = ((s && s.planes) || []).concat(((m && m.planes) || []).map((p, i) => Object.assign({
       id: 'manual-p' + i, categoria: 'visitar', tipo: 'Añadido a mano', fuente: 'Añadido a mano', manual: true
@@ -215,91 +299,43 @@
       id: 'manual-e' + i, fuente: 'Añadido a mano'
     }, p, { manual: true }))).filter((ev) => ev.inicio && (ev.fin || ev.inicio).slice(0, 10) >= hoy).map(conDist)
       .sort((a, b) => a.inicio.localeCompare(b.inicio));
-
     estado.especiales = ((e && e.especiales) || []).filter((ev) => ev.inicio && (ev.fin || ev.inicio).slice(0, 10) >= hoy).map(conDist);
-    estado.actualizado = { siempre: s && s.actualizado, hoy: e && e.actualizado };
-    pintarTodo(false);
+    estado.anuales = ((e && e.anuales) || []).map(conDist);
+    estado.temporada = (t && t.temporada) || [];
+    estado.destinos = ((de && de.destinos) || []).map(conDist);
+    estado.escapadas = ((es && es.lugares) || []).map(conDist);
+    estado.actualizado = { siempre: s && s.actualizado, hoy: e && e.actualizado, escapadas: es && es.actualizado, temporada: t && t.actualizado };
+    estado.listo = true;
+    pintar(false);
   }
 
-  // ---------- qué se ve en cada pestaña ----------
+  async function cargarVets() {
+    if (estado.vets) return;
+    const d = await cargarJSON('datos/veterinarios.json');
+    estado.vets = ((d && d.veterinarios) || []).map((v) => Object.assign(v, { km: distancia(CASA, v) })).sort((a, b) => a.km - b.km);
+    estado.vets.actualizado = d && d.actualizado;
+    if (estado.vista === 'perro') pintar(false);
+  }
+
+  // ---------- filtros comunes ----------
   const dentro = (p) => p.km == null || p.km <= estado.km;
+  const cerca = (filtro) => estado.siempre.filter((p) => p.km <= estado.km && filtro(p)).sort((a, b) => a.km - b.km);
+  const temporadaDelMes = (mes, seccion) => estado.temporada.filter((t) => t.meses.includes(mes) && (!seccion || (t.secciones || []).includes(seccion)));
 
   function eventosHoy() {
     const hoy = hoyISO(), fin = finDeFinde();
     const proximos = [], masAdelante = [];
-    estado.eventos.filter(dentro).forEach((ev) => {
-      (ev.inicio.slice(0, 10) <= fin ? proximos : masAdelante).push(ev);
-    });
+    estado.eventos.filter(dentro).forEach((ev) => { (ev.inicio.slice(0, 10) <= fin ? proximos : masAdelante).push(ev); });
     return { proximos, masAdelante, hoy, fin };
   }
 
-  // Planes de "Siempre" que encajan hoy: según el tiempo y si están abiertos
-  function sugerencias(s) {
-    const cerca = estado.siempre.filter((p) => p.km <= estado.km && abiertoAhora(p.horario) !== false);
-    const elegir = (filtro, n) => cerca.filter(filtro).sort((a, b) => a.km - b.km).slice(0, n);
-    const lluvia = s && s.lluvioso;
-    const grupos = lluvia
-      ? [['Con lluvia, bajo techo', elegir((p) => p.categoria === 'museo' || /Cueva|Monasterio|Templo|Mina/.test(p.tipo), 4)]]
-      : [['Para visitar', elegir((p) => p.categoria === 'museo' || ['Castillo', 'Fortaleza', 'Monasterio', 'Yacimiento arqueológico', 'Lugar de interés'].includes(p.tipo), 3)],
-         ['Para andar', elegir((p) => p.categoria === 'ruta' || ['Mirador', 'Cascada', 'Espacio natural', 'Área de picnic'].includes(p.tipo), 3)]];
-    grupos.push(['Para comer', elegir((p) => p.categoria === 'comer' && p.tipo === 'Restaurante', 3)]);
-    return grupos.filter(([, l]) => l.length);
-  }
-
-  function sitiosFoto(consejo) {
-    const cand = estado.siempre.filter((p) => p.km <= estado.km && consejo.tipos.includes(p.tipo));
-    // variedad: uno de cada tipo, lo más cerca posible
-    const vistos = new Set(), out = [];
-    for (const p of cand.sort((a, b) => a.km - b.km)) {
-      if (vistos.has(p.tipo) && out.length < 2) continue;
-      vistos.add(p.tipo); out.push(p);
-      if (out.length >= 3) break;
-    }
-    return out;
-  }
-
-  // ---------- pintar ----------
-  function pintarControles() {
-    document.querySelectorAll('.radios button').forEach((b) => b.classList.toggle('activo', Number(b.dataset.km) === estado.km));
-    document.querySelectorAll('.pestanas button').forEach((b) => {
-      const on = b.dataset.tab === estado.tab;
-      b.classList.toggle('activo', on);
-      b.setAttribute('aria-selected', on);
-    });
-    const f = $('#filtros');
-    if (estado.tab !== 'siempre') { f.innerHTML = ''; return; }
-    const cuentas = { todo: 0 };
-    estado.siempre.forEach((p) => { if (p.km <= estado.km) { cuentas.todo++; cuentas[p.categoria] = (cuentas[p.categoria] || 0) + 1; } });
-    f.innerHTML = Object.keys(NOMBRES_CAT).filter((c) => cuentas[c]).map((c) =>
-      `<button data-cat="${c}" class="${c === estado.cat ? 'activo' : ''}">${NOMBRES_CAT[c]} <span class="cuenta">${cuentas[c]}</span></button>`
-    ).join('');
-  }
-
-  function pintarCuentas() {
-    $('#n-siempre').textContent = estado.siempre.filter((p) => p.km <= estado.km).length || '';
-    $('#n-hoy').textContent = eventosHoy().proximos.length || '';
-  }
-
-  function pintarMapa(puntos) {
-    capa.clearLayers();
-    marcadores.clear();
-    puntos.forEach(({ p, color, sub }) => {
-      if (p.lat == null || marcadores.has(p.id)) return;
-      const m = L.circleMarker([p.lat, p.lon], { radius: 6, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
-      const acc = p.titulo ? accionesEvento(p) : accionesPlan(p);
-      m.bindPopup(`<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ' · ' + fmtKm(p.km) : ''}` +
-        (acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''), { maxWidth: 260 });
-      m.on('click', () => seleccionar(p.id, false));
-      m.addTo(capa);
-      marcadores.set(p.id, m);
-    });
-  }
-
+  // ---------- enlaces y tarjetas ----------
   const enlaceLlegar = (p) => p.lat != null ? `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}` : null;
   const enlace = (url, txt) => `<a href="${esc(url)}" target="_blank" rel="noopener">${txt}</a>`;
   const llamar = (tel, txt) => `<a href="tel:${esc(String(tel).split(/[;,]/)[0].replace(/[^\d+]/g, ''))}">${txt || 'Llamar'}</a>`;
+  const buscarMaps = (q, zoom) => `https://www.google.com/maps/search/${encodeURIComponent(q)}/@${CASA.lat},${CASA.lon},${zoom || 11}z`;
+  const buscarGoogle = (q) => `https://www.google.com/search?q=${encodeURIComponent(q)}`;
 
-  // pueblo más cercano (para que Google Maps encuentre el sitio por su nombre)
   function pueblo(p) {
     if (p.localidad) return p.localidad;
     if (p.municipio) return p.municipio;
@@ -308,7 +344,6 @@
     return mejor && dm < 15 ? mejor.nombre : '';
   }
 
-  // Ficha de Google Maps del sitio: fotos de la gente, reseñas, horario y teléfono (enlace gratuito, sin API)
   function enlaceGoogleMaps(nombre, p) {
     const donde = pueblo(p);
     const q = nombre ? [nombre, donde && !nombre.toLowerCase().includes(donde.toLowerCase()) ? donde : ''].filter(Boolean).join(', ') : `${p.lat},${p.lon}`;
@@ -332,7 +367,7 @@
     if (p.telefono) acc.push(llamar(p.telefono, '📞 Llamar'));
     const wiki = enlaceWikipedia(p); if (wiki) acc.push(enlace(wiki, '📖 Wikipedia'));
     if (p.categoria === 'ruta' || p.tipo === 'Cumbre' || p.tipo === 'Cascada') {
-      acc.push(enlace(`https://www.google.com/search?q=${encodeURIComponent('site:wikiloc.com ' + p.nombre + ' ' + pueblo(p))}`, '🥾 Wikiloc'));
+      acc.push(enlace(buscarGoogle('site:wikiloc.com ' + p.nombre + ' ' + pueblo(p)), '🥾 Wikiloc'));
     }
     if (p.commons) acc.push(enlace(`https://commons.wikimedia.org/wiki/${encodeURIComponent(p.commons.replace(/ /g, '_'))}`, '🖼️ Fotos'));
     return acc;
@@ -346,44 +381,91 @@
     return acc;
   }
 
+  const textoFuente = (p) => urlSegura(p.fuente_url, p.manual) ? enlace(p.fuente_url, esc(p.fuente)) : esc(p.fuente || '');
+
   function tarjetaSiempre(p, extra) {
-    const color = extra && extra.color || COLORES[p.categoria] || COLORES.visitar;
+    extra = extra || {};
+    const color = extra.color || COLORES[p.categoria] || COLORES.visitar;
     const det = [];
-    if (extra && extra.nota) det.push(extra.nota);
+    if (extra.nota) det.push(extra.nota);
     if (p.descripcion) det.push(esc(p.descripcion));
     const ab = abiertoAhora(p.horario);
-    if (p.horario) det.push((ab === true ? '<b class="abierto">Abierto ahora</b> · ' : '') + '🕒 ' + esc(p.horario));
+    if (p.horario) det.push((ab === true ? '<b class="abierto">Abierto ahora</b> · ' : ab === false ? '<b class="cerrado">Cerrado ahora</b> · ' : '') + '🕒 ' + esc(p.horario));
     if (p.cocina) det.push('🍽️ ' + esc(p.cocina.replace(/;/g, ', ').replace(/_/g, ' ')));
     if (p.distancia_ruta) det.push('🥾 ' + esc(p.distancia_ruta) + (/km/i.test(p.distancia_ruta) ? '' : ' km'));
     if (p.altura) det.push('⛰️ ' + esc(p.altura) + ' m');
-    const acc = accionesPlan(p);
+    if (p.perros === 'si') det.push('🐾 Admite perros');
+    else if (p.perros === 'atado') det.push('🐾 Admite perros atados');
+    else if (p.perros === 'no') det.push('🚫 No admite perros');
+    if (p.terraza && p.categoria === 'comer') det.push('☀️ Con terraza');
+    if (p.de_pago === true) det.push('🎟️ De pago');
+    else if (p.de_pago === false) det.push('🆓 Gratis');
     if (p.telefono) det.push('📞 ' + esc(p.telefono.split(/[;,]/)[0]));
-    const fuente = urlSegura(p.fuente_url, p.manual) ? `<a href="${esc(p.fuente_url)}" target="_blank" rel="noopener">${esc(p.fuente)}</a>` : esc(p.fuente || '');
+    const acc = accionesPlan(p);
     return `<article class="plan" data-id="${esc(p.id)}" style="--c:${color}">
-      <div class="fila"><h3>${esc(p.nombre)}</h3><span class="km">${fmtKm(p.km)}</span></div>
+      ${extra.porque ? `<div class="porque">${extra.porque}</div>` : ''}
+      <div class="fila"><h3>${esc(p.nombre)}</h3>${p.km != null ? `<span class="km">${fmtKm(p.km)}</span>` : ''}</div>
       <div class="meta">${esc(p.tipo || '')}${p.localidad ? ' · ' + esc(p.localidad) : ''}</div>
       ${det.length ? `<div class="detalle">${det.join('<br>')}</div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
-      <div class="fuente">Fuente: ${fuente} · verificado ${fechaCorta(p.verificado)}</div>
+      <div class="fuente">Fuente: ${textoFuente(p)} · verificado ${fechaCorta(p.verificado)}</div>
     </article>`;
   }
 
-  function tarjetaEvento(ev, color) {
+  function tarjetaEvento(ev, color, porque) {
     const dia = ev.inicio.slice(0, 10), hoy = hoyISO();
-    const hora = ev.todo_el_dia || ev.inicio.length < 11 ? 'Todo el día' : ev.inicio.slice(11, 16) + (ev.fin && ev.fin.length > 10 && ev.fin.slice(0, 10) === dia ? '–' + ev.fin.slice(11, 16) : '');
-    const varios = ev.fin && ev.fin.slice(0, 10) !== dia ? (dia < hoy ? ` · hasta el ${fechaCorta(ev.fin)}` : ` · hasta el ${fechaCorta(ev.fin)}`) : '';
+    const h = ev.todo_el_dia || ev.inicio.length < 11 ? 'Todo el día' : ev.inicio.slice(11, 16) + (ev.fin && ev.fin.length > 10 && ev.fin.slice(0, 10) === dia ? '–' + ev.fin.slice(11, 16) : '');
+    const varios = ev.fin && ev.fin.slice(0, 10) !== dia ? ` · hasta el ${fechaCorta(ev.fin)}` : '';
     const p = estado.pronostico[dia < hoy ? hoy : dia];
     const pron = p ? `<span class="pron">${p.icono} ${p.min}°/${p.max}°${p.lluvia != null && p.lluvia >= 30 ? ' · 💧' + p.lluvia + '%' : ''}</span>` : '';
     const acc = accionesEvento(ev);
-    const fuente = urlSegura(ev.fuente_url, ev.manual) ? `<a href="${esc(ev.fuente_url)}" target="_blank" rel="noopener">${esc(ev.fuente)}</a>` : esc(ev.fuente || '');
     return `<article class="plan" data-id="${esc(ev.id)}" style="--c:${color || COLORES.evento}">
+      ${porque ? `<div class="porque">${porque}</div>` : ''}
       <div class="fila"><h3>${esc(ev.titulo)}</h3>${ev.km != null ? `<span class="km">${fmtKm(ev.km)}</span>` : ''}</div>
-      <div class="fila"><div class="meta">${color ? esc(nombreDia(dia < hoy ? hoy : dia)) + ' · ' : ''}${esc(hora)}${varios}${ev.municipio ? ' · ' + esc(ev.municipio) : ''}</div>${pron}</div>
+      <div class="fila"><div class="meta">${color ? esc(nombreDia(dia < hoy ? hoy : dia)) + ' · ' : ''}${esc(h)}${varios}${ev.municipio ? ' · ' + esc(ev.municipio) : ''}</div>${pron}</div>
       ${ev.lugar && ev.lugar !== ev.municipio ? `<div class="meta">📍 ${esc(ev.lugar)}</div>` : ''}
       ${ev.descripcion ? `<div class="detalle">${esc(ev.descripcion)}</div>` : ''}
       ${ev.por_que ? `<div class="detalle">✨ <b>${esc(ev.por_que)}</b></div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
-      <div class="fuente">Fuente: ${fuente} · verificado ${fechaCorta(ev.verificado)}</div>
+      <div class="fuente">Fuente: ${textoFuente(ev)} · verificado ${fechaCorta(ev.verificado)}</div>
+    </article>`;
+  }
+
+  // Tarjeta de temporada (sin lugar fijo)
+  function rangoMeses(meses) {
+    if (meses.length === 12) return 'Todo el año';
+    const n = (m) => MESES[m - 1].slice(0, 3);
+    return meses.length === 1 ? MESES[meses[0] - 1] : `${n(meses[0])}–${n(meses[meses.length - 1])}`;
+  }
+  function tarjetaTemporada(t) {
+    const acc = [];
+    if (t.buscar) acc.push(enlace(buscarGoogle(t.buscar + ' ' + new Date().getFullYear()), '🔎 Buscar fechas y sitios'));
+    return `<article class="plan" style="--c:${COLORES.visitar}">
+      <div class="fila"><h3>${esc(t.icono || '')} ${esc(t.titulo)}</h3><span class="pron">${esc(rangoMeses(t.meses))}</span></div>
+      <div class="meta">${esc(t.tipo || '')}</div>
+      <div class="detalle">${esc(t.texto)}${t.consejo ? `<br>💡 ${esc(t.consejo)}` : ''}</div>
+      ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
+      <div class="fuente">Fuente: ${textoFuente(t)} · verificado ${fechaCorta(t.verificado)}</div>
+    </article>`;
+  }
+  function tarjetaAnual(a) {
+    const acc = accionesEvento(a);
+    return `<article class="plan" data-id="${esc(a.id)}" style="--c:${COLORES.evento}">
+      <div class="fila"><h3>🎉 ${esc(a.titulo)}</h3>${a.km != null ? `<span class="km">${fmtKm(a.km)}</span>` : ''}</div>
+      <div class="meta">Cada año en ${esc(a.mes)}${a.municipio ? ' · ' + esc(a.municipio) : ''}${a.proxima_aprox ? ' · próxima hacia el ' + fechaCorta(a.proxima_aprox) : ''}</div>
+      ${a.descripcion ? `<div class="detalle">${esc(a.descripcion)}</div>` : ''}
+      ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
+      <div class="fuente">Fuente: ${textoFuente(a)} · verificado ${fechaCorta(a.verificado)}</div>
+    </article>`;
+  }
+
+  function tarjetaDestino(d) {
+    const acc = [enlace(enlaceGoogleMaps(d.nombre.split(' y ')[0], d), '📍 Google Maps'), enlace(enlaceLlegar(d), '🚗 Cómo llegar')];
+    return `<article class="plan" data-id="${esc(d.id)}" style="--c:${COLORES.especial}">
+      <div class="fila"><h3>${d.pais === 'PT' ? '🇵🇹' : '🇪🇸'} ${esc(d.nombre)}</h3><span class="km">${fmtKm(d.km)}</span></div>
+      <div class="detalle">${esc(d.texto)}</div>
+      <div class="acciones">${acc.join('')}</div>
+      <div class="fuente">Fuente: ${textoFuente(d)} · verificado ${fechaCorta(d.verificado)}</div>
     </article>`;
   }
 
@@ -397,6 +479,129 @@
     return html;
   }
 
+  // Ayuda para pintar un bloque de planes y apuntarlos al mapa
+  function bloque(titulo, lista, puntos, opciones) {
+    opciones = opciones || {};
+    if (!lista.length) return '';
+    lista.forEach((p) => puntos.push({ p, color: opciones.color || COLORES[p.categoria] || COLORES.visitar, sub: p.tipo }));
+    const html = lista.map((p) => tarjetaSiempre(p, opciones)).join('');
+    if (opciones.plegado) return `<details class="despues"><summary>${esc(titulo)} (${lista.length})</summary>${html}</details>`;
+    return (titulo ? `<div class="dia">${esc(titulo)}</div>` : '') + html;
+  }
+
+  // =====================================================================
+  //  ¿QUÉ HAGO AHORA?  3 ideas según la hora, el tiempo, lo abierto y el día
+  // =====================================================================
+  function ideasAhora() {
+    const s = situacionHoy(), ahora = s.ahora, h = ahora.getHours() + ahora.getMinutes() / 60, mes = mesActual();
+    const hoy = hoyISO();
+    const minAtardecer = s.atardecer ? (s.atardecer - ahora) / 60000 : null;
+    const deNoche = s.amanecer && s.atardecer ? (ahora < s.amanecer || ahora > new Date(s.atardecer.getTime() + 40 * 60000)) : (h < 8 || h > 20);
+    const madrugada = h < 6.5;
+    const calor = (s.temp != null && s.temp >= 30) || (s.max != null && s.max >= 33 && h >= 12 && h < 19);
+    const despejado = s.nubesAhora != null ? s.nubesAhora < 35 : true;
+    const rnd = azar(estado.semilla * 7919 + Number(hoy.replace(/-/g, '')));
+    const abiertoOk = (p) => abiertoAhora(p.horario) !== false;
+    const base = estado.siempre.filter((p) => p.km <= Math.max(estado.km, 30) && !estado.vistosAhora.has(p.id));
+    const de = (f) => base.filter((p) => f(p) && abiertoOk(p));
+
+    const fmt = (d) => hora(d);
+    const tipos = [];
+    const add = (clave, peso, lista, porque) => { if (lista.length && peso > 0) tipos.push({ clave, peso: peso + rnd() * 25, lista, porque }); };
+
+    // Eventos de hoy que aún no han pasado
+    const evs = estado.eventos.filter((ev) => {
+      if (!dentro(ev) || estado.vistosAhora.has(ev.id)) return false;
+      const ini = ev.inicio.slice(0, 10), fin = (ev.fin || ev.inicio).slice(0, 10);
+      if (ini > hoy || fin < hoy) return false;
+      if (ev.inicio.length > 10 && ini === hoy) { const hi = +ev.inicio.slice(11, 13) + +ev.inicio.slice(14, 16) / 60; return hi >= h - 1.5; }
+      return true;
+    });
+    add('evento', 120, evs, '📅 Pasa hoy');
+
+    const comerAhora = (h >= 12.5 && h < 16) || (h >= 20 && h < 23.5);
+    const restaurantes = de((p) => p.categoria === 'comer' && /Restaurante|Terraza/.test(p.tipo));
+    add('comer', comerAhora ? 90 : 0, restaurantes.sort((a, b) => (abiertoAhora(b.horario) === true) - (abiertoAhora(a.horario) === true)),
+      h < 17 ? '🍽️ Es hora de comer' : '🍽️ Es hora de cenar');
+    add('cafe', h >= 8 && h < 12 || h >= 16.5 && h < 19.5 ? 35 : 0, de((p) => p.tipo === 'Cafetería'), '☕ Para un café');
+
+    const techo = de((p) => p.categoria === 'museo' || /Cueva|Monasterio|Templo|Mina|Galería/.test(p.tipo));
+    add('techo', !deNoche && (s.lluvioso || calor) ? 95 : !deNoche ? 30 : 0, techo, s.lluvioso ? '☔ Llueve: bajo techo' : calor ? '🌡️ Hace calor: a la sombra' : '🏛️ Para visitar');
+
+    const andar = de((p) => p.categoria === 'ruta' || ['Cascada', 'Espacio natural', 'Cumbre'].includes(p.tipo));
+    const quedaLuz = minAtardecer == null || minAtardecer > 150;
+    add('ruta', !deNoche && !s.lluvioso && !calor && quedaLuz ? (h < 12 ? 75 : 55) : 0, andar, h < 12 ? '🥾 Buena hora para andar' : '🥾 Aún quedan horas de luz');
+
+    const visitar = de((p) => ['Castillo', 'Fortaleza', 'Ruinas', 'Yacimiento arqueológico', 'Monumento', 'Puerta histórica', 'Torre', 'Dolmen', 'Monasterio', 'Palacio'].includes(p.tipo));
+    add('visitar', !deNoche && !s.lluvioso ? 50 : 0, visitar, '🏰 Para ver hoy');
+
+    const miradores = de((p) => ['Mirador', 'Cumbre', 'Castillo'].includes(p.tipo));
+    const nubesOk = s.nubesAtardecer == null || s.nubesAtardecer < 85;
+    add('atardecer', minAtardecer != null && minAtardecer > 0 && minAtardecer < 180 && nubesOk && !s.lluvioso ? 100 : 0, miradores,
+      `🌅 Atardecer a las ${fmt(s.atardecer)}`);
+
+    const agua = de((p) => p.categoria === 'agua' && !/Embalse|Lago|Río/.test(p.tipo));
+    add('agua', !deNoche && mes >= 6 && mes <= 9 && (s.temp == null || s.temp >= 25) ? 95 : 0, agua, '🏊 Día de baño');
+
+    const ilum = iluminacionLuna(ahora).fraccion;
+    const estrellas = de((p) => ['Mirador', 'Cumbre'].includes(p.tipo));
+    add('estrellas', deNoche && despejado && !s.lluvioso && (h >= 19 || h < 5) ? (ilum < 0.5 ? 90 : 45) : 0, estrellas,
+      ilum < 0.5 ? '✨ Noche despejada: a ver estrellas' : '🌕 Noche clara: paseo con luna');
+
+    const bares = de((p) => /Bar|Pub|Terraza/.test(p.tipo));
+    add('bar', deNoche && h >= 19 && h < 24 || (h < 1.5) ? 70 : 0, bares, '🍷 Para tomar algo');
+
+    // De madrugada o muy tarde: ideas para mañana temprano
+    if (madrugada || h >= 23) {
+      add('mananaruta', 60, andar, '🌄 Para mañana temprano');
+      add('mananavisita', 50, visitar, '🌄 Para mañana');
+    }
+    // Siempre algo de reserva
+    add('reserva-visita', 10, visitar.length ? visitar : techo, '🏰 Para ver');
+    add('reserva-comer', 5, de((p) => p.categoria === 'comer'), '🍽️ Para comer o tomar algo');
+
+    tipos.sort((a, b) => b.peso - a.peso);
+    const elegidos = [], usados = new Set();
+    for (const t of tipos) {
+      if (elegidos.length >= 3) break;
+      const grupo = t.clave.split('-')[0];
+      if (usados.has(grupo)) continue;
+      const libres = t.lista.filter((p) => !elegidos.some((e) => e.p.id === p.id));
+      if (!libres.length) continue;
+      // entre los más cercanos, uno al azar (así no siempre sale el mismo)
+      const top = t.clave === 'evento' ? libres.slice(0, 3) : libres.slice(0, 8);
+      const p = top[Math.floor(rnd() * top.length)];
+      elegidos.push({ p, porque: t.porque, clave: t.clave });
+      usados.add(grupo);
+    }
+    return { s, elegidos };
+  }
+
+  function pintarAhora() {
+    const { s, elegidos } = ideasAhora();
+    const puntos = [];
+    const ahora = s.ahora;
+    const dia = ahora.toLocaleDateString('es-ES', { weekday: 'long' });
+    const tiempoTxt = s.temp != null ? ` · ${WMO(estado.tiempo.current.weather_code)[0]} ${Math.round(s.temp)}°` : '';
+    let html = `<p class="nota">Ahora: ${esc(dia)}, ${hora(ahora)}${tiempoTxt}${s.atardecer ? ` · el sol se pone a las ${hora(s.atardecer)}` : ''}</p>`;
+    if (!estado.listo) html += '<p class="vacio">Cargando planes…</p>';
+    else if (!elegidos.length) html += '<p class="vacio">No encuentro nada ahora mismo. Prueba con 50 km o mira Explorar todo.</p>';
+    elegidos.forEach(({ p, porque }, i) => {
+      const color = ['#2f6b3a', '#c8901a', '#2f7fa8'][i];
+      if (p.titulo) { html += tarjetaEvento(p, COLORES.evento, porque); puntos.push({ p, color: COLORES.evento, sub: porque }); }
+      else { html += tarjetaSiempre(p, { porque, color }); puntos.push({ p, color, sub: porque }); }
+    });
+    if (elegidos.length) html += '<button class="otra" id="otra">🔄 Otras 3 ideas</button>';
+    html += '<p class="nota">Las ideas cambian con la hora, el tiempo y lo que está abierto. Si un sitio no tiene horario publicado, llama antes de ir.</p>';
+    $('#lista').innerHTML = html;
+    estado.ultimasIdeas = elegidos.map((e) => e.p.id);
+    estado.ideasCompletas = estado.listo && !!estado.tiempo;
+    return puntos;
+  }
+
+  // =====================================================================
+  //  HOY Y FINDE
+  // =====================================================================
   function pintarHoy() {
     const { proximos, masAdelante, hoy, fin } = eventosHoy();
     const s = situacionHoy();
@@ -410,34 +615,23 @@
     } else {
       html += '<p class="vacio">No hay eventos publicados para estos días. Aquí tienes planes que encajan con hoy 👇</p>';
     }
-
-    // lo excepcional, aunque esté a 100 km
-    const especiales = estado.especiales || [];
-    if (especiales.length) {
+    if (estado.especiales.length) {
       html += '<h2 class="seccion">✨ Merece el viaje</h2><p class="nota">Algo especial a menos de 100 km, aunque quede fuera de tu radio.</p>';
-      html += especiales.map((ev) => tarjetaEvento(ev, COLORES.especial)).join('');
-      especiales.forEach((ev) => puntos.push({ p: ev, color: COLORES.especial, sub: '✨ Merece el viaje · ' + nombreDia(ev.inicio.slice(0, 10) < hoy ? hoy : ev.inicio.slice(0, 10)) }));
+      html += estado.especiales.map((ev) => tarjetaEvento(ev, COLORES.especial)).join('');
+      estado.especiales.forEach((ev) => puntos.push({ p: ev, color: COLORES.especial, sub: '✨ Merece el viaje' }));
     }
+    // De temporada este mes (para que nunca esté vacío)
+    const tem = temporadaDelMes(mesActual()).filter((t) => t.tipo !== 'Perro').slice(0, 3);
+    if (tem.length) html += '<h2 class="seccion">🍂 De temporada</h2>' + tem.map(tarjetaTemporada).join('') + '<a class="mas" href="#temporada" style="text-align:center;text-decoration:none">Ver todo el calendario de temporada</a>';
 
-    // rincón del fotógrafo
-    if (s) {
-      const c = consejoFoto(s);
-      const sitios = sitiosFoto(c);
-      html += `<h2 class="seccion">📷 Fotos hoy</h2><div class="foto"><div>${esc(c.texto)}</div><div class="meta">${esc(c.luz)}</div></div>`;
-      html += sitios.map((p) => tarjetaSiempre(p, { color: COLORES.foto, nota: '📷 <b>Buen sitio para fotos hoy</b>' })).join('');
-      sitios.forEach((p) => puntos.push({ p, color: COLORES.foto, sub: '📷 Fotos hoy · ' + p.tipo }));
+    if (!proximos.length) {
+      const lluvia = s.lluvioso;
+      html += `<h2 class="seccion">Planes para hoy${lluvia ? ' (con lluvia)' : ''}</h2>`;
+      html += lluvia
+        ? bloque('Bajo techo', cerca((p) => (p.categoria === 'museo' || /Cueva|Monasterio|Templo|Mina/.test(p.tipo)) && abiertoAhora(p.horario) !== false).slice(0, 4), puntos)
+        : bloque('Para visitar', cerca((p) => ['Castillo', 'Fortaleza', 'Monasterio', 'Yacimiento arqueológico'].includes(p.tipo)).slice(0, 3), puntos) +
+          bloque('Para andar', cerca((p) => p.categoria === 'ruta' || ['Mirador', 'Cascada'].includes(p.tipo)).slice(0, 3), puntos);
     }
-
-    // planes que encajan hoy
-    const grupos = sugerencias(s);
-    if (grupos.length) {
-      html += `<h2 class="seccion">Planes para hoy${s && s.lluvioso ? ' (con lluvia)' : ''}</h2>`;
-      grupos.forEach(([titulo, lista]) => {
-        html += `<div class="dia">${esc(titulo)}</div>` + lista.map((p) => tarjetaSiempre(p)).join('');
-        lista.forEach((p) => puntos.push({ p, color: COLORES[p.categoria] || COLORES.visitar, sub: p.tipo }));
-      });
-    }
-
     if (masAdelante.length) {
       html += `<details class="despues"><summary>Más adelante (${masAdelante.length})</summary>${listaPorDias(masAdelante, masDias(fin, 1))}</details>`;
     }
@@ -446,55 +640,169 @@
     return puntos;
   }
 
+  // =====================================================================
+  //  EXPLORAR TODO (antes «Siempre»)
+  // =====================================================================
   function pintarSiempre() {
     const lista = estado.siempre.filter((p) => p.km <= estado.km && (estado.cat === 'todo' || p.categoria === estado.cat)).sort((a, b) => a.km - b.km);
     $('#lista').innerHTML = !lista.length
-      ? '<p class="vacio">Cargando planes…</p>'
+      ? `<p class="vacio">${estado.listo ? 'Nada en esta categoría a esta distancia.' : 'Cargando planes…'}</p>`
       : lista.slice(0, estado.mostrados).map((p) => tarjetaSiempre(p)).join('') +
         (lista.length > estado.mostrados ? `<button class="mas" id="mas">Ver más (${lista.length - estado.mostrados})</button>` : '');
     return lista.map((p) => ({ p, color: COLORES[p.categoria] || COLORES.visitar, sub: p.tipo }));
   }
 
-  function pintarPie() {
-    const act = estado.actualizado[estado.tab];
-    $('#pie').innerHTML = (act ? `Datos revisados el ${fechaCorta(act)} · se actualizan cada jueves. ` : '') +
-      (estado.tab === 'siempre' ? 'Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.' : 'Agendas oficiales, prensa y lo que añades tú.') +
-      ' Tiempo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.';
+  // =====================================================================
+  //  MODO FOTÓGRAFO
+  // =====================================================================
+  function orientacionGrados(o) {
+    if (o == null) return null;
+    const txt = String(o).trim().toUpperCase().split(/[-;]/)[0];
+    const card = { N: 0, NNE: 22, NE: 45, ENE: 67, E: 90, ESE: 112, SE: 135, SSE: 157, S: 180, SSW: 202, SW: 225, WSW: 247, W: 270, WNW: 292, NW: 315, NNW: 337, O: 270, SO: 225, NO: 315 };
+    if (txt in card) return card[txt];
+    const n = parseFloat(txt); return isNaN(n) ? null : ((n % 360) + 360) % 360;
   }
 
-  function pintarLista() {
-    const puntos = estado.tab === 'hoy' ? pintarHoy() : pintarSiempre();
-    pintarPie();
+  function nieblaAmanecer(isoDia) {
+    const d = estado.tiempo; if (!d) return null;
+    const am = luzDelDia(isoDia).amanecer; if (!am) return null;
+    const horas = [-1, 0, 1].map((k) => new Date(am.getTime() + k * 3600000));
+    const hum = horas.map((t) => datoHora('relative_humidity_2m', t)).filter((x) => x != null);
+    const viento = horas.map((t) => datoHora('wind_speed_10m', t)).filter((x) => x != null);
+    const codigos = horas.map((t) => datoHora('weather_code', t));
+    const vis = horas.map((t) => datoHora('visibility', t)).filter((x) => x != null);
+    if (!hum.length) return null;
+    const hMax = Math.max(...hum), vMin = Math.min(...viento), visMin = vis.length ? Math.min(...vis) : 99999;
+    let nivel = 'Baja', icono = '🟢';
+    if (codigos.some((c) => c === 45 || c === 48) || visMin < 1000 || (hMax >= 97 && vMin < 7)) { nivel = 'Alta'; icono = '🔴'; }
+    else if (hMax >= 92 && vMin < 10) { nivel = 'Media'; icono = '🟡'; }
+    return { nivel, icono, amanecer: am, humedad: Math.round(hMax), viento: Math.round(vMin) };
+  }
+
+  function nochesEstrellas() {
+    const out = [], hoy = hoyISO();
+    for (let k = 0; k < 7; k++) {
+      const dia = masDias(hoy, k);
+      let oscurasDespejadas = 0, horasVL = [], horasConDato = 0;
+      for (let hh = 21; hh <= 29; hh++) {
+        const t = new Date(dia + 'T00:00:00'); t.setHours(hh, 0, 0, 0);
+        const nubes = datoHora('cloud_cover', t);
+        if (nubes != null) horasConDato++;
+        const oscuro = alturaSol(t) < -18 && (alturaLuna(t) < 0 || iluminacionLuna(t).fraccion < 0.15);
+        if (oscuro && (nubes == null || nubes < 25)) {
+          oscurasDespejadas++;
+          if (alturaViaLactea(t) > 10) horasVL.push(t);
+        }
+      }
+      const il = iluminacionLuna(new Date(dia + 'T23:00:00'));
+      const valor = oscurasDespejadas >= 4 ? ['⭐⭐⭐', 'Muy buena'] : oscurasDespejadas >= 2 ? ['⭐⭐', 'Buena'] : oscurasDespejadas >= 1 ? ['⭐', 'Regular'] : ['—', 'Mala'];
+      out.push({
+        dia, valor, luna: nombreFase(il.fase, il.fraccion), pct: Math.round(il.fraccion * 100), sinDato: horasConDato === 0,
+        vl: horasVL.length ? `${hora(horasVL[0])}–${hora(new Date(horasVL[horasVL.length - 1].getTime() + 3600000))}` : null
+      });
+    }
+    return out;
+  }
+
+  function consejoLuz(s) {
+    if (s.nieblaHoy || (s.lluviaAyer >= 2 && (s.nubesAhora || 0) < 80)) return ['Niebla o humedad tras la lluvia: pueblos y castillos entre brumas y castañares con ambiente.', ['Castillo', 'Mirador', 'Fortaleza', 'Monasterio', 'Cumbre']];
+    if (s.lluvioso) return ['Día de lluvia: reflejos en calles empedradas, fuentes y cascadas con caudal, y retratos con luz suave.', ['Fuente', 'Cascada', 'Puente histórico', 'Molino de agua', 'Monumento']];
+    if (s.nubesAtardecer != null && s.nubesAtardecer >= 20 && s.nubesAtardecer <= 70) return ['Nubes sueltas a la hora de la puesta: buen cielo con color. Busca un mirador al oeste.', ['Mirador', 'Cumbre', 'Castillo']];
+    if (s.nubesAtardecer != null && s.nubesAtardecer > 70) return ['Cielo cubierto: luz suave y sin sombras duras, ideal para bosque, agua y detalles.', ['Cascada', 'Fuente', 'Cueva', 'Puente histórico', 'Ruinas']];
+    return ['Cielo limpio: luz dura a mediodía, mejor en la hora dorada. La Sierra tiene cielos muy oscuros para estrellas.', ['Mirador', 'Cumbre', 'Castillo', 'Ruinas']];
+  }
+
+  function pintarFoto() {
+    const s = situacionHoy(), puntos = [], hoy = hoyISO();
+    const luz = s.luz, il = iluminacionLuna(new Date()), [icoLuna, fase] = nombreFase(il.fase, il.fraccion);
+    const luna = cruces(alturaLuna, hoy, 0.13), lunaMan = cruces(alturaLuna, masDias(hoy, 1), 0.13);
+    const horaLuna = (a, b) => a ? hora(a) : b ? 'mañana ' + hora(b) : '—';
+    const rango = (a) => `${hora(a[0])}–${hora(a[1])}`;
+    let html = '<h2 class="seccion">Luz de hoy</h2><div class="datos-foto">' +
+      `<div class="dato"><small>🌅 Hora dorada</small><b>${rango(luz.doradaTar)}</b><span>Mañana: ${rango(luz.doradaMan)}</span></div>` +
+      `<div class="dato"><small>🌆 Hora azul</small><b>${rango(luz.azulTar)}</b><span>Mañana: ${rango(luz.azulMan)}</span></div>` +
+      `<div class="dato"><small>☀️ Sol</small><b>${hora(luz.amanecer)} · ${hora(luz.atardecer)}</b><span>sale · se pone</span></div>` +
+      `<div class="dato"><small>${icoLuna} Luna</small><b>${esc(fase)} · ${Math.round(il.fraccion * 100)}%</b><span>sale ${horaLuna(luna.sube, lunaMan.sube)} · se pone ${horaLuna(luna.baja, lunaMan.baja)}</span></div>` +
+      '</div>';
+
+    // Niebla al amanecer (mañana, o hoy si aún no ha amanecido)
+    const diaNiebla = luz.amanecer && new Date() < luz.amanecer ? hoy : masDias(hoy, 1);
+    const n = nieblaAmanecer(diaNiebla);
+    if (n) {
+      html += `<div class="aviso${n.nivel === 'Alta' ? ' ok' : ''}">${n.icono} <b>Niebla al amanecer ${diaNiebla === hoy ? 'de hoy' : 'de mañana'}: ${n.nivel}</b>` +
+        `<div class="meta">Amanece a las ${hora(n.amanecer)} · humedad ${n.humedad}% · viento ${n.viento} km/h. Es una estimación para la casa: en el fondo de los valles suele haber más niebla que arriba.</div></div>`;
+    }
+    const [txtLuz, tiposLuz] = consejoLuz(s);
+    html += `<div class="aviso">📷 ${esc(txtLuz)}</div>`;
+
+    // Noches para estrellas
+    const noches = nochesEstrellas();
+    html += '<h2 class="seccion">🌌 Noches para estrellas</h2><p class="nota">Cielo oscuro = sin sol, sin luna (o casi) y con pocas nubes entre las 21:00 y las 5:00.</p><table class="noches">' +
+      noches.map((x) => `<tr><td>${esc(diaSemanaCorto(x.dia))}</td><td>${x.valor[0]} ${esc(x.valor[1])}${x.sinDato ? ' (sin previsión de nubes)' : ''}${x.vl ? `<br><small>🌌 Vía Láctea ${x.vl}</small>` : ''}</td><td>${x.luna[0]} ${x.pct}%</td></tr>`).join('') +
+      '</table>';
+
+    // Miradores por orientación
+    const mir = cerca((p) => p.tipo === 'Mirador');
+    const oeste = [], este = [], otros = [];
+    mir.forEach((p) => {
+      const g = orientacionGrados(p.orientacion);
+      if (g == null) otros.push(p); else if (g >= 200 && g <= 340) oeste.push(p); else if (g >= 20 && g <= 160) este.push(p); else otros.push(p);
+    });
+    html += '<h2 class="seccion">Miradores</h2>';
+    html += bloque('🌇 Para el atardecer (miran al oeste)', oeste.slice(0, 6), puntos, { color: COLORES.foto });
+    html += bloque('🌄 Para el amanecer (miran al este)', este.slice(0, 6), puntos, { color: COLORES.foto });
+    if (!oeste.length && !este.length) html += '<p class="nota">OpenStreetMap aún no indica hacia dónde mira cada mirador de la zona. Mira el mapa: los que dan a valles abiertos al oeste son los mejores para la puesta.</p>';
+    html += bloque('Otros miradores', otros.slice(0, 20), puntos, { color: COLORES.foto, plegado: oeste.length + este.length > 0 });
+
+    // Sitios que encajan con la luz de hoy
+    const sitios = cerca((p) => tiposLuz.includes(p.tipo) && p.tipo !== 'Mirador');
+    const vistos = new Set(), elegidos = [];
+    sitios.forEach((p) => { if (elegidos.length < 4 && !vistos.has(p.tipo)) { vistos.add(p.tipo); elegidos.push(p); } });
+    html += bloque('📷 Encajan con la luz de hoy', elegidos, puntos, { color: COLORES.foto });
+
+    // Temporada de colores y fenómenos
+    const tem = temporadaDelMes(mesActual(), 'foto');
+    if (tem.length) html += '<h2 class="seccion">🍂 Ahora en temporada</h2>' + tem.map(tarjetaTemporada).join('');
+    $('#lista').innerHTML = html;
     return puntos;
   }
 
-  function pintarTodo(ajustar) {
-    estado.mostrados = POR_PAGINA;
-    pintarControles();
-    pintarCuentas();
-    dibujarRadio(ajustar);
-    pintarMapa(pintarLista());
+  // =====================================================================
+  //  TEMPORADA
+  // =====================================================================
+  function pintarTemporada() {
+    const mes = mesActual(), sig = mes % 12 + 1, puntos = [];
+    const anualesMes = (m) => estado.anuales.filter((a) => MESES.indexOf((a.mes || '').toLowerCase()) + 1 === m);
+    const bloqueMes = (m) => {
+      const t = estado.temporada.filter((x) => x.meses.includes(m) && x.meses.length < 12);
+      const a = anualesMes(m);
+      a.forEach((x) => x.lat != null && puntos.push({ p: x, color: COLORES.evento, sub: 'Cada año en ' + x.mes }));
+      return t.map(tarjetaTemporada).join('') + a.map(tarjetaAnual).join('');
+    };
+    let html = `<p class="nota">Lo que pasa cada año en la Sierra, aunque nadie lo publique. Las fechas exactas cambian: usa «Buscar fechas».</p>`;
+    html += `<h2 class="seccion">Ahora, en ${MESES[mes - 1]}</h2>` + (bloqueMes(mes) || '<p class="vacio">Nada especial este mes.</p>');
+    html += `<h2 class="seccion">El mes que viene, ${MESES[sig - 1]}</h2>` + (bloqueMes(sig) || '<p class="vacio">Nada especial.</p>');
+    html += '<h2 class="seccion">Todo el año</h2>';
+    for (let k = 2; k <= 11; k++) {
+      const m = (mes - 1 + k) % 12 + 1;
+      const n = estado.temporada.filter((x) => x.meses.includes(m) && x.meses.length < 12).length + anualesMes(m).length;
+      if (n) html += `<details class="despues"><summary>${MESES[m - 1][0].toUpperCase() + MESES[m - 1].slice(1)} (${n})</summary>${bloqueMes(m)}</details>`;
+    }
+    $('#lista').innerHTML = html;
+    return puntos;
   }
 
-  function seleccionar(id, desdeLista) {
-    document.querySelectorAll('.plan.sel').forEach((e) => e.classList.remove('sel'));
-    let el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`);
-    if (!el && !desdeLista && estado.tab === 'siempre') {
-      const i = estado.siempre.filter((p) => p.km <= estado.km && (estado.cat === 'todo' || p.categoria === estado.cat)).sort((a, b) => a.km - b.km).findIndex((p) => p.id === id);
-      if (i >= 0) { estado.mostrados = i + 20; pintarLista(); el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`); }
-    }
-    if (el) {
-      const det = el.closest('details'); if (det) det.open = true;
-      el.classList.add('sel');
-      if (!desdeLista) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-    const m = marcadores.get(id);
-    if (m && desdeLista) { mapa.setView(m.getLatLng(), Math.max(mapa.getZoom(), 13)); m.openPopup(); }
+  // =====================================================================
+  //  CON PERRO
+  // =====================================================================
+  function avisoCalorPerro(s) {
+    const t = s.max != null ? Math.round(s.max) : null;
+    if (t == null) return '';
+    if (t >= 30) return `<div class="aviso peligro">🌡️ <b>Hoy hasta ${t}°: peligro de golpe de calor.</b><div class="meta">Pasea solo temprano o al anochecer, evita el asfalto (quema las almohadillas), lleva siempre agua y nunca lo dejes en el coche.</div></div>`;
+    if (t >= 25) return `<div class="aviso">🌡️ <b>Hoy hasta ${t}°: calor para tu perro.</b><div class="meta">Rutas con sombra y agua, paseos cortos en las horas centrales y agua a mano.</div></div>`;
+    if (t <= 5) return `<div class="aviso">🥶 <b>Hoy máxima de ${t}°.</b><div class="meta">Los perros pequeños o de pelo corto agradecen abrigo.</div></div>`;
+    return `<div class="aviso ok">🐾 Hoy hasta ${t}°: buen día para salir con tu perro.</div>`;
   }
-
-  // ---------- veterinarios (botón 🐾) ----------
-  const URL_VETS_GOOGLE = `https://www.google.com/maps/search/veterinario/@${CASA.lat},${CASA.lon},11z`;
-  const URL_URG_GOOGLE = `https://www.google.com/maps/search/urgencias+veterinarias+24+horas/@${CASA.lat},${CASA.lon},10z`;
 
   function tarjetaVet(v) {
     const ab = abiertoAhora(v.horario);
@@ -509,7 +817,7 @@
     acc.push(enlace(enlaceLlegar(v), '🚗 Cómo llegar'));
     const web = urlSegura(v.web); if (web) acc.push(enlace(web, '🌐 Web'));
     const etiquetas = (v.urgencias ? '<span class="etiqueta urg">Urgencias</span>' : '') + (v.hospital ? '<span class="etiqueta">Hospital</span>' : '');
-    return `<article class="plan" style="--c:#d23a5a">
+    return `<article class="plan" data-id="${esc(v.id)}" style="--c:#d23a5a">
       <div class="fila"><h3>${esc(v.nombre)}</h3><span class="km">${fmtKm(v.km)}</span></div>
       <div class="meta">${etiquetas}${esc(v.localidad || pueblo(v))}</div>
       ${det.length ? `<div class="detalle">${det.join('<br>')}</div>` : ''}
@@ -518,52 +826,326 @@
     </article>`;
   }
 
-  async function abrirVets() {
-    const dlg = $('#vets');
-    if (!estado.vets) {
-      const d = await cargarJSON('datos/veterinarios.json');
-      estado.vets = ((d && d.veterinarios) || []).map((v) => Object.assign(v, { km: distancia(CASA, v) })).sort((a, b) => a.km - b.km);
-      estado.vets.actualizado = d && d.actualizado;
+  function pintarPerro() {
+    const s = situacionHoy(), puntos = [];
+    let html = avisoCalorPerro(s);
+    temporadaDelMes(mesActual(), 'perro').filter((t) => t.tipo === 'Perro').forEach((t) => {
+      html += `<div class="aviso${t.id === 't-procesionaria' ? ' peligro' : ''}">${esc(t.icono)} <b>${esc(t.titulo)}</b><div class="meta">${esc(t.texto)} ${esc(t.consejo || '')}</div></div>`;
+    });
+
+    const admiten = cerca((p) => p.perros === 'si' || p.perros === 'atado');
+    html += '<h2 class="seccion">Admiten perros</h2>';
+    html += admiten.length ? bloque('', admiten.slice(0, 25), puntos, { color: COLORES.perro })
+      : '<p class="nota">Todavía hay pocos sitios marcados como «admite perros» en OpenStreetMap por aquí.</p>';
+    html += `<div class="acciones grande">${enlace(buscarMaps('restaurantes que admiten perros'), '🔎 Restaurantes que admiten perros (Google Maps)')}</div>`;
+
+    const terrazas = cerca((p) => p.categoria === 'comer' && p.terraza && !p.perros);
+    html += bloque('☀️ Terrazas (pregunta si admiten perros)', terrazas.slice(0, 12), puntos, { plegado: true });
+
+    const conAgua = cerca((p) => p.categoria === 'ruta' || ['Cascada', 'Espacio natural', 'Zona de baño', 'Playa fluvial', 'Río'].includes(p.tipo));
+    html += bloque('🥾 Rutas y sitios con agua para pasear', conAgua.slice(0, 10), puntos);
+    html += '<p class="nota">En espacios naturales y con ganado, lleva al perro atado. Recoge siempre sus cacas.</p>';
+
+    // Veterinarios
+    html += '<h2 class="seccion">🩺 Veterinarios</h2>';
+    html += `<div class="acciones grande">${enlace(buscarMaps('urgencias veterinarias 24 horas', 10), '🚨 Urgencias 24 h en Google Maps')}${enlace(buscarMaps('veterinario'), '🔎 Veterinarios en Google Maps')}</div>`;
+    if (!estado.vets) { cargarVets(); html += '<p class="vacio">Cargando veterinarios…</p>'; }
+    else {
+      const urg = estado.vets.filter((v) => v.urgencias || v.hospital).slice(0, 6);
+      const cercanos = estado.vets.filter((v) => !urg.includes(v)).slice(0, 8);
+      html += '<p class="nota">Llama siempre antes de ir: horarios y teléfonos vienen de OpenStreetMap y pueden no estar al día.</p>';
+      if (urg.length) html += '<div class="dia">Urgencias y hospitales</div>' + urg.map(tarjetaVet).join('');
+      if (cercanos.length) html += '<div class="dia">Los más cercanos a la casa</div>' + cercanos.map(tarjetaVet).join('');
+      urg.concat(cercanos).forEach((v) => puntos.push({ p: v, color: '#d23a5a', sub: 'Veterinario' }));
     }
-    const lista = estado.vets;
-    const urg = lista.filter((v) => v.urgencias || v.hospital);
-    const cerca = lista.slice(0, 15);
-    let html = `<p class="nota">Llama siempre antes de ir: horarios y teléfonos vienen de OpenStreetMap y pueden no estar al día.</p>
-      <div class="acciones grande">${enlace(URL_VETS_GOOGLE, '🔎 Veterinarios en Google Maps')}${enlace(URL_URG_GOOGLE, '🚨 Urgencias 24 h en Google Maps')}</div>`;
-    if (!lista.length) html += '<p class="vacio">La lista de veterinarios estará aquí tras la próxima actualización de datos. Mientras, usa los botones de Google Maps.</p>';
-    if (urg.length) html += '<div class="dia">Urgencias y hospitales</div>' + urg.slice(0, 8).map(tarjetaVet).join('');
-    if (cerca.length) html += '<div class="dia">Los más cercanos a la casa</div>' + cerca.filter((v) => !urg.slice(0, 8).includes(v)).map(tarjetaVet).join('');
-    if (lista.actualizado) html += `<p class="fuente">Lista revisada el ${fechaCorta(lista.actualizado)} · se actualiza cada jueves.</p>`;
-    $('#vets-lista').innerHTML = html;
-    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    $('#lista').innerHTML = html;
+    return puntos;
   }
-  $('#btn-vets').addEventListener('click', abrirVets);
-  $('#vets-cerrar').addEventListener('click', () => { const d = $('#vets'); if (d.close) d.close(); else d.removeAttribute('open'); });
-  $('#vets').addEventListener('click', (e) => { if (e.target.id === 'vets' && e.target.close) e.target.close(); });
+
+  // =====================================================================
+  //  AGUA Y BAÑO
+  // =====================================================================
+  function pintarAgua() {
+    const s = situacionHoy(), mes = mesActual(), puntos = [];
+    const enTemporada = mes >= 6 && mes <= 9;
+    let html = enTemporada
+      ? `<div class="aviso ok">🏊 <b>Temporada de baño</b> (junio a septiembre)${s.max != null ? ` · hoy hasta ${Math.round(s.max)}°` : ''}.<div class="meta">Comprueba en cada sitio si el baño está permitido: algunos embalses son de agua de boca.</div></div>`
+      : `<div class="aviso">💧 <b>Fuera de temporada de baño</b> (es de junio a septiembre). Ahora el agua está fría: son buenos sitios para pasear, comer en el campo y hacer fotos.</div>`;
+    temporadaDelMes(mes, 'agua').filter((t) => t.id !== 't-bano').forEach((t) => { html += `<div class="aviso">${esc(t.icono)} <b>${esc(t.titulo)}.</b> ${esc(t.texto)}</div>`; });
+
+    html += bloque('🏖️ Zonas de baño y playas fluviales', cerca((p) => ['Zona de baño', 'Playa fluvial'].includes(p.tipo)), puntos);
+    html += bloque('🏊 Piscinas', cerca((p) => p.tipo === 'Piscina'), puntos);
+    html += bloque('🌊 Embalses, lagos y ríos', cerca((p) => ['Embalse', 'Lago', 'Río'].includes(p.tipo)).slice(0, 20), puntos);
+    html += bloque('💦 Cascadas', cerca((p) => p.tipo === 'Cascada'), puntos, { color: COLORES.agua });
+    html += bloque('⛲ Fuentes y manantiales', cerca((p) => p.tipo === 'Fuente'), puntos, { color: COLORES.agua, plegado: true });
+    if (!puntos.length) html += `<p class="vacio">${estado.listo ? 'Los sitios de agua llegarán con la próxima actualización de datos.' : 'Cargando…'}</p>`;
+    html += `<div class="acciones grande">${enlace(buscarMaps('piscina natural'), '🔎 Piscinas naturales en Google Maps')}${enlace(buscarMaps('piscina municipal'), '🔎 Piscinas municipales en Google Maps')}</div>`;
+    $('#lista').innerHTML = html;
+    return puntos;
+  }
+
+  // =====================================================================
+  //  COMIDA DE VERDAD
+  // =====================================================================
+  const GRUPOS_PRODUCTOR = {
+    todo: ['Todo', () => true],
+    jamon: ['Jamón e ibéricos', (p) => /Jamones|Carnicería|chacinas/i.test(p.tipo)],
+    queso: ['Queso', (p) => /Queser/i.test(p.tipo)],
+    miel: ['Miel', (p) => /Miel|Apicultor/i.test(p.tipo)],
+    otros: ['Otros', (p) => !/Jamones|Carnicería|Queser|Miel|Apicultor/i.test(p.tipo)]
+  };
+
+  function pintarComida() {
+    const puntos = [], mes = mesActual();
+    let html = '';
+    const platos = temporadaDelMes(mes, 'comida');
+    if (platos.length) {
+      html += '<h2 class="seccion">🥘 De temporada ahora</h2>';
+      html += platos.map((t) => `<div class="aviso">${esc(t.icono)} <b>${esc(t.titulo)}</b><div class="meta">${esc(t.texto)}</div>` +
+        (t.buscar ? `<div class="acciones">${enlace(buscarMaps(t.buscar.replace(/ (Sierra de Aracena|Huelva.*|Jabugo)$/i, '')), '📍 Dónde, en Google Maps')}${enlace(buscarGoogle(t.buscar), '🔎 Buscar')}</div>` : '') + '</div>').join('');
+      html += '<p class="nota">No sabemos qué tiene hoy cada restaurante: busca o llama antes.</p>';
+    }
+    const productores = cerca((p) => p.categoria === 'productor');
+    const g = GRUPOS_PRODUCTOR[estado.cat] ? estado.cat : 'todo';
+    const lista = productores.filter(GRUPOS_PRODUCTOR[g][1]);
+    html += '<h2 class="seccion">🧀 Productores y venta directa</h2>';
+    html += lista.length ? bloque('', lista.slice(0, 40), puntos)
+      : `<p class="nota">${estado.listo ? 'Aún hay pocos productores en OpenStreetMap con este filtro. Prueba en Google Maps:' : 'Cargando…'}</p>`;
+    html += `<div class="acciones grande">${enlace(buscarMaps('secadero de jamones'), '🍖 Secaderos de jamón')}${enlace(buscarMaps('quesería artesanal'), '🧀 Queserías')}${enlace(buscarMaps('miel artesana'), '🍯 Miel')}</div>`;
+
+    const rest = cerca((p) => p.categoria === 'comer' && p.tipo === 'Restaurante');
+    const abiertos = rest.filter((p) => abiertoAhora(p.horario) === true);
+    html += bloque('🍽️ Restaurantes abiertos ahora', abiertos.slice(0, 8), puntos);
+    html += bloque('🍽️ Restaurantes más cerca de la casa', rest.filter((p) => !abiertos.includes(p)).slice(0, 15), puntos, { plegado: true });
+    $('#lista').innerHTML = html;
+    return puntos;
+  }
+
+  // =====================================================================
+  //  PORTUGAL Y ESCAPADAS
+  // =====================================================================
+  function tarjetaEscapada(p) { return tarjetaSiempre(p, { color: COLORES.especial }); }
+
+  function pintarEscapadas() {
+    const puntos = [];
+    let html = '';
+    if (estado.especiales.length) {
+      html += '<h2 class="seccion">✨ Algo gordo estos días</h2>' + estado.especiales.map((ev) => tarjetaEvento(ev, COLORES.especial)).join('');
+      estado.especiales.forEach((ev) => puntos.push({ p: ev, color: COLORES.especial, sub: '✨ Merece el viaje' }));
+    }
+    const sec = estado.sub === 'es' ? 'ES' : 'PT';
+    const dest = estado.destinos.filter((d) => d.pais === sec).sort((a, b) => a.km - b.km);
+    const osm = estado.escapadas.filter((x) => x.pais === sec).sort((a, b) => a.km - b.km);
+    if (sec === 'PT') html += '<div class="aviso">⏰ En Portugal es <b>una hora menos</b> que en España. La frontera está a unos 30 km de la casa.</div>';
+    else html += '<p class="nota">Lo que queda a más de 50 km pero merece un día entero.</p>';
+    html += dest.map(tarjetaDestino).join('');
+    dest.forEach((d) => puntos.push({ p: d, color: COLORES.especial, sub: d.pais === 'PT' ? '🇵🇹 Portugal' : 'Escapada' }));
+    if (osm.length) {
+      html += `<details class="despues"${dest.length ? '' : ' open'}><summary>Más sitios en ${sec === 'PT' ? 'Portugal' : 'España'} (${osm.length})</summary>${osm.slice(0, 80).map(tarjetaEscapada).join('')}</details>`;
+      osm.slice(0, 80).forEach((p) => puntos.push({ p, color: '#9b7bc4', sub: p.tipo }));
+    } else if (estado.listo) {
+      html += '<p class="nota">Más sitios llegarán con la próxima actualización de datos del jueves.</p>';
+    }
+    $('#lista').innerHTML = html;
+    return puntos;
+  }
+
+  // =====================================================================
+  //  INICIO: todo de un vistazo
+  // =====================================================================
+  function pistaInicio(clave) {
+    const s = situacionHoy(), mes = mesActual();
+    switch (clave) {
+      case 'hoy': {
+        const n = eventosHoy().proximos.length;
+        return n ? `${n} ${n === 1 ? 'evento' : 'eventos'} hasta el domingo` : 'Eventos, fiestas y lo especial';
+      }
+      case 'siempre': return `${estado.siempre.filter((p) => p.km <= estado.km).length || '…'} sitios: visitar, rutas, comer`;
+      case 'foto': {
+        const il = iluminacionLuna(new Date());
+        return `Hora dorada ${hora(s.luz.doradaTar[0])} · ${nombreFase(il.fase, il.fraccion)[0]} luna ${Math.round(il.fraccion * 100)}%`;
+      }
+      case 'temporada': {
+        const t = temporadaDelMes(mes).filter((x) => x.meses.length < 12 && x.tipo !== 'Perro').slice(0, 3);
+        return t.length ? t.map((x) => x.icono + ' ' + x.titulo.split(/[:(]/)[0].trim()).join(' · ') : 'Lo que pasa cada año';
+      }
+      case 'perro': {
+        if (s.max != null && s.max >= 28) return `🌡️ Ojo, ${Math.round(s.max)}° hoy · sitios y veterinarios`;
+        if (mes <= 4) return '🐛 Ojo a la procesionaria · sitios y veterinarios';
+        return 'Sitios que admiten perros y veterinarios';
+      }
+      case 'agua': return mes >= 6 && mes <= 9 ? 'Temporada de baño · ríos, charcos y piscinas' : 'Ríos, cascadas y embalses · baño en verano';
+      case 'comida': {
+        const t = temporadaDelMes(mes, 'comida').filter((x) => x.meses.length < 12)[0];
+        return (t ? t.icono + ' ' + t.titulo.split(/[:(]/)[0].trim() + ' · ' : '') + 'jamón, queso y miel de aquí';
+      }
+      case 'escapadas': return 'Barrancos, Serpa, Mértola… y algo gordo más lejos';
+      default: return '';
+    }
+  }
+
+  function pintarInicio() {
+    const s = situacionHoy(), ahora = new Date();
+    const dia = ahora.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+    const tarjetas = Object.keys(VISTAS).filter((k) => k !== 'ahora').map((k) => {
+      const v = VISTAS[k];
+      return `<a class="tarjeta-sec" href="#${k}" style="--c:${v.color}"><span class="ico">${v.icono}</span><span class="txt"><b>${esc(v.titulo)}</b><small>${esc(pistaInicio(k))}</small></span><span class="flecha">›</span></a>`;
+    }).join('');
+    $('#inicio').innerHTML = `<div class="inicio-in">
+      <p class="saludo">${esc(dia[0].toUpperCase() + dia.slice(1))}${s.atardecer ? ` · 🌅 ${hora(s.atardecer)}` : ''}</p>
+      <a class="boton-ahora" href="#ahora"><span class="ico">⚡</span><span><b>¿Qué hago ahora?</b><small>3 ideas para este momento, según la hora, el tiempo y lo que está abierto</small></span></a>
+      <div class="rejilla">${tarjetas}</div>
+      <a class="anadir" href="${URL_ANADIR}" target="_blank" rel="noopener">＋ Añadir un plan que he visto</a>
+      <p class="pie-inicio">Planes a 30, 40 y 50 km de ${esc(CASA.nombre)} (Almonaster la Real).<br>${estado.actualizado.siempre ? `Datos revisados el ${fechaCorta(estado.actualizado.siempre)} · se actualizan cada jueves.` : ''}</p>
+    </div>`;
+  }
+
+  // =====================================================================
+  //  NAVEGACIÓN Y PINTADO
+  // =====================================================================
+  const PINTORES = {
+    ahora: pintarAhora, hoy: pintarHoy, siempre: pintarSiempre, foto: pintarFoto, temporada: pintarTemporada,
+    perro: pintarPerro, agua: pintarAgua, comida: pintarComida, escapadas: pintarEscapadas
+  };
+
+  function pintarControles() {
+    document.querySelectorAll('.radios button').forEach((b) => b.classList.toggle('activo', Number(b.dataset.km) === estado.km));
+    document.querySelectorAll('.barra a').forEach((a) => a.classList.toggle('activo', a.dataset.ir === estado.vista));
+    document.body.classList.toggle('sin-radio', ['escapadas', 'temporada'].includes(estado.vista));
+    const f = $('#filtros'), sp = $('#subpestanas');
+    sp.innerHTML = estado.vista === 'escapadas'
+      ? ['pt', 'es'].map((k) => `<button role="tab" data-sub="${k}" class="${(estado.sub || 'pt') === k ? 'activo' : ''}">${k === 'pt' ? '🇵🇹 Portugal' : '🇪🇸 Más lejos en España'}</button>`).join('')
+      : '';
+    if (estado.vista === 'siempre') {
+      const cuentas = { todo: 0 };
+      estado.siempre.forEach((p) => { if (p.km <= estado.km) { cuentas.todo++; cuentas[p.categoria] = (cuentas[p.categoria] || 0) + 1; } });
+      f.innerHTML = Object.keys(NOMBRES_CAT).filter((c) => cuentas[c]).map((c) =>
+        `<button data-cat="${c}" class="${c === estado.cat ? 'activo' : ''}">${NOMBRES_CAT[c]} <span class="cuenta">${cuentas[c]}</span></button>`).join('');
+    } else if (estado.vista === 'comida') {
+      const prod = estado.siempre.filter((p) => p.km <= estado.km && p.categoria === 'productor');
+      f.innerHTML = prod.length ? Object.keys(GRUPOS_PRODUCTOR).map((g) => {
+        const n = prod.filter(GRUPOS_PRODUCTOR[g][1]).length;
+        return n ? `<button data-cat="${g}" class="${g === (GRUPOS_PRODUCTOR[estado.cat] ? estado.cat : 'todo') ? 'activo' : ''}">${GRUPOS_PRODUCTOR[g][0]} <span class="cuenta">${n}</span></button>` : '';
+      }).join('') : '';
+    } else f.innerHTML = '';
+  }
+
+  function pintarMapa(puntos) {
+    capa.clearLayers();
+    marcadores.clear();
+    puntos.forEach(({ p, color, sub }) => {
+      if (p.lat == null || marcadores.has(p.id)) return;
+      const m = L.circleMarker([p.lat, p.lon], { radius: 7, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
+      const acc = p.titulo ? accionesEvento(p) : accionesPlan(p);
+      m.bindPopup(`<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ' · ' + fmtKm(p.km) : ''}` +
+        (acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''), { maxWidth: 260 });
+      m.on('click', () => seleccionar(p.id, false));
+      m.addTo(capa);
+      marcadores.set(p.id, m);
+    });
+  }
+
+  function pintarPie() {
+    const v = estado.vista;
+    const act = v === 'hoy' ? estado.actualizado.hoy : v === 'escapadas' ? estado.actualizado.escapadas : v === 'temporada' ? estado.actualizado.temporada : estado.actualizado.siempre;
+    const src = v === 'hoy' ? 'Agendas oficiales, prensa y lo que añades tú.'
+      : v === 'temporada' ? 'Calendario tradicional y Andalucía Turismo.'
+      : v === 'foto' ? 'Sol y luna calculados en tu móvil. Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.'
+      : 'Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.';
+    $('#lista').insertAdjacentHTML('beforeend', '<footer class="pie">' + (act ? `Datos revisados el ${fechaCorta(act)} · se actualizan cada jueves. ` : '') + src +
+      ' Tiempo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.</footer>');
+  }
+
+  // Pinta la vista actual. ajustar = recolocar el mapa.
+  function pintar(ajustar) {
+    pintarControles();
+    if (estado.vista === 'inicio') { pintarInicio(); return; }
+    // en «¿Qué hago ahora?» no cambiamos las ideas solo porque lleguen datos nuevos… salvo si aún no había ninguna
+    if (!ajustar && estado.vista === 'ahora' && estado.ultimasIdeas && estado.ultimasIdeas.length && estado.ideasCompletas) {
+      return;
+    }
+    estado.mostrados = estado.mostrados || POR_PAGINA;
+    const puntos = PINTORES[estado.vista]();
+    pintarPie();
+    dibujarRadio(ajustar, puntos);
+    pintarMapa(puntos);
+  }
+
+  function irA(vista, desdeHash) {
+    if (!VISTAS[vista]) vista = 'inicio';
+    const cambia = vista !== estado.vista;
+    estado.vista = vista;
+    if (cambia) { estado.cat = 'todo'; estado.mostrados = POR_PAGINA; estado.ultimasIdeas = null; }
+    document.body.classList.toggle('en-inicio', vista === 'inicio');
+    $('#inicio').hidden = vista !== 'inicio';
+    $('#seccion').hidden = vista === 'inicio';
+    if (vista !== 'inicio') {
+      prepararMapa();
+      $('#titulo-seccion').textContent = VISTAS[vista].icono + ' ' + VISTAS[vista].titulo;
+      $('#lista').scrollTop = 0;
+    } else $('#inicio').scrollTop = 0;
+    pintar(true);
+    if (!desdeHash) {
+      const h = vista === 'inicio' ? '' : '#' + vista;
+      if (location.hash !== h) history.pushState(null, '', h || location.pathname);
+    }
+  }
+
+  function seleccionar(id, desdeLista) {
+    document.querySelectorAll('.plan.sel').forEach((e) => e.classList.remove('sel'));
+    let el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`);
+    if (!el && !desdeLista && estado.vista === 'siempre') {
+      const i = estado.siempre.filter((p) => p.km <= estado.km && (estado.cat === 'todo' || p.categoria === estado.cat)).sort((a, b) => a.km - b.km).findIndex((p) => p.id === id);
+      if (i >= 0) { estado.mostrados = i + 20; pintarSiempre(); el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`); }
+    }
+    if (el) {
+      const det = el.closest('details'); if (det) det.open = true;
+      el.classList.add('sel');
+      if (!desdeLista) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    const m = marcadores.get(id);
+    if (m && desdeLista) { mapa.setView(m.getLatLng(), Math.max(mapa.getZoom(), 13)); m.openPopup(); }
+  }
 
   // ---------- eventos de la interfaz ----------
+  window.addEventListener('hashchange', () => irA(location.hash.slice(1) || 'inicio', true));
+  window.addEventListener('popstate', () => irA(location.hash.slice(1) || 'inicio', true));
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    e.preventDefault();
+    const destino = a.getAttribute('href').slice(1) || 'inicio';
+    if (destino === 'ahora' && estado.vista === 'ahora') { estado.semilla++; estado.ultimasIdeas = null; }
+    irA(destino);
+  });
   document.querySelector('.radios').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
-    estado.km = Number(b.dataset.km); guardar('km', estado.km); pintarTodo(true);
+    estado.km = Number(b.dataset.km); guardar('km', estado.km); estado.ultimasIdeas = null; pintar(true);
   });
-  document.querySelector('.pestanas').addEventListener('click', (e) => {
+  $('#subpestanas').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
-    estado.tab = b.dataset.tab; guardar('tab', estado.tab); $('#lista').scrollTop = 0; pintarTodo(true);
+    estado.sub = b.dataset.sub; $('#lista').scrollTop = 0; pintar(true);
   });
   $('#filtros').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
-    estado.cat = b.dataset.cat; $('#lista').scrollTop = 0; pintarTodo(false);
+    estado.cat = b.dataset.cat; $('#lista').scrollTop = 0; pintar(false);
   });
   $('#lista').addEventListener('click', (e) => {
     if (e.target.closest('a, summary')) return;
     if (e.target.id === 'mas') {
       estado.mostrados += POR_PAGINA;
-      const y = $('#lista').scrollTop; pintarMapa(pintarLista()); $('#lista').scrollTop = y; return;
+      const y = $('#lista').scrollTop; pintarMapa(pintarSiempre()); pintarPie(); $('#lista').scrollTop = y; return;
     }
-    const t = e.target.closest('.plan'); if (t) seleccionar(t.dataset.id, true);
+    if (e.target.id === 'otra') {
+      (estado.ultimasIdeas || []).forEach((id) => estado.vistosAhora.add(id));
+      estado.semilla++; estado.ultimasIdeas = null; $('#lista').scrollTop = 0;
+      pintar(true);
+      return;
+    }
+    const t = e.target.closest('.plan'); if (t && t.dataset.id) seleccionar(t.dataset.id, true);
   });
 
-  pintarTodo(true);
+  irA(location.hash.slice(1) || 'inicio', true);
   cargarDatos();
   cargarTiempo();
 
