@@ -842,7 +842,7 @@
     const terrazas = cerca((p) => p.categoria === 'comer' && p.terraza && !p.perros);
     html += bloque('☀️ Terrazas (pregunta si admiten perros)', terrazas.slice(0, 12), puntos, { plegado: true });
 
-    const conAgua = cerca((p) => p.categoria === 'ruta' || ['Cascada', 'Espacio natural', 'Zona de baño', 'Playa fluvial', 'Río'].includes(p.tipo));
+    const conAgua = cerca((p) => p.categoria === 'ruta' || ['Cascada', 'Espacio natural', 'Zona de baño', 'Playa fluvial', 'Playa', 'Río'].includes(p.tipo));
     html += bloque('🥾 Rutas y sitios con agua para pasear', conAgua.slice(0, 10), puntos);
     html += '<p class="nota">En espacios naturales y con ganado, lleva al perro atado. Recoge siempre sus cacas.</p>';
 
@@ -873,7 +873,7 @@
       : `<div class="aviso">💧 <b>Fuera de temporada de baño</b> (es de junio a septiembre). Ahora el agua está fría: son buenos sitios para pasear, comer en el campo y hacer fotos.</div>`;
     temporadaDelMes(mes, 'agua').filter((t) => t.id !== 't-bano').forEach((t) => { html += `<div class="aviso">${esc(t.icono)} <b>${esc(t.titulo)}.</b> ${esc(t.texto)}</div>`; });
 
-    html += bloque('🏖️ Zonas de baño y playas fluviales', cerca((p) => ['Zona de baño', 'Playa fluvial'].includes(p.tipo)), puntos);
+    html += bloque('🏖️ Zonas de baño y playas fluviales', cerca((p) => ['Zona de baño', 'Playa fluvial', 'Playa'].includes(p.tipo)), puntos);
     html += bloque('🏊 Piscinas', cerca((p) => p.tipo === 'Piscina'), puntos);
     html += bloque('🌊 Embalses, lagos y ríos', cerca((p) => ['Embalse', 'Lago', 'Río'].includes(p.tipo)).slice(0, 20), puntos);
     html += bloque('💦 Cascadas', cerca((p) => p.tipo === 'Cascada'), puntos, { color: COLORES.agua });

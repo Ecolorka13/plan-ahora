@@ -106,7 +106,7 @@ def tipo_legible(t):
         ("route", "hiking"): "Ruta de senderismo", ("route", "foot"): "Ruta a pie",
         ("route", "bicycle"): "Ruta en bici", ("route", "mtb"): "Ruta en bici de montaña",
         ("leisure", "bathing_place"): "Zona de baño", ("leisure", "swimming_pool"): "Piscina",
-        ("natural", "beach"): "Playa fluvial",
+        ("natural", "beach"): "Playa",
         ("shop", "cheese"): "Quesería", ("shop", "butcher"): "Carnicería y chacinas",
         ("shop", "deli"): "Productos de la tierra", ("shop", "farm"): "Venta directa en granja",
         ("shop", "honey"): "Miel", ("shop", "wine"): "Vinos",
