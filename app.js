@@ -17,6 +17,8 @@
     cat: 'todo',
     siempre: [],
     eventos: [],
+    pueblos: [],       // municipios con nombre, para buscar en Google Maps
+    vets: null,        // veterinarios.json
     actualizado: {},
     tiempo: null,      // datos de Open-Meteo
     pronostico: {},    // fecha -> {icono, max, min, lluvia}
@@ -200,7 +202,8 @@
 
   // ---------- datos ----------
   async function cargarDatos() {
-    const [s, e, m] = await Promise.all([cargarJSON('datos/siempre.json'), cargarJSON('datos/eventos.json'), cargarJSON('datos/manual.json')]);
+    const [s, e, m, mu] = await Promise.all([cargarJSON('datos/siempre.json'), cargarJSON('datos/eventos.json'), cargarJSON('datos/manual.json'), cargarJSON('datos/municipios.json')]);
+    estado.pueblos = ((mu && mu.municipios) || []).filter((x) => x.tipo !== 'hamlet');
     const conDist = (p) => (p.lat != null && p.lon != null) ? Object.assign(p, { km: distancia(CASA, p) }) : Object.assign(p, { km: null });
 
     estado.siempre = ((s && s.planes) || []).concat(((m && m.planes) || []).map((p, i) => Object.assign({
@@ -283,7 +286,9 @@
     puntos.forEach(({ p, color, sub }) => {
       if (p.lat == null || marcadores.has(p.id)) return;
       const m = L.circleMarker([p.lat, p.lon], { radius: 6, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
-      m.bindPopup(`<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ' · ' + fmtKm(p.km) : ''}`);
+      const acc = p.titulo ? accionesEvento(p) : accionesPlan(p);
+      m.bindPopup(`<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ' · ' + fmtKm(p.km) : ''}` +
+        (acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''), { maxWidth: 260 });
       m.on('click', () => seleccionar(p.id, false));
       m.addTo(capa);
       marcadores.set(p.id, m);
@@ -291,6 +296,55 @@
   }
 
   const enlaceLlegar = (p) => p.lat != null ? `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}` : null;
+  const enlace = (url, txt) => `<a href="${esc(url)}" target="_blank" rel="noopener">${txt}</a>`;
+  const llamar = (tel, txt) => `<a href="tel:${esc(String(tel).split(/[;,]/)[0].replace(/[^\d+]/g, ''))}">${txt || 'Llamar'}</a>`;
+
+  // pueblo más cercano (para que Google Maps encuentre el sitio por su nombre)
+  function pueblo(p) {
+    if (p.localidad) return p.localidad;
+    if (p.municipio) return p.municipio;
+    let mejor = null, dm = Infinity;
+    estado.pueblos.forEach((x) => { const d = distancia(x, p); if (d < dm) { dm = d; mejor = x; } });
+    return mejor && dm < 15 ? mejor.nombre : '';
+  }
+
+  // Ficha de Google Maps del sitio: fotos de la gente, reseñas, horario y teléfono (enlace gratuito, sin API)
+  function enlaceGoogleMaps(nombre, p) {
+    const donde = pueblo(p);
+    const q = nombre ? [nombre, donde && !nombre.toLowerCase().includes(donde.toLowerCase()) ? donde : ''].filter(Boolean).join(', ') : `${p.lat},${p.lon}`;
+    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+  }
+
+  function enlaceWikipedia(p) {
+    if (p.wikipedia) {
+      const [lang, t] = p.wikipedia.includes(':') ? p.wikipedia.split(/:(.+)/) : ['es', p.wikipedia];
+      return `https://${encodeURIComponent(lang)}.wikipedia.org/wiki/${encodeURIComponent(t)}`;
+    }
+    if (/^Q\d+$/.test(p.wikidata || '')) return `https://www.wikidata.org/wiki/Special:GoToLinkedPage/eswiki/${p.wikidata}`;
+    return null;
+  }
+
+  function accionesPlan(p) {
+    const acc = [];
+    if (p.lat != null) acc.push(enlace(enlaceGoogleMaps(p.nombre, p), '📍 Google Maps'));
+    const ll = enlaceLlegar(p); if (ll) acc.push(enlace(ll, '🚗 Cómo llegar'));
+    const web = urlSegura(p.web || (p.manual && p.url), p.manual); if (web) acc.push(enlace(web, '🌐 Web'));
+    if (p.telefono) acc.push(llamar(p.telefono, '📞 Llamar'));
+    const wiki = enlaceWikipedia(p); if (wiki) acc.push(enlace(wiki, '📖 Wikipedia'));
+    if (p.categoria === 'ruta' || p.tipo === 'Cumbre' || p.tipo === 'Cascada') {
+      acc.push(enlace(`https://www.google.com/search?q=${encodeURIComponent('site:wikiloc.com ' + p.nombre + ' ' + pueblo(p))}`, '🥾 Wikiloc'));
+    }
+    if (p.commons) acc.push(enlace(`https://commons.wikimedia.org/wiki/${encodeURIComponent(p.commons.replace(/ /g, '_'))}`, '🖼️ Fotos'));
+    return acc;
+  }
+
+  function accionesEvento(ev) {
+    const acc = [];
+    if (ev.lat != null) acc.push(enlace(enlaceGoogleMaps(ev.lugar && ev.lugar !== ev.municipio ? ev.lugar : '', ev), '📍 Google Maps'));
+    const ll = enlaceLlegar(ev); if (ll) acc.push(enlace(ll, '🚗 Cómo llegar'));
+    const u = urlSegura(ev.url, ev.manual); if (u) acc.push(enlace(u, '🌐 Más información'));
+    return acc;
+  }
 
   function tarjetaSiempre(p, extra) {
     const color = extra && extra.color || COLORES[p.categoria] || COLORES.visitar;
@@ -302,11 +356,8 @@
     if (p.cocina) det.push('🍽️ ' + esc(p.cocina.replace(/;/g, ', ').replace(/_/g, ' ')));
     if (p.distancia_ruta) det.push('🥾 ' + esc(p.distancia_ruta) + (/km/i.test(p.distancia_ruta) ? '' : ' km'));
     if (p.altura) det.push('⛰️ ' + esc(p.altura) + ' m');
-    const acc = [];
-    const ll = enlaceLlegar(p); if (ll) acc.push(`<a href="${ll}" target="_blank" rel="noopener">Cómo llegar</a>`);
-    const web = urlSegura(p.web || (p.manual && p.url)); if (web) acc.push(`<a href="${esc(web)}" target="_blank" rel="noopener">Web</a>`);
-    if (p.telefono) acc.push(`<a href="tel:${esc(p.telefono.split(/[;,]/)[0].replace(/\s/g, ''))}">Llamar</a>`);
-    if (p.wikipedia) { const [lang, t] = p.wikipedia.includes(':') ? p.wikipedia.split(/:(.+)/) : ['es', p.wikipedia]; acc.push(`<a href="https://${esc(lang)}.wikipedia.org/wiki/${encodeURIComponent(t)}" target="_blank" rel="noopener">Wikipedia</a>`); }
+    const acc = accionesPlan(p);
+    if (p.telefono) det.push('📞 ' + esc(p.telefono.split(/[;,]/)[0]));
     const fuente = urlSegura(p.fuente_url, p.manual) ? `<a href="${esc(p.fuente_url)}" target="_blank" rel="noopener">${esc(p.fuente)}</a>` : esc(p.fuente || '');
     return `<article class="plan" data-id="${esc(p.id)}" style="--c:${color}">
       <div class="fila"><h3>${esc(p.nombre)}</h3><span class="km">${fmtKm(p.km)}</span></div>
@@ -323,9 +374,7 @@
     const varios = ev.fin && ev.fin.slice(0, 10) !== dia ? (dia < hoy ? ` · hasta el ${fechaCorta(ev.fin)}` : ` · hasta el ${fechaCorta(ev.fin)}`) : '';
     const p = estado.pronostico[dia < hoy ? hoy : dia];
     const pron = p ? `<span class="pron">${p.icono} ${p.min}°/${p.max}°${p.lluvia != null && p.lluvia >= 30 ? ' · 💧' + p.lluvia + '%' : ''}</span>` : '';
-    const acc = [];
-    const ll = enlaceLlegar(ev); if (ll) acc.push(`<a href="${ll}" target="_blank" rel="noopener">Cómo llegar</a>`);
-    const u = urlSegura(ev.url, ev.manual); if (u) acc.push(`<a href="${esc(u)}" target="_blank" rel="noopener">Más información</a>`);
+    const acc = accionesEvento(ev);
     const fuente = urlSegura(ev.fuente_url, ev.manual) ? `<a href="${esc(ev.fuente_url)}" target="_blank" rel="noopener">${esc(ev.fuente)}</a>` : esc(ev.fuente || '');
     return `<article class="plan" data-id="${esc(ev.id)}" style="--c:${color || COLORES.evento}">
       <div class="fila"><h3>${esc(ev.titulo)}</h3>${ev.km != null ? `<span class="km">${fmtKm(ev.km)}</span>` : ''}</div>
@@ -442,6 +491,55 @@
     const m = marcadores.get(id);
     if (m && desdeLista) { mapa.setView(m.getLatLng(), Math.max(mapa.getZoom(), 13)); m.openPopup(); }
   }
+
+  // ---------- veterinarios (botón 🐾) ----------
+  const URL_VETS_GOOGLE = `https://www.google.com/maps/search/veterinario/@${CASA.lat},${CASA.lon},11z`;
+  const URL_URG_GOOGLE = `https://www.google.com/maps/search/urgencias+veterinarias+24+horas/@${CASA.lat},${CASA.lon},10z`;
+
+  function tarjetaVet(v) {
+    const ab = abiertoAhora(v.horario);
+    const det = [];
+    if (v.direccion) det.push('📍 ' + esc(v.direccion));
+    if (v.horario) det.push((ab === true ? '<b class="abierto">Abierto ahora</b> · ' : ab === false ? '<b class="cerrado">Cerrado ahora</b> · ' : '') + '🕒 ' + esc(v.horario));
+    if (v.telefono) det.push('📞 ' + esc(v.telefono.split(/[;,]/)[0]));
+    const acc = [];
+    if (v.telefono_urgencias) acc.push(llamar(v.telefono_urgencias, '🚨 Urgencias'));
+    if (v.telefono) acc.push(llamar(v.telefono, '📞 Llamar'));
+    acc.push(enlace(enlaceGoogleMaps(v.nombre, v), '📍 Google Maps'));
+    acc.push(enlace(enlaceLlegar(v), '🚗 Cómo llegar'));
+    const web = urlSegura(v.web); if (web) acc.push(enlace(web, '🌐 Web'));
+    const etiquetas = (v.urgencias ? '<span class="etiqueta urg">Urgencias</span>' : '') + (v.hospital ? '<span class="etiqueta">Hospital</span>' : '');
+    return `<article class="plan" style="--c:#d23a5a">
+      <div class="fila"><h3>${esc(v.nombre)}</h3><span class="km">${fmtKm(v.km)}</span></div>
+      <div class="meta">${etiquetas}${esc(v.localidad || pueblo(v))}</div>
+      ${det.length ? `<div class="detalle">${det.join('<br>')}</div>` : ''}
+      <div class="acciones">${acc.join('')}</div>
+      <div class="fuente">Fuente: ${enlace(v.fuente_url, 'OpenStreetMap')} · verificado ${fechaCorta(v.verificado)}</div>
+    </article>`;
+  }
+
+  async function abrirVets() {
+    const dlg = $('#vets');
+    if (!estado.vets) {
+      const d = await cargarJSON('datos/veterinarios.json');
+      estado.vets = ((d && d.veterinarios) || []).map((v) => Object.assign(v, { km: distancia(CASA, v) })).sort((a, b) => a.km - b.km);
+      estado.vets.actualizado = d && d.actualizado;
+    }
+    const lista = estado.vets;
+    const urg = lista.filter((v) => v.urgencias || v.hospital);
+    const cerca = lista.slice(0, 15);
+    let html = `<p class="nota">Llama siempre antes de ir: horarios y teléfonos vienen de OpenStreetMap y pueden no estar al día.</p>
+      <div class="acciones grande">${enlace(URL_VETS_GOOGLE, '🔎 Veterinarios en Google Maps')}${enlace(URL_URG_GOOGLE, '🚨 Urgencias 24 h en Google Maps')}</div>`;
+    if (!lista.length) html += '<p class="vacio">La lista de veterinarios estará aquí tras la próxima actualización de datos. Mientras, usa los botones de Google Maps.</p>';
+    if (urg.length) html += '<div class="dia">Urgencias y hospitales</div>' + urg.slice(0, 8).map(tarjetaVet).join('');
+    if (cerca.length) html += '<div class="dia">Los más cercanos a la casa</div>' + cerca.filter((v) => !urg.slice(0, 8).includes(v)).map(tarjetaVet).join('');
+    if (lista.actualizado) html += `<p class="fuente">Lista revisada el ${fechaCorta(lista.actualizado)} · se actualiza cada jueves.</p>`;
+    $('#vets-lista').innerHTML = html;
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+  }
+  $('#btn-vets').addEventListener('click', abrirVets);
+  $('#vets-cerrar').addEventListener('click', () => { const d = $('#vets'); if (d.close) d.close(); else d.removeAttribute('open'); });
+  $('#vets').addEventListener('click', (e) => { if (e.target.id === 'vets' && e.target.close) e.target.close(); });
 
   // ---------- eventos de la interfaz ----------
   document.querySelector('.radios').addEventListener('click', (e) => {
