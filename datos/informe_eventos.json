@@ -59,7 +59,7 @@
      "url": "https://vivirediciones.es/feed/",
      "ok": true,
      "noticias": 10,
-     "de_la_zona": 0
+     "de_la_zona": 2
     }
    ],
    "eventos": 0,
@@ -749,7 +749,7 @@
     {
      "url": "https://valverdedelcamino.es/",
      "ok": false,
-     "error": "<urlopen error [Errno 111] Connection refused>"
+     "error": "<urlopen error [Errno 104] Connection reset by peer>"
     }
    ],
    "eventos": 0,
