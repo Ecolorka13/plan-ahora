@@ -901,8 +901,8 @@
     const platos = temporadaDelMes(mes, 'comida');
     if (platos.length) {
       html += '<h2 class="seccion">🥘 De temporada ahora</h2>';
-      html += platos.map((t) => `<div class="aviso">${esc(t.icono)} <b>${esc(t.titulo)}</b><div class="meta">${esc(t.texto)}</div>` +
-        (t.buscar ? `<div class="acciones">${enlace(buscarMaps(t.buscar.replace(/ (Sierra de Aracena|Huelva.*|Jabugo)$/i, '')), '📍 Dónde, en Google Maps')}${enlace(buscarGoogle(t.buscar), '🔎 Buscar')}</div>` : '') + '</div>').join('');
+      html += platos.map((t) => `<div class="plato"><b>${esc(t.icono)} ${esc(t.titulo)}</b><span class="acciones">` +
+        (t.maps ? enlace(buscarMaps(t.maps), '📍 Dónde') : '') + (t.buscar ? enlace(buscarGoogle(t.buscar), '🔎 Buscar') : '') + '</span></div>').join('');
       html += '<p class="nota">No sabemos qué tiene hoy cada restaurante: busca o llama antes.</p>';
     }
     const productores = cerca((p) => p.categoria === 'productor');
