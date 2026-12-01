@@ -2,7 +2,7 @@ name: Actualizar planes
 
 on:
   schedule:
-    - cron: "0 5 * * 4"   # jueves por la mañana (05:00 UTC)
+    - cron: "0 5 * * 4"   # jueves por la mañana (05:00 UTC = 6:00 en invierno, 7:00 en verano en España)
   workflow_dispatch:       # botón manual en la pestaña Actions
     inputs:
       solo_siempre:
@@ -36,12 +36,14 @@ jobs:
       - name: Capa Siempre (OpenStreetMap)
         run: python scripts/siempre.py
 
-      - name: Capa Eventos (agendas oficiales)
+      - name: Capa Eventos (agendas oficiales + Gemini)
         if: ${{ !inputs.solo_siempre }}
+        continue-on-error: true   # si falla, se guardan los datos de Siempre y se conservan los eventos anteriores
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_FICHAS_ANDALUCIA: "900"
-        run: python scripts/eventos.py
+        run: |
+          python scripts/eventos.py || git checkout -- datos/eventos.json datos/informe_eventos.json
 
       - name: Guardar datos
         run: |

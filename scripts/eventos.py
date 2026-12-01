@@ -843,6 +843,26 @@ def main():
         especiales.append(ev)
 
     anterior = leer_json("eventos.json", {}) or {}
+
+    def vigente(e):
+        return (e.get("fin") or e["inicio"])[:10] >= fecha
+
+    # Si una fuente ha fallado entera esta semana (p. ej. Gemini sin cupo o caído), se conservan
+    # sus eventos de la semana anterior que aún no han pasado, en vez de perderlos.
+    caidas = [n["nombre"] for n, _ in resultados
+              if not n.get("eventos") and n.get("intentos") and not any(i.get("ok") for i in n["intentos"])]
+    if eventos and caidas:
+        ids = {e["id"] for e in eventos}
+        rescatados = [e for e in anterior.get("eventos", [])
+                      if e["id"] not in ids and e.get("lat") and vigente(e)
+                      and any(e.get("fuente", "").startswith(c) for c in caidas)]
+        if rescatados:
+            eventos = sorted(eventos + rescatados, key=lambda e: e["inicio"])
+            print(f"Aviso: fallaron {', '.join(caidas)}; mantengo {len(rescatados)} eventos suyos anteriores.",
+                  file=sys.stderr)
+    if not especiales and not nota_esp.get("eventos") and not any(i.get("ok") for i in nota_esp["intentos"]):
+        especiales = [e for e in anterior.get("especiales", []) if vigente(e)]
+
     if not eventos and anterior.get("eventos"):
         # si todo falla, conservar los eventos aún vigentes de la semana anterior
         eventos = [e for e in anterior["eventos"] if e.get("lat") and (e.get("fin") or e["inicio"])[:10] >= fecha]
