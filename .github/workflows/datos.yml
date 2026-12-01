@@ -9,6 +9,10 @@ on:
         description: "Solo la capa Siempre (OpenStreetMap), sin eventos"
         type: boolean
         default: false
+      prueba_gemini:
+        description: "Solo probar Gemini (1-2 min, no guarda nada)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -33,11 +37,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Probar Gemini
+        if: ${{ inputs.prueba_gemini }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/eventos.py --prueba-gemini
+
       - name: Capa Siempre (OpenStreetMap)
+        if: ${{ !inputs.prueba_gemini }}
         run: python scripts/siempre.py
 
       - name: Capa Eventos (agendas oficiales + Gemini)
-        if: ${{ !inputs.solo_siempre }}
+        if: ${{ !inputs.solo_siempre && !inputs.prueba_gemini }}
         timeout-minutes: 75
         continue-on-error: true   # si falla, se guardan los datos de Siempre y se conservan los eventos anteriores
         env:
@@ -47,6 +58,7 @@ jobs:
           python scripts/eventos.py || git checkout -- datos/eventos.json datos/informe_eventos.json
 
       - name: Guardar datos
+        if: ${{ !inputs.prueba_gemini }}
         run: |
           git config user.name "plan-ahora-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
