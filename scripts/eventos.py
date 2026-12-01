@@ -358,7 +358,7 @@ def post_gemini(cuerpo, buscar, timeout=120):
                     break  # 404, 400, 403, cupo diario agotado...: siguiente modelo
             print(f"Aviso Gemini ({'con' if buscar else 'sin'} búsqueda): {ultimo}", file=sys.stderr)
             MODELO_OK[buscar] += 1
-    if buscar and ultimo and "quota" in ultimo:
+    if buscar and (not ultimo or "quota" in ultimo):
         raise RuntimeError("la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave")
     raise RuntimeError(ultimo or "ningún modelo de Gemini disponible")
 
