@@ -407,21 +407,29 @@ def llamar_gemini(instruccion, buscar=False):
 
 
 def prueba_gemini():
-    """Prueba rápida (1-2 min): una pregunta con búsqueda de Google a cada modelo, sin guardar nada."""
+    """Prueba rápida: una pregunta a cada modelo, con y sin búsqueda de Google, sin guardar nada."""
+    global MODELOS
     if not GEMINI_KEY:
         print("Falta el secreto GEMINI_API_KEY")
         return 1
+    todos, bien = MODELOS, 0
     pregunta = (f"Hoy es {HOY.isoformat()}. Busca en Internet un evento con fecha en Aracena (Huelva) "
                 f"entre {HOY.isoformat()} y {(HOY + timedelta(days=30)).isoformat()}. " + INSTRUCCION_EVENTOS)
-    bien = 0
-    for i, m in enumerate(MODELOS):
-        MODELO_OK[True] = i
-        try:
-            texto, paginas = llamar_gemini(pregunta, buscar=True)
-            print(f"OK  {m}: {len(json_de_texto(texto))} eventos, {len(paginas)} páginas consultadas")
-            bien += 1
-        except Exception as e:  # noqa: BLE001
-            print(f"MAL {m}: {str(e)[:300]}")
+    for m in todos:
+        MODELOS = [m]
+        for buscar in (False, True):
+            MODELO_OK[buscar] = 0
+            try:
+                if buscar:
+                    texto, paginas = llamar_gemini(pregunta, buscar=True)
+                    print(f"OK  {m} con búsqueda: {len(json_de_texto(texto))} eventos, {len(paginas)} páginas")
+                else:
+                    llamar_gemini('Responde solo con JSON: {"ok": true}')
+                    print(f"OK  {m} sin búsqueda")
+                bien += 1
+            except Exception as e:  # noqa: BLE001
+                print(f"MAL {m} {'con' if buscar else 'sin'} búsqueda: {str(e)[len(m) + 2:][:200]}")
+    MODELOS = todos
     return 0 if bien else 1
 
 
