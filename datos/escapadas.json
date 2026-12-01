@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "radio_km": 110,
  "fuente": "OpenStreetMap (Overpass API) · © colaboradores de OpenStreetMap, ODbL",
  "lugares": [
@@ -17,7 +17,7 @@
    "wikidata": "Q10348816",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/15647585",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w372747012",
@@ -31,7 +31,7 @@
    "wikidata": "Q17117712",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/372747012",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1218959431",
@@ -46,7 +46,7 @@
    "wikidata": "Q10333642",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1218959431",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3994226715",
@@ -60,7 +60,7 @@
    "wikidata": "Q66813139",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3994226715",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4682191461",
@@ -75,7 +75,7 @@
    "wikidata": "Q729136",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4682191461",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n5714952449",
@@ -91,7 +91,7 @@
    "wikidata": "Q128590724",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/5714952449",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n778634855",
@@ -105,7 +105,7 @@
    "wikidata": "Q56149388",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/778634855",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n1038409007",
@@ -122,7 +122,7 @@
    "wikidata": "Q1605678",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1038409007",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n5709437851",
@@ -137,7 +137,7 @@
    "wikidata": "Q18222503",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/5709437851",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w563455888",
@@ -152,7 +152,7 @@
    "wikidata": "Q28045091",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/563455888",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w417076052",
@@ -166,7 +166,7 @@
    "wikidata": "Q43136417",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/417076052",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w226155853",
@@ -182,7 +182,7 @@
    "wikidata": "Q97628159",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/226155853",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w677846302",
@@ -197,7 +197,7 @@
    "wikidata": "Q5812504",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/677846302",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w610870587",
@@ -212,7 +212,7 @@
    "wikidata": "Q28662833",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/610870587",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w985288691",
@@ -226,7 +226,7 @@
    "wikidata": "Q10315569",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/985288691",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w382313909",
@@ -241,7 +241,7 @@
    "wikidata": "Q10351498",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/382313909",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w984690081",
@@ -249,13 +249,13 @@
    "pais": "PT",
    "categoria": "visitar",
    "tipo": "Monasterio",
-   "lat": 38.137529,
-   "lon": -7.451153,
+   "lat": 38.137532,
+   "lon": -7.451131,
    "km_casa": 63.0,
    "wikidata": "Q66813136",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/984690081",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3995964212",
@@ -269,7 +269,7 @@
    "wikidata": "Q76953374",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3995964212",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n12953463323",
@@ -284,7 +284,7 @@
    "wikidata": "Q10332755",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12953463323",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w289768199",
@@ -298,7 +298,7 @@
    "wikidata": "Q74473976",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/289768199",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w489778509",
@@ -314,7 +314,7 @@
    "wikidata": "Q5049799",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/489778509",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1348254275",
@@ -328,7 +328,7 @@
    "wikidata": "Q92967424",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1348254275",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r11092216",
@@ -344,7 +344,7 @@
    "wikidata": "Q17117437",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/11092216",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w790441135",
@@ -358,7 +358,7 @@
    "wikidata": "Q66813147",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/790441135",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w996224957",
@@ -372,7 +372,7 @@
    "wikidata": "Q74474546",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/996224957",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n13092048253",
@@ -386,7 +386,7 @@
    "wikidata": "Q66813135",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/13092048253",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n2423895586",
@@ -403,7 +403,7 @@
    "wikidata": "Q6034418",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2423895586",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w221972344",
@@ -417,7 +417,7 @@
    "wikidata": "Q6079477",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/221972344",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w221972345",
@@ -431,7 +431,7 @@
    "wikidata": "Q6079568",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/221972345",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r20420547",
@@ -447,7 +447,7 @@
    "localidad": "Zafra",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/20420547",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w661881662",
@@ -462,7 +462,7 @@
    "wikidata": "Q5912809",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/661881662",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w297540513",
@@ -476,7 +476,7 @@
    "wikidata": "Q48867626",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/297540513",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3349576571",
@@ -490,7 +490,7 @@
    "wikidata": "Q50689380",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3349576571",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4807730833",
@@ -504,20 +504,20 @@
    "wikidata": "Q66813141",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4807730833",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
-   "id": "esc-n12015870479",
+   "id": "esc-w1296742383",
    "nombre": "Praia Fluvial do Lago",
    "pais": "PT",
    "categoria": "agua",
    "tipo": "Playa",
-   "lat": 38.201773,
-   "lon": -7.484895,
+   "lat": 38.201512,
+   "lon": -7.485427,
    "km_casa": 68.9,
    "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/12015870479",
-   "verificado": "2026-11-30"
+   "fuente_url": "https://www.openstreetmap.org/way/1296742383",
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r7555314",
@@ -531,7 +531,7 @@
    "wikidata": "Q5754440",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/7555314",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w409118453",
@@ -549,7 +549,7 @@
    "localidad": "Moguer",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/409118453",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w672531449",
@@ -557,14 +557,14 @@
    "pais": "PT",
    "categoria": "museo",
    "tipo": "Museo",
-   "lat": 37.943639,
-   "lon": -7.595546,
+   "lat": 37.943638,
+   "lon": -7.59555,
    "km_casa": 70.2,
    "web": "https://www.cm-serpa.pt/artigos.asp?id=1001",
    "wikidata": "Q120453918",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/672531449",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w672531451",
@@ -578,7 +578,7 @@
    "wikidata": "Q96976199",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/672531451",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w672531448",
@@ -594,7 +594,7 @@
    "wikidata": "Q120455647",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/672531448",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w401691824",
@@ -608,7 +608,7 @@
    "wikidata": "Q66813148",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/401691824",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r6023325",
@@ -624,7 +624,7 @@
    "wikidata": "Q1518830",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6023325",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w127559832",
@@ -638,7 +638,7 @@
    "wikidata": "Q98502343",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/127559832",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w151468492",
@@ -653,7 +653,7 @@
    "wikidata": "Q18342108",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/151468492",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w704946071",
@@ -666,7 +666,7 @@
    "km_casa": 71.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/704946071",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w814630621",
@@ -682,7 +682,7 @@
    "wikidata": "Q5049802",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/814630621",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1379142015",
@@ -690,12 +690,13 @@
    "pais": "PT",
    "categoria": "agua",
    "tipo": "Playa",
-   "lat": 38.213668,
-   "lon": -7.521169,
+   "lat": 38.213697,
+   "lon": -7.521284,
    "km_casa": 72.3,
+   "web": "https://www.cm-portel.pt/locais/praia-fluvial-de-alqueva/",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1379142015",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n12617834009",
@@ -710,7 +711,7 @@
    "wikidata": "Q97652175",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12617834009",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w235657364",
@@ -725,7 +726,7 @@
    "wikidata": "Q5757578",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/235657364",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n11253933532",
@@ -740,7 +741,7 @@
    "wikidata": "Q43163734",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/11253933532",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w753737981",
@@ -755,7 +756,7 @@
    "wikidata": "Q6025790",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/753737981",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n6121154705",
@@ -770,7 +771,7 @@
    "wikidata": "Q56317831",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6121154705",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3352130974",
@@ -784,7 +785,7 @@
    "wikidata": "Q6034594",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3352130974",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n9459010926",
@@ -799,7 +800,7 @@
    "wikidata": "Q28049994",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9459010926",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w43201800",
@@ -814,7 +815,7 @@
    "wikidata": "Q6025796",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/43201800",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w507483452",
@@ -827,7 +828,7 @@
    "km_casa": 74.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/507483452",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n2428327202",
@@ -843,7 +844,7 @@
    "localidad": "Palos de la Frontera",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2428327202",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n2428325945",
@@ -859,7 +860,7 @@
    "localidad": "Palos de la Frontera",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2428325945",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n13022692235",
@@ -874,7 +875,7 @@
    "wikidata": "Q18482124",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/13022692235",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w492293471",
@@ -889,7 +890,7 @@
    "wikidata": "Q5050362",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/492293471",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w51367220",
@@ -904,7 +905,7 @@
    "wikidata": "Q5757800",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/51367220",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w340247876",
@@ -919,7 +920,7 @@
    "wikidata": "Q5050360",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/340247876",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w78417257",
@@ -933,7 +934,7 @@
    "horario": "24/7",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/78417257",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w507482882",
@@ -946,7 +947,7 @@
    "km_casa": 76.5,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/507482882",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w617153549",
@@ -961,7 +962,7 @@
    "wikidata": "Q5757485",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/617153549",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w169851964",
@@ -976,7 +977,7 @@
    "wikidata": "Q501355",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/169851964",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w169851965",
@@ -991,7 +992,7 @@
    "wikidata": "Q501652",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/169851965",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w169851971",
@@ -1008,7 +1009,7 @@
    "wikidata": "Q7990668",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/169851971",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w236173719",
@@ -1022,7 +1023,7 @@
    "wikidata": "Q43136402",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/236173719",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3999426652",
@@ -1036,7 +1037,7 @@
    "wikidata": "Q143123",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3999426652",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w990841799",
@@ -1049,7 +1050,7 @@
    "km_casa": 78.7,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/990841799",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3995964203",
@@ -1063,7 +1064,7 @@
    "wikidata": "Q66813797",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3995964203",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w135069846",
@@ -1078,7 +1079,7 @@
    "wikidata": "Q5049794",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/135069846",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w397982232",
@@ -1093,7 +1094,7 @@
    "wikidata": "Q1140864",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/397982232",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r4574570",
@@ -1104,13 +1105,13 @@
    "lat": 37.68738,
    "lon": -7.661496,
    "km_casa": 79.6,
-   "web": "https://www.icnf.pt/conservacao/parques/parquenaturaldovaledoguadianaooo",
+   "web": "https://www.icnf.pt/conservacao/rnapareasprotegidas/parquesnaturais/pnvaledoguadiana",
    "horario": "24/7",
    "wikipedia": "pt:Parque Natural do Vale do Guadiana",
    "wikidata": "Q145359",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/4574570",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r18618013",
@@ -1123,7 +1124,7 @@
    "km_casa": 79.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/18618013",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w844349684",
@@ -1140,7 +1141,7 @@
    "wikidata": "Q6016816",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/844349684",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n9271928533",
@@ -1155,7 +1156,7 @@
    "wikidata": "Q28502395",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9271928533",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n11212202884",
@@ -1168,7 +1169,7 @@
    "km_casa": 80.2,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/11212202884",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w180825630",
@@ -1183,7 +1184,7 @@
    "wikidata": "Q5493494",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/180825630",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1156218337",
@@ -1196,7 +1197,7 @@
    "km_casa": 80.2,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1156218337",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1257163940",
@@ -1209,7 +1210,7 @@
    "km_casa": 80.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1257163940",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n12069396668",
@@ -1223,7 +1224,7 @@
    "wikidata": "Q22969953",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12069396668",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w291395791",
@@ -1239,7 +1240,7 @@
    "wikidata": "Q10391475",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/291395791",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1156218338",
@@ -1252,7 +1253,7 @@
    "km_casa": 80.5,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1156218338",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4804706164",
@@ -1266,7 +1267,7 @@
    "wikidata": "Q9648920",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4804706164",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3994189752",
@@ -1280,7 +1281,7 @@
    "wikidata": "Q28962474",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3994189752",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3999426622",
@@ -1295,7 +1296,7 @@
    "wikidata": "Q1920530",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3999426622",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4014330880",
@@ -1311,7 +1312,7 @@
    "wikidata": "Q51076282",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4014330880",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r10673280",
@@ -1325,7 +1326,21 @@
    "wikidata": "Q28962474",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/10673280",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
+  },
+  {
+   "id": "esc-n14145505145",
+   "nombre": "Ermida de São Brás",
+   "pais": "PT",
+   "categoria": "visitar",
+   "tipo": "Yacimiento arqueológico",
+   "lat": 37.664209,
+   "lon": -7.667935,
+   "km_casa": 80.9,
+   "wikidata": "Q137402340",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/14145505145",
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w889930861",
@@ -1338,7 +1353,7 @@
    "km_casa": 81.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/889930861",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w434354673",
@@ -1353,7 +1368,7 @@
    "wikidata": "Q11951065",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/434354673",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w764519660",
@@ -1366,7 +1381,7 @@
    "km_casa": 81.2,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/764519660",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w300295792",
@@ -1384,7 +1399,7 @@
    "localidad": "Punta Umbría",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/300295792",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w434354674",
@@ -1399,7 +1414,7 @@
    "wikidata": "Q53588187",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/434354674",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w457219903",
@@ -1412,7 +1427,22 @@
    "km_casa": 81.5,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/457219903",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
+  },
+  {
+   "id": "esc-r6013141",
+   "nombre": "Castelo de Mértola",
+   "pais": "PT",
+   "categoria": "visitar",
+   "tipo": "Castillo",
+   "lat": 37.637436,
+   "lon": -7.664111,
+   "km_casa": 81.6,
+   "wikipedia": "pt:Castelo de Mértola",
+   "wikidata": "Q5049803",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/6013141",
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w302604663",
@@ -1426,7 +1456,7 @@
    "wikidata": "Q97639477",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/302604663",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n10211537030",
@@ -1441,36 +1471,7 @@
    "wikidata": "Q5049755",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/10211537030",
-   "verificado": "2026-11-30"
-  },
-  {
-   "id": "esc-w297538986",
-   "nombre": "Castelo de Mértola",
-   "pais": "PT",
-   "categoria": "visitar",
-   "tipo": "Castillo",
-   "lat": 37.638039,
-   "lon": -7.66452,
-   "km_casa": 81.7,
-   "wikidata": "Q5049803",
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/way/297538986",
-   "verificado": "2026-11-30"
-  },
-  {
-   "id": "esc-r6023261",
-   "nombre": "Torre do Rio",
-   "pais": "PT",
-   "categoria": "visitar",
-   "tipo": "Yacimiento arqueológico",
-   "lat": 37.635717,
-   "lon": -7.66423,
-   "km_casa": 81.7,
-   "horario": "24/7",
-   "wikidata": "Q7228139",
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/relation/6023261",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w300295800",
@@ -1487,7 +1488,7 @@
    "localidad": "Punta Umbría",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/300295800",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4198660451",
@@ -1501,21 +1502,7 @@
    "wikidata": "Q20053121",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4198660451",
-   "verificado": "2026-11-30"
-  },
-  {
-   "id": "esc-w80922929",
-   "nombre": "Ponte de Mértola",
-   "pais": "PT",
-   "categoria": "visitar",
-   "tipo": "Puente histórico",
-   "lat": 37.638189,
-   "lon": -7.666189,
-   "km_casa": 81.8,
-   "wikidata": "Q136646543",
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/way/80922929",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n7179953887",
@@ -1530,7 +1517,7 @@
    "wikidata": "Q98498329",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7179953887",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w224068312",
@@ -1544,7 +1531,7 @@
    "wikidata": "Q24021458",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/224068312",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w300295776",
@@ -1557,7 +1544,7 @@
    "km_casa": 81.8,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/300295776",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3999426623",
@@ -1572,7 +1559,7 @@
    "wikidata": "Q1920534",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3999426623",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n6149599583",
@@ -1587,7 +1574,7 @@
    "wikidata": "Q66813799",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6149599583",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1156218336",
@@ -1600,7 +1587,7 @@
    "km_casa": 82.5,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1156218336",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1086917975",
@@ -1616,7 +1603,7 @@
    "wikidata": "Q113558973",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1086917975",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w679032052",
@@ -1630,7 +1617,7 @@
    "wikidata": "Q2042551",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/679032052",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w522877439",
@@ -1643,7 +1630,7 @@
    "km_casa": 83.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/522877439",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r2095074",
@@ -1658,7 +1645,7 @@
    "wikidata": "Q648075",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/2095074",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3999426650",
@@ -1673,7 +1660,7 @@
    "wikidata": "Q66813794",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3999426650",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w48747073",
@@ -1691,7 +1678,7 @@
    "localidad": "Santiponce",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/48747073",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n11933881288",
@@ -1706,7 +1693,7 @@
    "wikidata": "Q6141053",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/11933881288",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w428217104",
@@ -1719,7 +1706,7 @@
    "km_casa": 83.8,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/428217104",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1464577445",
@@ -1732,7 +1719,7 @@
    "km_casa": 84.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1464577445",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w356963692",
@@ -1747,7 +1734,7 @@
    "wikidata": "Q6142722",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/356963692",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1280799414",
@@ -1762,7 +1749,7 @@
    "wikidata": "Q658893",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1280799414",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r6410335",
@@ -1777,7 +1764,7 @@
    "wikidata": "Q11704271",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6410335",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1072712263",
@@ -1790,7 +1777,7 @@
    "km_casa": 84.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1072712263",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n1402220023",
@@ -1806,7 +1793,7 @@
    "wikidata": "Q1235860",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1402220023",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n11212197765",
@@ -1819,7 +1806,7 @@
    "km_casa": 84.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/11212197765",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n1402233437",
@@ -1835,7 +1822,7 @@
    "wikidata": "Q1235856",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1402233437",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w179978842",
@@ -1848,7 +1835,7 @@
    "km_casa": 84.5,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/179978842",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w415607211",
@@ -1862,7 +1849,7 @@
    "wikidata": "Q104816844",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/415607211",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w554181933",
@@ -1877,7 +1864,7 @@
    "wikidata": "Q6150591",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/554181933",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3999426656",
@@ -1892,7 +1879,7 @@
    "wikidata": "Q10363540",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3999426656",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w93493442",
@@ -1907,7 +1894,7 @@
    "wikidata": "Q778571",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/93493442",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w116530928",
@@ -1921,7 +1908,7 @@
    "wikidata": "Q50689151",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/116530928",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w179978838",
@@ -1934,7 +1921,7 @@
    "km_casa": 85.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/179978838",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w457219904",
@@ -1948,7 +1935,7 @@
    "wikidata": "Q24024694",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/457219904",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n14102584945",
@@ -1961,7 +1948,7 @@
    "km_casa": 86.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/14102584945",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n14102584946",
@@ -1974,7 +1961,7 @@
    "km_casa": 86.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/14102584946",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r3186062",
@@ -1987,7 +1974,7 @@
    "km_casa": 86.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/3186062",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n14102584947",
@@ -2000,7 +1987,7 @@
    "km_casa": 86.5,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/14102584947",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1210215496",
@@ -2014,11 +2001,11 @@
    "wikidata": "Q24024695",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1210215496",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r6808818",
-   "nombre": "Lugar de Importancia Comunitaria del Guadiana",
+   "nombre": "Sitio de importancia comunitaria del Guadiana",
    "pais": "PT",
    "categoria": "naturaleza",
    "tipo": "Espacio natural",
@@ -2030,7 +2017,7 @@
    "wikidata": "Q63481145",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6808818",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1210215497",
@@ -2043,7 +2030,7 @@
    "km_casa": 87.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1210215497",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4156135466",
@@ -2057,7 +2044,7 @@
    "wikidata": "Q97645568",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4156135466",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1210215498",
@@ -2070,7 +2057,7 @@
    "km_casa": 87.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1210215498",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r3988574",
@@ -2083,7 +2070,7 @@
    "km_casa": 87.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/3988574",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w457219905",
@@ -2096,7 +2083,7 @@
    "km_casa": 88.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/457219905",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1210215499",
@@ -2109,7 +2096,7 @@
    "km_casa": 88.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1210215499",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r3988573",
@@ -2124,7 +2111,22 @@
    "wikidata": "Q104816696",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/3988573",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
+  },
+  {
+   "id": "esc-n13668645525",
+   "nombre": "Complexo Arqueológico dos Perdigões",
+   "pais": "PT",
+   "categoria": "visitar",
+   "tipo": "Yacimiento arqueológico",
+   "lat": 38.440478,
+   "lon": -7.54752,
+   "km_casa": 88.9,
+   "wikipedia": "pt:Complexo Arqueológico dos Perdigões",
+   "wikidata": "Q98284672",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/13668645525",
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w72144798",
@@ -2141,7 +2143,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/72144798",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w225560425",
@@ -2154,7 +2156,7 @@
    "km_casa": 88.9,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/225560425",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w22747446",
@@ -2170,7 +2172,7 @@
    "wikidata": "Q2961111",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/22747446",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r1650454",
@@ -2184,7 +2186,7 @@
    "wikidata": "Q97641872",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/1650454",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r1650453",
@@ -2201,7 +2203,7 @@
    "wikidata": "Q8343569",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/1650453",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w411078907",
@@ -2216,7 +2218,7 @@
    "wikidata": "Q5820936",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/411078907",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w555756486",
@@ -2231,7 +2233,7 @@
    "wikidata": "Q16540074",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/555756486",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w120294260",
@@ -2248,7 +2250,7 @@
    "wikidata": "Q12198135",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/120294260",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1210215494",
@@ -2262,7 +2264,7 @@
    "wikidata": "Q125305955",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1210215494",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w102882421",
@@ -2279,7 +2281,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/102882421",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r3988572",
@@ -2292,7 +2294,7 @@
    "km_casa": 89.8,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/3988572",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n13031348846",
@@ -2307,7 +2309,7 @@
    "wikidata": "Q6091734",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/13031348846",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w49398691",
@@ -2324,7 +2326,7 @@
    "wikidata": "Q6150604",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/49398691",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1210215495",
@@ -2337,7 +2339,7 @@
    "km_casa": 90.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1210215495",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r6274336",
@@ -2352,7 +2354,7 @@
    "wikidata": "Q97639966",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6274336",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w190811258",
@@ -2367,7 +2369,7 @@
    "wikidata": "Q621729",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/190811258",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r6252947",
@@ -2385,7 +2387,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6252947",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4878565237",
@@ -2402,7 +2404,7 @@
    "wikidata": "Q18224363",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4878565237",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w119575878",
@@ -2417,7 +2419,7 @@
    "wikidata": "Q5675110",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/119575878",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w638164009",
@@ -2433,7 +2435,7 @@
    "localidad": "San Juan de Aznalfarache",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/638164009",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n844175401",
@@ -2448,7 +2450,7 @@
    "wikidata": "Q5757560",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/844175401",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w28370223",
@@ -2463,7 +2465,7 @@
    "wikidata": "Q3831846",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/28370223",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r15658776",
@@ -2479,7 +2481,7 @@
    "wikidata": "Q6063132",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/15658776",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n6854013485",
@@ -2496,7 +2498,7 @@
    "wikidata": "Q6034401",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6854013485",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n7369644585",
@@ -2511,7 +2513,7 @@
    "wikidata": "Q19951231",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7369644585",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w168657448",
@@ -2524,7 +2526,7 @@
    "km_casa": 90.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/168657448",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w988206314",
@@ -2537,7 +2539,7 @@
    "km_casa": 90.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/988206314",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r6378993",
@@ -2556,7 +2558,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6378993",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w37532394",
@@ -2574,7 +2576,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/37532394",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w138602581",
@@ -2589,7 +2591,7 @@
    "wikidata": "Q3087671",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/138602581",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n2478249154",
@@ -2605,7 +2607,7 @@
    "wikidata": "Q2486431",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2478249154",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4888559522",
@@ -2620,7 +2622,7 @@
    "wikidata": "Q6083476",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4888559522",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n11090958231",
@@ -2635,7 +2637,7 @@
    "wikidata": "Q85685897",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/11090958231",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w119583600",
@@ -2650,7 +2652,7 @@
    "wikidata": "Q5710444",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/119583600",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w225686967",
@@ -2666,7 +2668,7 @@
    "wikidata": "Q6083476",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/225686967",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1077055334",
@@ -2682,7 +2684,7 @@
    "wikidata": "Q142187262",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1077055334",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r9178847",
@@ -2696,7 +2698,7 @@
    "wikidata": "Q6080400",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/9178847",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4893960522",
@@ -2711,7 +2713,7 @@
    "wikidata": "Q6153784",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4893960522",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n9283981844",
@@ -2726,7 +2728,7 @@
    "wikidata": "Q2968310",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9283981844",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w28112279",
@@ -2741,7 +2743,7 @@
    "wikidata": "Q943873",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/28112279",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w119568946",
@@ -2757,7 +2759,7 @@
    "wikidata": "Q6406146",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/119568946",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w119569195",
@@ -2772,7 +2774,7 @@
    "wikidata": "Q3360949",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/119569195",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r2884360",
@@ -2790,7 +2792,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/2884360",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4956732021",
@@ -2805,7 +2807,7 @@
    "wikidata": "Q3906571",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4956732021",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w18536017",
@@ -2823,7 +2825,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/18536017",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w225683933",
@@ -2838,7 +2840,7 @@
    "wikidata": "Q6149996",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/225683933",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r2912100",
@@ -2857,7 +2859,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/2912100",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w183842176",
@@ -2872,7 +2874,7 @@
    "wikidata": "Q5049817",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/183842176",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4893960621",
@@ -2887,7 +2889,7 @@
    "wikidata": "Q2888526",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4893960621",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n9651532317",
@@ -2902,7 +2904,7 @@
    "wikidata": "Q45028661",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9651532317",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w70813714",
@@ -2917,7 +2919,7 @@
    "wikidata": "Q9046999",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/70813714",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w225560426",
@@ -2930,7 +2932,7 @@
    "km_casa": 91.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/225560426",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w444102193",
@@ -2945,7 +2947,7 @@
    "wikidata": "Q6091880",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/444102193",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4647829792",
@@ -2960,7 +2962,7 @@
    "wikidata": "Q5047920",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4647829792",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w22747187",
@@ -2979,7 +2981,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/22747187",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w160083336",
@@ -2994,7 +2996,7 @@
    "wikidata": "Q5759632",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/160083336",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w441795089",
@@ -3009,7 +3011,7 @@
    "wikidata": "Q2665595",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/441795089",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1163303498",
@@ -3024,7 +3026,7 @@
    "wikidata": "Q6079232",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1163303498",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r16367334",
@@ -3039,7 +3041,7 @@
    "wikidata": "Q6079115",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/16367334",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n9062902294",
@@ -3054,7 +3056,7 @@
    "wikidata": "Q17390081",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9062902294",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w147371042",
@@ -3069,7 +3071,7 @@
    "wikidata": "Q5759632",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/147371042",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w376304232",
@@ -3085,7 +3087,7 @@
    "wikidata": "Q7433493",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/376304232",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r2933402",
@@ -3100,7 +3102,7 @@
    "wikidata": "Q6055668",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/2933402",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r16363369",
@@ -3113,7 +3115,7 @@
    "km_casa": 91.9,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/16363369",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4161820389",
@@ -3129,7 +3131,7 @@
    "wikidata": "Q2880514",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4161820389",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w40670357",
@@ -3144,7 +3146,7 @@
    "wikidata": "Q956018",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/40670357",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r6054646",
@@ -3158,7 +3160,7 @@
    "wikidata": "Q6055649",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6054646",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w35781524",
@@ -3177,7 +3179,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/35781524",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w185054915",
@@ -3192,7 +3194,7 @@
    "wikidata": "Q6020941",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/185054915",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r3997334",
@@ -3205,7 +3207,7 @@
    "km_casa": 93.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/3997334",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w184553739",
@@ -3218,7 +3220,7 @@
    "km_casa": 93.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/184553739",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r5473421",
@@ -3233,7 +3235,7 @@
    "wikidata": "Q2919374",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/5473421",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w186808882",
@@ -3248,7 +3250,7 @@
    "wikidata": "Q5754231",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/186808882",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n1654248724",
@@ -3262,7 +3264,7 @@
    "wikidata": "Q50689371",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1654248724",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1457327654",
@@ -3277,7 +3279,7 @@
    "wikidata": "Q97641219",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1457327654",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n10245983040",
@@ -3295,7 +3297,22 @@
    "wikidata": "Q5994121",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/10245983040",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
+  },
+  {
+   "id": "esc-r22318773",
+   "nombre": "Igreja de Nossa Senhora da Conceição",
+   "pais": "PT",
+   "categoria": "visitar",
+   "tipo": "Monasterio",
+   "lat": 38.013892,
+   "lon": -7.862994,
+   "km_casa": 94.3,
+   "wikidata": "Q21532098",
+   "localidad": "Beja",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/22318773",
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1209699079",
@@ -3308,7 +3325,7 @@
    "km_casa": 94.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1209699079",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n767997778",
@@ -3324,7 +3341,7 @@
    "wikidata": "Q17167655",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/767997778",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3995961452",
@@ -3339,7 +3356,7 @@
    "wikidata": "Q10348072",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3995961452",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w184714622",
@@ -3354,7 +3371,7 @@
    "wikidata": "Q43136286",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/184714622",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n10089749098",
@@ -3367,9 +3384,10 @@
    "km_casa": 94.5,
    "wikipedia": "pt:Arco romano de Beja",
    "wikidata": "Q7204979",
+   "localidad": "Beja",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/10089749098",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w61884964",
@@ -3384,7 +3402,7 @@
    "wikidata": "Q5049757",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/61884964",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w380669912",
@@ -3399,7 +3417,7 @@
    "wikidata": "Q2138420",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/380669912",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w488481873",
@@ -3413,7 +3431,7 @@
    "wikidata": "Q105890227",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/488481873",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3995964094",
@@ -3427,7 +3445,7 @@
    "wikidata": "Q10348093",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3995964094",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r3843715",
@@ -3442,7 +3460,7 @@
    "wikidata": "Q5050374",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/3843715",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n10784706010",
@@ -3458,7 +3476,7 @@
    "localidad": "Coria del Río",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/10784706010",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w113598514",
@@ -3473,7 +3491,7 @@
    "wikidata": "Q10284064",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/113598514",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w156255475",
@@ -3489,7 +3507,7 @@
    "wikidata": "Q1148574",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/156255475",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r9775640",
@@ -3500,13 +3518,13 @@
    "lat": 37.21376,
    "lon": -7.44766,
    "km_casa": 95.6,
-   "web": "http://www.icnf.pt/portal/ap/r-nat/rnscmvrsa",
+   "web": "https://www.icnf.pt/conservacao/rnapareasprotegidas/reservasnaturais/rnsapaldecastromarimevilarealdesantoantonio",
    "horario": "24/7",
    "wikipedia": "pt:Reserva Natural do Sapal de Castro Marim e Vila Real de Santo António",
    "wikidata": "Q5050789",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/9775640",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w123911782",
@@ -3519,7 +3537,7 @@
    "km_casa": 95.7,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/123911782",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n5799480270",
@@ -3533,7 +3551,7 @@
    "wikidata": "Q10352237",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/5799480270",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w93282731",
@@ -3547,7 +3565,7 @@
    "wikidata": "Q97649210",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/93282731",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w228518871",
@@ -3560,7 +3578,7 @@
    "km_casa": 96.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/228518871",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w974141371",
@@ -3573,7 +3591,7 @@
    "km_casa": 96.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/974141371",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3995964442",
@@ -3588,7 +3606,7 @@
    "wikidata": "Q10348204",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3995964442",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w488102694",
@@ -3603,7 +3621,7 @@
    "wikidata": "Q5050421",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/488102694",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1055791366",
@@ -3617,7 +3635,7 @@
    "wikidata": "Q46999826",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1055791366",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n6699472575",
@@ -3634,7 +3652,7 @@
    "localidad": "Vila de Frades",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6699472575",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w892716156",
@@ -3649,7 +3667,7 @@
    "wikidata": "Q52872952",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/892716156",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r5448095",
@@ -3665,7 +3683,7 @@
    "wikidata": "Q10352923",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/5448095",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w109868202",
@@ -3681,7 +3699,7 @@
    "wikidata": "Q2802496",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/109868202",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1034877207",
@@ -3695,7 +3713,7 @@
    "wikidata": "Q23986768",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1034877207",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w587923984",
@@ -3711,7 +3729,7 @@
    "wikidata": "Q10352829",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/587923984",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w590527191",
@@ -3724,21 +3742,21 @@
    "km_casa": 98.9,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/590527191",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
-   "id": "esc-n4807730857",
-   "nombre": "Castelo Velho de Lucefecit",
+   "id": "esc-w1566961243",
+   "nombre": "Castro de Castelo Velho",
    "pais": "PT",
    "categoria": "visitar",
    "tipo": "Yacimiento arqueológico",
-   "lat": 38.631633,
-   "lon": -7.447756,
+   "lat": 38.631601,
+   "lon": -7.447741,
    "km_casa": 99.1,
    "wikidata": "Q30686899",
    "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/4807730857",
-   "verificado": "2026-11-30"
+   "fuente_url": "https://www.openstreetmap.org/way/1566961243",
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w906254745",
@@ -3752,7 +3770,7 @@
    "wikidata": "Q107457427",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/906254745",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3994190708",
@@ -3766,7 +3784,7 @@
    "wikidata": "Q9616871",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3994190708",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n14022107692",
@@ -3781,7 +3799,7 @@
    "wikidata": "Q5755966",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/14022107692",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3994190709",
@@ -3795,7 +3813,7 @@
    "wikidata": "Q9616876",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3994190709",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n8211403118",
@@ -3808,7 +3826,7 @@
    "km_casa": 99.9,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/8211403118",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1103428497",
@@ -3823,7 +3841,7 @@
    "wikidata": "Q10375914",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1103428497",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w79503102",
@@ -3836,7 +3854,7 @@
    "km_casa": 100.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/79503102",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w821133685",
@@ -3850,7 +3868,7 @@
    "web": "https://cm-beja.pt/cincoreis",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/821133685",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3999426635",
@@ -3866,7 +3884,7 @@
    "wikidata": "Q10328700",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3999426635",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w79503288",
@@ -3880,7 +3898,7 @@
    "wikidata": "Q10352522",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/79503288",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r13299162",
@@ -3894,7 +3912,7 @@
    "wikidata": "Q5049780",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/13299162",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w68875029",
@@ -3907,22 +3925,7 @@
    "km_casa": 100.8,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/68875029",
-   "verificado": "2026-11-30"
-  },
-  {
-   "id": "esc-w551783363",
-   "nombre": "Castelo de Valongo",
-   "pais": "PT",
-   "categoria": "visitar",
-   "tipo": "Castillo",
-   "lat": 38.516954,
-   "lon": -7.651223,
-   "km_casa": 101.3,
-   "wikipedia": "pt:Castelo de Valongo",
-   "wikidata": "Q5049840",
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/way/551783363",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w588367516",
@@ -3935,7 +3938,22 @@
    "km_casa": 101.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/588367516",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
+  },
+  {
+   "id": "esc-r21466659",
+   "nombre": "Castelo de Valongo",
+   "pais": "PT",
+   "categoria": "visitar",
+   "tipo": "Castillo",
+   "lat": 38.516954,
+   "lon": -7.651223,
+   "km_casa": 101.3,
+   "wikipedia": "pt:Castelo de Valongo",
+   "wikidata": "Q5049840",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/21466659",
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w789618248",
@@ -3950,7 +3968,7 @@
    "wikidata": "Q1953781",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/789618248",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w279140463",
@@ -3965,7 +3983,7 @@
    "wikidata": "Q1253253",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/279140463",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n6358675556",
@@ -3979,7 +3997,7 @@
    "wikidata": "Q5049795",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6358675556",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w436461454",
@@ -3994,7 +4012,7 @@
    "wikidata": "Q97628148",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/436461454",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w409785991",
@@ -4008,7 +4026,7 @@
    "wikidata": "Q43139101",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/409785991",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w79503985",
@@ -4023,7 +4041,7 @@
    "wikidata": "Q1728528",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/79503985",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4004984889",
@@ -4037,7 +4055,7 @@
    "wikidata": "Q66814588",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4004984889",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n12070720137",
@@ -4050,7 +4068,7 @@
    "km_casa": 102.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12070720137",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w916317803",
@@ -4065,7 +4083,7 @@
    "wikidata": "Q9064378",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/916317803",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4026455311",
@@ -4079,7 +4097,7 @@
    "wikidata": "Q66813719",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4026455311",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n10117382221",
@@ -4095,7 +4113,7 @@
    "wikidata": "Q98061068",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/10117382221",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w79504039",
@@ -4108,7 +4126,7 @@
    "km_casa": 103.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/79504039",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w156261814",
@@ -4122,7 +4140,7 @@
    "wikidata": "Q97649018",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/156261814",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n4004987604",
@@ -4136,7 +4154,7 @@
    "wikidata": "Q66814590",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4004987604",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3995961398",
@@ -4150,7 +4168,7 @@
    "wikidata": "Q66813643",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3995961398",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w100526530",
@@ -4161,10 +4179,11 @@
    "lat": 38.701731,
    "lon": -7.404123,
    "km_casa": 103.6,
+   "wikipedia": "pt:Castelo do Alandroal",
    "wikidata": "Q5049850",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/100526530",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w177640571",
@@ -4177,7 +4196,7 @@
    "km_casa": 103.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/177640571",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n13043152853",
@@ -4190,7 +4209,7 @@
    "km_casa": 103.9,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/13043152853",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w79504187",
@@ -4204,7 +4223,7 @@
    "wikidata": "Q10352627",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/79504187",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w470773876",
@@ -4220,7 +4239,7 @@
    "wikidata": "Q10861762",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/470773876",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w143817665",
@@ -4236,7 +4255,7 @@
    "localidad": "Alcalá de Guadaíra",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/143817665",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n7047430525",
@@ -4250,7 +4269,7 @@
    "wikidata": "Q90943151",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7047430525",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3995965124",
@@ -4258,13 +4277,13 @@
    "pais": "PT",
    "categoria": "visitar",
    "tipo": "Lugar de interés",
-   "lat": 38.648759,
-   "lon": -7.543612,
+   "lat": 38.648773,
+   "lon": -7.543588,
    "km_casa": 105.6,
    "wikidata": "Q70218012",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3995965124",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w209682756",
@@ -4272,14 +4291,14 @@
    "pais": "PT",
    "categoria": "visitar",
    "tipo": "Castillo",
-   "lat": 38.649259,
-   "lon": -7.542955,
+   "lat": 38.64929,
+   "lon": -7.542956,
    "km_casa": 105.6,
    "wikipedia": "pt:Castelo de Redondo",
    "wikidata": "Q5049821",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/209682756",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3995961455",
@@ -4293,7 +4312,7 @@
    "wikidata": "Q10348076",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3995961455",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r13737204",
@@ -4307,7 +4326,7 @@
    "wikidata": "Q17117702",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/13737204",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w39669390",
@@ -4322,7 +4341,7 @@
    "wikidata": "Q66813931",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/39669390",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w132676392",
@@ -4337,7 +4356,7 @@
    "wikidata": "Q1438891",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/132676392",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w768955319",
@@ -4350,7 +4369,7 @@
    "km_casa": 105.9,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/768955319",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r7212953",
@@ -4365,7 +4384,7 @@
    "wikidata": "Q10352748",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/7212953",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w536651225",
@@ -4379,7 +4398,7 @@
    "wikidata": "Q5049834",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/536651225",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1205519987",
@@ -4392,7 +4411,7 @@
    "km_casa": 107.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1205519987",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3995964123",
@@ -4407,7 +4426,7 @@
    "wikidata": "Q106779229",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3995964123",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w664141611",
@@ -4420,9 +4439,10 @@
    "km_casa": 107.6,
    "wikipedia": "pt:Museu da Ruralidade",
    "wikidata": "Q106772184",
+   "localidad": "Entradas",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/664141611",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w397520233",
@@ -4437,7 +4457,7 @@
    "wikidata": "Q10351496",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/397520233",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n13113413078",
@@ -4451,7 +4471,7 @@
    "wikidata": "Q96907106",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/13113413078",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w490879098",
@@ -4466,7 +4486,7 @@
    "wikidata": "Q10353027",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/490879098",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w89832057",
@@ -4481,7 +4501,7 @@
    "wikidata": "Q9093962",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/89832057",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w96510278",
@@ -4497,7 +4517,7 @@
    "localidad": "Badajoz",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/96510278",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w593058670",
@@ -4512,7 +4532,7 @@
    "wikidata": "Q4185803",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/593058670",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r10036176",
@@ -4526,7 +4546,7 @@
    "wikidata": "Q463141",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/10036176",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w477269896",
@@ -4539,7 +4559,21 @@
    "km_casa": 109.5,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/477269896",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
+  },
+  {
+   "id": "esc-n3994190673",
+   "nombre": "Anta da Herdade da Tisnada",
+   "pais": "PT",
+   "categoria": "visitar",
+   "tipo": "Yacimiento arqueológico",
+   "lat": 38.43474,
+   "lon": -7.850981,
+   "km_casa": 109.6,
+   "wikidata": "Q66813704",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3994190673",
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3994190672",
@@ -4553,7 +4587,7 @@
    "wikidata": "Q66813703",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3994190672",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-n3994147227",
@@ -4567,7 +4601,7 @@
    "wikidata": "Q66814586",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3994147227",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w1089639224",
@@ -4583,7 +4617,7 @@
    "localidad": "Badajoz",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1089639224",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r3825811",
@@ -4598,7 +4632,7 @@
    "wikidata": "Q10284021",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/3825811",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w96592196",
@@ -4612,7 +4646,7 @@
    "wikidata": "Q3399083",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/96592196",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w96634558",
@@ -4626,7 +4660,7 @@
    "wikidata": "Q9060860",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/96634558",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w768972131",
@@ -4639,7 +4673,7 @@
    "km_casa": 110.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/768972131",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r8219546",
@@ -4654,7 +4688,7 @@
    "localidad": "Badajoz",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/8219546",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-w79509901",
@@ -4668,7 +4702,7 @@
    "wikidata": "Q49323888",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/79509901",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r9749447",
@@ -4679,13 +4713,13 @@
    "lat": 37.068509,
    "lon": -7.784556,
    "km_casa": 127.1,
-   "web": "https://www.icnf.pt/cogestao/cgparquenaturaldariaformosa",
+   "web": "https://www.icnf.pt/conservacao/rnapareasprotegidas/parquesnaturais/pnriaformosa",
    "horario": "24/7",
    "wikipedia": "de:Parque Natural da Ria Formosa",
    "wikidata": "Q61715781",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/9749447",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   },
   {
    "id": "esc-r9920018",
@@ -4701,7 +4735,7 @@
    "wikidata": "Q63378817",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/9920018",
-   "verificado": "2026-11-30"
+   "verificado": "2026-12-01"
   }
  ]
 }

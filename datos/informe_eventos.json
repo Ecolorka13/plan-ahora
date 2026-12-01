@@ -1,14 +1,44 @@
 {
- "actualizado": "2026-11-30",
- "gemini_activo": false,
+ "actualizado": "2026-12-01",
+ "gemini_activo": true,
  "fuentes": [
   {
    "nombre": "Búsqueda web",
    "intentos": [
     {
-     "url": "-",
+     "url": "grupo: Santa Bárbara de Casa; Cabezas Rubias (y sus aldeas: Montes de San Benito); Tharsis; Alosno; El Cerro de Andévalo (y sus aldeas: Lomero, San Telmo, Valdelamusa); Villanueva de las Cruces; Calañas (y sus aldeas: Sotiel Coronada); La Zarza (y sus aldeas: Cueva de la Mora, Perrunal); Valverde del Camino (y sus aldeas: El Buitrón, Fuente de la Corcha, La Florida, Los Campillos, Los Pinos, Navahermosa, Pinos de Trigueros, Puerto Blanco); Almonaster la Real (y sus aldeas: Dehesa, Escalada, Gil Márquez, La Canaleja, La Juliana)",
      "ok": false,
-     "error": "falta GEMINI_API_KEY"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "grupo: Zalamea la Real (y sus aldeas: El Pozuelo, El Villar, Estación de Buitrón, La Joya, Membrillo Alto, Traslasierra); El Campillo; Berrocal (y sus aldeas: La Caba, Marigenta); Minas de Riotinto (y sus aldeas: Alto de la Mesa, La Dehesa, Las Delgadas, Monte Sorromero); El Madroño (y sus aldeas: El Álamo, Juan Antón, Juan Gallego, Villargordo); Nerva; Campofrío (y sus aldeas: Mina Concepción, Ventas de Arriba); Santa Ana la Real (y sus aldeas: Aguafria, Calabazares, Fuente del Oro, La Corte, La Presa, Molares, Patrás); La Granada de Río-Tinto; El Castillo de las Guardas (y sus aldeas: Archidona, El Peralejo, Fuente Pinar Alto, Fuente Pinar Bajo, La Alcornocosa, La Aulaga, Las Cortecillas, Los Humeros)",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "grupo: Alájar (y sus aldeas: El Cabezuelo, El Calabacino, El Collado, Los Madroñeros, Santa Eulalia); Higuera de la Sierra (y sus aldeas: La Umbría); Zufre; Linares de la Sierra; Castaño del Robledo; Puerto Moral (y sus aldeas: Presa de Aracena, Valdezufre); Aracena (y sus aldeas: Carboneras); Corteconcepción (y sus aldeas: Jabuguillo, Puerto Gil); Santa Olalla del Cala; Los Marines",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "grupo: Fuenteheridos; Cala (y sus aldeas: Minas de Cala); Cortelazor (y sus aldeas: Castañuelos, Corterrangel); Jabugo (y sus aldeas: El Quejigo, El Repilado, Los Romeros); Galaroza (y sus aldeas: Las Chinas, Las Chinas); Arroyomolinos de León; Cañaveral de León; Valdelarco (y sus aldeas: La Bujarda (Yacimiento del Castillo de la Algaba), Navahermosa); Calera de León; Cabeza la Vaca",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "grupo: Hinojales; Fuentes de León; Segura de León; Bodonal de la Sierra; Cumbres Mayores; Valencia del Ventoso; La Nava (y sus aldeas: Puerto Lucía); Cumbres de Enmedio; Fregenal de la Sierra; Higuera la Real",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "grupo: Cumbres de San Bartolomé; Jerez de los Caballeros (y sus aldeas: La Bazana, Valuengo); Encinasola; Oliva de la Frontera (y sus aldeas: Cerro Pajarito); Zahínos; Valencia del Mombuey; Cortegana (y sus aldeas: Acebuche, El Arroyo, Estación de Almonaster, La Corte, La Pica, Las Cefiñas, Las Veredas, Los Andreses); Aroche (y sus aldeas: El Puerto); Rosal de la Frontera",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "Portugal: Barrancos (y sus aldeas: Minas de Aparis); Safara; Santo Aleixo da Restauração; Sobral da Adiça; Vila Verde de Ficalho",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     }
    ],
    "eventos": 0,
@@ -21,7 +51,12 @@
      "url": "https://www.huelvainformacion.es/rss/provincia/",
      "ok": true,
      "noticias": 20,
-     "de_la_zona": 3
+     "de_la_zona": 5
+    },
+    {
+     "url": "Gemini",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     }
    ],
    "eventos": 0,
@@ -46,7 +81,12 @@
      "url": "https://www.huelvabuenasnoticias.com/feed/",
      "ok": true,
      "noticias": 20,
-     "de_la_zona": 3
+     "de_la_zona": 4
+    },
+    {
+     "url": "Gemini",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     }
    ],
    "eventos": 0,
@@ -59,7 +99,7 @@
      "url": "https://vivirediciones.es/feed/",
      "ok": true,
      "noticias": 10,
-     "de_la_zona": 2
+     "de_la_zona": 0
     }
    ],
    "eventos": 0,
@@ -72,7 +112,12 @@
      "url": "https://huelvahoy.com/feed/",
      "ok": true,
      "noticias": 20,
-     "de_la_zona": 0
+     "de_la_zona": 1
+    },
+    {
+     "url": "Gemini",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     }
    ],
    "eventos": 0,
@@ -84,9 +129,9 @@
     {
      "url": "sitemap.xml",
      "ok": true,
-     "fichas": 2729,
-     "pendientes": 0,
-     "a_descargar": 0
+     "fichas": 2732,
+     "pendientes": 833,
+     "a_descargar": 833
     }
    ],
    "eventos": 16,
@@ -101,7 +146,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.almonasterlareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.almonasterlareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -148,7 +193,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.aracena.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.aracena.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -195,7 +240,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.aroche.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.aroche.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -213,6 +258,11 @@
      "url": "https://www.aroche.es/?post_type=tribe_events&ical=1&eventDisplay=list",
      "ok": true,
      "eventos": 0
+    },
+    {
+     "url": "https://www.aroche.es/index.php?item=23&subg=1&l=E",
+     "ok": false,
+     "error": "Gemini: HTTP Error 404: Not Found"
     }
    ],
    "eventos": 0,
@@ -231,7 +281,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.cortegana.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.cortegana.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -278,7 +328,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.jabugo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.jabugo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 403: Forbidden"
     },
@@ -301,6 +351,11 @@
      "url": "https://www.jabugo.es/?post_type=tribe_events&ical=1&eventDisplay=list",
      "ok": true,
      "eventos": 0
+    },
+    {
+     "url": "https://www.jabugo.es/eventos",
+     "ok": false,
+     "error": "Gemini: HTTP Error 404: Not Found"
     }
    ],
    "eventos": 0,
@@ -318,7 +373,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.galaroza.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.galaroza.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -365,7 +420,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.alajar.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.alajar.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -412,7 +467,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.fuenteheridos.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.fuenteheridos.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -459,7 +514,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.castanodelrobledo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.castanodelrobledo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -477,6 +532,11 @@
      "url": "https://www.castanodelrobledo.es/?post_type=tribe_events&ical=1&eventDisplay=list",
      "ok": true,
      "eventos": 0
+    },
+    {
+     "url": "https://www.castanodelrobledo.es/index.php?item=22&subg=1&l=E",
+     "ok": false,
+     "error": "Gemini: HTTP Error 404: Not Found"
     }
    ],
    "eventos": 0,
@@ -495,7 +555,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.linaresdelasierra.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.linaresdelasierra.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -542,7 +602,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.santaanalareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.santaanalareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -606,7 +666,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.nerva.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.nerva.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -653,7 +713,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.elcampillo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.elcampillo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -700,7 +760,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.zalamealareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.zalamealareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -764,7 +824,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.calanas.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.calanas.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -811,7 +871,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.cabezasrubias.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.cabezasrubias.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -858,7 +918,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.encinasola.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.encinasola.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -905,7 +965,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.cumbresmayores.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.cumbresmayores.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -952,7 +1012,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.higueradelasierra.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.higueradelasierra.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -999,7 +1059,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.losmarines.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.losmarines.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1046,7 +1106,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.cortelazor.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.cortelazor.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1093,7 +1153,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.corteconcepcion.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.corteconcepcion.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1116,6 +1176,11 @@
      "url": "https://www.corteconcepcion.es/?post_type=tribe_events&ical=1&eventDisplay=list",
      "ok": true,
      "eventos": 0
+    },
+    {
+     "url": "https://www.corteconcepcion.es/agenda",
+     "ok": false,
+     "error": "Gemini: HTTP Error 404: Not Found"
     }
    ],
    "eventos": 0,
@@ -1134,7 +1199,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.puertomoral.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.puertomoral.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1181,7 +1246,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.campofrio.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.campofrio.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1219,7 +1284,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.lagranadaderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.lagranadaderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1266,7 +1331,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.lanava.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.lanava.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1313,7 +1378,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.cala.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.cala.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1360,7 +1425,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.berrocal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.berrocal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1407,7 +1472,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.elcerrodeandevalo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.elcerrodeandevalo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1454,7 +1519,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.parquemineroderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.parquemineroderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: Not Found"
     },
@@ -1492,7 +1557,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.diphuelva.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-11-30",
+     "url": "https://www.diphuelva.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-01",
      "ok": false,
      "error": "HTTP Error 404: 404"
     },
@@ -1522,7 +1587,7 @@
      "eventos": 0
     },
     {
-     "url": "https://www.diphuelva.es/agenda/Presentacion-del-libro-Motin-en-el-aeropuerto-de-Valencia-de-Jose-Prieto-Escaso/",
+     "url": "https://www.diphuelva.es/prensa/Una-treintena-de-actividades-llenaran-de-contenido-navideno-las-calles-y-los-espacios-publicos-de-Trigueros/",
      "ok": true,
      "eventos": 0
     },
@@ -1561,9 +1626,9 @@
    "nombre": "Merece el viaje",
    "intentos": [
     {
-     "url": "-",
+     "url": "eventos especiales a 100 km",
      "ok": false,
-     "error": "falta GEMINI_API_KEY"
+     "error": "HTTP Error 404: Not Found"
     }
    ],
    "eventos": 0,
