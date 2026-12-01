@@ -458,7 +458,7 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/17016137",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03",
+   "editado_osm": "2025-09-19",
    "web": "https://www.fedamon.com/senderos/prs/huelva/Folleto-PR-A-3_Cortegana_La-Nava%281%29.pdf",
    "distancia_ruta": "10"
   },
@@ -632,32 +632,6 @@
    "editado_osm": "2023-05-30"
   },
   {
-   "id": "osm-n14144744299",
-   "nombre": "Horno de cal de Antonio el de Urbana",
-   "categoria": "visitar",
-   "tipo": "Ruinas",
-   "lat": 37.873588,
-   "lon": -6.726846,
-   "km_casa": 6.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14144744299",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03"
-  },
-  {
-   "id": "osm-n14144847046",
-   "nombre": "Horno de cal de Miguel de Paco",
-   "categoria": "visitar",
-   "tipo": "Ruinas",
-   "lat": 37.874134,
-   "lon": -6.720214,
-   "km_casa": 7.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14144847046",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03"
-  },
-  {
    "id": "osm-r2879655",
    "nombre": "Ribera del Jabugo",
    "categoria": "ruta",
@@ -712,19 +686,6 @@
    "distancia_ruta": "7.61"
   },
   {
-   "id": "osm-n14144744295",
-   "nombre": "Mirador de Santa Ana la Real",
-   "categoria": "naturaleza",
-   "tipo": "Mirador",
-   "lat": 37.861985,
-   "lon": -6.723279,
-   "km_casa": 7.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14144744295",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03"
-  },
-  {
    "id": "osm-n576681411",
    "nombre": "el Picote",
    "categoria": "naturaleza",
@@ -765,19 +726,6 @@
    "editado_osm": "2023-07-28"
   },
   {
-   "id": "osm-n14144744300",
-   "nombre": "Horno de cal de Santiago",
-   "categoria": "visitar",
-   "tipo": "Ruinas",
-   "lat": 37.861225,
-   "lon": -6.722882,
-   "km_casa": 7.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14144744300",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03"
-  },
-  {
    "id": "osm-w870947440",
    "nombre": "Plaza de Toros de Castaño de Robledo",
    "categoria": "visitar",
@@ -803,19 +751,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/5260529381",
    "verificado": "2026-12-01",
    "editado_osm": "2017-12-02"
-  },
-  {
-   "id": "osm-n14144744296",
-   "nombre": "Horno de cal de Cosme",
-   "categoria": "visitar",
-   "tipo": "Ruinas",
-   "lat": 37.864346,
-   "lon": -6.719276,
-   "km_casa": 8.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14144744296",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03"
   },
   {
    "id": "osm-n4159749127",
@@ -1031,19 +966,6 @@
    "editado_osm": "2025-10-18",
    "web": "https://www.fedamon.com/senderos/prs/huelva/Folleto_PR-A%20375_V7.pdf",
    "distancia_ruta": "9.9"
-  },
-  {
-   "id": "osm-n14144744298",
-   "nombre": "Horno de cal de Puerto Molino",
-   "categoria": "visitar",
-   "tipo": "Ruinas",
-   "lat": 37.86268,
-   "lon": -6.704277,
-   "km_casa": 9.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14144744298",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03"
   },
   {
    "id": "osm-n949519503",
@@ -1550,7 +1472,7 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/9583841",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-09-30",
+   "editado_osm": "2026-03-09",
    "descripcion": "Camino de Santiago del Sur - Huelva - Zafra"
   },
   {
@@ -1819,20 +1741,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/8222613608",
    "verificado": "2026-12-01",
    "editado_osm": "2026-07-21"
-  },
-  {
-   "id": "osm-n14144006126",
-   "nombre": "Sierra de Linares",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 37.886094,
-   "lon": -6.636412,
-   "km_casa": 14.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14144006126",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03",
-   "altura": "890"
   },
   {
    "id": "osm-n6881453985",
@@ -2286,19 +2194,6 @@
    "editado_osm": "2023-06-25"
   },
   {
-   "id": "osm-w1553430609",
-   "nombre": "Castillo de Torres",
-   "categoria": "visitar",
-   "tipo": "Castillo",
-   "lat": 38.053971,
-   "lon": -6.821939,
-   "km_casa": 17.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/way/1553430609",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-29"
-  },
-  {
    "id": "osm-r18531185",
    "nombre": "[CIMA HL05] Las Contiendas",
    "categoria": "ruta",
@@ -2378,19 +2273,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/967138306",
    "verificado": "2026-12-01",
    "editado_osm": "2011-07-30"
-  },
-  {
-   "id": "osm-n14135123642",
-   "nombre": "Ermita de San Ginés",
-   "categoria": "visitar",
-   "tipo": "Ruinas",
-   "lat": 37.888256,
-   "lon": -6.587434,
-   "km_casa": 18.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14135123642",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-30"
   },
   {
    "id": "osm-n10831769949",
@@ -3888,19 +3770,6 @@
    "editado_osm": "2021-10-23"
   },
   {
-   "id": "osm-n14134510509",
-   "nombre": "mirador Piedra de Utrera",
-   "categoria": "naturaleza",
-   "tipo": "Mirador",
-   "lat": 38.081437,
-   "lon": -6.726953,
-   "km_casa": 21.0,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14134510509",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-30"
-  },
-  {
    "id": "osm-n1313598743",
    "nombre": "José Vicente",
    "categoria": "comer",
@@ -4079,32 +3948,6 @@
    "editado_osm": "2023-09-29",
    "descripcion": "Mina ya cerrada",
    "commons": "File:Instalación_Minera_-_La_Zarza.jpg"
-  },
-  {
-   "id": "osm-n14133250813",
-   "nombre": "Mirador del Risco",
-   "categoria": "naturaleza",
-   "tipo": "Mirador",
-   "lat": 38.078277,
-   "lon": -6.694614,
-   "km_casa": 21.6,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14133250813",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-29"
-  },
-  {
-   "id": "osm-n11470413077",
-   "nombre": "Fuente de San Pedro de la Contienda",
-   "categoria": "naturaleza",
-   "tipo": "Fuente",
-   "lat": 38.071961,
-   "lon": -6.917262,
-   "km_casa": 21.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/11470413077",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-31"
   },
   {
    "id": "osm-n11865647541",
@@ -4599,7 +4442,7 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/18946527",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03",
+   "editado_osm": "2025-10-08",
    "web": "https://www.retocima.es/hul06.htm",
    "distancia_ruta": "15.9"
   },
@@ -4760,7 +4603,7 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/18946528",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-09-03",
+   "editado_osm": "2025-04-05",
    "web": "https://www.retocima.es/hul06.htm",
    "distancia_ruta": "13.4"
   },
@@ -4872,6 +4715,19 @@
    "editado_osm": "2025-09-19",
    "web": "https://www.fedamon.com/senderos/sl/huelva/PR-A%20478%20FOLLETO%20%282023%29.pdf",
    "distancia_ruta": "10.1"
+  },
+  {
+   "id": "osm-n11470413077",
+   "nombre": "Fuente de San Pedro de la Contienda",
+   "categoria": "naturaleza",
+   "tipo": "Fuente",
+   "lat": 38.105629,
+   "lon": -6.9445,
+   "km_casa": 26.1,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/11470413077",
+   "verificado": "2026-12-01",
+   "editado_osm": "2024-01-13"
   },
   {
    "id": "osm-n9368655818",
@@ -5030,19 +4886,6 @@
    "editado_osm": "2022-08-31"
   },
   {
-   "id": "osm-w1550328937",
-   "nombre": "Fuente de Mingo Marcos",
-   "categoria": "naturaleza",
-   "tipo": "Fuente",
-   "lat": 37.677546,
-   "lon": -6.668432,
-   "km_casa": 27.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/way/1550328937",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-17"
-  },
-  {
    "id": "osm-n9970133686",
    "nombre": "El Jamón",
    "categoria": "productor",
@@ -5059,7 +4902,7 @@
   },
   {
    "id": "osm-w1088183084",
-   "nombre": "Fuente Pilar de las Indias",
+   "nombre": "Fuente de Mingo Marcos",
    "categoria": "naturaleza",
    "tipo": "Fuente",
    "lat": 37.677778,
@@ -5068,7 +4911,7 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1088183084",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-08-17"
+   "editado_osm": "2022-08-22"
   },
   {
    "id": "osm-n2171701011",
@@ -5136,20 +4979,6 @@
    "editado_osm": "2019-05-15"
   },
   {
-   "id": "osm-w1550510178",
-   "nombre": "Bar Cafetería El Pilar",
-   "categoria": "comer",
-   "tipo": "Restaurante",
-   "lat": 37.680832,
-   "lon": -6.656192,
-   "km_casa": 27.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/way/1550510178",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-18",
-   "localidad": "Zalamea la Real"
-  },
-  {
    "id": "osm-r15647585",
    "nombre": "Perímetro Forestal de Contienda",
    "categoria": "naturaleza",
@@ -5190,20 +5019,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/12673469941",
    "verificado": "2026-12-01",
    "editado_osm": "2025-03-17"
-  },
-  {
-   "id": "osm-w1550387566",
-   "nombre": "Onvba",
-   "categoria": "comer",
-   "tipo": "Restaurante",
-   "lat": 37.675633,
-   "lon": -6.661317,
-   "km_casa": 27.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/way/1550387566",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-17",
-   "cocina": "burger;sandwich"
   },
   {
    "id": "osm-n4120753429",
@@ -5531,19 +5346,6 @@
    "web": "https://www.andalucia.com/province/huelva/riotintominingpark/casa21.htm"
   },
   {
-   "id": "osm-n4125719065",
-   "nombre": "Mirador Embalse de Aracena",
-   "categoria": "naturaleza",
-   "tipo": "Mirador",
-   "lat": 37.89451,
-   "lon": -6.470039,
-   "km_casa": 28.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/4125719065",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-31"
-  },
-  {
    "id": "osm-n5357494216",
    "nombre": "Avenida",
    "categoria": "comer",
@@ -5627,19 +5429,6 @@
    "wikipedia": "es:Malacate del Pozo Maestro de Peña del Hierro",
    "wikidata": "Q98060338",
    "commons": "File:Mina_de_Peña_del_Hierro-Malacate.jpg"
-  },
-  {
-   "id": "osm-w375200934",
-   "nombre": "Embalse de Encinasola",
-   "categoria": "agua",
-   "tipo": "Embalse",
-   "lat": 38.155024,
-   "lon": -6.870792,
-   "km_casa": 28.9,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/way/375200934",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-08-31"
   },
   {
    "id": "osm-w500398622",
@@ -5763,20 +5552,6 @@
    "editado_osm": "2016-02-04"
   },
   {
-   "id": "osm-n14170330188",
-   "nombre": "Tú Sabes",
-   "categoria": "comer",
-   "tipo": "Bar",
-   "lat": 37.694161,
-   "lon": -6.594087,
-   "km_casa": 29.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14170330188",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-10",
-   "terraza": true
-  },
-  {
    "id": "osm-w372747012",
    "nombre": "Convento da Tomina",
    "categoria": "visitar",
@@ -5787,9 +5562,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/372747012",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-10-20",
-   "wikidata": "Q17117712",
-   "commons": "Category:Convento da Tomina"
+   "editado_osm": "2024-12-06",
+   "wikidata": "Q17117712"
   },
   {
    "id": "osm-w402791659",
@@ -6123,8 +5897,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/428199836",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-11-30",
-   "web": "https://thesecretlake.es"
+   "editado_osm": "2016-06-30",
+   "web": "http://www.lagoverde.es/"
   },
   {
    "id": "osm-w1218959431",
@@ -6428,20 +6202,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/7840689169",
    "verificado": "2026-12-01",
    "editado_osm": "2020-08-24"
-  },
-  {
-   "id": "osm-n1241325822",
-   "nombre": "Alto del Castillo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.025162,
-   "lon": -6.474249,
-   "km_casa": 31.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241325822",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-04",
-   "altura": "824"
   },
   {
    "id": "osm-n4136309453",
@@ -6900,19 +6660,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/5351629574",
    "verificado": "2026-12-01",
    "editado_osm": "2018-01-20"
-  },
-  {
-   "id": "osm-n14180873866",
-   "nombre": "Cafe Bar Trastero",
-   "categoria": "comer",
-   "tipo": "Cafetería",
-   "lat": 37.727507,
-   "lon": -7.089004,
-   "km_casa": 32.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14180873866",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-14"
   },
   {
    "id": "osm-n5351629561",
@@ -8031,20 +7778,6 @@
    "distancia_ruta": "22.3"
   },
   {
-   "id": "osm-n1241578192",
-   "nombre": "Alto del Regido",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.07248,
-   "lon": -6.444279,
-   "km_casa": 36.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241578192",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-04",
-   "altura": "895"
-  },
-  {
    "id": "osm-n4355523320",
    "nombre": "Bar Pinturilla",
    "categoria": "comer",
@@ -8126,20 +7859,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/9700012411",
    "verificado": "2026-12-01",
    "editado_osm": "2022-04-28"
-  },
-  {
-   "id": "osm-n1241306401",
-   "nombre": "El Maeso",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.050851,
-   "lon": -6.427014,
-   "km_casa": 36.5,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241306401",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-04",
-   "altura": "827"
   },
   {
    "id": "osm-n2831301403",
@@ -8346,20 +8065,6 @@
    "editado_osm": "2023-04-01"
   },
   {
-   "id": "osm-n14148213367",
-   "nombre": "Cumbre de la Chavera",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.06493,
-   "lon": -6.432911,
-   "km_casa": 36.8,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14148213367",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-04",
-   "altura": "932"
-  },
-  {
    "id": "osm-w794694030",
    "nombre": "Andévalo Aventura",
    "categoria": "visitar",
@@ -8374,34 +8079,6 @@
    "web": "https://andevaloaventura.com/",
    "telefono": "+34 959 10 92 09",
    "localidad": "Santa Bárbara de Casa"
-  },
-  {
-   "id": "osm-n1241345905",
-   "nombre": "Alto de Castillejo",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.058244,
-   "lon": -6.423777,
-   "km_casa": 37.1,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241345905",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-04",
-   "altura": "928"
-  },
-  {
-   "id": "osm-n1241324633",
-   "nombre": "Alto de Pepe el Rubio",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.050612,
-   "lon": -6.417949,
-   "km_casa": 37.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241324633",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-04",
-   "altura": "868"
   },
   {
    "id": "osm-w343338982",
@@ -8430,20 +8107,6 @@
    "editado_osm": "2026-05-13",
    "web": "https://www.tagis.pt/parque-natureza-de-noudar.html",
    "distancia_ruta": "2"
-  },
-  {
-   "id": "osm-n1241300664",
-   "nombre": "Cerro El Pesito",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.042336,
-   "lon": -6.406381,
-   "km_casa": 37.7,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241300664",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-04",
-   "altura": "837"
   },
   {
    "id": "osm-w323904530",
@@ -8590,33 +8253,6 @@
    "editado_osm": "2017-04-27"
   },
   {
-   "id": "osm-n14436879330",
-   "nombre": "Mário",
-   "categoria": "comer",
-   "tipo": "Cafetería",
-   "lat": 37.966736,
-   "lon": -7.225359,
-   "km_casa": 38.2,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/14436879330",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-12-01"
-  },
-  {
-   "id": "osm-n1241328073",
-   "nombre": "Cerro Milano",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.04073,
-   "lon": -6.397613,
-   "km_casa": 38.3,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241328073",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-04",
-   "altura": "927"
-  },
-  {
    "id": "osm-n1241557769",
    "nombre": "Cerro de la Fontanilla",
    "categoria": "naturaleza",
@@ -8694,8 +8330,8 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/338652992",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-11-24",
-   "horario": "Oct 01-Mar 31 Tu-Su 10:00-16:30; Apr 01-Aug 30 Tu-Su 10:00-17:30"
+   "editado_osm": "2025-08-06",
+   "horario": "Tu-Su 10:00-16:30 Oct 1-Mar 31; Tu-Su 10:00-17:30 Apr 1- Aug 30"
   },
   {
    "id": "osm-w405153920",
@@ -9028,20 +8664,6 @@
    "fuente_url": "https://www.openstreetmap.org/node/12328537222",
    "verificado": "2026-12-01",
    "editado_osm": "2024-11-10"
-  },
-  {
-   "id": "osm-n1241304281",
-   "nombre": "Cerro Gallego",
-   "categoria": "naturaleza",
-   "tipo": "Cumbre",
-   "lat": 38.023539,
-   "lon": -6.363285,
-   "km_casa": 40.4,
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/node/1241304281",
-   "verificado": "2026-12-01",
-   "editado_osm": "2026-09-04",
-   "altura": "816"
   },
   {
    "id": "osm-n10728000671",
@@ -11600,7 +11222,7 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/20082435",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-08-13",
+   "editado_osm": "2026-06-14",
    "web": "https://www.guadianatrails.com/gr15-2-sector-3-a-do-pinto-vila-verde-de-ficalho/",
    "distancia_ruta": "28"
   },
@@ -11629,7 +11251,7 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/16949978",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-10-26",
+   "editado_osm": "2026-06-17",
    "descripcion": "01 Sevilla to Merida",
    "wikipedia": "es:Vía de la Plata",
    "wikidata": "Q1754499",
@@ -11673,7 +11295,7 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/5936236",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-11-19"
+   "editado_osm": "2026-06-16"
   },
   {
    "id": "osm-r2853232",
@@ -11686,10 +11308,27 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/2853232",
    "verificado": "2026-12-01",
-   "editado_osm": "2026-11-27",
+   "editado_osm": "2026-06-07",
    "web": "http://www.transandalus.org/",
    "wikipedia": "es:Transandalus",
    "wikidata": "Q6151617"
+  },
+  {
+   "id": "osm-r16494773",
+   "nombre": "Mtb Vía de la Plata",
+   "categoria": "ruta",
+   "tipo": "Ruta en bici de montaña",
+   "lat": 39.918162,
+   "lon": -6.06509,
+   "km_casa": 233.0,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/16494773",
+   "verificado": "2026-12-01",
+   "editado_osm": "2026-07-04",
+   "descripcion": "Sevilla to Astorga, does not include Camino sanabres which goes west in Granja de Moreruela",
+   "wikipedia": "es:Vía de la Plata",
+   "wikidata": "Q1754499",
+   "distancia_ruta": "700"
   }
  ]
 }

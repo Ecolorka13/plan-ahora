@@ -31,7 +31,44 @@ RAIZ_SCRIPTS = os.path.dirname(os.path.abspath(__file__))
 DIAS_VISTA = 90
 PROHIBIDOS = ("instagram.com", "facebook.com", "fb.com", "fb.me")
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODELO = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+
+
+def modelos_candidatos():
+    """Google retira y cambia modelos cada pocos meses, y el cupo gratis varía de uno a otro: se pregunta
+    a la API qué modelos hay y se prueban en orden (Flash estable más nuevo, luego los anteriores, luego
+    Flash-Lite). Si uno da 404 o se queda sin cupo (429), se pasa al siguiente. GEMINI_MODEL va primero."""
+    forzado = [m.strip() for m in os.environ.get("GEMINI_MODEL", "").split(",") if m.strip()]
+    if not GEMINI_KEY:
+        return forzado
+    flash, lite = [], []
+    try:
+        datos = json.loads(pedir("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000&key="
+                                 + GEMINI_KEY, timeout=30))
+        for m in datos.get("models", []):
+            v = re.fullmatch(r"models/gemini-(\d+(?:\.\d+)?)-flash(-lite)?", m.get("name", ""))
+            if v and "generateContent" in m.get("supportedGenerationMethods", []):
+                (lite if v.group(2) else flash).append((float(v.group(1)), m["name"].split("/", 1)[1]))
+    except Exception as e:  # noqa: BLE001
+        print("Aviso: no pude listar los modelos de Gemini:", error_corto(e), file=sys.stderr)
+    orden = forzado + [n for _, n in sorted(flash, reverse=True)] + ["gemini-flash-latest"]
+    orden += [n for _, n in sorted(lite, reverse=True)] + ["gemini-flash-lite-latest"]
+    return list(dict.fromkeys(orden))
+
+
+def error_corto(e):
+    """Texto breve de un error, con el mensaje de Google si lo hay."""
+    txt = str(e)
+    if hasattr(e, "read"):
+        try:
+            cuerpo = e.read().decode("utf-8", "replace")
+            txt += " · " + (json.loads(cuerpo).get("error", {}).get("message") or cuerpo)
+        except Exception:  # noqa: BLE001
+            pass
+    return re.sub(r"\s+", " ", txt)[:300]
+
+
+MODELOS = modelos_candidatos()
+print("Modelos de Gemini a probar:", ", ".join(MODELOS[:6]) if GEMINI_KEY else "(sin clave)")
 
 HOY = date.fromisoformat(hoy())
 LIMITE = HOY + timedelta(days=DIAS_VISTA)
@@ -273,16 +310,62 @@ def parse_tribe(texto, base):
 
 # ---------- Gemini (opcional) ----------
 
+import threading
+
 ULTIMA_GEMINI = [0.0]
+CANDADO_GEMINI = threading.Lock()
+DIAS_BUSQUEDA = 11  # de jueves a domingo de la semana siguiente
+PAUSA_GEMINI = 7  # segundos entre llamadas, para no pasar del límite gratuito por minuto
+# modelo que está funcionando para cada tipo de llamada (con búsqueda de Google o sin ella)
+MODELO_OK = {True: 0, False: 0}
+USADOS = {}  # modelo -> nº de llamadas correctas, para el informe
+
+
+def post_gemini(cuerpo, buscar, timeout=120):
+    """Llama a Gemini probando los modelos en orden. Devuelve el JSON de la respuesta."""
+    if not GEMINI_KEY or not MODELOS:
+        raise RuntimeError("falta GEMINI_API_KEY")
+    datos = json.dumps(cuerpo)
+    ultimo = None
+    with CANDADO_GEMINI:
+        while MODELO_OK[buscar] < len(MODELOS):
+            modelo = MODELOS[MODELO_OK[buscar]]
+            for intento in range(3):
+                espera = PAUSA_GEMINI - (time.time() - ULTIMA_GEMINI[0])
+                if espera > 0:
+                    time.sleep(espera)
+                ULTIMA_GEMINI[0] = time.time()
+                try:
+                    r = pedir(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
+                              f"?key={GEMINI_KEY}", datos=datos, cabeceras={"Content-Type": "application/json"},
+                              timeout=timeout)
+                    USADOS[modelo] = USADOS.get(modelo, 0) + 1
+                    return json.loads(r)
+                except Exception as e:  # noqa: BLE001
+                    codigo = getattr(e, "code", None)
+                    ultimo = f"{modelo}: {error_corto(e)}"
+                    if codigo in (500, 502, 503, 504) or codigo is None:
+                        if intento == 0:  # Google saturado o red: un reintento y, si sigue, otro modelo
+                            time.sleep(15)
+                            continue
+                        break
+                    if codigo == 429:
+                        # límite por minuto: esperar lo que pide Google; límite diario: cambiar de modelo
+                        m = re.search(r"retry in ([\d.]+)s", ultimo) or re.search(r'"retryDelay": "(\d+)s', ultimo)
+                        if intento < 2 and "PerDay" not in ultimo and "limit: 0" not in ultimo and m and float(m.group(1)) <= 70:
+                            time.sleep(float(m.group(1)) + 2)
+                            continue
+                    break  # 404, 400, 403, cupo diario agotado...: siguiente modelo
+            print(f"Aviso Gemini ({'con' if buscar else 'sin'} búsqueda): {ultimo}", file=sys.stderr)
+            MODELO_OK[buscar] += 1
+    if buscar and (not ultimo or "quota" in ultimo):
+        raise RuntimeError("la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave")
+    raise RuntimeError(ultimo or "ningún modelo de Gemini disponible")
 
 
 def gemini(texto_pagina, url):
     if not GEMINI_KEY:
         return []
-    espera = 7 - (time.time() - ULTIMA_GEMINI[0])  # respetar el límite gratuito
-    if espera > 0:
-        time.sleep(espera)
-    ULTIMA_GEMINI[0] = time.time()
     instruccion = (
         f"Hoy es {HOY.isoformat()}. Del siguiente texto de una web oficial ({url}), extrae SOLO eventos "
         "con fecha concreta (conciertos, fiestas, ferias, rutas guiadas, teatro, mercados, etc.) que ocurran "
@@ -291,13 +374,11 @@ def gemini(texto_pagina, url):
         "YYYY-MM-DDTHH:MM), fin (igual o null), lugar, municipio, descripcion (una frase), url (o null).\n\n"
         + texto_pagina[:30000]
     )
-    cuerpo = json.dumps({
+    respuesta = post_gemini({
         "contents": [{"parts": [{"text": instruccion}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0},
-    })
-    r = pedir(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODELO}:generateContent?key={GEMINI_KEY}",
-              datos=cuerpo, cabeceras={"Content-Type": "application/json"}, timeout=90)
-    salida = json.loads(r)["candidates"][0]["content"]["parts"][0]["text"]
+    }, buscar=False, timeout=90)
+    salida = respuesta["candidates"][0]["content"]["parts"][0]["text"]
     lista = json.loads(salida)
     if isinstance(lista, dict):
         lista = lista.get("eventos") or lista.get("events") or []
@@ -314,31 +395,46 @@ def gemini(texto_pagina, url):
     return eventos
 
 
-import threading
-CANDADO_GEMINI = threading.Lock()
-DIAS_BUSQUEDA = 11  # de jueves a domingo de la semana siguiente
-
-
 def llamar_gemini(instruccion, buscar=False):
     """Llama a Gemini (capa gratuita). Con buscar=True usa la búsqueda de Google y devuelve también
     las páginas que ha consultado. Devuelve (texto, [(url, titulo), ...])."""
-    with CANDADO_GEMINI:
-        espera = 7 - (time.time() - ULTIMA_GEMINI[0])  # respetar el límite gratuito por minuto
-        if espera > 0:
-            time.sleep(espera)
-        ULTIMA_GEMINI[0] = time.time()
-        cuerpo = {"contents": [{"parts": [{"text": instruccion}]}], "generationConfig": {"temperature": 0}}
-        if buscar:
-            cuerpo["tools"] = [{"google_search": {}}]
-        else:
-            cuerpo["generationConfig"]["responseMimeType"] = "application/json"
-        r = pedir(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODELO}:generateContent?key={GEMINI_KEY}",
-                  datos=json.dumps(cuerpo), cabeceras={"Content-Type": "application/json"}, timeout=120)
-    cand = json.loads(r)["candidates"][0]
+    cuerpo = {"contents": [{"parts": [{"text": instruccion}]}], "generationConfig": {"temperature": 0}}
+    if buscar:
+        cuerpo["tools"] = [{"google_search": {}}]
+    else:
+        cuerpo["generationConfig"]["responseMimeType"] = "application/json"
+    cand = post_gemini(cuerpo, buscar)["candidates"][0]
     texto = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
     paginas = [(c["web"].get("uri", ""), c["web"].get("title", ""))
                for c in (cand.get("groundingMetadata") or {}).get("groundingChunks", []) if c.get("web")]
     return texto, paginas
+
+
+def prueba_gemini():
+    """Prueba rápida: una pregunta a cada modelo, con y sin búsqueda de Google, sin guardar nada."""
+    global MODELOS
+    if not GEMINI_KEY:
+        print("Falta el secreto GEMINI_API_KEY")
+        return 1
+    todos, bien = MODELOS, 0
+    pregunta = (f"Hoy es {HOY.isoformat()}. Busca en Internet un evento con fecha en Aracena (Huelva) "
+                f"entre {HOY.isoformat()} y {(HOY + timedelta(days=30)).isoformat()}. " + INSTRUCCION_EVENTOS)
+    for m in todos:
+        MODELOS = [m]
+        for buscar in (False, True):
+            MODELO_OK[buscar] = 0
+            try:
+                if buscar:
+                    texto, paginas = llamar_gemini(pregunta, buscar=True)
+                    print(f"OK  {m} con búsqueda: {len(json_de_texto(texto))} eventos, {len(paginas)} páginas")
+                else:
+                    llamar_gemini('Responde solo con JSON: {"ok": true}')
+                    print(f"OK  {m} sin búsqueda")
+                bien += 1
+            except Exception as e:  # noqa: BLE001
+                print(f"MAL {m} {'con' if buscar else 'sin'} búsqueda: {str(e)[len(m) + 2:][:200]}")
+    MODELOS = todos
+    return 0 if bien else 1
 
 
 def json_de_texto(texto):
@@ -843,6 +939,26 @@ def main():
         especiales.append(ev)
 
     anterior = leer_json("eventos.json", {}) or {}
+
+    def vigente(e):
+        return (e.get("fin") or e["inicio"])[:10] >= fecha
+
+    # Si una fuente ha fallado entera esta semana (p. ej. Gemini sin cupo o caído), se conservan
+    # sus eventos de la semana anterior que aún no han pasado, en vez de perderlos.
+    caidas = [n["nombre"] for n, _ in resultados
+              if not n.get("eventos") and n.get("intentos") and not any(i.get("ok") for i in n["intentos"])]
+    if eventos and caidas:
+        ids = {e["id"] for e in eventos}
+        rescatados = [e for e in anterior.get("eventos", [])
+                      if e["id"] not in ids and e.get("lat") and vigente(e)
+                      and any(e.get("fuente", "").startswith(c) for c in caidas)]
+        if rescatados:
+            eventos = sorted(eventos + rescatados, key=lambda e: e["inicio"])
+            print(f"Aviso: fallaron {', '.join(caidas)}; mantengo {len(rescatados)} eventos suyos anteriores.",
+                  file=sys.stderr)
+    if not especiales and not nota_esp.get("eventos") and not any(i.get("ok") for i in nota_esp["intentos"]):
+        especiales = [e for e in anterior.get("especiales", []) if vigente(e)]
+
     if not eventos and anterior.get("eventos"):
         # si todo falla, conservar los eventos aún vigentes de la semana anterior
         eventos = [e for e in anterior["eventos"] if e.get("lat") and (e.get("fin") or e["inicio"])[:10] >= fecha]
@@ -850,12 +966,14 @@ def main():
 
     guardar_json("eventos.json", {"actualizado": fecha, "eventos": eventos, "especiales": especiales, "anuales": anuales(eventos, por_nombre, nombres)})
     guardar_json("informe_eventos.json", {
-        "actualizado": fecha, "gemini_activo": bool(GEMINI_KEY),
+        "actualizado": fecha, "gemini_activo": bool(GEMINI_KEY), "gemini_modelos": USADOS,
         "fuentes": [n for n, _ in resultados],
     })
     ok = [n["nombre"] + f" ({n['metodo']}: {n['eventos']})" for n, _ in resultados if n.get("eventos")]
-    print(f"Eventos: {len(eventos)} · fuentes con datos: {', '.join(ok) or 'ninguna'} · Gemini: {'sí' if GEMINI_KEY else 'no'}")
+    print(f"Eventos: {len(eventos)} · fuentes con datos: {', '.join(ok) or 'ninguna'} · Gemini: {USADOS or ('sin respuesta' if GEMINI_KEY else 'sin clave')}")
 
 
 if __name__ == "__main__":
+    if "--prueba-gemini" in sys.argv:
+        sys.exit(prueba_gemini())
     main()

@@ -2,11 +2,15 @@ name: Actualizar planes
 
 on:
   schedule:
-    - cron: "0 5 * * 4"   # jueves por la mañana (05:00 UTC)
+    - cron: "0 5 * * 4"   # jueves por la mañana (05:00 UTC = 6:00 en invierno, 7:00 en verano en España)
   workflow_dispatch:       # botón manual en la pestaña Actions
     inputs:
       solo_siempre:
         description: "Solo la capa Siempre (OpenStreetMap), sin eventos"
+        type: boolean
+        default: false
+      prueba_gemini:
+        description: "Solo probar Gemini (1-2 min, no guarda nada)"
         type: boolean
         default: false
   push:
@@ -25,7 +29,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
 
@@ -33,17 +37,28 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Probar Gemini
+        if: ${{ inputs.prueba_gemini }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/eventos.py --prueba-gemini
+
       - name: Capa Siempre (OpenStreetMap)
+        if: ${{ !inputs.prueba_gemini }}
         run: python scripts/siempre.py
 
-      - name: Capa Eventos (agendas oficiales)
-        if: ${{ !inputs.solo_siempre }}
+      - name: Capa Eventos (agendas oficiales + Gemini)
+        if: ${{ !inputs.solo_siempre && !inputs.prueba_gemini }}
+        timeout-minutes: 75
+        continue-on-error: true   # si falla, se guardan los datos de Siempre y se conservan los eventos anteriores
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_FICHAS_ANDALUCIA: "900"
-        run: python scripts/eventos.py
+        run: |
+          python scripts/eventos.py || git checkout -- datos/eventos.json datos/informe_eventos.json
 
       - name: Guardar datos
+        if: ${{ !inputs.prueba_gemini }}
         run: |
           git config user.name "plan-ahora-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -1,6 +1,9 @@
 {
  "actualizado": "2026-12-01",
  "gemini_activo": true,
+ "gemini_modelos": {
+  "gemini-3.5-flash-lite": 7
+ },
  "fuentes": [
   {
    "nombre": "Búsqueda web",
@@ -8,37 +11,37 @@
     {
      "url": "grupo: Santa Bárbara de Casa; Cabezas Rubias (y sus aldeas: Montes de San Benito); Tharsis; Alosno; El Cerro de Andévalo (y sus aldeas: Lomero, San Telmo, Valdelamusa); Villanueva de las Cruces; Calañas (y sus aldeas: Sotiel Coronada); La Zarza (y sus aldeas: Cueva de la Mora, Perrunal); Valverde del Camino (y sus aldeas: El Buitrón, Fuente de la Corcha, La Florida, Los Campillos, Los Pinos, Navahermosa, Pinos de Trigueros, Puerto Blanco); Almonaster la Real (y sus aldeas: Dehesa, Escalada, Gil Márquez, La Canaleja, La Juliana)",
      "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "error": "la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave"
     },
     {
      "url": "grupo: Zalamea la Real (y sus aldeas: El Pozuelo, El Villar, Estación de Buitrón, La Joya, Membrillo Alto, Traslasierra); El Campillo; Berrocal (y sus aldeas: La Caba, Marigenta); Minas de Riotinto (y sus aldeas: Alto de la Mesa, La Dehesa, Las Delgadas, Monte Sorromero); El Madroño (y sus aldeas: El Álamo, Juan Antón, Juan Gallego, Villargordo); Nerva; Campofrío (y sus aldeas: Mina Concepción, Ventas de Arriba); Santa Ana la Real (y sus aldeas: Aguafria, Calabazares, Fuente del Oro, La Corte, La Presa, Molares, Patrás); La Granada de Río-Tinto; El Castillo de las Guardas (y sus aldeas: Archidona, El Peralejo, Fuente Pinar Alto, Fuente Pinar Bajo, La Alcornocosa, La Aulaga, Las Cortecillas, Los Humeros)",
      "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "error": "ningún modelo de Gemini disponible"
     },
     {
      "url": "grupo: Alájar (y sus aldeas: El Cabezuelo, El Calabacino, El Collado, Los Madroñeros, Santa Eulalia); Higuera de la Sierra (y sus aldeas: La Umbría); Zufre; Linares de la Sierra; Castaño del Robledo; Puerto Moral (y sus aldeas: Presa de Aracena, Valdezufre); Aracena (y sus aldeas: Carboneras); Corteconcepción (y sus aldeas: Jabuguillo, Puerto Gil); Santa Olalla del Cala; Los Marines",
      "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "error": "ningún modelo de Gemini disponible"
     },
     {
      "url": "grupo: Fuenteheridos; Cala (y sus aldeas: Minas de Cala); Cortelazor (y sus aldeas: Castañuelos, Corterrangel); Jabugo (y sus aldeas: El Quejigo, El Repilado, Los Romeros); Galaroza (y sus aldeas: Las Chinas, Las Chinas); Arroyomolinos de León; Cañaveral de León; Valdelarco (y sus aldeas: La Bujarda (Yacimiento del Castillo de la Algaba), Navahermosa); Calera de León; Cabeza la Vaca",
      "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "error": "ningún modelo de Gemini disponible"
     },
     {
      "url": "grupo: Hinojales; Fuentes de León; Segura de León; Bodonal de la Sierra; Cumbres Mayores; Valencia del Ventoso; La Nava (y sus aldeas: Puerto Lucía); Cumbres de Enmedio; Fregenal de la Sierra; Higuera la Real",
      "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "error": "ningún modelo de Gemini disponible"
     },
     {
      "url": "grupo: Cumbres de San Bartolomé; Jerez de los Caballeros (y sus aldeas: La Bazana, Valuengo); Encinasola; Oliva de la Frontera (y sus aldeas: Cerro Pajarito); Zahínos; Valencia del Mombuey; Cortegana (y sus aldeas: Acebuche, El Arroyo, Estación de Almonaster, La Corte, La Pica, Las Cefiñas, Las Veredas, Los Andreses); Aroche (y sus aldeas: El Puerto); Rosal de la Frontera",
      "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "error": "ningún modelo de Gemini disponible"
     },
     {
-     "url": "Portugal: Barrancos (y sus aldeas: Minas de Aparis); Safara; Santo Aleixo da Restauração; Sobral da Adiça; Vila Verde de Ficalho",
+     "url": "Portugal: Barrancos; Safara; Santo Aleixo da Restauração; Sobral da Adiça; Vila Verde de Ficalho",
      "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "error": "ningún modelo de Gemini disponible"
     }
    ],
    "eventos": 0,
@@ -51,15 +54,10 @@
      "url": "https://www.huelvainformacion.es/rss/provincia/",
      "ok": true,
      "noticias": 20,
-     "de_la_zona": 5
-    },
-    {
-     "url": "Gemini",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "de_la_zona": 4
     }
    ],
-   "eventos": 0,
+   "eventos": 1,
    "metodo": "RSS + Gemini"
   },
   {
@@ -89,7 +87,7 @@
      "error": "HTTP Error 404: Not Found"
     }
    ],
-   "eventos": 0,
+   "eventos": 2,
    "metodo": "RSS + Gemini"
   },
   {
@@ -113,14 +111,9 @@
      "ok": true,
      "noticias": 20,
      "de_la_zona": 1
-    },
-    {
-     "url": "Gemini",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
     }
    ],
-   "eventos": 0,
+   "eventos": 1,
    "metodo": "RSS + Gemini"
   },
   {
@@ -130,8 +123,8 @@
      "url": "sitemap.xml",
      "ok": true,
      "fichas": 2732,
-     "pendientes": 833,
-     "a_descargar": 833
+     "pendientes": 0,
+     "a_descargar": 0
     }
    ],
    "eventos": 16,
@@ -261,16 +254,12 @@
     },
     {
      "url": "https://www.aroche.es/index.php?item=23&subg=1&l=E",
-     "ok": false,
-     "error": "Gemini: HTTP Error 404: Not Found"
+     "ok": true,
+     "gemini": 0
     }
    ],
    "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.aroche.es/index.php?item=23&subg=1&l=E",
-    "https://www.aroche.es/index.php?item=23&l=E"
-   ]
+   "metodo": "Gemini"
   },
   {
    "nombre": "Ayto. Cortegana",
@@ -354,15 +343,12 @@
     },
     {
      "url": "https://www.jabugo.es/eventos",
-     "ok": false,
-     "error": "Gemini: HTTP Error 404: Not Found"
+     "ok": true,
+     "gemini": 0
     }
    ],
    "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.jabugo.es/eventos"
-   ]
+   "metodo": "Gemini"
   },
   {
    "nombre": "Ayto. Galaroza",
@@ -535,16 +521,12 @@
     },
     {
      "url": "https://www.castanodelrobledo.es/index.php?item=22&subg=1&l=E",
-     "ok": false,
-     "error": "Gemini: HTTP Error 404: Not Found"
+     "ok": true,
+     "gemini": 1
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.castanodelrobledo.es/index.php?item=22&subg=1&l=E",
-    "https://www.castanodelrobledo.es/index.php?item=22&l=E"
-   ]
+   "eventos": 1,
+   "metodo": "Gemini"
   },
   {
    "nombre": "Ayto. Linares de la Sierra",
@@ -1179,16 +1161,12 @@
     },
     {
      "url": "https://www.corteconcepcion.es/agenda",
-     "ok": false,
-     "error": "Gemini: HTTP Error 404: Not Found"
+     "ok": true,
+     "gemini": 3
     }
    ],
-   "eventos": 0,
-   "metodo": null,
-   "agenda_sin_formato": [
-    "https://www.corteconcepcion.es/agenda",
-    "https://www.corteconcepcion.es/es/agenda"
-   ]
+   "eventos": 3,
+   "metodo": "Gemini"
   },
   {
    "nombre": "Ayto. Puerto Moral",
@@ -1628,7 +1606,7 @@
     {
      "url": "eventos especiales a 100 km",
      "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "error": "ningún modelo de Gemini disponible"
     }
    ],
    "eventos": 0,
