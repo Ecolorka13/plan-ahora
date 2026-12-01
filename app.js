@@ -25,6 +25,7 @@
     agua: { icono: '💧', titulo: 'Agua y baño', color: '#1c8fc4' },
     comida: { icono: '🧀', titulo: 'Comida de verdad', color: '#c8901a' },
     escapadas: { icono: '🇵🇹', titulo: 'Portugal y escapadas', color: '#7a3fb0' },
+    hechos: { icono: '✅', titulo: 'Lo que he hecho', color: '#1f8a3b' },
     ahora: { icono: '⚡', titulo: '¿Qué hago ahora?', color: '#2f6b3a' }
   };
 
@@ -217,7 +218,7 @@
 
   function dibujarRadio(ajustar, puntos) {
     if (circulo) { circulo.remove(); circulo = null; }
-    const sinRadio = estado.vista === 'escapadas' || estado.vista === 'ahora';
+    const sinRadio = ['escapadas', 'ahora', 'hechos'].includes(estado.vista);
     if (!sinRadio) circulo = L.circle([CASA.lat, CASA.lon], { radius: estado.km * 1000, color: '#2f6b3a', weight: 2, fill: true, fillOpacity: 0.04, interactive: false }).addTo(mapa);
     if (!ajustar) return;
     if (sinRadio && puntos && puntos.length) {
@@ -381,6 +382,15 @@
     return acc;
   }
 
+  // Botón «Lo hice» (capa privada de cada dispositivo, ver hechos.js)
+  const botonHecho = (p) => window.PAHechos ? window.PAHechos.boton(p) : '';
+  function buscarPlan(id) {
+    for (const l of [estado.siempre, estado.eventos, estado.especiales, estado.escapadas, estado.anuales, estado.destinos]) {
+      const p = l.find((x) => x.id === id); if (p) return p;
+    }
+    return null;
+  }
+
   const textoFuente = (p) => urlSegura(p.fuente_url, p.manual) ? enlace(p.fuente_url, esc(p.fuente)) : esc(p.fuente || '');
 
   function tarjetaSiempre(p, extra) {
@@ -408,6 +418,7 @@
       <div class="meta">${esc(p.tipo || '')}${p.localidad ? ' · ' + esc(p.localidad) : ''}</div>
       ${det.length ? `<div class="detalle">${det.join('<br>')}</div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
+      ${botonHecho(p)}
       <div class="fuente">Fuente: ${textoFuente(p)} · verificado ${fechaCorta(p.verificado)}</div>
     </article>`;
   }
@@ -427,6 +438,7 @@
       ${ev.descripcion ? `<div class="detalle">${esc(ev.descripcion)}</div>` : ''}
       ${ev.por_que ? `<div class="detalle">✨ <b>${esc(ev.por_que)}</b></div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
+      ${botonHecho(ev)}
       <div class="fuente">Fuente: ${textoFuente(ev)} · verificado ${fechaCorta(ev.verificado)}</div>
     </article>`;
   }
@@ -455,6 +467,7 @@
       <div class="meta">Cada año en ${esc(a.mes)}${a.municipio ? ' · ' + esc(a.municipio) : ''}${a.proxima_aprox ? ' · próxima hacia el ' + fechaCorta(a.proxima_aprox) : ''}</div>
       ${a.descripcion ? `<div class="detalle">${esc(a.descripcion)}</div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
+      ${botonHecho(a)}
       <div class="fuente">Fuente: ${textoFuente(a)} · verificado ${fechaCorta(a.verificado)}</div>
     </article>`;
   }
@@ -465,6 +478,7 @@
       <div class="fila"><h3>${d.pais === 'PT' ? '🇵🇹' : '🇪🇸'} ${esc(d.nombre)}</h3><span class="km">${fmtKm(d.km)}</span></div>
       <div class="detalle">${esc(d.texto)}</div>
       <div class="acciones">${acc.join('')}</div>
+      ${botonHecho(d)}
       <div class="fuente">Fuente: ${textoFuente(d)} · verificado ${fechaCorta(d.verificado)}</div>
     </article>`;
   }
@@ -980,6 +994,7 @@
         return (t ? t.icono + ' ' + t.titulo.split(/[:(]/)[0].trim() + ' · ' : '') + 'jamón, queso y miel de aquí';
       }
       case 'escapadas': return 'Barrancos, Serpa, Mértola… y algo gordo más lejos';
+      case 'hechos': return window.PAHechos ? window.PAHechos.pista() : '';
       default: return '';
     }
   }
@@ -1011,7 +1026,7 @@
   function pintarControles() {
     document.querySelectorAll('.radios button').forEach((b) => b.classList.toggle('activo', Number(b.dataset.km) === estado.km));
     document.querySelectorAll('.barra a').forEach((a) => a.classList.toggle('activo', a.dataset.ir === estado.vista));
-    document.body.classList.toggle('sin-radio', ['escapadas', 'temporada'].includes(estado.vista));
+    document.body.classList.toggle('sin-radio', ['escapadas', 'temporada', 'hechos'].includes(estado.vista));
     const f = $('#filtros'), sp = $('#subpestanas');
     sp.innerHTML = estado.vista === 'escapadas'
       ? ['pt', 'es'].map((k) => `<button role="tab" data-sub="${k}" class="${(estado.sub || 'pt') === k ? 'activo' : ''}">${k === 'pt' ? '🇵🇹 Portugal' : '🇪🇸 Más lejos en España'}</button>`).join('')
@@ -1064,6 +1079,7 @@
     if (!ajustar && estado.vista === 'ahora' && estado.ultimasIdeas && estado.ultimasIdeas.length && estado.ideasCompletas) {
       return;
     }
+    if (estado.vista === 'hechos') { dibujarRadio(false); if (window.PAHechos) window.PAHechos.pintar(ajustar); return; }
     estado.mostrados = estado.mostrados || POR_PAGINA;
     const puntos = PINTORES[estado.vista]();
     pintarPie();
@@ -1145,7 +1161,11 @@
     const t = e.target.closest('.plan'); if (t && t.dataset.id) seleccionar(t.dataset.id, true);
   });
 
+  // Lo que necesita hechos.js
+  window.PA = { CASA, buscarPlan, irA, repintar: () => pintar(false), mapa: () => mapa, capa: () => capa };
+
   irA(location.hash.slice(1) || 'inicio', true);
+  if (window.PAHechos) window.PAHechos.iniciar();
   cargarDatos();
   cargarTiempo();
 
