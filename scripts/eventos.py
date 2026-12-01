@@ -345,8 +345,10 @@ def post_gemini(cuerpo, buscar, timeout=120):
                     codigo = getattr(e, "code", None)
                     ultimo = f"{modelo}: {error_corto(e)}"
                     if codigo in (500, 502, 503, 504) or codigo is None:
-                        time.sleep(20 * (intento + 1))  # Google saturado o red: reintentar el mismo
-                        continue
+                        if intento == 0:  # Google saturado o red: un reintento y, si sigue, otro modelo
+                            time.sleep(15)
+                            continue
+                        break
                     if codigo == 429:
                         # límite por minuto: esperar lo que pide Google; límite diario: cambiar de modelo
                         m = re.search(r"retry in ([\d.]+)s", ultimo) or re.search(r'"retryDelay": "(\d+)s', ultimo)
@@ -356,6 +358,8 @@ def post_gemini(cuerpo, buscar, timeout=120):
                     break  # 404, 400, 403, cupo diario agotado...: siguiente modelo
             print(f"Aviso Gemini ({'con' if buscar else 'sin'} búsqueda): {ultimo}", file=sys.stderr)
             MODELO_OK[buscar] += 1
+    if buscar and ultimo and "quota" in ultimo:
+        raise RuntimeError("la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave")
     raise RuntimeError(ultimo or "ningún modelo de Gemini disponible")
 
 
