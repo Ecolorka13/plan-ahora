@@ -31,7 +31,31 @@ RAIZ_SCRIPTS = os.path.dirname(os.path.abspath(__file__))
 DIAS_VISTA = 90
 PROHIBIDOS = ("instagram.com", "facebook.com", "fb.com", "fb.me")
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODELO = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+
+
+def elegir_modelo():
+    """Google retira modelos cada pocos meses: se pregunta a la API cuáles hay y se usa el Flash
+    estable más nuevo (gratis y con búsqueda de Google). GEMINI_MODEL fuerza uno concreto."""
+    forzado = os.environ.get("GEMINI_MODEL", "").strip()
+    if forzado or not GEMINI_KEY:
+        return forzado or "gemini-flash-latest"
+    try:
+        datos = json.loads(pedir("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000&key="
+                                 + GEMINI_KEY, timeout=30))
+        candidatos = []
+        for m in datos.get("models", []):
+            v = re.fullmatch(r"models/gemini-(\d+(?:\.\d+)?)-flash", m.get("name", ""))
+            if v and "generateContent" in m.get("supportedGenerationMethods", []):
+                candidatos.append((float(v.group(1)), m["name"].split("/", 1)[1]))
+        if candidatos:
+            return max(candidatos)[1]
+    except Exception as e:  # noqa: BLE001
+        print("Aviso: no pude listar los modelos de Gemini:", str(e)[:120], file=sys.stderr)
+    return "gemini-flash-latest"
+
+
+GEMINI_MODELO = elegir_modelo()
+print("Modelo de Gemini:", GEMINI_MODELO if GEMINI_KEY else "(sin clave)")
 
 HOY = date.fromisoformat(hoy())
 LIMITE = HOY + timedelta(days=DIAS_VISTA)
