@@ -5888,9 +5888,9 @@
   },
   {
    "id": "osm-w428199836",
-   "nombre": "El lago verde",
-   "categoria": "visitar",
-   "tipo": "Lugar de interés",
+   "nombre": "The secret lake",
+   "categoria": "comer",
+   "tipo": "Restaurante",
    "lat": 37.910712,
    "lon": -6.456153,
    "km_casa": 29.9,
@@ -8212,6 +8212,19 @@
    "fuente_url": "https://www.openstreetmap.org/node/10777394181",
    "verificado": "2026-12-01",
    "editado_osm": "2023-04-01"
+  },
+  {
+   "id": "osm-n14436879340",
+   "nombre": "La Choza",
+   "categoria": "comer",
+   "tipo": "Restaurante",
+   "lat": 37.965543,
+   "lon": -7.222111,
+   "km_casa": 37.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/14436879340",
+   "verificado": "2026-12-01",
+   "editado_osm": "2026-12-01"
   },
   {
    "id": "osm-n10777394182",

@@ -79,7 +79,12 @@
      "url": "https://www.huelvabuenasnoticias.com/feed/",
      "ok": true,
      "noticias": 20,
-     "de_la_zona": 3
+     "de_la_zona": 4
+    },
+    {
+     "url": "Gemini",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
     }
    ],
    "eventos": 2,
