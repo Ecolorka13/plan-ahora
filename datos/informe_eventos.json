@@ -16,32 +16,32 @@
     {
      "url": "grupo: Zalamea la Real (y sus aldeas: El Pozuelo, El Villar, Estación de Buitrón, La Joya, Membrillo Alto, Traslasierra); El Campillo; Berrocal (y sus aldeas: La Caba, Marigenta); Minas de Riotinto (y sus aldeas: Alto de la Mesa, La Dehesa, Las Delgadas, Monte Sorromero); El Madroño (y sus aldeas: El Álamo, Juan Antón, Juan Gallego, Villargordo); Nerva; Campofrío (y sus aldeas: Mina Concepción, Ventas de Arriba); Santa Ana la Real (y sus aldeas: Aguafria, Calabazares, Fuente del Oro, La Corte, La Presa, Molares, Patrás); La Granada de Río-Tinto; El Castillo de las Guardas (y sus aldeas: Archidona, El Peralejo, Fuente Pinar Alto, Fuente Pinar Bajo, La Alcornocosa, La Aulaga, Las Cortecillas, Los Humeros)",
      "ok": false,
-     "error": "ningún modelo de Gemini disponible"
+     "error": "la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave"
     },
     {
      "url": "grupo: Alájar (y sus aldeas: El Cabezuelo, El Calabacino, El Collado, Los Madroñeros, Santa Eulalia); Higuera de la Sierra (y sus aldeas: La Umbría); Zufre; Linares de la Sierra; Castaño del Robledo; Puerto Moral (y sus aldeas: Presa de Aracena, Valdezufre); Aracena (y sus aldeas: Carboneras); Corteconcepción (y sus aldeas: Jabuguillo, Puerto Gil); Santa Olalla del Cala; Los Marines",
      "ok": false,
-     "error": "ningún modelo de Gemini disponible"
+     "error": "la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave"
     },
     {
      "url": "grupo: Fuenteheridos; Cala (y sus aldeas: Minas de Cala); Cortelazor (y sus aldeas: Castañuelos, Corterrangel); Jabugo (y sus aldeas: El Quejigo, El Repilado, Los Romeros); Galaroza (y sus aldeas: Las Chinas, Las Chinas); Arroyomolinos de León; Cañaveral de León; Valdelarco (y sus aldeas: La Bujarda (Yacimiento del Castillo de la Algaba), Navahermosa); Calera de León; Cabeza la Vaca",
      "ok": false,
-     "error": "ningún modelo de Gemini disponible"
+     "error": "la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave"
     },
     {
      "url": "grupo: Hinojales; Fuentes de León; Segura de León; Bodonal de la Sierra; Cumbres Mayores; Valencia del Ventoso; La Nava (y sus aldeas: Puerto Lucía); Cumbres de Enmedio; Fregenal de la Sierra; Higuera la Real",
      "ok": false,
-     "error": "ningún modelo de Gemini disponible"
+     "error": "la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave"
     },
     {
      "url": "grupo: Cumbres de San Bartolomé; Jerez de los Caballeros (y sus aldeas: La Bazana, Valuengo); Encinasola; Oliva de la Frontera (y sus aldeas: Cerro Pajarito); Zahínos; Valencia del Mombuey; Cortegana (y sus aldeas: Acebuche, El Arroyo, Estación de Almonaster, La Corte, La Pica, Las Cefiñas, Las Veredas, Los Andreses); Aroche (y sus aldeas: El Puerto); Rosal de la Frontera",
      "ok": false,
-     "error": "ningún modelo de Gemini disponible"
+     "error": "la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave"
     },
     {
-     "url": "Portugal: Barrancos; Safara; Santo Aleixo da Restauração; Sobral da Adiça; Vila Verde de Ficalho",
+     "url": "Portugal: Barrancos (y sus aldeas: Minas de Aparis); Safara; Santo Aleixo da Restauração; Sobral da Adiça; Vila Verde de Ficalho",
      "ok": false,
-     "error": "ningún modelo de Gemini disponible"
+     "error": "la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave"
     }
    ],
    "eventos": 0,
@@ -79,12 +79,7 @@
      "url": "https://www.huelvabuenasnoticias.com/feed/",
      "ok": true,
      "noticias": 20,
-     "de_la_zona": 4
-    },
-    {
-     "url": "Gemini",
-     "ok": false,
-     "error": "HTTP Error 404: Not Found"
+     "de_la_zona": 3
     }
    ],
    "eventos": 2,
@@ -110,7 +105,7 @@
      "url": "https://huelvahoy.com/feed/",
      "ok": true,
      "noticias": 20,
-     "de_la_zona": 1
+     "de_la_zona": 2
     }
    ],
    "eventos": 1,
@@ -1606,7 +1601,7 @@
     {
      "url": "eventos especiales a 100 km",
      "ok": false,
-     "error": "ningún modelo de Gemini disponible"
+     "error": "la búsqueda de Google con Gemini no está incluida en el plan gratis de esta clave"
     }
    ],
    "eventos": 0,
