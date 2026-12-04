@@ -1053,7 +1053,7 @@
       const m = L.circleMarker([p.lat, p.lon], { radius: 7, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
       const acc = p.titulo ? accionesEvento(p) : accionesPlan(p);
       m.bindPopup(`<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ' · ' + fmtKm(p.km) : ''}` +
-        (acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''), { maxWidth: 260 });
+        (acc.length ? `<div class="acciones">${acc.join('')}</div>` : '') + botonHecho(p), { maxWidth: 260 });
       m.on('click', () => seleccionar(p.id, false));
       m.addTo(capa);
       marcadores.set(p.id, m);
@@ -1162,7 +1162,8 @@
   });
 
   // Lo que necesita hechos.js
-  window.PA = { CASA, buscarPlan, irA, repintar: () => pintar(false), mapa: () => mapa, capa: () => capa };
+  const todosLosPlanes = () => [].concat(estado.siempre, estado.eventos, estado.especiales, estado.escapadas, estado.anuales, estado.destinos);
+  window.PA = { CASA, buscarPlan, todosLosPlanes, irA, repintar: () => pintar(false), mapa: () => mapa, capa: () => capa };
 
   irA(location.hash.slice(1) || 'inicio', true);
   if (window.PAHechos) window.PAHechos.iniciar();

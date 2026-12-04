@@ -248,6 +248,39 @@
     abrirFicha(h.id);
   }
 
+  // Buscar el plan entre los de la app (o apuntar uno propio)
+  const sinAcentos = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  function abrirBuscador() {
+    const el = abrirHoja(`
+      <h2 class="h-titulo">¿Qué has hecho?</h2>
+      <input class="h-in" data-buscar placeholder="Escribe el sitio (ej. castillo, Aracena…)" autocomplete="off">
+      <div class="h-resultados"></div>
+      <button class="h-btn h-otro" data-propio>📍 No está en la lista: apuntarlo donde estoy</button>`);
+    const caja = el.querySelector('.h-resultados');
+    const todos = (PA().todosLosPlanes ? PA().todosLosPlanes() : []).filter((p) => p && p.id && p.lat != null);
+    const pintarRes = (q) => {
+      q = sinAcentos(q.trim());
+      if (q.length < 2) { caja.innerHTML = '<p class="nota">Escribe al menos dos letras.</p>'; return; }
+      const vistos = new Set();
+      const res = todos.filter((p) => {
+        const t = sinAcentos([p.nombre || p.titulo, p.localidad || p.municipio, p.tipo].join(' '));
+        if (!q.split(/\s+/).every((w) => t.includes(w)) || vistos.has(p.id)) return false;
+        vistos.add(p.id); return true;
+      }).sort((a, b) => (a.km || 0) - (b.km || 0)).slice(0, 12);
+      caja.innerHTML = res.length
+        ? res.map((p) => `<button class="h-res" data-elegir="${esc(p.id)}"><b>${esc(p.nombre || p.titulo)}</b><small>${esc([p.tipo, p.localidad || p.municipio].filter(Boolean).join(' · '))}${dePlan(p.id) ? ' · ✅ ya hecho' : ''}</small></button>`).join('')
+        : '<p class="nota">No lo encuentro. Usa el botón de abajo para apuntarlo igualmente.</p>';
+    };
+    pintarRes('');
+    const inp = el.querySelector('[data-buscar]');
+    inp.addEventListener('input', () => pintarRes(inp.value));
+    setTimeout(() => inp.focus(), 50);
+    el.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-elegir]');
+      if (b) loHice(b.dataset.elegir);
+    });
+  }
+
   async function nuevoPropio() {
     const pos = await miPosicion();
     const h = { id: nuevoId('h'), planId: null, nombre: '', tipo: 'Mío', localidad: '', lat: pos ? pos.lat : null, lon: pos ? pos.lon : null, fecha: hoyISO(), estrellas: 0, nota: '', fotos: [] };
@@ -422,14 +455,18 @@
     const lista = document.querySelector('#lista');
     const v = vivos().sort((a, b) => (b.fecha || '').localeCompare(a.fecha || '') || b.modificado - a.modificado);
     const gh = github();
-    let html = `<p class="nota privado">🔒 ${gh ? 'Guardado en este dispositivo y copiado en tu GitHub privado.' : 'Solo lo ves tú: se guarda en este dispositivo, no se envía a nadie.'} <button class="enlace" data-ajustes>Copia y ajustes</button></p>`;
+    let html = '<button class="h-listo h-nuevo" data-nuevo>＋ Añadir un plan que he hecho</button>';
+    html += `<p class="nota privado">🔒 ${gh ? 'Guardado en este dispositivo y copiado en tu GitHub privado.' : 'Solo lo ves tú: se guarda en este dispositivo, no se envía a nadie.'} <button class="enlace" data-ajustes>Copia y ajustes</button></p>`;
     if (estadoSync) html += `<p class="nota">${esc(estadoSync)}</p>`;
     const iphone = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     if (iphone && !navigator.standalone && !gh) {
       html += `<div class="aviso">📲 <b>Para que no se borren:</b> toca <b>Compartir ⬆️</b> y <b>«Añadir a pantalla de inicio»</b>, y abre la app desde ese icono.</div>`;
     }
     if (!v.length) {
-      html += `<div class="vacio">Aún no has marcado nada.<br>En cualquier plan de la app toca <b>✓ Lo hice</b>: podrás ponerle estrellas, una nota y tus fotos, y cada foto queda en el mapa en el punto exacto donde la hiciste.</div>`;
+      html += `<div class="h-ayuda"><b>Aún no has apuntado nada.</b> Hay dos formas:
+        <ol><li>Toca el botón verde de arriba, <b>＋ Añadir un plan que he hecho</b>, y busca el sitio.</li>
+        <li>O, en cualquier plan de la app (en la lista o al tocar un punto del mapa), toca <b>✓ Lo hice</b>.</li></ol>
+        Después podrás ponerle estrellas, una nota y fotos. Cada foto queda en el mapa donde la hiciste.</div>`;
     }
     html += v.map((h) => {
       const fs = fotosVivas(h);
@@ -440,7 +477,6 @@
         ${fs.length ? `<div class="h-tira">${fs.slice(0, 6).map((f) => `<img data-foto="${esc(f.id)}" alt="">`).join('')}${fs.length > 6 ? `<span>+${fs.length - 6}</span>` : ''}</div>` : ''}
       </article>`;
     }).join('');
-    html += '<button class="mas" data-propio>＋ Apuntar algo que no está en la app</button>';
     lista.innerHTML = html;
     cargarMiniaturas(lista);
     pintarMapa(v, ajustar);
@@ -699,6 +735,7 @@
     if (ab) { e.preventDefault(); e.stopImmediatePropagation(); abrirFicha(ab.dataset.abrir); return; }
     if (e.target.closest('[data-ajustes]')) { abrirAjustes(); return; }
     if (e.target.closest('[data-propio]')) { nuevoPropio(); return; }
+    if (e.target.closest('[data-nuevo]')) { abrirBuscador(); return; }
     const t = e.target.closest('[data-hecho]');
     if (t && !e.target.closest('a')) abrirFicha(t.dataset.hecho);
   }, true);
