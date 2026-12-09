@@ -258,7 +258,12 @@
     "minas",
     "navidad",
     "pueblos"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2F128689874DBE527259F7549929808F3227B4819C.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/128689874DBE527259F7549929808F3227B4819C.jpg",
+    "credito": "web del evento"
+   }
   },
   {
    "id": "ev-2dfcfaea0fa3",
@@ -279,12 +284,7 @@
    "etiquetas": [
     "musica",
     "navidad"
-   ],
-   "foto": {
-    "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2F128689874DBE527259F7549929808F3227B4819C.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-    "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/128689874DBE527259F7549929808F3227B4819C.jpg",
-    "credito": "web del evento"
-   }
+   ]
   },
   {
    "id": "ev-bf4b9bd49141",
@@ -349,7 +349,12 @@
     "fiestas",
     "navidad",
     "tradiciones"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=www.huelvahoy.com%2Fmedia%2Fhuelvahoy%2Fimages%2F2026%2F01%2F02%2F2026010213252473500.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://www.huelvahoy.com/media/huelvahoy/images/2026/01/02/2026010213252473500.jpg",
+    "credito": "web del evento"
+   }
   },
   {
    "id": "ev-8a2dfc6cfd89",
