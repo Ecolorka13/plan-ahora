@@ -6912,12 +6912,6 @@
    "museos"
   ]
  },
- "esc-w113598514": {
-  "h": "379bd8d9f351",
-  "e": [
-   "patrimonio"
-  ]
- },
  "esc-w156255475": {
   "h": "93324cf997fa",
   "e": [
@@ -7494,13 +7488,6 @@
    "navidad"
   ]
  },
- "ev-43add8963ad2": {
-  "h": "809baf89cde9",
-  "e": [
-   "con-ninos",
-   "navidad"
-  ]
- },
  "ev-8a2dfc6cfd89": {
   "h": "6198305567a8",
   "e": [
@@ -7509,7 +7496,7 @@
   ]
  },
  "ev-b8d6b75d4248": {
-  "h": "c9d80b58bc2b",
+  "h": "441ed8e504c0",
   "e": [
    "con-ninos",
    "navidad"
@@ -7536,7 +7523,7 @@
   ]
  },
  "ev-4902b491411c": {
-  "h": "2e163ed80ddf",
+  "h": "7ddc6e999b80",
   "e": [
    "carnaval"
   ]
@@ -7612,6 +7599,42 @@
   "e": [
    "castanas",
    "fiestas"
+  ]
+ },
+ "esc-r22939875": {
+  "h": "379bd8d9f351",
+  "e": [
+   "patrimonio"
+  ]
+ },
+ "ev-16d0b784c0b4": {
+  "h": "cde391605d61",
+  "e": [
+   "flamenco",
+   "musica",
+   "navidad"
+  ]
+ },
+ "an-687426692d5a": {
+  "h": "385f8866df00",
+  "e": [
+   "deporte",
+   "rutas"
+  ]
+ },
+ "an-2c64035bea5c": {
+  "h": "87e799b80ad7",
+  "e": [
+   "con-ninos",
+   "navidad",
+   "tradiciones"
+  ]
+ },
+ "an-96c5f635f7ba": {
+  "h": "6d768a377918",
+  "e": [
+   "castanas",
+   "tradiciones"
   ]
  }
 }

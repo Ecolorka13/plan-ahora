@@ -6449,15 +6449,6 @@
   },
   "t": "2026-12-09"
  },
- "esc-w113598514": {
-  "k": "||Q10284064|pt:Forte de São Sebastião de Castro Marim|||Fortaleza de San Sebastián (s.XVII)|",
-  "f": {
-   "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castro_Marim_Fort_02.jpg?width=240",
-   "grande": "https://commons.wikimedia.org/wiki/File:Castro_Marim_Fort_02.jpg",
-   "credito": "Wikimedia Commons"
-  },
-  "t": "2026-12-09"
- },
  "esc-w156255475": {
   "k": "||Q1148574|es:Munigua|||Conjunto arqueológico de Mulva - Munigua|",
   "f": {
@@ -7423,6 +7414,15 @@
   },
   "t": "2026-12-09"
  },
+ "ev-41eb8ed42faf": {
+  "k": "|||||https://www.andalucia.org/event/bel%c3%a9n-viviente-de-el-castillo-de-las-guardas/8117102/||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Fupload%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fv1%2Fcms_resources%2Fclients%2Fandalucia%2FEventos__b782aac2-5774-430e-8d03-add76a2b021a.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/upload/c_limit,h_1200,q_75,w_1200/v1/cms_resources/clients/andalucia/Eventos__b782aac2-5774-430e-8d03-add76a2b021a.jpg",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-09"
+ },
  "ev-92d388426063": {
   "k": "|||||https://www.andalucia.org/event/recreaci%c3%b3n-de-la-salida-de-los-reyes-magos/8534102/||",
   "f": {
@@ -7565,31 +7565,47 @@
   },
   "t": "2026-12-09"
  },
- "an-687426692d5a": {
-  "k": "|||||https://www.andalucia.org/event/cross-del-agua/6618102/||",
+ "ev-2dfcfaea0fa3": {
+  "k": "|||||https://www.nerva.es/es/ayuntamiento/evento-detalle/1700h.-Audicion-de-Navidad-Conservatorio-00001/||",
+  "f": null,
+  "t": "2026-12-09"
+ },
+ "ev-cb9e735c72e8": {
+  "k": "|||||https://www.nerva.es/es/ayuntamiento/evento-detalle/1800h.-Concierto-Navideno/||",
+  "f": null,
+  "t": "2026-12-09"
+ },
+ "esc-r22939875": {
+  "k": "||Q10284064|pt:Forte de São Sebastião de Castro Marim|||Fortaleza de San Sebastián (s.XVII)|",
   "f": {
-   "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2F524CD6E991942E4009742FB75CA5538A40A65155.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-   "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/524CD6E991942E4009742FB75CA5538A40A65155.jpg",
+   "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castro_Marim_Fort_02.jpg?width=240",
+   "grande": "https://commons.wikimedia.org/wiki/File:Castro_Marim_Fort_02.jpg",
+   "credito": "Wikimedia Commons"
+  },
+  "t": "2026-12-09"
+ },
+ "ev-16d0b784c0b4": {
+  "k": "|||||https://huelvabuenasnoticias.com/2026/12/09/minas-de-riotinto-celebra-la-navidad-con-argentina/||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=huelvabuenasnoticias.com%2Fwp-content%2Fuploads%2F2026%2F12%2FArgentina.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "https://huelvabuenasnoticias.com/wp-content/uploads/2026/12/Argentina.jpg",
    "credito": "web del evento"
   },
+  "t": "2026-12-09"
+ },
+ "an-687426692d5a": {
+  "k": "|||||https://www.andalucia.org/event/cross-del-agua/6618102/||",
+  "f": null,
   "t": "2026-12-09"
  },
  "an-2c64035bea5c": {
   "k": "|||||https://www.andalucia.org/event/bel%c3%a9n-viviente-de-puerto-moral/7591102/||",
-  "f": {
-   "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2F1246E99B24A4F3E27F42C447C9557235DBF1A9A0.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-   "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/1246E99B24A4F3E27F42C447C9557235DBF1A9A0.jpg",
-   "credito": "web del evento"
-  },
+  "f": null,
   "t": "2026-12-09"
  },
  "an-96c5f635f7ba": {
   "k": "|||||https://www.andalucia.org/event/rehiletes-de-aracena/8438102/||",
-  "f": {
-   "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2F43CB0024F2E13B00A9499930E92AEC3A7145C0BB.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-   "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/43CB0024F2E13B00A9499930E92AEC3A7145C0BB.jpg",
-   "credito": "web del evento"
-  },
+  "f": null,
   "t": "2026-12-09"
  }
 }

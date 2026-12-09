@@ -1324,7 +1324,10 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2428327202",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio",
+    "pueblos"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fontanilla_Palos.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Fontanilla_Palos.jpg",
@@ -1539,7 +1542,9 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/169851964",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Pinta._Muelle_de_las_Carabelas._Palos_de_la_Frontera_%28Huelva%29.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:La_Pinta._Muelle_de_las_Carabelas._Palos_de_la_Frontera_%28Huelva%29.jpg",
@@ -1560,7 +1565,9 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/169851965",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ni%C3%B1a_replica_-_Morro_Bay_CA.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Ni%C3%B1a_replica_-_Morro_Bay_CA.jpg",
@@ -3339,7 +3346,10 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/72144798",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "arte",
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Makovecz_Imre_fortepan_124744.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Makovecz_Imre_fortepan_124744.jpg",
@@ -3599,7 +3609,9 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/13031348846",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/PuertarealJoseph_de_Vigier_%281821-1894%29%28Calotipo%29_1850.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:PuertarealJoseph_de_Vigier_%281821-1894%29%28Calotipo%29_1850.jpg",
@@ -3798,7 +3810,10 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/638164009",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "miradores",
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Complejo_del_Sagrado_Coraz%C3%B3n_01.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Complejo_del_Sagrado_Coraz%C3%B3n_01.jpg",
@@ -4526,7 +4541,9 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4893960621",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "naturaleza"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fachada_Foro_de_la_Biodiversidad.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Fachada_Foro_de_la_Biodiversidad.jpg",
@@ -4930,7 +4947,9 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/40670357",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
@@ -4950,7 +4969,9 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6054646",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "arte"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/P%C3%B3rticos_del_Patio_interior_del_Pabell%C3%B3n_de_Argentina.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:P%C3%B3rticos_del_Patio_interior_del_Pabell%C3%B3n_de_Argentina.jpg",
@@ -5435,6 +5456,31 @@
    }
   },
   {
+   "id": "esc-r22939875",
+   "nombre": "Fortaleza de San Sebastián (s.XVII)",
+   "pais": "PT",
+   "categoria": "visitar",
+   "tipo": "Lugar de interés",
+   "lat": 37.217204,
+   "lon": -7.440963,
+   "km_casa": 94.9,
+   "wikipedia": "pt:Forte de São Sebastião de Castro Marim",
+   "wikidata": "Q10284064",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/relation/22939875",
+   "verificado": "2026-12-09",
+   "etiquetas": [
+    "castillos",
+    "patrimonio",
+    "portugal"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castro_Marim_Fort_02.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Castro_Marim_Fort_02.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
    "id": "esc-n10784706010",
    "nombre": "Casa-Museo Blas Infante",
    "pais": "ES",
@@ -5457,31 +5503,6 @@
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Casablasinfante.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Casablasinfante.jpg",
-    "credito": "Wikimedia Commons"
-   }
-  },
-  {
-   "id": "esc-w113598514",
-   "nombre": "Fortaleza de San Sebastián (s.XVII)",
-   "pais": "PT",
-   "categoria": "visitar",
-   "tipo": "Lugar de interés",
-   "lat": 37.216347,
-   "lon": -7.442874,
-   "km_casa": 95.1,
-   "wikipedia": "pt:Forte de São Sebastião de Castro Marim",
-   "wikidata": "Q10284064",
-   "fuente": "OpenStreetMap",
-   "fuente_url": "https://www.openstreetmap.org/way/113598514",
-   "verificado": "2026-12-09",
-   "etiquetas": [
-    "castillos",
-    "patrimonio",
-    "portugal"
-   ],
-   "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castro_Marim_Fort_02.jpg?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Castro_Marim_Fort_02.jpg",
     "credito": "Wikimedia Commons"
    }
   },
@@ -6289,7 +6310,9 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/436461454",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Tapon_de_Matalasca%C3%B1as.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Tapon_de_Matalasca%C3%B1as.jpg",
@@ -7231,7 +7254,9 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1089639224",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Giraldilla.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:La_Giraldilla.jpg",
@@ -7278,7 +7303,9 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/96592196",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Badajoz_-_Puerta_de_Palmas_-_01.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Badajoz_-_Puerta_de_Palmas_-_01.jpg",
@@ -7298,7 +7325,10 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/96634558",
    "verificado": "2026-12-09",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio",
+    "pueblos"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_Alta%2C_Badajoz%2C_Espa%C3%B1a%2C_2020-07-22%2C_DD_35.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Plaza_Alta%2C_Badajoz%2C_Espa%C3%B1a%2C_2020-07-22%2C_DD_35.jpg",
