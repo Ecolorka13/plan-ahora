@@ -6,111 +6,272 @@
    "id": "d-barrancos",
    "nombre": "Barrancos y el castillo de Noudar",
    "pais": "PT",
-   "lat": 38.1333, "lon": -6.9772,
+   "lat": 38.1333,
+   "lon": -6.9772,
    "texto": "El pueblo portugués más cercano, en la raya, con su propio dialecto. Muy cerca, el castillo de Noudar sobre el río Ardila y su parque natural. Tierra de jamón: el Presunto de Barrancos tiene denominación de origen.",
    "fuente": "Wikipedia: Barrancos",
    "fuente_url": "https://es.wikipedia.org/wiki/Barrancos",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "agua",
+    "castillos",
+    "escapada",
+    "fotografia",
+    "jamon",
+    "patrimonio",
+    "portugal",
+    "pueblos"
+   ],
+   "etiquetas_manual": [
+    "pueblos",
+    "patrimonio",
+    "fotografia"
+   ]
   },
   {
    "id": "d-moura",
    "nombre": "Moura",
    "pais": "PT",
-   "lat": 38.1400, "lon": -7.4485,
+   "lat": 38.14,
+   "lon": -7.4485,
    "texto": "Villa del Alentejo con castillo, barrio morisco y aceite de oliva con denominación de origen. Cerca del gran embalse de Alqueva.",
    "fuente": "Wikipedia: Moura",
    "fuente_url": "https://es.wikipedia.org/wiki/Moura",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "agua",
+    "castillos",
+    "escapada",
+    "patrimonio",
+    "portugal",
+    "pueblos"
+   ],
+   "etiquetas_manual": [
+    "pueblos",
+    "patrimonio"
+   ]
   },
   {
    "id": "d-serpa",
    "nombre": "Serpa",
    "pais": "PT",
-   "lat": 37.9443, "lon": -7.5978,
+   "lat": 37.9443,
+   "lon": -7.5978,
    "texto": "Pueblo blanco amurallado con acueducto, castillo y casas encaladas. Famoso por el queso de Serpa, de leche cruda de oveja.",
    "fuente": "Wikipedia: Serpa",
    "fuente_url": "https://es.wikipedia.org/wiki/Serpa",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "castillos",
+    "escapada",
+    "patrimonio",
+    "portugal",
+    "pueblos",
+    "queso"
+   ],
+   "etiquetas_manual": [
+    "pueblos",
+    "patrimonio"
+   ]
   },
   {
    "id": "d-sao-domingos",
    "nombre": "Mina de São Domingos",
    "pais": "PT",
-   "lat": 37.6724, "lon": -7.4995,
+   "lat": 37.6724,
+   "lon": -7.4995,
    "texto": "Antigua mina abandonada con paisajes de colores rojizos, ruinas industriales y un poblado minero. Al lado, la playa fluvial de Tapada Grande para bañarse en verano.",
    "fuente": "Wikipedia: Mina de São Domingos",
    "fuente_url": "https://pt.wikipedia.org/wiki/Mina_de_S%C3%A3o_Domingos",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "bano",
+    "escapada",
+    "fotografia",
+    "minas",
+    "patrimonio",
+    "portugal"
+   ],
+   "etiquetas_manual": [
+    "patrimonio",
+    "fotografia"
+   ]
   },
   {
    "id": "d-mertola",
    "nombre": "Mértola",
    "pais": "PT",
-   "lat": 37.6406, "lon": -7.6610,
+   "lat": 37.6406,
+   "lon": -7.661,
    "texto": "Villa museo sobre el Guadiana: castillo, iglesia que fue mezquita y muchos núcleos de museo repartidos por el pueblo. Cada dos años, en mayo, celebra un gran Festival Islámico.",
    "fuente": "Wikipedia: Mértola",
    "fuente_url": "https://es.wikipedia.org/wiki/M%C3%A9rtola",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "arqueologia",
+    "castillos",
+    "escapada",
+    "fotografia",
+    "iglesias",
+    "museos",
+    "musica",
+    "patrimonio",
+    "portugal"
+   ],
+   "etiquetas_manual": [
+    "patrimonio",
+    "arqueologia",
+    "fotografia"
+   ]
   },
   {
    "id": "d-monsaraz",
    "nombre": "Monsaraz y Dark Sky Alqueva",
    "pais": "PT",
-   "lat": 38.4428, "lon": -7.3806,
+   "lat": 38.4428,
+   "lon": -7.3806,
    "texto": "Pueblo amurallado en lo alto, con vistas al lago de Alqueva. La zona es reserva Dark Sky, uno de los mejores cielos de Europa para ver estrellas.",
    "fuente": "Wikipedia: Monsaraz",
    "fuente_url": "https://es.wikipedia.org/wiki/Monsaraz",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "atardecer",
+    "castillos",
+    "escapada",
+    "estrellas",
+    "fotografia",
+    "portugal",
+    "pueblos"
+   ],
+   "etiquetas_manual": [
+    "castillos",
+    "pueblos",
+    "fotografia",
+    "atardecer"
+   ]
   },
   {
    "id": "d-riotinto",
    "nombre": "Minas de Riotinto",
    "pais": "ES",
-   "lat": 37.6936, "lon": -6.5946,
+   "lat": 37.6936,
+   "lon": -6.5946,
    "texto": "Paisaje minero único, con el río rojo, la Corta Atalaya, el Parque Minero, su museo y el tren minero turístico.",
    "fuente": "Wikipedia: Minas de Riotinto",
    "fuente_url": "https://es.wikipedia.org/wiki/Minas_de_Riotinto",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "agua",
+    "con-ninos",
+    "escapada",
+    "minas",
+    "museos",
+    "patrimonio",
+    "visitas-guiadas"
+   ],
+   "etiquetas_manual": [
+    "visitas-guiadas",
+    "con-ninos",
+    "patrimonio"
+   ]
   },
   {
    "id": "d-jerez-caballeros",
    "nombre": "Jerez de los Caballeros",
    "pais": "ES",
-   "lat": 38.3206, "lon": -6.7719,
+   "lat": 38.3206,
+   "lon": -6.7719,
    "texto": "Ciudad templaria de Extremadura con alcazaba, torres barrocas y conjunto histórico. Cuna de Vasco Núñez de Balboa.",
    "fuente": "Wikipedia: Jerez de los Caballeros",
    "fuente_url": "https://es.wikipedia.org/wiki/Jerez_de_los_Caballeros",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "castillos",
+    "escapada",
+    "iglesias",
+    "patrimonio",
+    "pueblos"
+   ],
+   "etiquetas_manual": [
+    "iglesias",
+    "pueblos",
+    "patrimonio"
+   ]
   },
   {
    "id": "d-zafra",
    "nombre": "Zafra",
    "pais": "ES",
-   "lat": 38.4253, "lon": -6.4174,
+   "lat": 38.4253,
+   "lon": -6.4174,
    "texto": "La «Sevilla chica»: plazas porticadas, alcázar de los duques de Feria y la Feria Internacional Ganadera de otoño.",
    "fuente": "Wikipedia: Zafra",
    "fuente_url": "https://es.wikipedia.org/wiki/Zafra",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "escapada",
+    "ferias",
+    "patrimonio",
+    "pueblos",
+    "tapas"
+   ],
+   "etiquetas_manual": [
+    "pueblos",
+    "patrimonio",
+    "tapas"
+   ]
   },
   {
    "id": "d-italica",
    "nombre": "Itálica (Santiponce)",
    "pais": "ES",
-   "lat": 37.4431, "lon": -6.0464,
+   "lat": 37.4431,
+   "lon": -6.0464,
    "texto": "Ciudad romana con uno de los mayores anfiteatros del Imperio y mosaicos en sus casas. Entrada gratuita para ciudadanos de la UE.",
    "fuente": "Wikipedia: Itálica",
    "fuente_url": "https://es.wikipedia.org/wiki/It%C3%A1lica",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "arqueologia",
+    "escapada",
+    "gratis",
+    "museos",
+    "patrimonio"
+   ],
+   "etiquetas_manual": [
+    "patrimonio",
+    "museos"
+   ]
   },
   {
    "id": "d-sevilla",
    "nombre": "Sevilla",
    "pais": "ES",
-   "lat": 37.3891, "lon": -5.9845,
+   "lat": 37.3891,
+   "lon": -5.9845,
    "texto": "Para un concierto, una exposición o un gran evento. Mira en Hoy y finde la sección «Merece el viaje».",
    "fuente": "Wikipedia: Sevilla",
    "fuente_url": "https://es.wikipedia.org/wiki/Sevilla",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "arte",
+    "castillos",
+    "escapada",
+    "iglesias",
+    "lluvia",
+    "museos",
+    "musica",
+    "patrimonio",
+    "tapas"
+   ],
+   "etiquetas_manual": [
+    "museos",
+    "iglesias",
+    "patrimonio",
+    "castillos",
+    "tapas",
+    "lluvia"
+   ]
   }
  ]
 }

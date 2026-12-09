@@ -47,6 +47,74 @@ body:
     attributes:
       label: Enlace donde lo viste (opcional)
       placeholder: "https://..."
+  - type: dropdown
+    id: palabras
+    attributes:
+      label: Palabras clave (opcional)
+      description: Para encontrarlo en el buscador. Elige todas las que encajen.
+      multiple: true
+      options:
+        - "Comer fuera"
+        - "Cuchareo"
+        - "Tapas y bares"
+        - "Desayuno y café"
+        - "Copas"
+        - "Con terraza"
+        - "Jamón e ibéricos"
+        - "Queso"
+        - "Miel"
+        - "Vino y licores"
+        - "Dulces"
+        - "Setas"
+        - "Castañas"
+        - "Comprar producto local"
+        - "Jornadas gastronómicas"
+        - "Castillos"
+        - "Museos"
+        - "Iglesias y ermitas"
+        - "Monumentos e historia"
+        - "Arqueología"
+        - "Minas"
+        - "Cuevas"
+        - "Visitas guiadas"
+        - "Arte y exposiciones"
+        - "Pueblos con encanto"
+        - "Rutas a pie"
+        - "Bici"
+        - "Miradores y vistas"
+        - "Ríos, fuentes y cascadas"
+        - "Baño"
+        - "Picnic"
+        - "Bosques y campo"
+        - "Animales y aves"
+        - "Estrellas y noche"
+        - "Atardecer"
+        - "Fotografía"
+        - "Ferias"
+        - "Fiestas populares"
+        - "Romerías"
+        - "Navidad y belenes"
+        - "Carnaval"
+        - "Semana Santa"
+        - "Mercados y artesanía"
+        - "Música y conciertos"
+        - "Flamenco"
+        - "Teatro y cine"
+        - "Deporte y carreras"
+        - "Talleres y charlas"
+        - "Tradiciones"
+        - "Con perro"
+        - "Con niños"
+        - "Gratis"
+        - "Para días de lluvia"
+        - "Portugal"
+        - "Escapada de un día"
+  - type: input
+    id: otras
+    attributes:
+      label: Otras palabras clave (opcional)
+      description: Separadas por comas, por si no están en la lista.
+      placeholder: "cuchareo, migas, visita guiada"
   - type: textarea
     id: descripcion
     attributes:
