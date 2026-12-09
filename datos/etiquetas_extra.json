@@ -1,0 +1,9 @@
+{
+ "_ayuda": "Correcciones a mano de las palabras clave de fichas que el robot regenera (OpenStreetMap). Por id de la ficha: 'poner' y 'quitar'. El robot las aplica cada jueves.",
+ "por_id": {
+  "osm-n1313415635": {"nombre": "Gruta de las Maravillas", "poner": ["visitas-guiadas", "lluvia", "con-ninos"]},
+  "osm-r6008110": {"nombre": "Museo del Jamón (Aracena)", "poner": ["visitas-guiadas"]},
+  "osm-n2167551999": {"nombre": "Museo Minero de Riotinto", "poner": ["visitas-guiadas", "con-ninos"], "quitar": ["agua"]},
+  "osm-n8901475192": {"nombre": "Talleres Mina (taller mecánico)", "quitar": ["minas"]}
+ }
+}

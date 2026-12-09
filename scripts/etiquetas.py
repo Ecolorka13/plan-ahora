@@ -213,7 +213,7 @@ def huella(x, tipo_ficha):
     return hashlib.sha1(resumen_ficha(x, tipo_ficha).encode("utf-8")).hexdigest()[:12]
 
 
-def con_gemini(fichas, voc):
+def con_gemini(fichas, voc, llamar_ia=True):
     """fichas: lista de (id, ficha, tipo_ficha). Devuelve {id: set(etiquetas)} usando la caché."""
     cache = leer_json("cache_etiquetas.json", {}) or {}
     salida, pendientes = {}, []
@@ -225,7 +225,7 @@ def con_gemini(fichas, voc):
         else:
             pendientes.append((fid, x, tf, h))
     print(f"Etiquetas Gemini: {len(salida)} de la caché, {len(pendientes)} pendientes")
-    lista_modelos = modelos() if (GEMINI_KEY and pendientes) else []
+    lista_modelos = modelos() if (GEMINI_KEY and pendientes and llamar_ia) else []
     if not lista_modelos:
         return salida, cache
     estado = {"i": 0, "ultima": 0.0}
@@ -281,14 +281,16 @@ def main():
                 fid = x.get("id") or (x.get("titulo") or x.get("nombre") or "") + "|" + str(x.get("inicio") or "")
                 fichas.append((fid, x, tf))
 
-    ia, cache = ({}, None)
-    if usar_gemini:
-        # Gemini solo para lo que viene de fuera; temporada y destinos los reviso yo a mano
-        ia, cache = con_gemini([f for f in fichas if f[2] in ("sitio", "evento")], voc)
+    # Gemini solo para lo que viene de fuera; temporada y destinos los reviso yo a mano.
+    # Con --sin-gemini se usa solo lo guardado en la caché, sin llamar a Gemini.
+    ia, cache = con_gemini([f for f in fichas if f[2] in ("sitio", "evento")], voc, llamar_ia=usar_gemini)
 
+    extra = (leer_json("etiquetas_extra.json", {}) or {}).get("por_id", {})
     cuenta = {}
     for fid, x, tf in fichas:
         e = reglas(x, tf) | ia.get(fid, set()) | set(x.get("etiquetas_manual") or [])
+        corr = extra.get(fid) or {}
+        e = (e | set(corr.get("poner", []))) - set(corr.get("quitar", []))
         e &= set(voc)
         x["etiquetas"] = sorted(e)
         for k in e:

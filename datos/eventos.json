@@ -148,7 +148,9 @@
    "lon": -6.57094,
    "km_casa": 19.9,
    "etiquetas": [
+    "gastronomia",
     "mercados",
+    "productores",
     "queso"
    ],
    "foto": {
@@ -205,9 +207,8 @@
     "castanas",
     "fiestas",
     "gastronomia",
-    "mercados",
-    "productores",
-    "queso"
+    "jamon",
+    "tradiciones"
    ]
   },
   {
@@ -606,7 +607,10 @@
    "fuente_url": "https://www.andalucia.org/event/jornadas-medievales-de-cortegana/7131102/",
    "verificado": "2026-12-09",
    "etiquetas": [
-    "castillos"
+    "castillos",
+    "fiestas",
+    "patrimonio",
+    "pueblos"
    ],
    "foto": {
     "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2FCartel_jornadas_medievales_Cortegana_2026_708648697.jpg&w=240&h=240&fit=cover&output=webp&q=70",
@@ -631,7 +635,10 @@
    "fuente_url": "https://www.andalucia.org/event/noche-de-las-velas-de-aroche/31614102/",
    "verificado": "2026-12-09",
    "etiquetas": [
-    "castillos"
+    "atardecer",
+    "castillos",
+    "patrimonio",
+    "pueblos"
    ],
    "foto": {
     "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2FNoche_de_velas_Aroche_cartel_01_1190067796.jpg&w=240&h=240&fit=cover&output=webp&q=70",
@@ -658,7 +665,9 @@
    "etiquetas": [
     "gastronomia",
     "iglesias",
-    "musica"
+    "musica",
+    "patrimonio",
+    "pueblos"
    ],
    "foto": {
     "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2FJornadas_isl_micas_Almonaster_la_Real_cartel_2026_01_1366118261.jpg&w=240&h=240&fit=cover&output=webp&q=70",
@@ -686,7 +695,8 @@
     "arte",
     "ferias",
     "jamon",
-    "lluvia"
+    "lluvia",
+    "productores"
    ],
    "foto": {
     "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2FCartel_Feria_de_Jam_n_2026_Aracena_1077481022.jpg&w=240&h=240&fit=cover&output=webp&q=70",
