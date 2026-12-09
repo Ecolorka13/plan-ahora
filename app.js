@@ -291,7 +291,7 @@
       cargarJSON('datos/municipios.json'), cargarJSON('datos/temporada.json'), cargarJSON('datos/destinos.json'),
       cargarJSON('datos/escapadas.json')
     ]);
-    cargarJSON('datos/palabras_clave.json').then((pc) => { prepararPalabras(pc); if (estado.vista === 'buscar') pintar(false); });
+    cargarJSON('datos/palabras_clave.json').then((pc) => { prepararPalabras(pc); pintar(false); });
     estado.pueblos = ((mu && mu.municipios) || []).filter((x) => x.tipo !== 'hamlet');
 
     estado.siempre = ((s && s.planes) || []).concat(((m && m.planes) || []).map((p, i) => Object.assign({
@@ -365,7 +365,7 @@
 
   function accionesPlan(p) {
     const acc = [];
-    if (p.lat != null) acc.push(enlace(enlaceGoogleMaps(p.nombre, p), '📍 Google Maps'));
+    if (p.lat != null) acc.push(enlace(enlaceGoogleMaps(p.nombre, p), ['comer', 'productor'].includes(p.categoria) ? '⭐ Reseñas y fotos' : '📍 Google Maps'));
     const ll = enlaceLlegar(p); if (ll) acc.push(enlace(ll, '🚗 Cómo llegar'));
     const web = urlSegura(p.web || (p.manual && p.url), p.manual); if (web) acc.push(enlace(web, '🌐 Web'));
     if (p.telefono) acc.push(llamar(p.telefono, '📞 Llamar'));
@@ -394,6 +394,22 @@
     return null;
   }
 
+  // Miniatura: la foto (se abre en grande al tocarla) o, si no hay, el icono de su palabra clave
+  const ICONO_CAT = { visitar: '📍', comer: '🍽️', ruta: '🥾', museo: '🏛️', naturaleza: '🌳', agua: '💧', productor: '🧺' };
+  const GENERICAS = new Set(['gratis', 'con-perro', 'con-ninos', 'fotografia', 'lluvia', 'atardecer', 'patrimonio', 'portugal', 'escapada', 'terraza', 'tradiciones']);
+  function iconoDe(x) {
+    const et = (x.etiquetas || []).filter((e) => PALABRA[e]);
+    const e = et.find((k) => !GENERICAS.has(k)) || et[0];
+    return e ? PALABRA[e].icono : x.titulo ? '🎉' : ICONO_CAT[x.categoria] || '📍';
+  }
+  function miniatura(x) {
+    const ico = `<span class="mini-ico">${x.icono && !x.foto ? esc(x.icono) : iconoDe(x)}</span>`;
+    const f = x.foto;
+    if (!f || !/^https:\/\//.test(f.mini || '')) return `<span class="mini" aria-hidden="true">${ico}</span>`;
+    return `<a class="mini" href="${esc(f.grande)}" target="_blank" rel="noopener" aria-label="Ver la foto en grande">${ico}` +
+      `<img src="${esc(f.mini)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"></a>`;
+  }
+  const creditoFoto = (x) => x.foto && x.foto.credito ? ` · Foto: ${esc(x.foto.credito)}` : '';
   const textoFuente = (p) => urlSegura(p.fuente_url, p.manual) ? enlace(p.fuente_url, esc(p.fuente)) : esc(p.fuente || '');
 
   function tarjetaSiempre(p, extra) {
@@ -417,12 +433,13 @@
     const acc = accionesPlan(p);
     return `<article class="plan" data-id="${esc(p.id)}" style="--c:${color}">
       ${extra.porque ? `<div class="porque">${extra.porque}</div>` : ''}
+      ${miniatura(p)}
       <div class="fila"><h3>${esc(p.nombre)}</h3>${p.km != null ? `<span class="km">${fmtKm(p.km)}</span>` : ''}</div>
       <div class="meta">${esc(p.tipo || '')}${p.localidad ? ' · ' + esc(p.localidad) : ''}</div>
       ${det.length ? `<div class="detalle">${det.join('<br>')}</div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
       ${botonHecho(p)}
-      <div class="fuente">Fuente: ${textoFuente(p)} · verificado ${fechaCorta(p.verificado)}</div>
+      <div class="fuente">Fuente: ${textoFuente(p)} · verificado ${fechaCorta(p.verificado)}${creditoFoto(p)}</div>
     </article>`;
   }
 
@@ -435,6 +452,7 @@
     const acc = accionesEvento(ev);
     return `<article class="plan" data-id="${esc(ev.id)}" style="--c:${color || COLORES.evento}">
       ${porque ? `<div class="porque">${porque}</div>` : ''}
+      ${miniatura(ev)}
       <div class="fila"><h3>${esc(ev.titulo)}</h3>${ev.km != null ? `<span class="km">${fmtKm(ev.km)}</span>` : ''}</div>
       <div class="fila"><div class="meta">${color ? esc(nombreDia(dia < hoy ? hoy : dia)) + ' · ' : ''}${esc(h)}${varios}${ev.municipio ? ' · ' + esc(ev.municipio) : ''}</div>${pron}</div>
       ${ev.lugar && ev.lugar !== ev.municipio ? `<div class="meta">📍 ${esc(ev.lugar)}</div>` : ''}
@@ -442,7 +460,7 @@
       ${ev.por_que ? `<div class="detalle">✨ <b>${esc(ev.por_que)}</b></div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
       ${botonHecho(ev)}
-      <div class="fuente">Fuente: ${textoFuente(ev)} · verificado ${fechaCorta(ev.verificado)}</div>
+      <div class="fuente">Fuente: ${textoFuente(ev)} · verificado ${fechaCorta(ev.verificado)}${creditoFoto(ev)}</div>
     </article>`;
   }
 
@@ -456,33 +474,36 @@
     const acc = [];
     if (t.buscar) acc.push(enlace(buscarGoogle(t.buscar + ' ' + new Date().getFullYear()), '🔎 Buscar fechas y sitios'));
     return `<article class="plan" style="--c:${COLORES.visitar}">
-      <div class="fila"><h3>${esc(t.icono || '')} ${esc(t.titulo)}</h3><span class="pron">${esc(rangoMeses(t.meses))}</span></div>
+      ${miniatura(t)}
+      <div class="fila"><h3>${t.foto ? esc(t.icono || '') + ' ' : ''}${esc(t.titulo)}</h3><span class="pron">${esc(rangoMeses(t.meses))}</span></div>
       <div class="meta">${esc(t.tipo || '')}</div>
       <div class="detalle">${esc(t.texto)}${t.consejo ? `<br>💡 ${esc(t.consejo)}` : ''}</div>
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
-      <div class="fuente">Fuente: ${textoFuente(t)} · verificado ${fechaCorta(t.verificado)}</div>
+      <div class="fuente">Fuente: ${textoFuente(t)} · verificado ${fechaCorta(t.verificado)}${creditoFoto(t)}</div>
     </article>`;
   }
   function tarjetaAnual(a) {
     const acc = accionesEvento(a);
     return `<article class="plan" data-id="${esc(a.id)}" style="--c:${COLORES.evento}">
+      ${miniatura(a)}
       <div class="fila"><h3>🎉 ${esc(a.titulo)}</h3>${a.km != null ? `<span class="km">${fmtKm(a.km)}</span>` : ''}</div>
       <div class="meta">Cada año en ${esc(a.mes)}${a.municipio ? ' · ' + esc(a.municipio) : ''}${a.proxima_aprox ? ' · próxima hacia el ' + fechaCorta(a.proxima_aprox) : ''}</div>
       ${a.descripcion ? `<div class="detalle">${esc(a.descripcion)}</div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
       ${botonHecho(a)}
-      <div class="fuente">Fuente: ${textoFuente(a)} · verificado ${fechaCorta(a.verificado)}</div>
+      <div class="fuente">Fuente: ${textoFuente(a)} · verificado ${fechaCorta(a.verificado)}${creditoFoto(a)}</div>
     </article>`;
   }
 
   function tarjetaDestino(d) {
     const acc = [enlace(enlaceGoogleMaps(d.nombre.split(' y ')[0], d), '📍 Google Maps'), enlace(enlaceLlegar(d), '🚗 Cómo llegar')];
     return `<article class="plan" data-id="${esc(d.id)}" style="--c:${COLORES.especial}">
+      ${miniatura(d)}
       <div class="fila"><h3>${d.pais === 'PT' ? '🇵🇹' : '🇪🇸'} ${esc(d.nombre)}</h3><span class="km">${fmtKm(d.km)}</span></div>
       <div class="detalle">${esc(d.texto)}</div>
       <div class="acciones">${acc.join('')}</div>
       ${botonHecho(d)}
-      <div class="fuente">Fuente: ${textoFuente(d)} · verificado ${fechaCorta(d.verificado)}</div>
+      <div class="fuente">Fuente: ${textoFuente(d)} · verificado ${fechaCorta(d.verificado)}${creditoFoto(d)}</div>
     </article>`;
   }
 
@@ -1214,7 +1235,8 @@
       if (p.lat == null || marcadores.has(p.id)) return;
       const m = L.circleMarker([p.lat, p.lon], { radius: 7, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
       const acc = p.titulo ? accionesEvento(p) : accionesPlan(p);
-      m.bindPopup(`<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ' · ' + fmtKm(p.km) : ''}` +
+      const img = p.foto && /^https:\/\//.test(p.foto.mini || '') ? `<a href="${esc(p.foto.grande)}" target="_blank" rel="noopener"><img class="pop-foto" src="${esc(p.foto.mini)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()"></a>` : '';
+      m.bindPopup(img + `<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ' · ' + fmtKm(p.km) : ''}` +
         (acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''), { maxWidth: 260 });
       m.on('click', () => seleccionar(p.id, false));
       m.addTo(capa);

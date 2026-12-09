@@ -348,3 +348,14 @@ body.colocando #mapa { cursor: crosshair; }
 .b-palabras[hidden] { display: none; }
 .b-palabras.activo { background: var(--verde-suave); border-color: var(--verde); }
 .sugerencias .cuenta { color: var(--suave); font-size: 12px; margin-left: 2px; }
+
+/* ---------- miniaturas ---------- */
+.plan { display: flow-root; }
+.mini {
+  float: right; position: relative; width: 64px; height: 64px; margin: 0 0 6px 10px; border-radius: 10px; overflow: hidden;
+  background: color-mix(in srgb, var(--c, var(--verde)) 16%, var(--tarjeta)); display: flex; align-items: center; justify-content: center;
+}
+.mini-ico { font-size: 28px; line-height: 1; }
+.mini img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: var(--fondo-2); }
+@media (min-width: 900px) { .mini { width: 72px; height: 72px; } }
+.pop-foto { display: block; width: 100%; max-width: 240px; height: 120px; object-fit: cover; border-radius: 8px; margin-bottom: 6px; }
