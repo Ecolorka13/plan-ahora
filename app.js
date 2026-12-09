@@ -49,6 +49,7 @@
     mostrados: POR_PAGINA,
     semilla: 1,
     vistosAhora: new Set(),
+    palabras: [],
     listo: false
   };
 
@@ -290,6 +291,7 @@
       cargarJSON('datos/municipios.json'), cargarJSON('datos/temporada.json'), cargarJSON('datos/destinos.json'),
       cargarJSON('datos/escapadas.json')
     ]);
+    cargarJSON('datos/palabras_clave.json').then((pc) => { prepararPalabras(pc); if (estado.vista === 'buscar') pintar(false); });
     estado.pueblos = ((mu && mu.municipios) || []).filter((x) => x.tipo !== 'hamlet');
 
     estado.siempre = ((s && s.planes) || []).concat(((m && m.planes) || []).map((p, i) => Object.assign({
@@ -970,11 +972,8 @@
   // =====================================================================
   const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const VACIAS = new Set(['de', 'del', 'la', 'las', 'el', 'los', 'en', 'y', 'a', 'al', 'con', 'por', 'para', 'un', 'una']);
-  const SINONIMOS = {
-    ruta: 'ruta rutas sendero senderismo caminar andar', comer: 'comer restaurante bar tapas comida', museo: 'museo museos',
-    agua: 'agua bano banarse', naturaleza: 'naturaleza campo', productor: 'productor comprar comida',
-    evento: 'evento eventos fiesta fiestas agenda', vet: 'veterinario veterinaria vet perro urgencias'
-  };
+  // Lo que no tiene palabra clave propia (el resto sale de datos/palabras_clave.json)
+  const SINONIMOS = { evento: 'evento eventos agenda', vet: 'veterinario veterinaria vet perro urgencias' };
   const indice = new WeakMap();
   function textoBusqueda(x, tipo) {
     if (indice.has(x)) return indice.get(x);
@@ -984,6 +983,8 @@
     if (x.perros === 'si' || x.perros === 'atado') partes.push('perro perros admite perros');
     if (x.de_pago === false) partes.push('gratis');
     if (x.terraza) partes.push('terraza');
+    (x.etiquetas || []).forEach((id) => { const v = PALABRA[id]; if (v) partes.push(v.nombre, v.sinonimos.join(' ')); });
+    if (x.palabras_extra) partes.push(x.palabras_extra);
     const r = { todo: norm(partes.filter(Boolean).join(' ').replace(/[;_]/g, ' ')), nombre: norm(x.nombre || x.titulo) };
     indice.set(x, r);
     return r;
@@ -991,8 +992,40 @@
   function palabrasBusqueda(q) {
     return norm(q).split(/[^a-z0-9]+/).filter((w) => w && !VACIAS.has(w));
   }
+  // Palabras clave (datos/palabras_clave.json): cada ficha trae sus «etiquetas» ocultas
+  const PALABRA = {};
+  function prepararPalabras(pc) {
+    estado.palabras = (pc && pc.palabras) || [];
+    estado.gruposPalabras = (pc && pc.grupos) || [];
+    estado.palabras.forEach((v) => {
+      PALABRA[v.id] = v;
+      v.terminos = [v.nombre].concat(v.sinonimos || []).map(palabrasBusqueda).filter((t) => t.length);
+    });
+  }
+  const igualPalabra = (w, t) => w === t || w === t + 's' || w === t + 'es' || t === w + 's' || t === w + 'es';
+  // ¿Lo escrito nombra palabras clave? Las busca de izquierda a derecha (la más larga primero).
+  // Devuelve { grupos: [{ ids, palabras }], resto } o null si no nombra ninguna.
+  function palabraClaveDe(palabras) {
+    const grupos = [], resto = [];
+    let i = 0;
+    while (i < palabras.length) {
+      let largo = 0, ids = [];
+      estado.palabras.forEach((v) => v.terminos.forEach((t) => {
+        if (t.length < largo || i + t.length > palabras.length) return;
+        if (!t.every((w, k) => igualPalabra(palabras[i + k], w))) return;
+        if (t.length > largo) { largo = t.length; ids = [v.id]; } else if (!ids.includes(v.id)) ids.push(v.id);
+      }));
+      if (largo) { grupos.push({ ids, palabras: palabras.slice(i, i + largo) }); i += largo; } else resto.push(palabras[i++]);
+    }
+    return grupos.length ? { grupos, resto } : null;
+  }
+  // Para una palabra clave sin etiqueta: solo vale la palabra entera en el texto (no «bar» dentro de «Barrancos»)
+  function textoConPalabras(x, palabras, tipo) {
+    const t = textoBusqueda(x, tipo);
+    return palabras.every((w) => new RegExp('\\b' + w.replace(/e?s$/, '') + '(s|es)?\\b').test(t.todo)) ? palabras.length : 0;
+  }
   // Puntuación: 0 = no vale. Todas las palabras tienen que estar; vale más si están en el nombre.
-  function puntuar(x, palabras, tipo) {
+  function puntuarTexto(x, palabras, tipo) {
     const t = textoBusqueda(x, tipo);
     let total = 0;
     for (const w of palabras) {
@@ -1006,21 +1039,51 @@
     }
     return total;
   }
-  const SUGERENCIAS = ['Castillo', 'Aracena', 'Mirador', 'Queso', 'Jamón', 'Cascada', 'Piscina', 'Museo', 'Perros', 'Portugal'];
+  // Primero las fichas que tienen la palabra clave; después las que solo la mencionan en el texto.
+  function puntuar(x, palabras, tipo, clave) {
+    if (!clave) return puntuarTexto(x, palabras, tipo);
+    let total = 0;
+    for (const g of clave.grupos) {
+      if ((x.etiquetas || []).some((e) => g.ids.includes(e))) { total += 10; continue; }
+      const r = textoConPalabras(x, g.palabras, tipo);
+      if (!r) return 0;
+      total += r;
+    }
+    if (clave.resto.length) {
+      const r = puntuarTexto(x, clave.resto, tipo);
+      if (!r) return 0;
+      total += r;
+    }
+    return total;
+  }
+
+  // Botón «Palabras clave»: las que tienen algo disponible ahora, con cuántos planes
+  function panelPalabras() {
+    const cuenta = {};
+    estado.siempre.concat(estado.destinos, estado.escapadas, estado.eventos, estado.especiales, estado.temporada)
+      .forEach((x) => (x.etiquetas || []).forEach((e) => { cuenta[e] = (cuenta[e] || 0) + 1; }));
+    if (!estado.palabras.length) return '<p class="vacio">Cargando palabras clave…</p>';
+    return estado.gruposPalabras.map((g) => {
+      const chips = estado.palabras.filter((v) => v.grupo === g && cuenta[v.id])
+        .map((v) => `<button type="button" data-q="${esc(v.nombre)}">${v.icono} ${esc(v.nombre)} <span class="cuenta">${cuenta[v.id]}</span></button>`).join('');
+      return chips ? `<div class="dia">${esc(g)}</div><div class="sugerencias">${chips}</div>` : '';
+    }).join('');
+  }
 
   function pintarBuscar() {
     const q = estado.q || '', palabras = palabrasBusqueda(q), puntos = [];
+    $('#q-palabras').classList.toggle('activo', !palabras.length);
     if (!palabras.length) {
-      $('#lista').innerHTML = `<p class="nota">Escribe un sitio, un pueblo o lo que te apetezca. Busca en toda la app, cerca y lejos, sin importar tildes.</p>
-        <div class="sugerencias">${SUGERENCIAS.map((s) => `<button type="button" data-q="${esc(s)}">${esc(s)}</button>`).join('')}</div>`;
+      $('#lista').innerHTML = `<p class="nota">Escribe un sitio, un pueblo o lo que te apetezca (sin importar tildes), o toca una palabra clave.</p>` + panelPalabras();
       return puntos;
     }
+    const clave = palabraClaveDe(palabras);
     if (!estado.vets) cargarVets();
     const mejor = {};
-    const encontrar = (lista, tipo, clave) => {
-      const r = lista.map((x) => ({ x, s: puntuar(x, palabras, tipo) })).filter((y) => y.s > 0)
+    const encontrar = (lista, tipo, grupo) => {
+      const r = lista.map((x) => ({ x, s: puntuar(x, palabras, tipo, clave) })).filter((y) => y.s > 0)
         .sort((a, b) => b.s - a.s || (a.x.km == null ? 999 : a.x.km) - (b.x.km == null ? 999 : b.x.km));
-      mejor[clave] = r.length ? r[0].s : 0;
+      mejor[grupo] = r.length ? r[0].s : 0;
       return r.map((y) => y.x);
     };
     const eventos = encontrar(estado.especiales.concat(estado.eventos), 'evento', 'eventos').sort((a, b) => a.inicio.localeCompare(b.inicio));
@@ -1028,7 +1091,8 @@
     const temporada = encontrar(estado.temporada.filter((t) => t.meses.includes(mesActual())).concat(estado.temporada.filter((t) => !t.meses.includes(mesActual()))), null, 'temporada');
     const vets = encontrar(estado.vets || [], 'vet', 'vets');
     const total = eventos.length + sitios.length + temporada.length + vets.length;
-    let html = `<p class="nota">${total ? `${total} ${total === 1 ? 'resultado' : 'resultados'} para «${esc(q.trim())}»` : `Nada para «${esc(q.trim())}». Prueba con otra palabra o con el nombre del pueblo.`}</p>`;
+    const nombreClave = clave ? clave.grupos.map((g) => g.ids.map((id) => PALABRA[id].icono + ' ' + PALABRA[id].nombre).join(' o ')).join(' + ') : '';
+    let html = `<p class="nota">${total ? `${total} ${total === 1 ? 'resultado' : 'resultados'} para «${esc(q.trim())}»${nombreClave ? ` · ${clave.grupos.length > 1 ? 'palabras clave' : 'palabra clave'} ${esc(nombreClave)}` : ''}` : `Nada para «${esc(q.trim())}». Prueba con otra palabra o con el nombre del pueblo.`}</p>`;
     const bloques = {};
     if (eventos.length) {
       bloques.eventos = `<div class="dia">🎉 Eventos (${eventos.length})</div>` + eventos.map((ev) => tarjetaEvento(ev, ev.por_que ? COLORES.especial : COLORES.evento)).join('');
@@ -1199,6 +1263,7 @@
       $('#titulo-seccion').textContent = VISTAS[vista].icono + ' ' + VISTAS[vista].titulo;
       $('#titulo-seccion').hidden = vista === 'buscar';
       $('#caja-buscar').hidden = vista !== 'buscar';
+      $('#q-palabras').hidden = vista !== 'buscar';
       if (vista === 'buscar') { $('#q').value = estado.q || ''; $('#q-borrar').hidden = !estado.q; }
       $('#lista').scrollTop = 0;
     } else $('#inicio').scrollTop = 0;
@@ -1266,6 +1331,7 @@
   });
   $('#q').addEventListener('input', (e) => buscar(e.target.value));
   $('#caja-buscar').addEventListener('submit', (e) => { e.preventDefault(); buscar($('#q').value, true); $('#q').blur(); });
+  $('#q-palabras').addEventListener('click', () => { $('#q').value = ''; buscar('', true); });
   $('#q-borrar').addEventListener('click', () => { $('#q').value = ''; buscar('', true); $('#q').focus(); });
   // En el ordenador, la tecla «/» abre el buscador
   document.addEventListener('keydown', (e) => {

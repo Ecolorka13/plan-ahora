@@ -22,7 +22,19 @@
    "fuente": "Calendario natural de la Sierra de Aracena",
    "fuente_url": "https://es.wikipedia.org/wiki/Parque_natural_Sierra_de_Aracena_y_Picos_de_Aroche",
    "verificado": "2026-11-30",
-   "maps": "restaurante setas"
+   "maps": "restaurante setas",
+   "etiquetas": [
+    "castanas",
+    "fotografia",
+    "naturaleza",
+    "rutas",
+    "setas"
+   ],
+   "etiquetas_manual": [
+    "naturaleza",
+    "fotografia",
+    "rutas"
+   ]
   },
   {
    "id": "t-gurumelos",
@@ -42,7 +54,14 @@
    "fuente": "Wikipedia: Amanita ponderosa",
    "fuente_url": "https://es.wikipedia.org/wiki/Amanita_ponderosa",
    "verificado": "2026-11-30",
-   "maps": "restaurante gurumelos"
+   "maps": "restaurante gurumelos",
+   "etiquetas": [
+    "comer",
+    "setas"
+   ],
+   "etiquetas_manual": [
+    "comer"
+   ]
   },
   {
    "id": "t-castanas",
@@ -63,7 +82,18 @@
    "fuente": "Wikipedia: Sierra de Aracena",
    "fuente_url": "https://es.wikipedia.org/wiki/Sierra_de_Aracena",
    "verificado": "2026-11-30",
-   "maps": "castañas"
+   "maps": "castañas",
+   "etiquetas": [
+    "castanas",
+    "fotografia",
+    "naturaleza",
+    "rutas"
+   ],
+   "etiquetas_manual": [
+    "naturaleza",
+    "fotografia",
+    "rutas"
+   ]
   },
   {
    "id": "t-montanera",
@@ -86,7 +116,18 @@
    "fuente": "Wikipedia: Montanera",
    "fuente_url": "https://es.wikipedia.org/wiki/Montanera",
    "verificado": "2026-11-30",
-   "maps": "visita dehesa cerdo ibérico"
+   "maps": "visita dehesa cerdo ibérico",
+   "etiquetas": [
+    "fauna",
+    "fotografia",
+    "jamon",
+    "naturaleza"
+   ],
+   "etiquetas_manual": [
+    "naturaleza",
+    "fotografia",
+    "fauna"
+   ]
   },
   {
    "id": "t-matanzas",
@@ -106,7 +147,15 @@
    "fuente": "Calendario tradicional de la Sierra",
    "fuente_url": "https://es.wikipedia.org/wiki/Matanza_del_cerdo",
    "verificado": "2026-11-30",
-   "maps": "matanza tradicional"
+   "maps": "matanza tradicional",
+   "etiquetas": [
+    "gastronomia",
+    "jamon",
+    "tradiciones"
+   ],
+   "etiquetas_manual": [
+    "tradiciones"
+   ]
   },
   {
    "id": "t-grullas",
@@ -127,7 +176,16 @@
    "buscar": "grullas invernada dehesa Huelva Extremadura",
    "fuente": "Wikipedia: Grus grus",
    "fuente_url": "https://es.wikipedia.org/wiki/Grus_grus",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "fauna",
+    "fotografia",
+    "naturaleza"
+   ],
+   "etiquetas_manual": [
+    "fotografia",
+    "naturaleza"
+   ]
   },
   {
    "id": "t-berrea",
@@ -146,7 +204,17 @@
    "buscar": "berrea ciervo Sierra Morena Huelva ruta",
    "fuente": "Wikipedia: Berrea",
    "fuente_url": "https://es.wikipedia.org/wiki/Berrea",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "fauna",
+    "fotografia",
+    "naturaleza",
+    "visitas-guiadas"
+   ],
+   "etiquetas_manual": [
+    "fotografia",
+    "naturaleza"
+   ]
   },
   {
    "id": "t-jaras",
@@ -165,7 +233,17 @@
    "buscar": "rutas primavera Sierra de Aracena flores",
    "fuente": "Wikipedia: Cistus ladanifer",
    "fuente_url": "https://es.wikipedia.org/wiki/Cistus_ladanifer",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "fotografia",
+    "naturaleza",
+    "rutas"
+   ],
+   "etiquetas_manual": [
+    "naturaleza",
+    "fotografia",
+    "rutas"
+   ]
   },
   {
    "id": "t-esparragos",
@@ -185,7 +263,15 @@
    "fuente": "Calendario tradicional de la Sierra",
    "fuente_url": "https://es.wikipedia.org/wiki/Asparagus_acutifolius",
    "verificado": "2026-11-30",
-   "maps": "restaurante cocina casera"
+   "maps": "restaurante cocina casera",
+   "etiquetas": [
+    "comer",
+    "naturaleza"
+   ],
+   "etiquetas_manual": [
+    "naturaleza",
+    "comer"
+   ]
   },
   {
    "id": "t-carnaval",
@@ -201,7 +287,12 @@
    "buscar": "carnaval Sierra de Aracena fechas",
    "fuente": "Calendario festivo",
    "fuente_url": "https://es.wikipedia.org/wiki/Carnaval",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "carnaval",
+    "fiestas",
+    "semana-santa"
+   ]
   },
   {
    "id": "t-cruces",
@@ -216,7 +307,16 @@
    "buscar": "Cruces de Mayo Almonaster la Real fechas",
    "fuente": "Wikipedia: Almonaster la Real",
    "fuente_url": "https://es.wikipedia.org/wiki/Almonaster_la_Real",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "fiestas",
+    "flamenco",
+    "romerias",
+    "tradiciones"
+   ],
+   "etiquetas_manual": [
+    "tradiciones"
+   ]
   },
   {
    "id": "t-romerias",
@@ -234,7 +334,16 @@
    "buscar": "romería Sierra de Aracena este fin de semana",
    "fuente": "Calendario festivo",
    "fuente_url": "https://es.wikipedia.org/wiki/Romer%C3%ADa",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "fiestas",
+    "iglesias",
+    "romerias",
+    "tradiciones"
+   ],
+   "etiquetas_manual": [
+    "tradiciones"
+   ]
   },
   {
    "id": "t-bano",
@@ -256,7 +365,16 @@
    "buscar": "piscina natural río Sierra de Aracena",
    "fuente": "Calendario tradicional de la Sierra",
    "fuente_url": "https://es.wikipedia.org/wiki/Sierra_de_Aracena",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "agua",
+    "bano",
+    "con-ninos"
+   ],
+   "etiquetas_manual": [
+    "agua",
+    "con-ninos"
+   ]
   },
   {
    "id": "t-cascadas",
@@ -278,7 +396,16 @@
    "buscar": "cascadas Sierra de Aracena ruta",
    "fuente": "Calendario natural de la Sierra",
    "fuente_url": "https://es.wikipedia.org/wiki/Parque_natural_Sierra_de_Aracena_y_Picos_de_Aroche",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "agua",
+    "fotografia",
+    "rutas"
+   ],
+   "etiquetas_manual": [
+    "rutas",
+    "fotografia"
+   ]
   },
   {
    "id": "t-niebla",
@@ -299,7 +426,16 @@
    "consejo": "Mira la previsión de niebla en el modo fotógrafo y sube a un mirador antes del amanecer.",
    "fuente": "Calendario natural de la Sierra",
    "fuente_url": "https://es.wikipedia.org/wiki/Niebla",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "atardecer",
+    "fotografia",
+    "miradores"
+   ],
+   "etiquetas_manual": [
+    "fotografia",
+    "atardecer"
+   ]
   },
   {
    "id": "t-via-lactea",
@@ -323,7 +459,14 @@
    "consejo": "Las noches buenas de esta semana salen en el modo fotógrafo.",
    "fuente": "Fundación Starlight",
    "fuente_url": "https://fundacionstarlight.org/",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "estrellas",
+    "fotografia"
+   ],
+   "etiquetas_manual": [
+    "fotografia"
+   ]
   },
   {
    "id": "t-perseidas",
@@ -339,7 +482,14 @@
    "texto": "La lluvia de estrellas más conocida. El máximo suele ser hacia el 12 y 13 de agosto, de madrugada.",
    "fuente": "Wikipedia: Perseidas",
    "fuente_url": "https://es.wikipedia.org/wiki/Perseidas",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "estrellas",
+    "fotografia"
+   ],
+   "etiquetas_manual": [
+    "fotografia"
+   ]
   },
   {
    "id": "t-geminidas",
@@ -356,7 +506,14 @@
    "consejo": "Abrígate: en la Sierra hiela de madrugada.",
    "fuente": "Wikipedia: Gemínidas",
    "fuente_url": "https://es.wikipedia.org/wiki/Gem%C3%ADnidas",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "estrellas",
+    "fotografia"
+   ],
+   "etiquetas_manual": [
+    "fotografia"
+   ]
   },
   {
    "id": "t-cuadrantidas",
@@ -372,7 +529,14 @@
    "texto": "Primera lluvia de estrellas del año, con un máximo corto hacia el 3 y 4 de enero.",
    "fuente": "Wikipedia: Cuadrántidas",
    "fuente_url": "https://es.wikipedia.org/wiki/Cuadr%C3%A1ntidas",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "estrellas",
+    "fotografia"
+   ],
+   "etiquetas_manual": [
+    "fotografia"
+   ]
   },
   {
    "id": "t-navidad",
@@ -388,7 +552,18 @@
    "buscar": "belén viviente Sierra de Aracena",
    "fuente": "Calendario festivo",
    "fuente_url": "https://es.wikipedia.org/wiki/Bel%C3%A9n_viviente",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "con-ninos",
+    "fiestas",
+    "mercados",
+    "navidad",
+    "tradiciones"
+   ],
+   "etiquetas_manual": [
+    "tradiciones",
+    "con-ninos"
+   ]
   },
   {
    "id": "t-cuchara",
@@ -409,7 +584,16 @@
    "fuente": "Cocina tradicional de la Sierra",
    "fuente_url": "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_la_provincia_de_Huelva",
    "verificado": "2026-11-30",
-   "maps": "restaurante cocina serrana"
+   "maps": "restaurante cocina serrana",
+   "etiquetas": [
+    "castanas",
+    "comer",
+    "cuchareo",
+    "jamon"
+   ],
+   "etiquetas_manual": [
+    "comer"
+   ]
   },
   {
    "id": "t-gazpacho",
@@ -430,7 +614,13 @@
    "fuente": "Cocina tradicional andaluza",
    "fuente_url": "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_la_provincia_de_Huelva",
    "verificado": "2026-11-30",
-   "maps": "restaurante terraza"
+   "maps": "restaurante terraza",
+   "etiquetas": [
+    "comer"
+   ],
+   "etiquetas_manual": [
+    "comer"
+   ]
   },
   {
    "id": "t-jamon",
@@ -459,7 +649,14 @@
    "fuente": "Wikipedia: Jamón de Jabugo",
    "fuente_url": "https://es.wikipedia.org/wiki/Denominaci%C3%B3n_de_Origen_Protegida_Jabugo",
    "verificado": "2026-11-30",
-   "maps": "secadero de jamones"
+   "maps": "secadero de jamones",
+   "etiquetas": [
+    "jamon",
+    "productores"
+   ],
+   "etiquetas_manual": [
+    "productores"
+   ]
   },
   {
    "id": "t-procesionaria",
@@ -479,7 +676,10 @@
    "consejo": "Evita pinares con nidos blancos en las ramas. Si tu perro babea o se le hincha la lengua, ve al veterinario ya.",
    "fuente": "Wikipedia: Thaumetopoea pityocampa",
    "fuente_url": "https://es.wikipedia.org/wiki/Thaumetopoea_pityocampa",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "con-perro"
+   ]
   },
   {
    "id": "t-espigas",
@@ -499,7 +699,10 @@
    "consejo": "Revisa a tu perro después de cada paseo por el campo.",
    "fuente": "Consejo veterinario habitual",
    "fuente_url": "https://es.wikipedia.org/wiki/Arista_(bot%C3%A1nica)",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "con-perro"
+   ]
   },
   {
    "id": "t-garrapatas",
@@ -522,7 +725,10 @@
    "consejo": "Antiparasitario al día y revisa a tu perro al volver.",
    "fuente": "Consejo veterinario habitual",
    "fuente_url": "https://es.wikipedia.org/wiki/Ixodida",
-   "verificado": "2026-11-30"
+   "verificado": "2026-11-30",
+   "etiquetas": [
+    "con-perro"
+   ]
   }
  ]
 }

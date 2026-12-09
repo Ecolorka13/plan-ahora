@@ -5,6 +5,7 @@ import sys
 import unicodedata
 
 from comun import CASA, guardar_json, hoy, km, leer_json
+from etiquetas import reglas, vocabulario, norm
 
 
 def sin_acentos(s):
@@ -50,6 +51,18 @@ def main():
         "fuente": "Añadido a mano", "fuente_url": get("enlace") or None, "verificado": hoy(),
         "km_casa": round(km(CASA, (m["lat"], m["lon"])), 1),
     }
+    # palabras clave: las elegidas en la lista y las escritas a mano (si coinciden con una de la lista, se usa esa)
+    voc = vocabulario()
+    por_texto = {}
+    for k, v in voc.items():
+        for t in [v["nombre"]] + v.get("sinonimos", []):
+            por_texto[norm(t)] = k
+    elegidas = [x.strip() for x in re.split(r"[,\n]", get("palabras clave")) if x.strip()]
+    otras = [x.strip() for x in re.split(r"[,;\n]", get("otras")) if x.strip()]
+    base["etiquetas_manual"] = sorted({por_texto[norm(x)] for x in elegidas + otras if norm(x) in por_texto})
+    sueltas = [x for x in otras if norm(x) not in por_texto]
+    if sueltas:
+        base["palabras_extra"] = ", ".join(sueltas)
     for lista in ("planes", "eventos"):
         datos[lista] = [x for x in datos.get(lista, []) if x.get("id") != base["id"]]  # si se edita, se reemplaza
     if get("que es").startswith("Evento"):
@@ -66,6 +79,9 @@ def main():
         datos["planes"].append({**base, "nombre": titulo, "categoria": "visitar", "tipo": "Añadido a mano",
                                 "localidad": m["nombre"]})
         texto = f"Añadido: {titulo} ({m['nombre']}). Saldrá en la app en un par de minutos."
+    for lista, tf in (("planes", "sitio"), ("eventos", "evento")):
+        for x in datos[lista]:
+            x["etiquetas"] = sorted((reglas(x, tf) | set(x.get("etiquetas_manual") or [])) & set(voc))
     guardar_json("manual.json", datos)
     print("mensaje=" + texto.replace("\n", " "))
 

@@ -339,3 +339,12 @@ img.sin-foto { visibility: hidden; }
 }
 .banda-colocar button { border: 0; background: rgba(255,255,255,.22); color: #fff; border-radius: 8px; padding: 6px 10px; cursor: pointer; }
 body.colocando #mapa { cursor: crosshair; }
+
+/* ---------- palabras clave del buscador ---------- */
+.b-palabras {
+  font: inherit; font-size: 14px; font-weight: 600; margin: 4px 0 2px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--linea); background: var(--tarjeta); color: var(--verde);
+}
+.b-palabras[hidden] { display: none; }
+.b-palabras.activo { background: var(--verde-suave); border-color: var(--verde); }
+.sugerencias .cuenta { color: var(--suave); font-size: 12px; margin-left: 2px; }

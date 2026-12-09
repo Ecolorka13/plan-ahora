@@ -57,6 +57,14 @@ jobs:
         run: |
           python scripts/eventos.py || git checkout -- datos/eventos.json datos/informe_eventos.json
 
+      - name: Palabras clave del buscador (reglas + Gemini)
+        if: ${{ !inputs.prueba_gemini }}
+        timeout-minutes: 20
+        continue-on-error: true   # si falla, los planes se guardan igual (sin etiquetas nuevas)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/etiquetas.py
+
       - name: Guardar datos
         if: ${{ !inputs.prueba_gemini }}
         run: |

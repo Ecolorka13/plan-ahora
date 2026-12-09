@@ -16,7 +16,11 @@
    "verificado": "2026-12-03",
    "lat": 37.92544,
    "lon": -6.71261,
-   "km_casa": 7.9
+   "km_casa": 7.9,
+   "etiquetas": [
+    "deporte",
+    "rutas"
+   ]
   },
   {
    "id": "ev-6951511ccefc",
@@ -33,7 +37,8 @@
    "verificado": "2026-12-03",
    "lat": 37.87218,
    "lon": -6.7866,
-   "km_casa": 3.4
+   "km_casa": 3.4,
+   "etiquetas": []
   },
   {
    "id": "ev-c742d3ecbe9e",
@@ -50,7 +55,13 @@
    "verificado": "2026-12-03",
    "lat": 37.90382,
    "lon": -6.62119,
-   "km_casa": 15.5
+   "km_casa": 15.5,
+   "etiquetas": [
+    "fiestas",
+    "gastronomia",
+    "gratis",
+    "vino"
+   ]
   },
   {
    "id": "ev-e84c75529e63",
@@ -67,7 +78,11 @@
    "verificado": "2026-12-03",
    "lat": 37.9253,
    "lon": -6.70783,
-   "km_casa": 8.3
+   "km_casa": 8.3,
+   "etiquetas": [
+    "iglesias",
+    "navidad"
+   ]
   },
   {
    "id": "ev-465b1461f5b8",
@@ -84,7 +99,11 @@
    "verificado": "2026-12-03",
    "lat": 37.892,
    "lon": -6.47932,
-   "km_casa": 27.9
+   "km_casa": 27.9,
+   "etiquetas": [
+    "navidad",
+    "tradiciones"
+   ]
   },
   {
    "id": "ev-aefc089cb5d6",
@@ -101,7 +120,11 @@
    "verificado": "2026-12-03",
    "lat": 37.88954,
    "lon": -6.57094,
-   "km_casa": 19.9
+   "km_casa": 19.9,
+   "etiquetas": [
+    "mercados",
+    "queso"
+   ]
   },
   {
    "id": "ev-8edf8664d339",
@@ -118,7 +141,13 @@
    "verificado": "2026-12-03",
    "lat": 37.8942,
    "lon": -6.56121,
-   "km_casa": 20.7
+   "km_casa": 20.7,
+   "etiquetas": [
+    "castanas",
+    "con-ninos",
+    "fiestas",
+    "flamenco"
+   ]
   },
   {
    "id": "ev-27ce2ee153aa",
@@ -135,7 +164,14 @@
    "verificado": "2026-12-03",
    "lat": 37.89542,
    "lon": -6.7054,
-   "km_casa": 8.1
+   "km_casa": 8.1,
+   "etiquetas": [
+    "castanas",
+    "fiestas",
+    "gastronomia",
+    "jamon",
+    "tradiciones"
+   ]
   },
   {
    "id": "ev-b96e64059e15",
@@ -152,7 +188,11 @@
    "verificado": "2026-12-03",
    "lat": 37.89633,
    "lon": -6.50733,
-   "km_casa": 25.4
+   "km_casa": 25.4,
+   "etiquetas": [
+    "fiestas",
+    "tradiciones"
+   ]
   },
   {
    "id": "ev-41eb8ed42faf",
@@ -169,7 +209,11 @@
    "verificado": "2026-12-03",
    "lat": 37.69282,
    "lon": -6.3119,
-   "km_casa": 48.5
+   "km_casa": 48.5,
+   "etiquetas": [
+    "castillos",
+    "navidad"
+   ]
   },
   {
    "id": "ev-92d388426063",
@@ -186,7 +230,11 @@
    "verificado": "2026-12-03",
    "lat": 37.60072,
    "lon": -7.12113,
-   "km_casa": 43.9
+   "km_casa": 43.9,
+   "etiquetas": [
+    "minas",
+    "navidad"
+   ]
   },
   {
    "id": "ev-bf4b9bd49141",
@@ -203,7 +251,10 @@
    "verificado": "2026-12-03",
    "lat": 37.69508,
    "lon": -6.55048,
-   "km_casa": 31.6
+   "km_casa": 31.6,
+   "etiquetas": [
+    "navidad"
+   ]
   },
   {
    "id": "ev-8a2dfc6cfd89",
@@ -220,7 +271,10 @@
    "verificado": "2026-12-03",
    "lat": 37.83536,
    "lon": -6.44635,
-   "km_casa": 31.7
+   "km_casa": 31.7,
+   "etiquetas": [
+    "navidad"
+   ]
   },
   {
    "id": "ev-b8d6b75d4248",
@@ -237,7 +291,10 @@
    "verificado": "2026-12-03",
    "lat": 37.89633,
    "lon": -6.50733,
-   "km_casa": 25.4
+   "km_casa": 25.4,
+   "etiquetas": [
+    "navidad"
+   ]
   },
   {
    "id": "ev-72159d62b195",
@@ -254,7 +311,10 @@
    "verificado": "2026-12-03",
    "lat": 37.6088,
    "lon": -6.54222,
-   "km_casa": 39.5
+   "km_casa": 39.5,
+   "etiquetas": [
+    "rutas"
+   ]
   },
   {
    "id": "ev-ed74a0297af4",
@@ -271,7 +331,11 @@
    "verificado": "2026-12-03",
    "lat": 37.6088,
    "lon": -6.54222,
-   "km_casa": 39.5
+   "km_casa": 39.5,
+   "etiquetas": [
+    "deporte",
+    "rutas"
+   ]
   },
   {
    "id": "ev-925352d03db9",
@@ -288,7 +352,11 @@
    "verificado": "2026-12-03",
    "lat": 37.89291,
    "lon": -6.56152,
-   "km_casa": 20.7
+   "km_casa": 20.7,
+   "etiquetas": [
+    "carnaval",
+    "musica"
+   ]
   },
   {
    "id": "ev-4902b491411c",
@@ -305,7 +373,11 @@
    "verificado": "2026-12-03",
    "lat": 37.89633,
    "lon": -6.50733,
-   "km_casa": 25.4
+   "km_casa": 25.4,
+   "etiquetas": [
+    "carnaval",
+    "fiestas"
+   ]
   }
  ],
  "especiales": [],
@@ -325,7 +397,11 @@
    "url": "https://www.andalucia.org/event/semana-santa-aracena/23786102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/semana-santa-aracena/23786102/",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-03",
+   "etiquetas": [
+    "semana-santa",
+    "tradiciones"
+   ]
   },
   {
    "id": "an-285f59d39bb4",
@@ -342,7 +418,12 @@
    "url": "https://www.andalucia.org/event/semana-santa-chica-aracena/23787102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/semana-santa-chica-aracena/23787102/",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-03",
+   "etiquetas": [
+    "con-ninos",
+    "semana-santa",
+    "tradiciones"
+   ]
   },
   {
    "id": "an-d323b1c70db0",
@@ -359,7 +440,12 @@
    "url": "https://www.andalucia.org/event/la-mina-bike-marathon/7755102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/la-mina-bike-marathon/7755102/",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-03",
+   "etiquetas": [
+    "bici",
+    "deporte",
+    "minas"
+   ]
   },
   {
    "id": "an-12098a8a3b1c",
@@ -376,7 +462,10 @@
    "url": "https://www.andalucia.org/event/jornadas-medievales-de-cortegana/7131102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/jornadas-medievales-de-cortegana/7131102/",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-03",
+   "etiquetas": [
+    "castillos"
+   ]
   },
   {
    "id": "an-99fd2f1ec740",
@@ -393,7 +482,10 @@
    "url": "https://www.andalucia.org/event/noche-de-las-velas-de-aroche/31614102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/noche-de-las-velas-de-aroche/31614102/",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-03",
+   "etiquetas": [
+    "castillos"
+   ]
   },
   {
    "id": "an-1157084f556e",
@@ -410,7 +502,11 @@
    "url": "https://www.andalucia.org/event/jornadas-de-cultura-isl%c3%a1mica-de-almonaster-la-real/14947102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/jornadas-de-cultura-isl%c3%a1mica-de-almonaster-la-real/14947102/",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-03",
+   "etiquetas": [
+    "iglesias",
+    "musica"
+   ]
   },
   {
    "id": "an-f8fcfa2fba84",
@@ -427,7 +523,13 @@
    "url": "https://www.andalucia.org/event/feria-regional-del-jam%c3%b3n-y-del-cerdo-ib%c3%a9rico-de-aracena/6804102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/feria-regional-del-jam%c3%b3n-y-del-cerdo-ib%c3%a9rico-de-aracena/6804102/",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-03",
+   "etiquetas": [
+    "arte",
+    "ferias",
+    "jamon",
+    "lluvia"
+   ]
   }
  ]
 }
