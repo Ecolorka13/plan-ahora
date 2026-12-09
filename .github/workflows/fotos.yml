@@ -1,0 +1,33 @@
+name: Solo fotos
+
+# Busca las miniaturas sin esperar al robot completo (que también lo hace cada jueves).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fotos
+  cancel-in-progress: false
+
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Miniaturas
+        run: python scripts/fotos.py
+      - name: Guardar
+        run: |
+          git config user.name "plan-ahora-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/
+          git diff --cached --quiet && exit 0
+          git commit -m "Fotos actualizadas $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 10; done
+          exit 1
