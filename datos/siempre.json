@@ -2027,7 +2027,8 @@
    "web": "https://www.laplazita.es",
    "telefono": "+34 959 12 59 23;+34 674 98 93 23",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ],
    "foto": {
     "mini": "https://wsrv.nl/?url=laplazita.es%2Fwp-content%2Fuploads%2F2026%2F05%2Fla-plazita-1.jpg&w=240&h=240&fit=cover&output=webp&q=70",
@@ -3692,7 +3693,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2016-02-10",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -3839,7 +3841,10 @@
    "localidad": "Aracena",
    "de_pago": true,
    "etiquetas": [
-    "cuevas"
+    "con-ninos",
+    "cuevas",
+    "lluvia",
+    "visitas-guiadas"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/14.10.02_Gruta_de_las_Maravillas.jpg?width=240",
@@ -4157,7 +4162,8 @@
    "etiquetas": [
     "jamon",
     "lluvia",
-    "museos"
+    "museos",
+    "visitas-guiadas"
    ]
   },
   {
@@ -4836,7 +4842,8 @@
    "wikidata": "Q43084735",
    "etiquetas": [
     "castillos",
-    "iglesias"
+    "iglesias",
+    "patrimonio"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/RIMG0031.JPG?width=240",
@@ -5023,7 +5030,9 @@
    "fuente_url": "https://www.openstreetmap.org/node/4938915665",
    "verificado": "2026-12-09",
    "editado_osm": "2018-04-12",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena_-_Cabildo_Viejo_01.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Aracena_-_Cabildo_Viejo_01.jpg",
@@ -5063,7 +5072,9 @@
    "editado_osm": "2018-05-30",
    "wikidata": "Q28962236",
    "localidad": "Aracena",
-   "etiquetas": [],
+   "etiquetas": [
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena_-_001_%2830081657264%29.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Aracena_-_001_%2830081657264%29.jpg",
@@ -7466,7 +7477,9 @@
    "verificado": "2026-12-09",
    "editado_osm": "2023-10-25",
    "web": "https://www.andalucia.com/province/huelva/riotintominingpark/casa21.htm",
-   "etiquetas": [],
+   "etiquetas": [
+    "pueblos"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_victoriano%2C_Casa_21_-_Minas_de_Rio_Tinto.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Retrato_victoriano%2C_Casa_21_-_Minas_de_Rio_Tinto.jpg",
@@ -7542,7 +7555,10 @@
    "verificado": "2026-12-09",
    "editado_osm": "2025-10-22",
    "commons": "File:Minas_de_Riotinto,_locomotora_1.jpg",
-   "etiquetas": [],
+   "etiquetas": [
+    "minas",
+    "patrimonio"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto%2C_locomotora_1.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto%2C_locomotora_1.jpg",
@@ -7737,10 +7753,11 @@
    "wikipedia": "es:Museo Minero de Riotinto",
    "wikidata": "Q97628315",
    "etiquetas": [
-    "agua",
+    "con-ninos",
     "lluvia",
     "minas",
-    "museos"
+    "museos",
+    "visitas-guiadas"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto_02_malacate_museo_by-dpc.jpg?width=240",
@@ -8296,7 +8313,8 @@
    "etiquetas": [
     "arqueologia",
     "lluvia",
-    "museos"
+    "museos",
+    "portugal"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Museu_Arqueol%C3%B3gico_de_Barrancos_-_panoramio.jpg?width=240",
@@ -8520,7 +8538,10 @@
    "fuente_url": "https://www.openstreetmap.org/node/9106279403",
    "verificado": "2026-12-09",
    "editado_osm": "2024-11-20",
-   "etiquetas": [],
+   "etiquetas": [
+    "miradores",
+    "portugal"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinho_Alto_-_panoramio.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Pinho_Alto_-_panoramio.jpg",
@@ -8579,7 +8600,8 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia"
+    "fotografia",
+    "naturaleza"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Embalse_de_Marismilla_-_seco.jpg?width=240",
@@ -8964,7 +8986,7 @@
    "wikipedia": "es:Estación de Talleres Mina",
    "wikidata": "Q106242529",
    "etiquetas": [
-    "minas"
+    "talleres"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferrocarril_de_R%C3%ADo_Tinto_2.jpg?width=240",
@@ -9009,7 +9031,8 @@
    "etiquetas": [
     "gratis",
     "lluvia",
-    "museos"
+    "museos",
+    "patrimonio"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo_Vazquez_D%C3%ADaz_%28Nerva%2C_2018%29.jpg?width=240",
@@ -10027,7 +10050,8 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia"
+    "fotografia",
+    "naturaleza"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Embalse_del_Calabazar_-_52417125746.jpg?width=240",
@@ -10939,7 +10963,8 @@
    "wikidata": "Q10300190",
    "etiquetas": [
     "iglesias",
-    "patrimonio"
+    "patrimonio",
+    "portugal"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Igreja_StoAleixo.jpg?width=240",
@@ -11312,7 +11337,9 @@
    "web": "https://andevaloaventura.com/",
    "telefono": "+34 959 10 92 09",
    "localidad": "Santa Bárbara de Casa",
-   "etiquetas": [],
+   "etiquetas": [
+    "deporte"
+   ],
    "foto": {
     "mini": "https://wsrv.nl/?url=andevaloaventura.com%2Fwp-content%2Fuploads%2F2023%2F05%2FPARALLAX.jpg&w=240&h=240&fit=cover&output=webp&q=70",
     "grande": "https://andevaloaventura.com/wp-content/uploads/2023/05/PARALLAX.jpg",
@@ -11783,7 +11810,9 @@
    "editado_osm": "2026-11-24",
    "horario": "Oct 01-Mar 31 Tu-Su 10:00-16:30; Apr 01-Aug 30 Tu-Su 10:00-17:30",
    "etiquetas": [
-    "castillos"
+    "castillos",
+    "patrimonio",
+    "portugal"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castelo_de_Noudar_-_Portugal_%28419939588%29.jpg?width=240",
@@ -12649,7 +12678,8 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia"
+    "fotografia",
+    "naturaleza"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Desag%C3%BCe_presa_de_Zufre_-_panoramio.jpg?width=240",
@@ -13758,7 +13788,8 @@
    "horario": "Mo-Fr 09:00-12:30,14:00-17:30",
    "etiquetas": [
     "lluvia",
-    "museos"
+    "museos",
+    "portugal"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Vila_Verde_de_Ficalho_-_Portugal_%282415435543%29.jpg?width=240",
@@ -13836,7 +13867,9 @@
    "editado_osm": "2025-01-04",
    "wikipedia": "pt:Lapiás",
    "wikidata": "Q729136",
-   "etiquetas": [],
+   "etiquetas": [
+    "naturaleza"
+   ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Lapiaz-Limestone_Pavement.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Lapiaz-Limestone_Pavement.jpg",
@@ -15082,7 +15115,8 @@
    "wikipedia": "es:Dolmen de Toriñuelo",
    "wikidata": "Q18342958",
    "etiquetas": [
-    "arqueologia"
+    "arqueologia",
+    "patrimonio"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolmen_de_Tori%C3%B1uelo_-_Corredor.jpg?width=240",
