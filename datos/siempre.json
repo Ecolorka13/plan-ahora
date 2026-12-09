@@ -597,7 +597,8 @@
    "etiquetas": [
     "bici",
     "con-perro",
-    "gratis"
+    "gratis",
+    "rutas"
    ]
   },
   {
@@ -782,7 +783,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2023-05-30",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -998,6 +1000,7 @@
     "fotografia",
     "gratis",
     "miradores",
+    "naturaleza",
     "rutas"
    ]
   },
@@ -1067,7 +1070,8 @@
    "editado_osm": "2025-12-14",
    "wikidata": "Q97628955",
    "etiquetas": [
-    "castanas"
+    "castanas",
+    "patrimonio"
    ]
   },
   {
@@ -1228,7 +1232,7 @@
    "etiquetas": [
     "comer",
     "cuchareo",
-    "jamon"
+    "tapas"
    ]
   },
   {
@@ -1246,7 +1250,7 @@
    "etiquetas": [
     "comer",
     "cuchareo",
-    "jamon"
+    "tapas"
    ]
   },
   {
@@ -1617,7 +1621,12 @@
    "editado_osm": "2013-03-13",
    "etiquetas": [
     "comer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pe%C3%B1a_de_Arias_Montano_-_Antiguo_edificio_tob%C3%A1ceo_2.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_de_Arias_Montano_-_Antiguo_edificio_tob%C3%A1ceo_2.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n1280973415",
@@ -2029,12 +2038,7 @@
    "etiquetas": [
     "comer",
     "tapas"
-   ],
-   "foto": {
-    "mini": "https://wsrv.nl/?url=laplazita.es%2Fwp-content%2Fuploads%2F2026%2F05%2Fla-plazita-1.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-    "grande": "https://laplazita.es/wp-content/uploads/2026/05/la-plazita-1.jpg",
-    "credito": "su web"
-   }
+   ]
   },
   {
    "id": "osm-n4401056529",
@@ -2696,7 +2700,12 @@
    "etiquetas": [
     "comer",
     "cuchareo"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=www.fincaelchaparral.com%2Fwp-content%2Fuploads%2F2026%2F09%2F1-mejores-casas-de-apuestas-con-retiro-inmediato-en-espana-2026.webp&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://www.fincaelchaparral.com/wp-content/uploads/2026/09/1-mejores-casas-de-apuestas-con-retiro-inmediato-en-espana-2026.webp",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n3933856698",
@@ -2842,7 +2851,7 @@
    "terraza": true,
    "etiquetas": [
     "comer",
-    "pueblos",
+    "tapas",
     "terraza"
    ]
   },
@@ -2877,7 +2886,8 @@
    "editado_osm": "2016-01-07",
    "localidad": "Cortelazor",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -2916,7 +2926,8 @@
    "cocina": "traditional",
    "etiquetas": [
     "comer",
-    "cuchareo"
+    "cuchareo",
+    "tradiciones"
    ]
   },
   {
@@ -2932,8 +2943,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2023-06-30",
    "etiquetas": [
-    "arte",
-    "pueblos"
+    "arte"
    ]
   },
   {
@@ -2987,8 +2997,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2022-11-29",
    "etiquetas": [
-    "agua",
-    "tradiciones"
+    "patrimonio"
    ]
   },
   {
@@ -3695,7 +3704,12 @@
    "etiquetas": [
     "comer",
     "tapas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena_-_Plaza_de_San_Pedro_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena_-_Plaza_de_San_Pedro_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n3986832745",
@@ -3746,7 +3760,7 @@
    "editado_osm": "2016-02-03",
    "etiquetas": [
     "cafe",
-    "museos"
+    "tapas"
    ]
   },
   {
@@ -3799,7 +3813,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2022-11-21",
    "etiquetas": [
-    "agua",
+    "patrimonio",
     "tradiciones"
    ]
   },
@@ -3841,9 +3855,8 @@
    "localidad": "Aracena",
    "de_pago": true,
    "etiquetas": [
-    "con-ninos",
     "cuevas",
-    "lluvia",
+    "patrimonio",
     "visitas-guiadas"
    ],
    "foto": {
@@ -3867,6 +3880,7 @@
    "web": "https://www.aracena.es/es/municipio/puntos-de-interes/ruta-museos.html",
    "etiquetas": [
     "lluvia",
+    "minas",
     "museos"
    ]
   },
@@ -3999,7 +4013,8 @@
    "telefono": "+34 959 12 89 94",
    "localidad": "Aracena",
    "etiquetas": [
-    "productores"
+    "productores",
+    "queso"
    ]
   },
   {
@@ -4068,7 +4083,8 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia"
+    "fotografia",
+    "naturaleza"
    ]
   },
   {
@@ -4215,7 +4231,8 @@
    "cocina": "regional;international",
    "etiquetas": [
     "comer",
-    "cuchareo"
+    "cuchareo",
+    "tapas"
    ]
   },
   {
@@ -4430,7 +4447,8 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia"
+    "fotografia",
+    "naturaleza"
    ]
   },
   {
@@ -4940,7 +4958,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2017-08-30",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -5163,6 +5182,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2021-10-23",
    "etiquetas": [
+    "cafe",
     "copas",
     "tapas"
    ]
@@ -5235,7 +5255,8 @@
    "editado_osm": "2022-07-08",
    "localidad": "Aracena",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -5339,7 +5360,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2016-03-05",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -5426,7 +5448,8 @@
    "editado_osm": "2016-02-28",
    "etiquetas": [
     "comer",
-    "cuchareo"
+    "cuchareo",
+    "tapas"
    ]
   },
   {
@@ -5762,7 +5785,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2022-07-06",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -5838,6 +5862,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2024-06-19",
    "etiquetas": [
+    "cafe",
     "copas",
     "tapas"
    ]
@@ -5891,7 +5916,8 @@
    "editado_osm": "2024-06-19",
    "cocina": "spanish",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -5945,7 +5971,8 @@
    "editado_osm": "2022-01-26",
    "horario": "\"Abre cuando le apetece, generalmente en días de descanso y festivos\"",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -6673,7 +6700,8 @@
    "editado_osm": "2016-12-09",
    "etiquetas": [
     "lluvia",
-    "museos"
+    "museos",
+    "patrimonio"
    ]
   },
   {
@@ -6724,7 +6752,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2016-12-09",
    "etiquetas": [
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -6773,7 +6802,9 @@
    "fuente_url": "https://www.openstreetmap.org/node/5883299291",
    "verificado": "2026-12-09",
    "editado_osm": "2022-11-23",
-   "etiquetas": []
+   "etiquetas": [
+    "patrimonio"
+   ]
   },
   {
    "id": "osm-w415085630",
@@ -6930,7 +6961,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2018-01-23",
    "etiquetas": [
-    "comer"
+    "comer",
+    "jamon"
    ]
   },
   {
@@ -6964,7 +6996,8 @@
    "localidad": "Zalamea la Real",
    "etiquetas": [
     "cafe",
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -7099,7 +7132,12 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia_de_San_Pedro_y_San_Pablo_%28Puerto_Moral%29._Fachada.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_y_San_Pablo_%28Puerto_Moral%29._Fachada.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w201385012",
@@ -7153,6 +7191,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2018-01-21",
    "etiquetas": [
+    "agua",
     "patrimonio"
    ]
   },
@@ -7443,8 +7482,8 @@
    "editado_osm": "2019-08-12",
    "telefono": "+34 924 714 101",
    "etiquetas": [
-    "bano",
-    "comer"
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -7478,7 +7517,9 @@
    "editado_osm": "2023-10-25",
    "web": "https://www.andalucia.com/province/huelva/riotintominingpark/casa21.htm",
    "etiquetas": [
-    "pueblos"
+    "minas",
+    "museos",
+    "patrimonio"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_victoriano%2C_Casa_21_-_Minas_de_Rio_Tinto.jpg?width=240",
@@ -7756,8 +7797,7 @@
     "con-ninos",
     "lluvia",
     "minas",
-    "museos",
-    "visitas-guiadas"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto_02_malacate_museo_by-dpc.jpg?width=240",
@@ -7848,7 +7888,8 @@
    "commons": "Category:Convento da Tomina",
    "etiquetas": [
     "iglesias",
-    "patrimonio"
+    "patrimonio",
+    "portugal"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/ConventoDaTomina_StoAleixo.jpg?width=240",
@@ -7871,7 +7912,9 @@
    "telefono": "+34 665 56 83 61",
    "cocina": "pizza",
    "etiquetas": [
-    "comer"
+    "cafe",
+    "comer",
+    "tapas"
    ]
   },
   {
@@ -8027,7 +8070,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2022-11-13",
    "etiquetas": [
-    "agua"
+    "agua",
+    "patrimonio"
    ]
   },
   {
@@ -8204,6 +8248,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2015-12-25",
    "etiquetas": [
+    "agua",
     "cuevas",
     "lluvia"
    ]
@@ -8241,7 +8286,7 @@
     "cuevas",
     "lluvia",
     "museos",
-    "visitas-guiadas"
+    "patrimonio"
    ]
   },
   {
@@ -8313,8 +8358,7 @@
    "etiquetas": [
     "arqueologia",
     "lluvia",
-    "museos",
-    "portugal"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Museu_Arqueol%C3%B3gico_de_Barrancos_-_panoramio.jpg?width=240",
@@ -8538,10 +8582,7 @@
    "fuente_url": "https://www.openstreetmap.org/node/9106279403",
    "verificado": "2026-12-09",
    "editado_osm": "2024-11-20",
-   "etiquetas": [
-    "miradores",
-    "portugal"
-   ],
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinho_Alto_-_panoramio.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Pinho_Alto_-_panoramio.jpg",
@@ -8600,8 +8641,7 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia",
-    "naturaleza"
+    "fotografia"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Embalse_de_Marismilla_-_seco.jpg?width=240",
@@ -8649,7 +8689,6 @@
     "bici",
     "con-perro",
     "gratis",
-    "minas",
     "rutas"
    ]
   },
@@ -8986,7 +9025,7 @@
    "wikipedia": "es:Estación de Talleres Mina",
    "wikidata": "Q106242529",
    "etiquetas": [
-    "talleres"
+    "minas"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferrocarril_de_R%C3%ADo_Tinto_2.jpg?width=240",
@@ -9029,10 +9068,10 @@
    "localidad": "Nerva",
    "de_pago": false,
    "etiquetas": [
+    "arte",
     "gratis",
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo_Vazquez_D%C3%ADaz_%28Nerva%2C_2018%29.jpg?width=240",
@@ -9410,7 +9449,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2024-11-20",
    "etiquetas": [
-    "miradores"
+    "miradores",
+    "portugal"
    ]
   },
   {
@@ -9800,7 +9840,7 @@
    "editado_osm": "2018-12-03",
    "etiquetas": [
     "arte",
-    "museos"
+    "patrimonio"
    ]
   },
   {
@@ -9834,7 +9874,7 @@
    "editado_osm": "2018-08-27",
    "etiquetas": [
     "arte",
-    "museos"
+    "patrimonio"
    ]
   },
   {
@@ -10050,8 +10090,7 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia",
-    "naturaleza"
+    "fotografia"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Embalse_del_Calabazar_-_52417125746.jpg?width=240",
@@ -11101,6 +11140,7 @@
    "terraza": true,
    "etiquetas": [
     "comer",
+    "tapas",
     "terraza"
    ]
   },
@@ -11337,9 +11377,7 @@
    "web": "https://andevaloaventura.com/",
    "telefono": "+34 959 10 92 09",
    "localidad": "Santa Bárbara de Casa",
-   "etiquetas": [
-    "deporte"
-   ],
+   "etiquetas": [],
    "foto": {
     "mini": "https://wsrv.nl/?url=andevaloaventura.com%2Fwp-content%2Fuploads%2F2023%2F05%2FPARALLAX.jpg&w=240&h=240&fit=cover&output=webp&q=70",
     "grande": "https://andevaloaventura.com/wp-content/uploads/2023/05/PARALLAX.jpg",
@@ -11758,7 +11796,8 @@
    "editado_osm": "2019-09-28",
    "etiquetas": [
     "arqueologia",
-    "patrimonio"
+    "patrimonio",
+    "rutas"
    ]
   },
   {
@@ -11774,7 +11813,6 @@
    "verificado": "2026-12-09",
    "editado_osm": "2023-02-27",
    "etiquetas": [
-    "miradores",
     "portugal"
    ]
   },
@@ -12338,6 +12376,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2023-03-11",
    "etiquetas": [
+    "agua",
     "patrimonio"
    ]
   },
@@ -12615,7 +12654,6 @@
    "verificado": "2026-12-09",
    "editado_osm": "2021-01-10",
    "etiquetas": [
-    "bano",
     "comer",
     "tapas"
    ]
@@ -12678,8 +12716,7 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia",
-    "naturaleza"
+    "fotografia"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Desag%C3%BCe_presa_de_Zufre_-_panoramio.jpg?width=240",
@@ -12853,7 +12890,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2021-01-19",
    "etiquetas": [
-    "cafe"
+    "cafe",
+    "tapas"
    ]
   },
   {
@@ -12928,7 +12966,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2021-01-18",
    "etiquetas": [
-    "cafe"
+    "cafe",
+    "tapas"
    ]
   },
   {
@@ -13012,7 +13051,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2020-12-02",
    "etiquetas": [
-    "cafe"
+    "cafe",
+    "tapas"
    ]
   },
   {
@@ -13166,6 +13206,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2020-12-02",
    "etiquetas": [
+    "cafe",
     "musica",
     "tapas"
    ]
@@ -13265,7 +13306,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2021-01-10",
    "etiquetas": [
-    "cafe"
+    "cafe",
+    "tapas"
    ]
   },
   {
@@ -13711,7 +13753,8 @@
    "editado_osm": "2018-02-14",
    "horario": "Mo-Su 08:00-23:00",
    "etiquetas": [
-    "comer"
+    "comer",
+    "portugal"
    ]
   },
   {
@@ -14017,7 +14060,8 @@
    "verificado": "2026-12-09",
    "editado_osm": "2021-01-23",
    "etiquetas": [
-    "cafe"
+    "cafe",
+    "tapas"
    ]
   },
   {
@@ -14214,7 +14258,12 @@
    "editado_osm": "2021-01-22",
    "etiquetas": [
     "comer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia_de_Santa_Mar%C3%ADa_de_la_Encarnaci%C3%B3n._Jerez_de_los_Caballeros.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa_de_la_Encarnaci%C3%B3n._Jerez_de_los_Caballeros.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w898498213",
@@ -14343,6 +14392,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2025-10-09",
    "etiquetas": [
+    "comer",
     "copas",
     "tapas"
    ]
@@ -14792,8 +14842,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2023-07-15",
    "etiquetas": [
-    "arqueologia",
-    "patrimonio"
+    "arqueologia"
    ]
   },
   {
@@ -14862,8 +14911,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2023-07-15",
    "etiquetas": [
-    "arqueologia",
-    "patrimonio"
+    "arqueologia"
    ]
   },
   {
@@ -14879,6 +14927,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2019-12-27",
    "etiquetas": [
+    "comer",
     "tapas"
    ]
   },
@@ -15115,8 +15164,7 @@
    "wikipedia": "es:Dolmen de Toriñuelo",
    "wikidata": "Q18342958",
    "etiquetas": [
-    "arqueologia",
-    "patrimonio"
+    "arqueologia"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolmen_de_Tori%C3%B1uelo_-_Corredor.jpg?width=240",
@@ -15183,6 +15231,7 @@
    "verificado": "2026-12-09",
    "editado_osm": "2021-08-30",
    "etiquetas": [
+    "comer",
     "tapas"
    ]
   },
@@ -15279,8 +15328,7 @@
    "editado_osm": "2023-07-15",
    "etiquetas": [
     "agua",
-    "arqueologia",
-    "patrimonio"
+    "arqueologia"
    ]
   },
   {

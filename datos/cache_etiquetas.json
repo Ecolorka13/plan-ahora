@@ -15,8 +15,7 @@
  "osm-n2131989995": {
   "h": "dc593f7c79b1",
   "e": [
-   "copas",
-   "tapas"
+   "copas"
   ]
  },
  "osm-n2131990009": {
@@ -82,7 +81,7 @@
  "osm-n2059905447": {
   "h": "1c684cebf04b",
   "e": [
-   "cafe"
+   "comer"
   ]
  },
  "osm-n2059905449": {
@@ -106,8 +105,7 @@
  "osm-n4801889822": {
   "h": "a6587ad77731",
   "e": [
-   "copas",
-   "tapas"
+   "copas"
   ]
  },
  "osm-n6299033586": {
@@ -151,9 +149,7 @@
  },
  "osm-w1155456989": {
   "h": "0c21098872c4",
-  "e": [
-   "rutas"
-  ]
+  "e": []
  },
  "osm-w1538994903": {
   "h": "32cd6786f25e",
@@ -165,7 +161,7 @@
  "osm-w504524420": {
   "h": "237bf302e819",
   "e": [
-   "arqueologia"
+   "patrimonio"
   ]
  },
  "osm-w1155456991": {
@@ -181,8 +177,7 @@
  "osm-n11425563440": {
   "h": "4fbe61a7afdb",
   "e": [
-   "copas",
-   "tapas"
+   "copas"
   ]
  },
  "osm-r2731158": {
@@ -194,7 +189,8 @@
  "osm-r18530178": {
   "h": "c558ff472579",
   "e": [
-   "bici"
+   "bici",
+   "rutas"
   ]
  },
  "osm-r17016137": {
@@ -231,15 +227,13 @@
   "h": "c16f1ce32c6e",
   "e": [
    "comer",
-   "jamon",
    "vino"
   ]
  },
  "osm-n12398649404": {
   "h": "1c606f5d3293",
   "e": [
-   "comer",
-   "jamon"
+   "comer"
   ]
  },
  "osm-n2202464027": {
@@ -252,21 +246,21 @@
  "osm-n2267522399": {
   "h": "219361038de2",
   "e": [
-   "comer",
-   "jamon"
+   "comer"
   ]
  },
  "osm-n2267522402": {
   "h": "bccdc8012718",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n2267522417": {
   "h": "3060bc51ce0e",
   "e": [
    "cafe",
-   "copas"
+   "tapas"
   ]
  },
  "osm-n2267522420": {
@@ -307,7 +301,6 @@
  "osm-n9285498611": {
   "h": "c59fa25274d7",
   "e": [
-   "copas",
    "tapas"
   ]
  },
@@ -334,20 +327,19 @@
  "osm-n576681411": {
   "h": "14a0326b0fa1",
   "e": [
-   "miradores"
+   "miradores",
+   "naturaleza"
   ]
  },
  "osm-n2267524962": {
   "h": "232d6cadda90",
   "e": [
-   "copas",
    "tapas"
   ]
  },
  "osm-n4159736221": {
   "h": "67f56fff67bf",
   "e": [
-   "copas",
    "tapas"
   ]
  },
@@ -360,7 +352,9 @@
  },
  "osm-w870947440": {
   "h": "11315175e9d5",
-  "e": []
+  "e": [
+   "patrimonio"
+  ]
  },
  "osm-n5260529381": {
   "h": "3e211bbd5dc7",
@@ -399,7 +393,6 @@
  "osm-n2460070142": {
   "h": "4c896c014696",
   "e": [
-   "copas",
    "tapas",
    "vino"
   ]
@@ -407,7 +400,6 @@
  "osm-n2622551804": {
   "h": "d0e3b9dcb5c1",
   "e": [
-   "copas",
    "tapas"
   ]
  },
@@ -421,14 +413,14 @@
   "h": "f06643ddbd24",
   "e": [
    "comer",
-   "jamon"
+   "tapas"
   ]
  },
  "osm-n2622551805": {
   "h": "2e8a3f4c7ea6",
   "e": [
    "comer",
-   "jamon"
+   "tapas"
   ]
  },
  "osm-n5884131655": {
@@ -447,21 +439,18 @@
  "osm-n2267524961": {
   "h": "e394663e9bac",
   "e": [
-   "cafe",
-   "dulces"
+   "cafe"
   ]
  },
  "osm-n8025348297": {
   "h": "42a6cb7cff66",
   "e": [
-   "copas",
    "tapas"
   ]
  },
  "osm-n8889893614": {
   "h": "ba6cba42f970",
   "e": [
-   "copas",
    "tapas"
   ]
  },
@@ -496,7 +485,7 @@
  "osm-n949519503": {
   "h": "70e43a0dbf2c",
   "e": [
-   "castanas",
+   "miradores",
    "naturaleza"
   ]
  },
@@ -509,14 +498,14 @@
  "osm-n5292213874": {
   "h": "a2e5f48cc16a",
   "e": [
-   "arqueologia"
+   "arqueologia",
+   "patrimonio"
   ]
  },
  "osm-n4768156021": {
   "h": "75d75ab2dfb5",
   "e": [
-   "comer",
-   "naturaleza"
+   "comer"
   ]
  },
  "osm-w477267491": {
@@ -580,8 +569,7 @@
  "osm-n4537657454": {
   "h": "5e8f517e9979",
   "e": [
-   "jamon",
-   "productores"
+   "jamon"
   ]
  },
  "osm-n7999164104": {
@@ -708,7 +696,8 @@
  "osm-n6968025816": {
   "h": "5f8590328807",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n11423514768": {
@@ -763,82 +752,73 @@
   "h": "3640a9d8d251",
   "e": [
    "arqueologia",
-   "patrimonio"
+   "castanas"
   ]
  },
  "osm-w275289227": {
   "h": "9285790f7c5d",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-r2534588": {
   "h": "08707b377564",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-w1304250690": {
   "h": "c97ef871469e",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-w1008733134": {
   "h": "444f8ac944cd",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-n11353561829": {
   "h": "3e645ef5b584",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-r2534472": {
   "h": "379177e96d3f",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-r18946897": {
   "h": "65511543267f",
   "e": [
-   "bici",
-   "rutas"
+   "bici"
   ]
  },
  "osm-n4531816867": {
   "h": "5b29c26e614d",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-r10507815": {
   "h": "a7bf81da4f67",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-r2534414": {
   "h": "62613f03c0d7",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-r16834157": {
   "h": "8c5cb9544e93",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
@@ -859,8 +839,7 @@
  "osm-n14144006126": {
   "h": "211776229db0",
   "e": [
-   "miradores",
-   "naturaleza"
+   "miradores"
   ]
  },
  "osm-n6881453985": {
@@ -878,7 +857,6 @@
  "osm-r19728508": {
   "h": "928c207be22c",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
@@ -886,8 +864,7 @@
   "h": "f9b8f199bdbf",
   "e": [
    "cafe",
-   "comer",
-   "terraza"
+   "comer"
   ]
  },
  "osm-n6881453686": {
@@ -900,8 +877,7 @@
  "osm-w188520252": {
   "h": "273bf8a83147",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "osm-w1184201666": {
@@ -919,8 +895,7 @@
  "osm-n4344278605": {
   "h": "e7e0b1b227b3",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-n3933101211": {
@@ -959,14 +934,14 @@
  "osm-n1987677118": {
   "h": "689f0af6abe6",
   "e": [
-   "copas",
-   "miradores"
+   "copas"
   ]
  },
  "osm-n1987677146": {
   "h": "e67b98a4f6a3",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n3932908041": {
@@ -979,7 +954,7 @@
   "h": "75da50d07c76",
   "e": [
    "comer",
-   "pueblos"
+   "tapas"
   ]
  },
  "osm-n3932909862": {
@@ -991,7 +966,8 @@
  "osm-n3932909865": {
   "h": "4f65bf8da1b1",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n3933733566": {
@@ -1004,21 +980,20 @@
  "osm-n4405550061": {
   "h": "22a2c8ebebc6",
   "e": [
-   "comer"
+   "comer",
+   "tradiciones"
   ]
  },
  "osm-w1185889179": {
   "h": "b27b44fbfae2",
   "e": [
-   "arte",
-   "pueblos"
+   "arte"
   ]
  },
  "osm-r18531070": {
   "h": "8cdcfde8753d",
   "e": [
-   "bici",
-   "rutas"
+   "bici"
   ]
  },
  "osm-n1987677122": {
@@ -1030,8 +1005,7 @@
  "osm-w1118001414": {
   "h": "f929e1dbb9e1",
   "e": [
-   "agua",
-   "tradiciones"
+   "patrimonio"
   ]
  },
  "osm-n12291482465": {
@@ -1045,41 +1019,39 @@
   "e": [
    "cafe",
    "comer",
+   "dulces",
    "tapas"
   ]
  },
  "osm-w858947168": {
   "h": "8cdcf68f3710",
   "e": [
-   "agua",
-   "bano"
+   "agua"
   ]
  },
  "osm-n13850386001": {
   "h": "78633d9c1a8b",
   "e": [
-   "minas"
+   "minas",
+   "patrimonio"
   ]
  },
  "osm-r10507816": {
   "h": "20ab0eeece4f",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-w280079512": {
   "h": "2320420422bb",
   "e": [
-   "agua",
-   "minas"
+   "agua"
   ]
  },
  "osm-w102632710": {
   "h": "badc5e1ee520",
   "e": [
-   "agua",
-   "minas"
+   "agua"
   ]
  },
  "osm-w1553430609": {
@@ -1099,8 +1071,6 @@
  "osm-r2534525": {
   "h": "9d9e31ae4d59",
   "e": [
-   "naturaleza",
-   "pueblos",
    "rutas"
   ]
  },
@@ -1112,13 +1082,14 @@
  },
  "osm-w1303887037": {
   "h": "bfc0f1fbb0a6",
-  "e": []
+  "e": [
+   "arqueologia"
+  ]
  },
  "osm-n945668192": {
   "h": "5b5a774b3c79",
   "e": [
-   "miradores",
-   "naturaleza"
+   "miradores"
   ]
  },
  "osm-n967138306": {
@@ -1130,8 +1101,8 @@
  "osm-n14135123642": {
   "h": "44dd123a8530",
   "e": [
-   "iglesias",
-   "patrimonio"
+   "arqueologia",
+   "iglesias"
   ]
  },
  "osm-n10831769949": {
@@ -1144,8 +1115,7 @@
  "osm-n10831769948": {
   "h": "75a8ccfe2e51",
   "e": [
-   "copas",
-   "minas"
+   "copas"
   ]
  },
  "osm-w1029664196": {
@@ -1156,19 +1126,22 @@
  },
  "osm-w1303323004": {
   "h": "d9da20110756",
-  "e": []
+  "e": [
+   "arqueologia"
+  ]
  },
  "osm-r18946526": {
   "h": "9d48d86b98af",
   "e": [
-   "agua",
    "bici",
    "rutas"
   ]
  },
  "osm-w1304686487": {
   "h": "10922c1e7d47",
-  "e": []
+  "e": [
+   "arqueologia"
+  ]
  },
  "osm-w395091592": {
   "h": "63de9a8e57bc",
@@ -1180,8 +1153,7 @@
  "osm-w1211216661": {
   "h": "ed5bc11d2ecc",
   "e": [
-   "arqueologia",
-   "castanas"
+   "arqueologia"
   ]
  },
  "osm-n4000591284": {
@@ -1283,8 +1255,7 @@
  "osm-n3986832745": {
   "h": "8ab49c7b361b",
   "e": [
-   "comer",
-   "tapas"
+   "comer"
   ]
  },
  "osm-n3986837429": {
@@ -1297,14 +1268,13 @@
   "h": "8d5921aab6ee",
   "e": [
    "cafe",
-   "museos"
+   "tapas"
   ]
  },
  "osm-n3986837993": {
   "h": "681bd1f21a4b",
   "e": [
-   "comer",
-   "jamon"
+   "comer"
   ]
  },
  "osm-n3986837994": {
@@ -1316,7 +1286,7 @@
  "osm-w401921529": {
   "h": "f929e1dbb9e1",
   "e": [
-   "agua",
+   "patrimonio",
    "tradiciones"
   ]
  },
@@ -1331,12 +1301,14 @@
   "h": "9f491ea8b34b",
   "e": [
    "cuevas",
+   "patrimonio",
    "visitas-guiadas"
   ]
  },
  "osm-n1313419349": {
   "h": "72f87681b90f",
   "e": [
+   "minas",
    "museos"
   ]
  },
@@ -1381,7 +1353,8 @@
  "osm-n4395994194": {
   "h": "361f5727c3d0",
   "e": [
-   "productores"
+   "productores",
+   "queso"
   ]
  },
  "osm-n4731199231": {
@@ -1407,7 +1380,8 @@
  "osm-w202969937": {
   "h": "350dd903a824",
   "e": [
-   "agua"
+   "agua",
+   "naturaleza"
   ]
  },
  "osm-n3926018081": {
@@ -1460,7 +1434,8 @@
  "osm-n3926018082": {
   "h": "2317325b86da",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n3926018086": {
@@ -1498,8 +1473,7 @@
  "osm-n3936933846": {
   "h": "47aba70b2351",
   "e": [
-   "comer",
-   "copas"
+   "tapas"
   ]
  },
  "osm-n3946639466": {
@@ -1520,7 +1494,7 @@
   "h": "2a1baf62f3df",
   "e": [
    "arte",
-   "museos"
+   "teatro"
   ]
  },
  "osm-n11771989916": {
@@ -1540,7 +1514,8 @@
  "osm-r13501351": {
   "h": "1e5fa6477e55",
   "e": [
-   "agua"
+   "agua",
+   "naturaleza"
   ]
  },
  "osm-n3926018085": {
@@ -1577,7 +1552,7 @@
  "osm-n3994442651": {
   "h": "6c840bcd23d8",
   "e": [
-   "copas"
+   "tapas"
   ]
  },
  "osm-n6727531837": {
@@ -1686,6 +1661,7 @@
  "osm-w116529188": {
   "h": "c8683099b3c2",
   "e": [
+   "castillos",
    "iglesias",
    "patrimonio"
   ]
@@ -1719,14 +1695,14 @@
  "osm-n3942204426": {
   "h": "fcaf10b437af",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n3942204427": {
   "h": "a34f3ac9f394",
   "e": [
-   "comer",
-   "vino"
+   "comer"
   ]
  },
  "osm-n3972448157": {
@@ -1794,7 +1770,9 @@
  "osm-n3995236707": {
   "h": "2ae51fed4e8e",
   "e": [
-   "copas"
+   "cafe",
+   "copas",
+   "tapas"
   ]
  },
  "osm-n4042708289": {
@@ -1819,7 +1797,8 @@
  "osm-n3995217487": {
   "h": "13b578290996",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n4002400855": {
@@ -1831,7 +1810,8 @@
  "osm-n4027046891": {
   "h": "dfab8300b157",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n14134510509": {
@@ -1855,7 +1835,8 @@
  "osm-n3934407935": {
   "h": "531a85f80d75",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n3935856093": {
@@ -1886,7 +1867,8 @@
  "osm-n4031670284": {
   "h": "aa71c76f91e4",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n10209374590": {
@@ -1917,7 +1899,8 @@
  "osm-n5111089822": {
   "h": "c2a1f7e23176",
   "e": [
-   "minas"
+   "minas",
+   "patrimonio"
   ]
  },
  "osm-n14133250813": {
@@ -1935,19 +1918,20 @@
  "osm-n11865647541": {
   "h": "63e81387dd7a",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n11865647634": {
   "h": "0186a46c14f1",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n11865647635": {
   "h": "4a0b11636117",
   "e": [
-   "jamon",
    "productores"
   ]
  },
@@ -1961,6 +1945,7 @@
  "osm-r15530482": {
   "h": "bed8b40456a8",
   "e": [
+   "naturaleza",
    "rutas"
   ]
  },
@@ -1973,7 +1958,8 @@
  "osm-n2107609352": {
   "h": "02cce5255fd4",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-r7429690": {
@@ -1985,6 +1971,8 @@
  "osm-n2054561835": {
   "h": "6678f45d71f6",
   "e": [
+   "arqueologia",
+   "iglesias",
    "patrimonio"
   ]
  },
@@ -1997,7 +1985,8 @@
  "osm-n4039790041": {
   "h": "e85ef3c180d5",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n4039790042": {
@@ -2021,6 +2010,7 @@
  "osm-n2107269667": {
   "h": "483ea0ea9dac",
   "e": [
+   "cafe",
    "copas"
   ]
  },
@@ -2040,7 +2030,8 @@
  "osm-n2107269699": {
   "h": "a8d55256238f",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n2107269703": {
@@ -2060,7 +2051,8 @@
  "osm-n4039790039": {
   "h": "ab8edfb15247",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n4327188391": {
@@ -2078,7 +2070,6 @@
  "osm-n11992217234": {
   "h": "5b9b1508eea6",
   "e": [
-   "jamon",
    "productores"
   ]
  },
@@ -2091,7 +2082,8 @@
  "osm-n2107269686": {
   "h": "ed6eee2bf90b",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n11992217225": {
@@ -2117,15 +2109,13 @@
  "osm-w1306112260": {
   "h": "d73d339f6423",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-n4238990594": {
   "h": "db92284cb3b0",
   "e": [
-   "jamon",
-   "productores"
+   "jamon"
   ]
  },
  "osm-r3724796": {
@@ -2263,7 +2253,6 @@
  "osm-w1193531162": {
   "h": "2e31ea7ded41",
   "e": [
-   "naturaleza",
    "picnic"
   ]
  },
@@ -2288,8 +2277,7 @@
  "osm-n9368655818": {
   "h": "842f97078725",
   "e": [
-   "jamon",
-   "productores"
+   "jamon"
   ]
  },
  "osm-n5221117042": {
@@ -2305,7 +2293,8 @@
  "osm-n4546330235": {
   "h": "e234153d84cd",
   "e": [
-   "museos"
+   "museos",
+   "patrimonio"
   ]
  },
  "osm-n4121749783": {
@@ -2323,7 +2312,8 @@
  "osm-n4546330216": {
   "h": "41472bd261ce",
   "e": [
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-w415042900": {
@@ -2335,17 +2325,21 @@
  "osm-n5883264859": {
   "h": "524a2594b052",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n5883299291": {
   "h": "54c13e473cc0",
-  "e": []
+  "e": [
+   "patrimonio"
+  ]
  },
  "osm-w415085630": {
   "h": "d4493f4998bf",
   "e": [
-   "castillos"
+   "castillos",
+   "patrimonio"
   ]
  },
  "osm-w1090784409": {
@@ -2394,7 +2388,8 @@
  "osm-n5357497021": {
   "h": "bcf3c759bc66",
   "e": [
-   "comer"
+   "comer",
+   "jamon"
   ]
  },
  "osm-n6476607943": {
@@ -2407,7 +2402,8 @@
   "h": "9d29e44d8aef",
   "e": [
    "cafe",
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-r15647585": {
@@ -2437,7 +2433,8 @@
  "osm-n4120753429": {
   "h": "9136ee50e894",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n1283650605": {
@@ -2467,6 +2464,7 @@
  "osm-n5353300239": {
   "h": "a31a53288b16",
   "e": [
+   "agua",
    "patrimonio"
   ]
  },
@@ -2566,26 +2564,28 @@
  "osm-w372274404": {
   "h": "06c0b52d1010",
   "e": [
-   "bano",
-   "comer"
+   "comer",
+   "tapas"
   ]
  },
  "osm-w554727227": {
   "h": "622cdd357287",
   "e": [
-   "iglesias",
    "patrimonio"
   ]
  },
  "osm-n2169683014": {
   "h": "81e8417d36ea",
   "e": [
-   "pueblos"
+   "minas",
+   "museos",
+   "patrimonio"
   ]
  },
  "osm-n4125719065": {
   "h": "8e9a7c2cd44c",
   "e": [
+   "agua",
    "miradores"
   ]
  },
@@ -2638,13 +2638,13 @@
  "osm-w500398622": {
   "h": "d80d115f33fe",
   "e": [
-   "comer",
-   "jamon"
+   "comer"
   ]
  },
  "osm-n3785143766": {
   "h": "3bac1c5eef5d",
   "e": [
+   "comer",
    "tapas"
   ]
  },
@@ -2702,19 +2702,23 @@
   "h": "0e096edb8457",
   "e": [
    "iglesias",
-   "patrimonio"
+   "patrimonio",
+   "portugal"
   ]
  },
  "osm-w402791659": {
   "h": "fb26d6bb002f",
   "e": [
-   "comer"
+   "cafe",
+   "comer",
+   "tapas"
   ]
  },
  "osm-w408702501": {
   "h": "5ff22db8b45a",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n2169683013": {
@@ -2766,7 +2770,8 @@
  "osm-w1112664274": {
   "h": "0a3dde0decd0",
   "e": [
-   "agua"
+   "agua",
+   "patrimonio"
   ]
  },
  "osm-n3783176557": {
@@ -2799,40 +2804,36 @@
  "osm-n5469298476": {
   "h": "44217b086ea4",
   "e": [
-   "arqueologia"
+   "arqueologia",
+   "patrimonio"
   ]
  },
  "osm-w422642768": {
   "h": "865628053003",
   "e": [
-   "jamon",
-   "productores"
+   "jamon"
   ]
  },
  "osm-w422642836": {
   "h": "f39f29c7b989",
   "e": [
-   "jamon",
-   "productores"
+   "jamon"
   ]
  },
  "osm-r16901273": {
   "h": "acba0e26e6b6",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-n9106279402": {
   "h": "6db0dbb66ce2",
-  "e": [
-   "miradores",
-   "portugal"
-  ]
+  "e": []
  },
  "osm-n3909605378": {
   "h": "b0ab1c0b324b",
   "e": [
+   "agua",
    "cuevas"
   ]
  },
@@ -2847,7 +2848,7 @@
   "e": [
    "cuevas",
    "museos",
-   "visitas-guiadas"
+   "patrimonio"
   ]
  },
  "osm-n3909605376": {
@@ -2865,7 +2866,6 @@
  "osm-w428199836": {
   "h": "fe9329799e5d",
   "e": [
-   "agua",
    "comer"
   ]
  },
@@ -2873,8 +2873,7 @@
   "h": "b119c6584b31",
   "e": [
    "arqueologia",
-   "museos",
-   "portugal"
+   "museos"
   ]
  },
  "osm-n1241552743": {
@@ -2892,22 +2891,17 @@
  "osm-n3461385680": {
   "h": "b86e5c624d06",
   "e": [
-   "miradores",
-   "portugal"
+   "miradores"
   ]
  },
  "osm-n9106279404": {
   "h": "37cefef727cb",
-  "e": [
-   "miradores",
-   "portugal"
-  ]
+  "e": []
  },
  "osm-n6137932920": {
   "h": "be0c4ee08fb5",
   "e": [
-   "minas",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-n10171619988": {
@@ -2920,7 +2914,6 @@
  "osm-w914307541": {
   "h": "b4945fa1821d",
   "e": [
-   "minas",
    "patrimonio"
   ]
  },
@@ -2933,8 +2926,7 @@
  "osm-n4179288627": {
   "h": "b7d4a217d557",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "osm-n6947271499": {
@@ -2945,10 +2937,7 @@
  },
  "osm-n9106279403": {
   "h": "f0fdcc824820",
-  "e": [
-   "miradores",
-   "portugal"
-  ]
+  "e": []
  },
  "osm-n9540260153": {
   "h": "23783667054f",
@@ -2966,10 +2955,7 @@
  },
  "osm-r14861308": {
   "h": "f8f0945c9838",
-  "e": [
-   "agua",
-   "naturaleza"
-  ]
+  "e": []
  },
  "osm-w462073670": {
   "h": "5b78e464106a",
@@ -2981,7 +2967,6 @@
   "h": "dcd451a06e71",
   "e": [
    "bici",
-   "minas",
    "rutas"
   ]
  },
@@ -2994,8 +2979,8 @@
  "osm-n3460788974": {
   "h": "3adaf4b1306f",
   "e": [
-   "minas",
-   "patrimonio"
+   "arqueologia",
+   "minas"
   ]
  },
  "osm-n4575193272": {
@@ -3012,7 +2997,6 @@
  "osm-n7840689169": {
   "h": "841d49c25648",
   "e": [
-   "copas",
    "tapas"
   ]
  },
@@ -3026,7 +3010,8 @@
  "osm-n4136309453": {
   "h": "a4015b2ffbd7",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n4194179200": {
@@ -3051,15 +3036,13 @@
  "osm-n6881106487": {
   "h": "a493804b20a5",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-n6947271501": {
   "h": "16e9e08adef7",
   "e": [
-   "copas",
-   "tapas"
+   "copas"
   ]
  },
  "osm-n7255092286": {
@@ -3102,8 +3085,7 @@
  "osm-n8901475192": {
   "h": "ccf0b83bd7be",
   "e": [
-   "minas",
-   "talleres"
+   "minas"
   ]
  },
  "osm-w840254465": {
@@ -3115,8 +3097,8 @@
  "osm-n1851985893": {
   "h": "93e4af9d2185",
   "e": [
-   "museos",
-   "patrimonio"
+   "arte",
+   "museos"
   ]
  },
  "osm-n4136309454": {
@@ -3134,8 +3116,7 @@
  "osm-n6947271502": {
   "h": "3aae8ab7f724",
   "e": [
-   "cafe",
-   "dulces"
+   "cafe"
   ]
  },
  "osm-n7840640515": {
@@ -3209,8 +3190,7 @@
  "osm-n5351629570": {
   "h": "91ce7866d995",
   "e": [
-   "tapas",
-   "vino"
+   "tapas"
   ]
  },
  "osm-w555481539": {
@@ -3253,7 +3233,8 @@
  "osm-n9106279401": {
   "h": "b6eb784713e0",
   "e": [
-   "miradores"
+   "miradores",
+   "portugal"
   ]
  },
  "osm-w553616478": {
@@ -3303,7 +3284,6 @@
  "osm-n5351629563": {
   "h": "4cdf611a8d23",
   "e": [
-   "jamon",
    "tapas"
   ]
  },
@@ -3334,8 +3314,7 @@
  "osm-n7146413982": {
   "h": "23c6a746f697",
   "e": [
-   "jamon",
-   "productores"
+   "jamon"
   ]
  },
  "osm-n948342603": {
@@ -3393,7 +3372,7 @@
   "h": "867a171295f4",
   "e": [
    "arte",
-   "museos"
+   "patrimonio"
   ]
  },
  "osm-n6947271497": {
@@ -3407,7 +3386,7 @@
   "h": "23928d0caf16",
   "e": [
    "arte",
-   "museos"
+   "patrimonio"
   ]
  },
  "osm-n1241299269": {
@@ -3449,6 +3428,7 @@
  "osm-w552906366": {
   "h": "7e639f086a8d",
   "e": [
+   "iglesias",
    "patrimonio"
   ]
  },
@@ -3480,8 +3460,7 @@
  "osm-r18180530": {
   "h": "c7c875227b1a",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-n5340857196": {
@@ -3573,7 +3552,6 @@
  "osm-n5340857201": {
   "h": "148e7d435abd",
   "e": [
-   "comer",
    "tapas"
   ]
  },
@@ -3605,15 +3583,13 @@
  "osm-n5340857193": {
   "h": "91ac9f013d14",
   "e": [
-   "comer",
    "tapas"
   ]
  },
  "osm-n5340857213": {
   "h": "7d5cb0627b43",
   "e": [
-   "museos",
-   "tradiciones"
+   "museos"
   ]
  },
  "osm-n5339253337": {
@@ -3638,8 +3614,7 @@
  "osm-n3994226715": {
   "h": "885ce4d34da7",
   "e": [
-   "arqueologia",
-   "portugal"
+   "arqueologia"
   ]
  },
  "osm-w1290839491": {
@@ -3651,8 +3626,7 @@
  "osm-w323729959": {
   "h": "825f715ed493",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-n10777394177": {
@@ -3676,22 +3650,19 @@
  "osm-w218536590": {
   "h": "e72a1606fcb5",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-n1249817454": {
   "h": "30a4d0a3a6b3",
   "e": [
-   "miradores",
-   "naturaleza"
+   "miradores"
   ]
  },
  "osm-n4471951689": {
   "h": "f745cb416670",
   "e": [
-   "comer",
-   "cuchareo"
+   "comer"
   ]
  },
  "osm-n10777394175": {
@@ -3703,15 +3674,13 @@
  "osm-w323904536": {
   "h": "4f5a192d82b2",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-n6832947985": {
   "h": "48c5b02d9033",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "osm-n6833045885": {
@@ -3729,8 +3698,7 @@
  "osm-n2831301404": {
   "h": "0a255aa71c33",
   "e": [
-   "copas",
-   "tapas"
+   "copas"
   ]
  },
  "osm-n4355523603": {
@@ -3743,8 +3711,7 @@
  "osm-n4356610540": {
   "h": "706fe70c7900",
   "e": [
-   "comer",
-   "terraza"
+   "comer"
   ]
  },
  "osm-n4356630193": {
@@ -3764,8 +3731,7 @@
  "osm-n6833045985": {
   "h": "c9d6b551da99",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "osm-n10777394140": {
@@ -3777,16 +3743,13 @@
  "osm-r16617019": {
   "h": "14277aff8114",
   "e": [
-   "iglesias",
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-n1241578192": {
   "h": "9da5020e77b3",
   "e": [
-   "miradores",
-   "naturaleza"
+   "miradores"
   ]
  },
  "osm-n4355523320": {
@@ -3820,13 +3783,13 @@
  "osm-r5617607": {
   "h": "60b224c596b0",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-n9700012411": {
   "h": "11f70bb0ae40",
   "e": [
+   "copas",
    "jamon",
    "tapas"
   ]
@@ -3834,47 +3797,46 @@
  "osm-n1241306401": {
   "h": "c34b8a748dac",
   "e": [
-   "miradores",
-   "naturaleza"
+   "miradores"
   ]
  },
  "osm-n2831301403": {
   "h": "b0aa165dbfbd",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n4355541002": {
   "h": "23c6a746f697",
   "e": [
-   "jamon",
-   "productores"
+   "jamon"
   ]
  },
  "osm-n4355541802": {
   "h": "00388cc3826e",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n5101071295": {
   "h": "21a62c369e06",
   "e": [
    "comer",
+   "tapas",
    "terraza"
   ]
  },
  "osm-n7282290887": {
   "h": "62452bde7f48",
   "e": [
-   "jamon",
-   "productores"
+   "jamon"
   ]
  },
  "osm-n7282290890": {
   "h": "d27309e090f3",
   "e": [
-   "copas",
    "tapas"
   ]
  },
@@ -3892,29 +3854,24 @@
  },
  "osm-w1158921245": {
   "h": "9288f6c750d2",
-  "e": [
-   "patrimonio"
-  ]
+  "e": []
  },
  "osm-n7282290894": {
   "h": "a1ec7a9de338",
   "e": [
-   "comer",
-   "tapas"
+   "comer"
   ]
  },
  "osm-n9909939758": {
   "h": "c4f083eff0e9",
   "e": [
-   "comer",
-   "tapas"
+   "comer"
   ]
  },
  "osm-w338666580": {
   "h": "ca767a9b6a01",
   "e": [
-   "patrimonio",
-   "portugal"
+   "agua"
   ]
  },
  "osm-w1264366217": {
@@ -3943,9 +3900,7 @@
  },
  "osm-w794694030": {
   "h": "ace39755696d",
-  "e": [
-   "deporte"
-  ]
+  "e": []
  },
  "osm-n1241345905": {
   "h": "f088c0259ee7",
@@ -3962,14 +3917,12 @@
  "osm-w343338982": {
   "h": "6650ad10b83e",
   "e": [
-   "agua",
-   "portugal"
+   "agua"
   ]
  },
  "osm-r12481482": {
   "h": "dab5537de1bd",
   "e": [
-   "fauna",
    "naturaleza",
    "portugal",
    "rutas"
@@ -4008,7 +3961,6 @@
  "osm-n1241299675": {
   "h": "67fc931f1ed1",
   "e": [
-   "castanas",
    "miradores"
   ]
  },
@@ -4045,15 +3997,13 @@
  "osm-n3457912377": {
   "h": "863be2bea56d",
   "e": [
-   "agua",
-   "portugal"
+   "agua"
   ]
  },
  "osm-n14436879330": {
   "h": "d6e9d30591df",
   "e": [
-   "cafe",
-   "portugal"
+   "cafe"
   ]
  },
  "osm-n1241328073": {
@@ -4078,21 +4028,20 @@
   "h": "758c3302a30e",
   "e": [
    "arqueologia",
-   "patrimonio"
+   "patrimonio",
+   "rutas"
   ]
  },
  "osm-n9106279405": {
   "h": "ff0dcd276d4c",
   "e": [
-   "miradores",
    "portugal"
   ]
  },
  "osm-n10777394187": {
   "h": "a0786aaea533",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-w338652992": {
@@ -4124,22 +4073,19 @@
  "osm-n10777394184": {
   "h": "9d6b900009c8",
   "e": [
-   "arqueologia",
-   "gratis"
+   "arqueologia"
   ]
  },
  "osm-n10777394185": {
   "h": "375f217f3b92",
   "e": [
-   "arqueologia",
-   "gratis"
+   "arqueologia"
   ]
  },
  "osm-n10777394186": {
   "h": "3443ee5e2200",
   "e": [
-   "arqueologia",
-   "gratis"
+   "arqueologia"
   ]
  },
  "osm-n5320213588": {
@@ -4187,8 +4133,7 @@
  "osm-n10777394183": {
   "h": "c5f54559c8c3",
   "e": [
-   "arqueologia",
-   "gratis"
+   "arqueologia"
   ]
  },
  "osm-w550868544": {
@@ -4206,6 +4151,7 @@
  "osm-r20816314": {
   "h": "88ec59a01e0e",
   "e": [
+   "agua",
    "bici",
    "rutas"
   ]
@@ -4273,6 +4219,7 @@
  "osm-w1153505718": {
   "h": "28c624eb6423",
   "e": [
+   "agua",
    "patrimonio"
   ]
  },
@@ -4341,21 +4288,18 @@
  "osm-n11362162070": {
   "h": "a8a1a317b13e",
   "e": [
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-n11362162071": {
   "h": "a8f7ab2a0d1a",
   "e": [
-   "arqueologia",
-   "gratis",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-r16535513": {
   "h": "029a7282c583",
   "e": [
-   "naturaleza",
    "portugal",
    "rutas"
   ]
@@ -4369,7 +4313,6 @@
  "osm-n8309571811": {
   "h": "7d93873b7fce",
   "e": [
-   "bano",
    "comer",
    "tapas"
   ]
@@ -4391,35 +4334,32 @@
  "osm-r3428381": {
   "h": "c9073a47407a",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-n7090549185": {
   "h": "b8405a4c0a42",
   "e": [
-   "cafe",
-   "portugal"
+   "cafe"
   ]
  },
  "osm-n8309571812": {
   "h": "0bf0e43b94b9",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n948341357": {
   "h": "eb7ab3560fd3",
   "e": [
-   "miradores",
-   "naturaleza"
+   "miradores"
   ]
  },
  "osm-n7090530387": {
   "h": "e3ea73969d74",
   "e": [
-   "cafe",
-   "portugal"
+   "cafe"
   ]
  },
  "osm-n7090549186": {
@@ -4446,14 +4386,14 @@
  "osm-n7340347607": {
   "h": "92d30709414c",
   "e": [
-   "miradores",
-   "naturaleza"
+   "miradores"
   ]
  },
  "osm-n8189038081": {
   "h": "7bed63ca323b",
   "e": [
-   "cafe"
+   "cafe",
+   "tapas"
   ]
  },
  "osm-n8189038224": {
@@ -4467,7 +4407,6 @@
   "h": "ca42e4a32d99",
   "e": [
    "castillos",
-   "gratis",
    "patrimonio"
   ]
  },
@@ -4481,7 +4420,8 @@
  "osm-n8189038234": {
   "h": "6f2ce6ef9480",
   "e": [
-   "cafe"
+   "cafe",
+   "tapas"
   ]
  },
  "osm-n8304500394": {
@@ -4507,20 +4447,21 @@
  "osm-n5368678384": {
   "h": "5d953d42c880",
   "e": [
-   "comer",
-   "tapas"
+   "comer"
   ]
  },
  "osm-n8189038226": {
   "h": "33a661dd85c1",
   "e": [
-   "cafe"
+   "cafe",
+   "tapas"
   ]
  },
  "osm-n8189038227": {
   "h": "2d2567d55a4b",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n8189038229": {
@@ -4559,20 +4500,19 @@
  "osm-n10958230510": {
   "h": "fdd70b450853",
   "e": [
-   "comer",
-   "portugal"
+   "comer"
   ]
  },
  "osm-n4123071066": {
   "h": "c4b2c41aa985",
   "e": [
-   "comer",
-   "tapas"
+   "comer"
   ]
  },
  "osm-n8189038220": {
   "h": "c8febeb10aac",
   "e": [
+   "cafe",
    "musica",
    "tapas"
   ]
@@ -4598,7 +4538,8 @@
  "osm-n8189038232": {
   "h": "667f7cede106",
   "e": [
-   "copas"
+   "copas",
+   "tapas"
   ]
  },
  "osm-n8189038233": {
@@ -4611,7 +4552,8 @@
  "osm-n8309571809": {
   "h": "1cde48666457",
   "e": [
-   "cafe"
+   "cafe",
+   "tapas"
   ]
  },
  "osm-n10958230511": {
@@ -4700,15 +4642,13 @@
  "osm-n8189038061": {
   "h": "a559371564ae",
   "e": [
-   "comer",
-   "tapas"
+   "comer"
   ]
  },
  "osm-n8309571806": {
   "h": "23e2784d037a",
   "e": [
-   "cafe",
-   "tapas"
+   "cafe"
   ]
  },
  "osm-n11478779041": {
@@ -4720,7 +4660,6 @@
  "osm-r11824279": {
   "h": "11ea422c5bb0",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
@@ -4759,13 +4698,15 @@
  "osm-n12766487301": {
   "h": "ce9025ede8b1",
   "e": [
+   "arqueologia",
    "patrimonio"
   ]
  },
  "osm-n5412167408": {
   "h": "0ac145c9bb0b",
   "e": [
-   "comer"
+   "comer",
+   "portugal"
   ]
  },
  "osm-n3906373564": {
@@ -4785,8 +4726,7 @@
  "osm-w739265465": {
   "h": "693ba42ff7c7",
   "e": [
-   "con-ninos",
-   "fauna"
+   "con-ninos"
   ]
  },
  "osm-w1222044106": {
@@ -4799,8 +4739,7 @@
  "osm-r10868582": {
   "h": "842699f5a75c",
   "e": [
-   "bici",
-   "rutas"
+   "bici"
   ]
  },
  "osm-n10767898680": {
@@ -4871,7 +4810,8 @@
  "osm-w899162501": {
   "h": "ec65511a7e78",
   "e": [
-   "cafe"
+   "cafe",
+   "tapas"
   ]
  },
  "osm-n5322628140": {
@@ -4917,7 +4857,6 @@
  "osm-w551123726": {
   "h": "7976371b263a",
   "e": [
-   "iglesias",
    "patrimonio"
   ]
  },
@@ -4990,7 +4929,8 @@
  "osm-n7089452387": {
   "h": "6453fc4bc660",
   "e": [
-   "copas"
+   "comer",
+   "tapas"
   ]
  },
  "osm-n7089453599": {
@@ -5050,8 +4990,7 @@
  "osm-n8199289189": {
   "h": "213fbf0ae929",
   "e": [
-   "comer",
-   "tapas"
+   "comer"
   ]
  },
  "osm-w899162556": {
@@ -5071,15 +5010,13 @@
  "osm-w899162560": {
   "h": "6d0f9ccaf5a5",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "osm-w899162561": {
   "h": "b92580eb2274",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "osm-w899162564": {
@@ -5105,8 +5042,7 @@
  "osm-w898498132": {
   "h": "51e5767544a7",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-w898498160": {
@@ -5139,29 +5075,25 @@
  "osm-n948345970": {
   "h": "eb2a8d070c86",
   "e": [
-   "miradores",
-   "naturaleza"
+   "miradores"
   ]
  },
  "osm-w83077184": {
   "h": "4c0d142b674b",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-w218207567": {
   "h": "1e59b357bc73",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-n7332582168": {
   "h": "47eaf1b8247e",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-r12222755": {
@@ -5180,40 +5112,39 @@
  },
  "osm-r19575866": {
   "h": "3b3d97a6260a",
-  "e": []
+  "e": [
+   "agua"
+  ]
  },
  "osm-n3339317689": {
   "h": "6aba427cc0b3",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-n7089528386": {
   "h": "e54411b3b21a",
   "e": [
+   "comer",
    "tapas"
   ]
  },
  "osm-n7634424026": {
   "h": "3008fbbf47c6",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-n13910151347": {
   "h": "cf5928d945ca",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-n11416623529": {
   "h": "bce77be0055e",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-w956670121": {
@@ -5231,15 +5162,13 @@
  "osm-n7634508067": {
   "h": "d8ed94188594",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-w1236285825": {
   "h": "7b44a449fd16",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-w488382517": {
@@ -5270,15 +5199,13 @@
  "osm-w1461517244": {
   "h": "db7653f447b5",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-w613947911": {
   "h": "c9a2cfd0dcfd",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-n1249810860": {
@@ -5290,12 +5217,14 @@
  "osm-w180359149": {
   "h": "51819de81f3f",
   "e": [
+   "castillos",
    "patrimonio"
   ]
  },
  "osm-n9048774730": {
   "h": "a96c88eb9687",
   "e": [
+   "comer",
    "tapas"
   ]
  },
@@ -5329,8 +5258,7 @@
  "osm-n3392156943": {
   "h": "75435b1378c4",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "osm-w85196079": {
@@ -5350,6 +5278,7 @@
  "osm-n1249818908": {
   "h": "d0adb75adcd3",
   "e": [
+   "castillos",
    "miradores"
   ]
  },
@@ -5407,8 +5336,7 @@
  "osm-w932649094": {
   "h": "a345d622085e",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "osm-n6473957139": {
@@ -5419,20 +5347,20 @@
  },
  "osm-w547027692": {
   "h": "4f27d289407d",
-  "e": []
+  "e": [
+   "tapas"
+  ]
  },
  "osm-w554569615": {
   "h": "6b0697de18ed",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-w554570792": {
   "h": "376f8042d373",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-w926328200": {
@@ -5493,42 +5421,36 @@
  "osm-r2127726": {
   "h": "8b66599eb76a",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-w211557713": {
   "h": "df34361ce773",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-r5414869": {
   "h": "003eeb1139f4",
   "e": [
-   "agua",
-   "naturaleza"
+   "agua"
   ]
  },
  "osm-r20082435": {
   "h": "534a55b17229",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-r20000284": {
   "h": "81af62c55933",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
  "osm-r16949978": {
   "h": "dcc443e9cd42",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
@@ -5541,14 +5463,12 @@
  "osm-r18469681": {
   "h": "588fa1516bbd",
   "e": [
-   "arqueologia",
-   "portugal"
+   "arqueologia"
   ]
  },
  "osm-r5936236": {
   "h": "55f76c17c5e6",
   "e": [
-   "naturaleza",
    "rutas"
   ]
  },
@@ -5568,13 +5488,12 @@
   "h": "0e096edb8457",
   "e": [
    "iglesias",
-   "portugal"
+   "patrimonio"
   ]
  },
  "esc-w1218959431": {
   "h": "b119c6584b31",
   "e": [
-   "arqueologia",
    "museos",
    "portugal"
   ]
@@ -5588,7 +5507,9 @@
  },
  "esc-n4682191461": {
   "h": "1ef82169eda4",
-  "e": []
+  "e": [
+   "portugal"
+  ]
  },
  "esc-n5714952449": {
   "h": "a1a8c23babb5",
@@ -5600,57 +5521,49 @@
  "esc-n778634855": {
   "h": "5adf0c86c11b",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-n1038409007": {
   "h": "4816d6a7667e",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-n5709437851": {
   "h": "5ec7f327afd4",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w563455888": {
   "h": "fd9368307a7c",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w417076052": {
   "h": "07a77b2d0547",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w226155853": {
   "h": "71b0c38f5993",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w677846302": {
   "h": "1a1f4f67eed6",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "esc-w610870587": {
   "h": "ce667be14bc7",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w985288691": {
@@ -5679,8 +5592,7 @@
   "h": "6aff362824aa",
   "e": [
    "patrimonio",
-   "portugal",
-   "pueblos"
+   "portugal"
   ]
  },
  "esc-n12953463323": {
@@ -5749,7 +5661,8 @@
   "h": "4c0d6fc04864",
   "e": [
    "museos",
-   "patrimonio"
+   "patrimonio",
+   "portugal"
   ]
  },
  "esc-w221972344": {
@@ -5785,7 +5698,6 @@
   "e": [
    "agua",
    "bano",
-   "naturaleza",
    "portugal"
   ]
  },
@@ -5809,7 +5721,6 @@
   "e": [
    "agua",
    "bano",
-   "naturaleza",
    "portugal"
   ]
  },
@@ -5860,14 +5771,13 @@
   "h": "39d1a9f17a20",
   "e": [
    "minas",
-   "patrimonio",
+   "naturaleza",
    "portugal"
   ]
  },
  "esc-w127559832": {
   "h": "71a30d8e34b4",
   "e": [
-   "arqueologia",
    "museos"
   ]
  },
@@ -5883,7 +5793,6 @@
   "e": [
    "agua",
    "bano",
-   "naturaleza",
    "portugal"
   ]
  },
@@ -5900,7 +5809,6 @@
   "e": [
    "agua",
    "bano",
-   "naturaleza",
    "portugal"
   ]
  },
@@ -5942,8 +5850,7 @@
  "esc-n3352130974": {
   "h": "f0e0e4dfc55a",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "esc-n9459010926": {
@@ -5964,101 +5871,81 @@
   "e": [
    "agua",
    "bano",
-   "naturaleza",
    "portugal"
   ]
  },
  "esc-n2428327202": {
   "h": "a68c32f14721",
-  "e": [
-   "patrimonio",
-   "pueblos"
-  ]
+  "e": []
  },
  "esc-n2428325945": {
   "h": "55ee32dbed27",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "esc-n13022692235": {
   "h": "bceb155d67e5",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w492293471": {
   "h": "d90949e2a2cb",
   "e": [
    "castillos",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-w51367220": {
   "h": "429d62e1a220",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w340247876": {
   "h": "bb00abca7093",
   "e": [
    "castillos",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-w78417257": {
   "h": "9d5c5716fd49",
   "e": [
-   "agua",
-   "bano",
    "portugal"
   ]
  },
  "esc-w507482882": {
   "h": "2584f4d6aca0",
   "e": [
-   "agua",
-   "bano",
    "portugal"
   ]
  },
  "esc-w617153549": {
   "h": "1bd041ab45dd",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w169851964": {
   "h": "e48c86948676",
-  "e": [
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-w169851965": {
   "h": "5232dfbf004f",
-  "e": [
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-w169851971": {
   "h": "692440043e8b",
   "e": [
-   "con-ninos",
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "esc-w236173719": {
   "h": "cb31c49b02f2",
   "e": [
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-n3999426652": {
@@ -6071,15 +5958,12 @@
  "esc-w990841799": {
   "h": "836d3459932d",
   "e": [
-   "agua",
-   "bano",
    "portugal"
   ]
  },
  "esc-n3995964203": {
   "h": "6576a0ef8251",
   "e": [
-   "patrimonio",
    "portugal"
   ]
  },
@@ -6087,7 +5971,6 @@
   "h": "b8bf8f52e1af",
   "e": [
    "castillos",
-   "patrimonio",
    "portugal"
   ]
  },
@@ -6108,57 +5991,45 @@
  "esc-r18618013": {
   "h": "3a8fed630057",
   "e": [
-   "agua",
-   "bano",
    "portugal"
   ]
  },
  "esc-w844349684": {
   "h": "d6118dcf527f",
   "e": [
-   "minas",
-   "patrimonio",
-   "visitas-guiadas"
+   "minas"
   ]
  },
  "esc-n9271928533": {
   "h": "48e3ff080aac",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-n11212202884": {
   "h": "186a433227f2",
   "e": [
-   "bano",
    "con-perro"
   ]
  },
  "esc-w180825630": {
   "h": "7d4af2e5bd23",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w1156218337": {
   "h": "191317975b2b",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w1257163940": {
   "h": "7c90571fa2ef",
   "e": [
-   "bano",
    "portugal"
   ]
  },
  "esc-n12069396668": {
   "h": "5ef29699bb98",
   "e": [
-   "castillos",
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w291395791": {
@@ -6170,9 +6041,7 @@
  },
  "esc-w1156218338": {
   "h": "c9e17b7a3409",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n4804706164": {
   "h": "41393c0063ee",
@@ -6212,49 +6081,40 @@
  "esc-n14145505145": {
   "h": "458b52d96887",
   "e": [
-   "iglesias",
-   "patrimonio",
+   "arqueologia",
    "portugal"
   ]
  },
  "esc-w889930861": {
   "h": "3f5916754058",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w434354673": {
   "h": "e05684134ab3",
   "e": [
    "arqueologia",
-   "patrimonio"
+   "teatro"
   ]
  },
  "esc-w764519660": {
   "h": "5e6917a7b4ea",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w300295792": {
   "h": "e1febd26c4ab",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "esc-w434354674": {
   "h": "a8432e68d556",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "esc-w457219903": {
   "h": "d33157054dc4",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r6013141": {
   "h": "2741fbedc4ee",
@@ -6299,15 +6159,11 @@
  },
  "esc-w224068312": {
   "h": "2aadf8542d5f",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w300295776": {
   "h": "91d2a5e0cbc4",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n3999426623": {
   "h": "f5521a264d15",
@@ -6325,9 +6181,7 @@
  },
  "esc-w1156218336": {
   "h": "a36e95107809",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w1086917975": {
   "h": "f54eadb739e7",
@@ -6339,14 +6193,13 @@
   "h": "8c3e8817ecf5",
   "e": [
    "castillos",
+   "patrimonio",
    "portugal"
   ]
  },
  "esc-w522877439": {
   "h": "adc9de5873a0",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r2095074": {
   "h": "4bf90eda13da",
@@ -6378,13 +6231,12 @@
  },
  "esc-w428217104": {
   "h": "7fbf43ec11c9",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w1464577445": {
   "h": "1cb1917dc37a",
   "e": [
+   "agua",
    "bano",
    "portugal"
   ]
@@ -6412,6 +6264,7 @@
  "esc-w1072712263": {
   "h": "50f900e38e4c",
   "e": [
+   "agua",
    "bano",
    "portugal"
   ]
@@ -6424,9 +6277,7 @@
  },
  "esc-n11212197765": {
   "h": "76f1ab304d21",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n1402233437": {
   "h": "5fd415059ef3",
@@ -6436,15 +6287,11 @@
  },
  "esc-w179978842": {
   "h": "382995447f85",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w415607211": {
   "h": "120eb460035b",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w554181933": {
   "h": "961e4abc7952",
@@ -6456,7 +6303,6 @@
  "esc-n3999426656": {
   "h": "eaa5297db19b",
   "e": [
-   "patrimonio",
    "portugal"
   ]
  },
@@ -6475,129 +6321,89 @@
  },
  "esc-w179978838": {
   "h": "f7cfeeaf17fa",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w457219904": {
   "h": "ef1b051a23d1",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n14102584945": {
   "h": "d29cc1a3000f",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n14102584946": {
   "h": "cbde0fc6c273",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r3186062": {
   "h": "c959b2b8c221",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n14102584947": {
   "h": "4b23a9008238",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w1210215496": {
   "h": "4c565a373bde",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r6808818": {
   "h": "bdf305a60703",
   "e": [
-   "agua",
-   "naturaleza",
-   "portugal"
+   "naturaleza"
   ]
  },
  "esc-w1210215497": {
   "h": "d325c4d367f7",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n4156135466": {
   "h": "206ae42d4359",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "esc-w1210215498": {
   "h": "5aa577f3e405",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r3988574": {
   "h": "f55518097364",
-  "e": [
-   "bano",
-   "naturaleza"
-  ]
+  "e": []
  },
  "esc-w457219905": {
   "h": "c03a57eed730",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w1210215499": {
   "h": "083c5c26d1c9",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r3988573": {
   "h": "88bd9a308022",
-  "e": [
-   "bano",
-   "naturaleza"
-  ]
+  "e": []
  },
  "esc-n13668645525": {
   "h": "0ad3c843284e",
   "e": [
-   "arqueologia",
-   "portugal"
+   "arqueologia"
   ]
  },
  "esc-w72144798": {
   "h": "f97ae11fcc93",
-  "e": [
-   "arte",
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-w225560425": {
   "h": "1be774bd5208",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w22747446": {
   "h": "b57d323abbac",
-  "e": [
-   "con-ninos"
-  ]
+  "e": []
  },
  "esc-r1650454": {
   "h": "d5841258f56b",
   "e": [
-   "iglesias",
    "museos",
    "patrimonio"
   ]
@@ -6611,30 +6417,24 @@
  },
  "esc-w411078907": {
   "h": "3b3762725f9f",
-  "e": [
-   "con-ninos"
-  ]
+  "e": []
  },
  "esc-w555756486": {
   "h": "668507e062a3",
   "e": [
    "arte",
-   "lluvia",
    "museos"
   ]
  },
  "esc-w120294260": {
   "h": "b8ff35a4344c",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "esc-w1210215494": {
   "h": "2e598b43a6e0",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w102882421": {
   "h": "62994cbae5fb",
@@ -6644,15 +6444,11 @@
  },
  "esc-r3988572": {
   "h": "b787ddcb98db",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n13031348846": {
   "h": "4ce250f919a0",
-  "e": [
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-w49398691": {
   "h": "f0a235ca2ad1",
@@ -6662,15 +6458,12 @@
  },
  "esc-w1210215495": {
   "h": "5b233af2e14c",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r6274336": {
   "h": "f4a44fa49378",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "esc-w190811258": {
@@ -6689,30 +6482,24 @@
  "esc-n4878565237": {
   "h": "c876708c242a",
   "e": [
-   "museos",
-   "tradiciones"
+   "museos"
   ]
  },
  "esc-w119575878": {
   "h": "bd4a740dd5b5",
   "e": [
-   "arte",
    "museos"
   ]
  },
  "esc-w638164009": {
   "h": "62cba9c820fb",
-  "e": [
-   "miradores",
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-n844175401": {
   "h": "778e63a1e599",
   "e": [
-   "arqueologia",
-   "museos",
-   "patrimonio"
+   "castillos",
+   "museos"
   ]
  },
  "esc-w28370223": {
@@ -6724,8 +6511,7 @@
  "esc-r15658776": {
   "h": "451658e62aa6",
   "e": [
-   "naturaleza",
-   "rutas"
+   "naturaleza"
   ]
  },
  "esc-n6854013485": {
@@ -6743,15 +6529,11 @@
  },
  "esc-w168657448": {
   "h": "5031010469cb",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w988206314": {
   "h": "7e0a3288bedc",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r6378993": {
   "h": "7013a78e3e3b",
@@ -6770,8 +6552,7 @@
  "esc-w138602581": {
   "h": "c26e6d34c6a7",
   "e": [
-   "miradores",
-   "patrimonio"
+   "miradores"
   ]
  },
  "esc-n2478249154": {
@@ -6790,7 +6571,6 @@
  "esc-n11090958231": {
   "h": "0147407fe303",
   "e": [
-   "arte",
    "museos"
   ]
  },
@@ -6810,8 +6590,7 @@
  "esc-w1077055334": {
   "h": "78c4633a7df0",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "esc-r9178847": {
@@ -6830,7 +6609,6 @@
   "h": "5a0de5ae9890",
   "e": [
    "castillos",
-   "patrimonio",
    "portugal"
   ]
  },
@@ -6858,7 +6636,6 @@
  "esc-r2884360": {
   "h": "ecb5403522ac",
   "e": [
-   "iglesias",
    "museos",
    "patrimonio"
   ]
@@ -6893,15 +6670,12 @@
   "h": "ebe9e0826b96",
   "e": [
    "castillos",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-n4893960621": {
   "h": "95ec2626e881",
-  "e": [
-   "naturaleza"
-  ]
+  "e": []
  },
  "esc-n9651532317": {
   "h": "95661cb84b7c",
@@ -6918,9 +6692,7 @@
  },
  "esc-w225560426": {
   "h": "b359426485ae",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w444102193": {
   "h": "a9ffef18e1e2",
@@ -6937,7 +6709,6 @@
  "esc-w22747187": {
   "h": "cd7f4ec21b85",
   "e": [
-   "con-ninos",
    "patrimonio"
   ]
  },
@@ -6950,20 +6721,16 @@
  "esc-w441795089": {
   "h": "268d0ee13a78",
   "e": [
-   "patrimonio"
+   "castillos"
   ]
  },
  "esc-w1163303498": {
   "h": "ef4148501e06",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r16367334": {
   "h": "60677691c1bd",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n9062902294": {
   "h": "4e87a085d2b1",
@@ -6981,7 +6748,6 @@
  "esc-w376304232": {
   "h": "2e1b923eee26",
   "e": [
-   "con-ninos",
    "museos"
   ]
  },
@@ -6994,9 +6760,7 @@
  },
  "esc-r16363369": {
   "h": "3a3b349ef975",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n4161820389": {
   "h": "7a323beeb39d",
@@ -7006,54 +6770,41 @@
  },
  "esc-w40670357": {
   "h": "29f4203a8fc7",
-  "e": [
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-r6054646": {
   "h": "4689b4235945",
-  "e": [
-   "arte"
-  ]
+  "e": []
  },
  "esc-w35781524": {
   "h": "458ffe27fc51",
   "e": [
-   "arqueologia",
    "museos"
   ]
  },
  "esc-w185054915": {
   "h": "70456e589d71",
   "e": [
-   "museos",
-   "tradiciones"
+   "museos"
   ]
  },
  "esc-r3997334": {
   "h": "c32df42519d0",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w184553739": {
   "h": "e0e75c2f9087",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r5473421": {
   "h": "32ab3d5ddd65",
   "e": [
-   "castillos",
    "patrimonio"
   ]
  },
  "esc-w186808882": {
   "h": "c2e86af41c10",
-  "e": [
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-n1654248724": {
   "h": "81cbdbdc93aa",
@@ -7065,7 +6816,6 @@
  "esc-w1457327654": {
   "h": "509eac0c4194",
   "e": [
-   "iglesias",
    "patrimonio"
   ]
  },
@@ -7086,13 +6836,12 @@
  },
  "esc-w1209699079": {
   "h": "8d3782017165",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n767997778": {
   "h": "7f77088b9555",
   "e": [
+   "arte",
    "museos",
    "portugal"
   ]
@@ -7114,6 +6863,7 @@
  "esc-n10089749098": {
   "h": "dc5de1780278",
   "e": [
+   "arqueologia",
    "patrimonio",
    "portugal"
   ]
@@ -7131,6 +6881,7 @@
   "e": [
    "iglesias",
    "museos",
+   "patrimonio",
    "portugal"
   ]
  },
@@ -7158,14 +6909,12 @@
  "esc-n10784706010": {
   "h": "b771a641c8dd",
   "e": [
-   "museos",
-   "patrimonio"
+   "museos"
   ]
  },
  "esc-w113598514": {
   "h": "379bd8d9f351",
   "e": [
-   "castillos",
    "patrimonio"
   ]
  },
@@ -7186,9 +6935,7 @@
  },
  "esc-w123911782": {
   "h": "130751dca6d4",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n5799480270": {
   "h": "707fa4295dfd",
@@ -7206,15 +6953,11 @@
  },
  "esc-w228518871": {
   "h": "3eaaace165e3",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w974141371": {
   "h": "9b420ec304b4",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n3995964442": {
   "h": "85c57da4da4c",
@@ -7234,7 +6977,7 @@
  "esc-w1055791366": {
   "h": "356be4daa112",
   "e": [
-   "patrimonio",
+   "arqueologia",
    "portugal"
   ]
  },
@@ -7249,13 +6992,12 @@
   "h": "ad69eb8eee8b",
   "e": [
    "arqueologia",
-   "portugal"
+   "patrimonio"
   ]
  },
  "esc-r5448095": {
   "h": "56b0b32c82c3",
   "e": [
-   "bano",
    "portugal"
   ]
  },
@@ -7263,27 +7005,25 @@
   "h": "43c962837cdf",
   "e": [
    "arqueologia",
+   "patrimonio",
    "portugal"
   ]
  },
  "esc-w1034877207": {
   "h": "f55518097364",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w587923984": {
   "h": "8ef4d130e445",
   "e": [
-   "bano",
    "portugal"
   ]
  },
  "esc-w590527191": {
   "h": "ffb24cd98120",
   "e": [
-   "bano",
-   "portugal"
+   "portugal",
+   "pueblos"
   ]
  },
  "esc-w1566961243": {
@@ -7296,6 +7036,7 @@
  "esc-w906254745": {
   "h": "1339743ed60d",
   "e": [
+   "arqueologia",
    "patrimonio"
   ]
  },
@@ -7317,21 +7058,18 @@
   "h": "28d5be3d2413",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-n8211403118": {
   "h": "a0d569e95354",
   "e": [
-   "bano",
    "portugal"
   ]
  },
  "esc-w1103428497": {
   "h": "5a6e06aab754",
   "e": [
-   "arqueologia",
    "patrimonio",
    "portugal"
   ]
@@ -7339,7 +7077,6 @@
  "esc-w79503102": {
   "h": "7891759dcc47",
   "e": [
-   "bano",
    "portugal"
   ]
  },
@@ -7347,7 +7084,6 @@
   "h": "0da0a2003c3d",
   "e": [
    "agua",
-   "bano",
    "portugal"
   ]
  },
@@ -7355,14 +7091,12 @@
   "h": "bdf6fe349666",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-w79503288": {
   "h": "b12f3339dc38",
   "e": [
-   "bano",
    "portugal"
   ]
  },
@@ -7376,14 +7110,11 @@
  },
  "esc-w68875029": {
   "h": "1ad90bc770c2",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-w588367516": {
   "h": "a2b738f8336a",
   "e": [
-   "bano",
    "portugal"
   ]
  },
@@ -7399,7 +7130,6 @@
   "h": "7a85877e8eb8",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
@@ -7415,15 +7145,12 @@
   "h": "239eb2debd2b",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-w436461454": {
   "h": "2c0c55d85c44",
-  "e": [
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-w409785991": {
   "h": "6c60ee632347",
@@ -7435,7 +7162,6 @@
  "esc-w79503985": {
   "h": "7243550c679c",
   "e": [
-   "bano",
    "portugal"
   ]
  },
@@ -7443,14 +7169,12 @@
   "h": "58d34803231f",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-n12070720137": {
   "h": "1eab18803c92",
   "e": [
-   "bano",
    "portugal"
   ]
  },
@@ -7465,7 +7189,6 @@
   "h": "00629dcbc9ca",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
@@ -7476,7 +7199,6 @@
  "esc-w79504039": {
   "h": "bca59b9d3cce",
   "e": [
-   "bano",
    "portugal"
   ]
  },
@@ -7491,7 +7213,6 @@
   "h": "51ba6e34adb5",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
@@ -7512,22 +7233,18 @@
  },
  "esc-w177640571": {
   "h": "4cf650c50ff6",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n13043152853": {
   "h": "64a767da4989",
   "e": [
    "agua",
-   "bano",
    "portugal"
   ]
  },
  "esc-w79504187": {
   "h": "645436949699",
   "e": [
-   "bano",
    "portugal"
   ]
  },
@@ -7541,15 +7258,14 @@
  "esc-w143817665": {
   "h": "e5afc08a0aee",
   "e": [
-   "museos",
-   "patrimonio"
+   "lluvia",
+   "museos"
   ]
  },
  "esc-n7047430525": {
   "h": "800e443cad46",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
@@ -7586,7 +7302,7 @@
  "esc-w39669390": {
   "h": "956cb52d0854",
   "e": [
-   "patrimonio",
+   "arqueologia",
    "portugal",
    "pueblos"
   ]
@@ -7601,183 +7317,135 @@
  },
  "esc-w768955319": {
   "h": "4cf650c50ff6",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r7212953": {
   "h": "5491e89c8695",
   "e": [
-   "bano",
    "portugal"
   ]
  },
  "esc-w536651225": {
   "h": "25fb66787a65",
   "e": [
-   "castillos",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-w1205519987": {
   "h": "b7d430dd28f8",
   "e": [
-   "bano",
    "portugal"
   ]
  },
  "esc-n3995964123": {
   "h": "e87ccfedc6d6",
   "e": [
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-w664141611": {
   "h": "8e6e7074c699",
   "e": [
-   "museos",
    "portugal"
   ]
  },
  "esc-w397520233": {
   "h": "3fa158de053b",
   "e": [
-   "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-n13113413078": {
   "h": "8ddf1c59a2fd",
   "e": [
-   "arqueologia",
    "portugal"
   ]
  },
  "esc-w490879098": {
   "h": "489774956ff1",
   "e": [
-   "bano",
    "portugal"
   ]
  },
  "esc-w89832057": {
   "h": "80e3fa4dd90d",
-  "e": [
-   "arqueologia",
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-w96510278": {
   "h": "a477da3d4c89",
-  "e": [
-   "arte",
-   "museos"
-  ]
+  "e": []
  },
  "esc-w593058670": {
   "h": "a3030ff77605",
-  "e": [
-   "castillos",
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-r10036176": {
   "h": "07c7281d0334",
-  "e": [
-   "fauna",
-   "naturaleza"
-  ]
+  "e": []
  },
  "esc-w477269896": {
   "h": "5afc21098483",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-n3994190673": {
   "h": "558663a36cad",
   "e": [
-   "arqueologia",
    "portugal"
   ]
  },
  "esc-n3994190672": {
   "h": "17321dda59a7",
   "e": [
-   "arqueologia",
    "portugal"
   ]
  },
  "esc-n3994147227": {
   "h": "56964608749c",
   "e": [
-   "arqueologia",
    "portugal"
   ]
  },
  "esc-w1089639224": {
   "h": "4c118474a1de",
-  "e": [
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-r3825811": {
   "h": "cabdca064874",
   "e": [
-   "castillos",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-w96592196": {
   "h": "720e356fdb2a",
-  "e": [
-   "patrimonio"
-  ]
+  "e": []
  },
  "esc-w96634558": {
   "h": "998b6168a799",
-  "e": [
-   "patrimonio",
-   "pueblos"
-  ]
+  "e": []
  },
  "esc-w768972131": {
   "h": "f55518097364",
-  "e": [
-   "bano"
-  ]
+  "e": []
  },
  "esc-r8219546": {
   "h": "c58c156c8029",
-  "e": [
-   "arqueologia",
-   "museos"
-  ]
+  "e": []
  },
  "esc-w79509901": {
   "h": "263260269ec5",
   "e": [
-   "bano",
    "portugal"
   ]
  },
  "esc-r9749447": {
   "h": "7d02b93b0657",
   "e": [
-   "fauna",
-   "naturaleza",
    "portugal"
   ]
  },
  "esc-r9920018": {
   "h": "8264dc9df97a",
   "e": [
-   "fauna",
-   "naturaleza",
    "portugal"
   ]
  },
@@ -7793,23 +7461,15 @@
   "h": "3dfc177922a5",
   "e": [
    "gastronomia",
-   "productores",
+   "mercados",
    "queso"
-  ]
- },
- "ev-41eb8ed42faf": {
-  "h": "9a92b1e36d10",
-  "e": [
-   "con-ninos",
-   "navidad"
   ]
  },
  "ev-92d388426063": {
   "h": "8b939dd58a79",
   "e": [
    "arqueologia",
-   "minas",
-   "pueblos"
+   "minas"
   ]
  },
  "ev-2dfcfaea0fa3": {
@@ -7822,6 +7482,7 @@
  "ev-bf4b9bd49141": {
   "h": "99d251808d8d",
   "e": [
+   "flamenco",
    "musica",
    "navidad"
   ]
@@ -7833,11 +7494,10 @@
    "navidad"
   ]
  },
- "ev-66f6b6f06115": {
-  "h": "5134149364c7",
+ "ev-43add8963ad2": {
+  "h": "809baf89cde9",
   "e": [
    "con-ninos",
-   "fiestas",
    "navidad"
   ]
  },
@@ -7845,14 +7505,13 @@
   "h": "6198305567a8",
   "e": [
    "con-ninos",
-   "fiestas",
    "navidad"
   ]
  },
  "ev-b8d6b75d4248": {
-  "h": "01e80b387522",
+  "h": "c9d80b58bc2b",
   "e": [
-   "fiestas",
+   "con-ninos",
    "navidad"
   ]
  },
@@ -7873,31 +7532,27 @@
  "ev-925352d03db9": {
   "h": "4714ab25a37b",
   "e": [
-   "carnaval",
-   "fiestas"
+   "carnaval"
   ]
  },
  "ev-4902b491411c": {
   "h": "2e163ed80ddf",
   "e": [
-   "carnaval",
-   "fiestas"
+   "carnaval"
   ]
  },
  "an-ad993be29d4e": {
   "h": "a96c5e2b6f8d",
   "e": [
    "patrimonio",
-   "semana-santa",
-   "tradiciones"
+   "semana-santa"
   ]
  },
  "an-285f59d39bb4": {
   "h": "f06a3c8743ff",
   "e": [
    "con-ninos",
-   "semana-santa",
-   "tradiciones"
+   "semana-santa"
   ]
  },
  "an-d323b1c70db0": {
@@ -7912,14 +7567,12 @@
   "e": [
    "castillos",
    "fiestas",
-   "patrimonio",
    "pueblos"
   ]
  },
  "an-99fd2f1ec740": {
   "h": "7d8784f011fd",
   "e": [
-   "atardecer",
    "patrimonio",
    "pueblos"
   ]
@@ -7928,8 +7581,6 @@
   "h": "aec624eed00c",
   "e": [
    "gastronomia",
-   "iglesias",
-   "patrimonio",
    "pueblos"
   ]
  },
@@ -7937,8 +7588,30 @@
   "h": "955249bb515b",
   "e": [
    "ferias",
-   "jamon",
-   "productores"
+   "jamon"
+  ]
+ },
+ "an-687426692d5a": {
+  "h": "385f8866df00",
+  "e": [
+   "agua",
+   "deporte",
+   "rutas"
+  ]
+ },
+ "an-2c64035bea5c": {
+  "h": "87e799b80ad7",
+  "e": [
+   "navidad",
+   "pueblos",
+   "tradiciones"
+  ]
+ },
+ "an-96c5f635f7ba": {
+  "h": "6d768a377918",
+  "e": [
+   "castanas",
+   "fiestas"
   ]
  }
 }

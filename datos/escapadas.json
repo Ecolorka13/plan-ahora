@@ -41,6 +41,7 @@
    "lon": -7.046651,
    "km_casa": 29.1,
    "wikidata": "Q17117712",
+   "commons": "Category:Convento da Tomina",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/372747012",
    "verificado": "2026-12-09",
@@ -184,6 +185,7 @@
    "horario": "Tu-Su 10:00-18:00",
    "wikipedia": "es:El Real de la Jara",
    "wikidata": "Q1605678",
+   "commons": "Category:Castillo de El Real de la Jara",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1038409007",
    "verificado": "2026-12-09",
@@ -422,8 +424,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio",
-    "portugal",
-    "pueblos"
+    "portugal"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelourinho_de_Moura_-_Portugal_%288541465631%29.jpg?width=240",
@@ -624,7 +625,8 @@
    "etiquetas": [
     "lluvia",
     "museos",
-    "patrimonio"
+    "patrimonio",
+    "portugal"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo_de_Santa_Clara_de_Zafra%2C_La_Urbe_Ducal.jpg?width=240",
@@ -644,7 +646,7 @@
    "wikidata": "Q6079477",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/221972344",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio",
     "pueblos"
@@ -667,7 +669,7 @@
    "wikidata": "Q6079568",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/221972345",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio",
     "pueblos"
@@ -878,6 +880,7 @@
    "km_casa": 70.2,
    "web": "https://www.cm-serpa.pt/artigos.asp?id=1001",
    "wikidata": "Q120453918",
+   "commons": "File:Museu Etnográfico de Serpa.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/672531449",
    "verificado": "2026-12-09",
@@ -942,6 +945,7 @@
    "lon": -7.597964,
    "km_casa": 70.4,
    "wikidata": "Q66813148",
+   "commons": "File:Serpa - Portugal (293852836).jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/401691824",
    "verificado": "2026-12-09",
@@ -950,8 +954,8 @@
     "portugal"
    ],
    "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre_do_rel%C3%B3gio_e_a_escadaria_que_lha_d%C3%A1_acesso_%28cropped%29_%28cropped%29.jpg?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Torre_do_rel%C3%B3gio_e_a_escadaria_que_lha_d%C3%A1_acesso_%28cropped%29_%28cropped%29.jpg",
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Serpa_-_Portugal_%28293852836%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Serpa_-_Portugal_%28293852836%29.jpg",
     "credito": "Wikimedia Commons"
    }
   },
@@ -972,6 +976,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "minas",
+    "naturaleza",
     "patrimonio",
     "portugal"
    ],
@@ -1204,7 +1209,7 @@
    "wikidata": "Q56317831",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6121154705",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -1229,8 +1234,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo_Huelva_001.JPG?width=240",
@@ -1276,7 +1280,7 @@
    "wikidata": "Q6025796",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/43201800",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -1319,11 +1323,8 @@
    "localidad": "Palos de la Frontera",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2428327202",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "patrimonio",
-    "pueblos"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fontanilla_Palos.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Fontanilla_Palos.jpg",
@@ -1347,8 +1348,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/CasaPinz%C3%B3n600.jpg?width=240",
@@ -1538,10 +1538,8 @@
    "wikidata": "Q501355",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/169851964",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "patrimonio"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Pinta._Muelle_de_las_Carabelas._Palos_de_la_Frontera_%28Huelva%29.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:La_Pinta._Muelle_de_las_Carabelas._Palos_de_la_Frontera_%28Huelva%29.jpg",
@@ -1561,10 +1559,8 @@
    "wikidata": "Q501652",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/169851965",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "patrimonio"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ni%C3%B1a_replica_-_Morro_Bay_CA.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Ni%C3%B1a_replica_-_Morro_Bay_CA.jpg",
@@ -1590,8 +1586,7 @@
    "etiquetas": [
     "con-ninos",
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinta%2C_Ni%C3%B1a_y_Santa_Mar%C3%ADa_en_el_Muelle_de_las_Carabelas.jpg?width=240",
@@ -1657,6 +1652,7 @@
    "lat": 37.693574,
    "lon": -7.653964,
    "km_casa": 78.7,
+   "imagen": "https://media-cdn.tripadvisor.com/media/photo-m/1280/1b/d4/db/4b/a-minha-praiano-guadiana.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/990841799",
    "verificado": "2026-12-09",
@@ -1664,7 +1660,12 @@
     "agua",
     "bano",
     "portugal"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=media-cdn.tripadvisor.com%2Fmedia%2Fphoto-m%2F1280%2F1b%2Fd4%2Fdb%2F4b%2Fa-minha-praiano-guadiana.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://media-cdn.tripadvisor.com/media/photo-m/1280/1b/d4/db/4b/a-minha-praiano-guadiana.jpg",
+    "credito": "OpenStreetMap"
+   }
   },
   {
    "id": "esc-n3995964203",
@@ -1726,6 +1727,7 @@
    "km_casa": 79.3,
    "wikipedia": "pt:Conjunto megalítico da Herdade do Xerez",
    "wikidata": "Q1140864",
+   "commons": "Category:Conjunto megalítico da Herdade do Xerez",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/397982232",
    "verificado": "2026-12-09",
@@ -1801,13 +1803,13 @@
    "telefono": "+34 667 756 600",
    "wikipedia": "es:Mina La Jayona",
    "wikidata": "Q6016816",
+   "imagen": "http://fuentedelarco.org/turismo/mina-la-jayona/logo.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/844349684",
    "verificado": "2026-12-09",
    "etiquetas": [
     "minas",
-    "patrimonio",
-    "visitas-guiadas"
+    "patrimonio"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Mina_de_la_Jayona_-_interior.jpg?width=240",
@@ -2049,6 +2051,7 @@
    "km_casa": 80.7,
    "wikipedia": "pt:Menir da Abelhoa",
    "wikidata": "Q1920530",
+   "commons": "File:Menir da Bulhoa Reguengos de Monsaraz 1.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3999426622",
    "verificado": "2026-12-09",
@@ -2216,8 +2219,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_ingleses.jpg?width=240",
@@ -2305,7 +2307,7 @@
    "wikidata": "Q97639477",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/302604663",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -2349,10 +2351,12 @@
    "web": "https://puntaumbria.costasur.com/es/la-torre-almenara.html",
    "wikipedia": "es:Torre Umbría",
    "wikidata": "Q43136441",
+   "commons": "File:Punta_Umbría_Torre_almenara.JPG",
+   "imagen": "https://commons.wikimedia.org/wiki/File:Punta_Umbría_Torre_almenara.JPG",
    "localidad": "Punta Umbría",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/300295800",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -2401,7 +2405,7 @@
    "wikidata": "Q98498329",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7179953887",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -2592,6 +2596,7 @@
    "km_casa": 83.4,
    "wikipedia": "en:Roman amphitheatre of Italica",
    "wikidata": "Q648075",
+   "commons": "File:Anfiteatro de las ruinas romanas de Itálica, Santiponce, Sevilla, España, 2015-12-06, DD 34-45 PAN HDR.JPG",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/2095074",
    "verificado": "2026-12-09",
@@ -2601,8 +2606,8 @@
     "patrimonio"
    ],
    "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Italica_amphitheatre_Santiponce_Andalucia_Spain.JPG?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Italica_amphitheatre_Santiponce_Andalucia_Spain.JPG",
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Anfiteatro_de_las_ruinas_romanas_de_It%C3%A1lica%2C_Santiponce%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_34-45_PAN_HDR.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Anfiteatro_de_las_ruinas_romanas_de_It%C3%A1lica%2C_Santiponce%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_34-45_PAN_HDR.JPG",
     "credito": "Wikimedia Commons"
    }
   },
@@ -2720,6 +2725,7 @@
    "km_casa": 84.1,
    "wikipedia": "es:Termas romanas de Itálica",
    "wikidata": "Q6142722",
+   "commons": "Category:Minor baths of Itálica",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/356963692",
    "verificado": "2026-12-09",
@@ -2770,6 +2776,7 @@
    "km_casa": 84.2,
    "wikipedia": "es:Teatro romano de Itálica",
    "wikidata": "Q11704271",
+   "commons": "Category:Ancient Roman theatre in Itálica",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6410335",
    "verificado": "2026-12-09",
@@ -2815,6 +2822,7 @@
    "web": "https://www.valencinadelaconcepcion.es/es/museo-y-dolmenes",
    "wikipedia": "es:Dolmen de la Pastora",
    "wikidata": "Q1235860",
+   "commons": "Category:Dolmen de la Pastora",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1402220023",
    "verificado": "2026-12-09",
@@ -2914,6 +2922,7 @@
    "km_casa": 84.6,
    "wikipedia": "es:Torre de los Guzmanes",
    "wikidata": "Q6150591",
+   "commons": "Category:Torre de los Guzmanes",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/554181933",
    "verificado": "2026-12-09",
@@ -2963,6 +2972,7 @@
    "km_casa": 84.8,
    "wikipedia": "en:Ex-Monastery of San Isidoro del Campo",
    "wikidata": "Q778571",
+   "commons": "Category:Monastery of San Isidoro del Campo (Santiponce)",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/93493442",
    "verificado": "2026-12-09",
@@ -3178,6 +3188,7 @@
    "lon": -6.03749,
    "km_casa": 87.6,
    "wikidata": "Q97645568",
+   "commons": "Category:Santuario de El Carambolo",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4156135466",
    "verificado": "2026-12-09",
@@ -3277,8 +3288,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "agua",
-    "bano",
-    "naturaleza"
+    "bano"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Playas_de_Mazag%C3%B3n._Enero_de_2017.jpg?width=240",
@@ -3324,14 +3334,12 @@
    "web": "https://makovecz.hu/utak/regiok/budapest-es-duna-kanyar/makovecz-kozpont-es-archivum-varoskuti-ut-budapest/",
    "wikipedia": "en:Imre Makovecz",
    "wikidata": "Q338824",
+   "commons": "Category:Imre Makovecz",
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/72144798",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "arte",
-    "patrimonio"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Makovecz_Imre_fortepan_124744.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Makovecz_Imre_fortepan_124744.jpg",
@@ -3389,6 +3397,7 @@
    "lon": -6.007432,
    "km_casa": 89.2,
    "wikidata": "Q97641872",
+   "imagen": "https://images.mapillary.com/9DQG62lDUw8uOEquduMPkA/thumb-2048.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/1650454",
    "verificado": "2026-12-09",
@@ -3400,9 +3409,9 @@
     "patrimonio"
    ],
    "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Monasterio_de_la_Cartuja%2C_Sevilla.jpg?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Monasterio_de_la_Cartuja%2C_Sevilla.jpg",
-    "credito": "Wikimedia Commons"
+    "mini": "https://wsrv.nl/?url=images.mapillary.com%2F9DQG62lDUw8uOEquduMPkA%2Fthumb-2048.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://images.mapillary.com/9DQG62lDUw8uOEquduMPkA/thumb-2048.jpg",
+    "credito": "OpenStreetMap"
    }
   },
   {
@@ -3466,6 +3475,7 @@
    "km_casa": 89.4,
    "wikipedia": "es:CaixaForum Sevilla",
    "wikidata": "Q16540074",
+   "commons": "Category:CaixaForum Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/555756486",
    "verificado": "2026-12-09",
@@ -3493,13 +3503,14 @@
    "horario": "Tu-Sa 10:00-19:30; Su 10:00-15:00",
    "wikipedia": "es:Pabellón de la Navegación (Sevilla)",
    "wikidata": "Q12198135",
+   "commons": "Category:Pabellón de la Navegación",
+   "imagen": "https://photos.app.goo.gl/JSDMdWomySPz8mxK9",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/120294260",
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pabellon_navegacion_e2012003.jpg?width=240",
@@ -3537,6 +3548,8 @@
    "horario": "Tu-Sa 10:30-13:00, 16:30-18:30; Su 10:30-14:00",
    "wikipedia": "es:Torre Schindler (Sevilla)",
    "wikidata": "Q3533183",
+   "commons": "Category:Torre Schindler",
+   "imagen": "https://photos.app.goo.gl/HhgU4ixsH94hLgiD9",
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/102882421",
@@ -3582,12 +3595,11 @@
    "km_casa": 89.9,
    "wikipedia": "en:Puerta Real (Seville)",
    "wikidata": "Q6091734",
+   "commons": "Category:Puerta Real (Sevilla)",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/13031348846",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "patrimonio"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/PuertarealJoseph_de_Vigier_%281821-1894%29%28Calotipo%29_1850.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:PuertarealJoseph_de_Vigier_%281821-1894%29%28Calotipo%29_1850.jpg",
@@ -3607,6 +3619,7 @@
    "horario": "We-Su 10:00-14:00",
    "wikipedia": "es:Torre de los Perdigones (Sevilla)",
    "wikidata": "Q6150604",
+   "commons": "Category:Torre de los Perdigones, Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/49398691",
    "verificado": "2026-12-09",
@@ -3656,8 +3669,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/1_Palacio_Condes_Casa_Galindo.JPG?width=240",
@@ -3676,6 +3688,7 @@
    "km_casa": 90.2,
    "wikipedia": "es:Puerta de la Macarena",
    "wikidata": "Q621729",
+   "commons": "File:Arco de la Macarena.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/190811258",
    "verificado": "2026-12-09",
@@ -3683,8 +3696,8 @@
     "patrimonio"
    ],
    "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Arco_de_la_macarena_002An2022.jpg?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Arco_de_la_macarena_002An2022.jpg",
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Arco_de_la_Macarena.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Arco_de_la_Macarena.jpg",
     "credito": "Wikimedia Commons"
    }
   },
@@ -3729,13 +3742,13 @@
    "horario": "Tu-Sa 11:00-17:30; Su 10:00-14:30; Mo off",
    "wikipedia": "es:Centro Cerámica Triana",
    "wikidata": "Q18224363",
+   "commons": "Category:Museo de la Cerámica de Triana",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4878565237",
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "tradiciones"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo_de_la_Cer%C3%A1mica_de_Triana_3.jpg?width=240",
@@ -3754,6 +3767,7 @@
    "km_casa": 90.3,
    "wikipedia": "es:Iglesia del Convento de San Hermenegildo",
    "wikidata": "Q5675110",
+   "commons": "Category:Church of Colegio de San Hermenegildo",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/119575878",
    "verificado": "2026-12-09",
@@ -3779,14 +3793,12 @@
    "km_casa": 90.3,
    "wikipedia": "es:Monumento al Sagrado Corazón (San Juan de Aznalfarache)",
    "wikidata": "Q5936461",
+   "commons": "Category:Monumento al Sagrado Corazón de Jesús, San Juan de Aznalfarache",
    "localidad": "San Juan de Aznalfarache",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/638164009",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "miradores",
-    "patrimonio"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Complejo_del_Sagrado_Coraz%C3%B3n_01.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Complejo_del_Sagrado_Coraz%C3%B3n_01.jpg",
@@ -3804,6 +3816,7 @@
    "km_casa": 90.4,
    "wikipedia": "fr:Château de Saint-Georges (Séville)#cite ref-1",
    "wikidata": "Q5757560",
+   "commons": "Category:San Jorge Castle (Seville)",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/844175401",
    "verificado": "2026-12-09",
@@ -3811,8 +3824,7 @@
     "arqueologia",
     "castillos",
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castillo_de_San_Jorge_de_Sevilla.JPG?width=240",
@@ -3909,9 +3921,10 @@
    "km_casa": 90.6,
    "wikipedia": "es:Puerta de Córdoba (Sevilla)",
    "wikidata": "Q19951231",
+   "commons": "Category:Puerta_de_Córdoba_(Sevilla)",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7369644585",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -3997,6 +4010,7 @@
    "horario": "10:00-18:00; Jan 01,Jan 06,Dec 25: off; Jan 05,Dec 31,Dec 24: 10:00-14:15",
    "wikipedia": "en:Palacio de las Dueñas",
    "wikidata": "Q7126325",
+   "commons": "Category:Palacio de las Dueñas",
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/37532394",
@@ -4023,12 +4037,13 @@
    "km_casa": 90.7,
    "wikipedia": "es:Setas de Sevilla",
    "wikidata": "Q3087671",
+   "commons": "Category:Metropol Parasol",
+   "imagen": "https://photos.app.goo.gl/AXgtp6yh7KaUvw61A",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/138602581",
    "verificado": "2026-12-09",
    "etiquetas": [
     "miradores",
-    "patrimonio",
     "setas"
    ],
    "foto": {
@@ -4049,6 +4064,7 @@
    "web": "https://www.museoflamenco.com/",
    "wikipedia": "es:Museo del Baile Flamenco (Sevilla)",
    "wikidata": "Q2486431",
+   "commons": "Category:Museo del Baile Flamenco (Sevilla)",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2478249154",
    "verificado": "2026-12-09",
@@ -4074,9 +4090,10 @@
    "km_casa": 91.0,
    "wikipedia": "es:Postigo del Aceite (Sevilla)",
    "wikidata": "Q6083476",
+   "commons": "Category:Postigo del Aceite (Sevilla)",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4888559522",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -4117,6 +4134,7 @@
    "km_casa": 91.0,
    "wikipedia": "es:Atarazanas de Sevilla",
    "wikidata": "Q5710444",
+   "commons": "Category:Atarazanas Reales de Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/119583600",
    "verificado": "2026-12-09",
@@ -4143,6 +4161,7 @@
    "web": "https://guiadigital.iaph.es/bien/inmueble/19274/sevilla/sevilla/postigo-del-aceite",
    "wikipedia": "es:Postigo del Aceite",
    "wikidata": "Q6083476",
+   "commons": "Category:Postigo del Aceite (Sevilla)",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/225686967",
    "verificado": "2026-12-09",
@@ -4172,8 +4191,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Nao_Victoria_and_the_Golden_Tower%2C_2022.jpg?width=240",
@@ -4191,16 +4209,17 @@
    "lon": -5.994727,
    "km_casa": 91.0,
    "wikidata": "Q6080400",
+   "imagen": "https://images.mapillary.com/QhyJDcN8zZfFVMq1HVh04A/thumb-2048.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/9178847",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "pueblos"
    ],
    "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/SevillaPlazaDelCabildo01.JPG?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:SevillaPlazaDelCabildo01.JPG",
-    "credito": "Wikimedia Commons"
+    "mini": "https://wsrv.nl/?url=images.mapillary.com%2FQhyJDcN8zZfFVMq1HVh04A%2Fthumb-2048.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://images.mapillary.com/QhyJDcN8zZfFVMq1HVh04A/thumb-2048.jpg",
+    "credito": "OpenStreetMap"
    }
   },
   {
@@ -4214,9 +4233,10 @@
    "km_casa": 91.1,
    "wikipedia": "es:Tumba de Cristóbal Colón",
    "wikidata": "Q6153784",
+   "commons": "Category:Tomb of Christopher Columbus, Seville",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4893960522",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -4263,6 +4283,8 @@
    "km_casa": 91.1,
    "wikipedia": "es:Torre del Oro",
    "wikidata": "Q943873",
+   "commons": "Category:Torre del Oro",
+   "imagen": "https://photos.app.goo.gl/bs9XrNwmDumpoU3e6",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/28112279",
    "verificado": "2026-12-09",
@@ -4289,6 +4311,7 @@
    "web": "https://www.palaciopinello.com/",
    "wikipedia": "es:Casa de los Pinelo (Sevilla)",
    "wikidata": "Q6406146",
+   "commons": "Category:Casa de los Pinelo (Sevilla)",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/119568946",
    "verificado": "2026-12-09",
@@ -4314,6 +4337,7 @@
    "km_casa": 91.1,
    "wikipedia": "es:Palacio arzobispal de Sevilla",
    "wikidata": "Q3360949",
+   "commons": "Category:Palacio arzobispal de Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/119569195",
    "verificado": "2026-12-09",
@@ -4367,9 +4391,10 @@
    "km_casa": 91.2,
    "wikipedia": "es:Plaza del Triunfo (Sevilla)",
    "wikidata": "Q3906571",
+   "commons": "Category:Plaza del Triunfo, Seville",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4956732021",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -4392,6 +4417,7 @@
    "horario": "Mo-Sa 09:30-17:00; Su 10:00-14:00",
    "wikipedia": "es:Archivo General de Indias",
    "wikidata": "Q477051",
+   "commons": "Category:Archivo General de Indias",
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/18536017",
@@ -4418,9 +4444,10 @@
    "km_casa": 91.2,
    "wikipedia": "es:Torre Abd el Aziz (Sevilla)",
    "wikidata": "Q6149996",
+   "commons": "Category:Torre Abd el Aziz",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/225683933",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
     "patrimonio"
    ],
@@ -4498,10 +4525,8 @@
    "wikidata": "Q2888526",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4893960621",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "naturaleza"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fachada_Foro_de_la_Biodiversidad.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Fachada_Foro_de_la_Biodiversidad.jpg",
@@ -4519,6 +4544,7 @@
    "km_casa": 91.3,
    "wikipedia": "es:Casa Fabiola",
    "wikidata": "Q45028661",
+   "commons": "Category:Casa Fabiola",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9651532317",
    "verificado": "2026-12-09",
@@ -4544,6 +4570,7 @@
    "km_casa": 91.3,
    "wikipedia": "es:Museo de Carruajes (Sevilla)",
    "wikidata": "Q9046999",
+   "commons": "Category:Museo de Carruajes (Sevilla)",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/70813714",
    "verificado": "2026-12-09",
@@ -4585,6 +4612,7 @@
    "km_casa": 91.3,
    "wikipedia": "es:Puerta del León (Real Alcázar de Sevilla)",
    "wikidata": "Q6091880",
+   "commons": "Category:Lion Gate, Alcázar of Seville",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/444102193",
    "verificado": "2026-12-09",
@@ -4608,6 +4636,7 @@
    "km_casa": 91.4,
    "wikipedia": "en:Casa de Murillo",
    "wikidata": "Q5047920",
+   "commons": "Category:Casa de Murillo",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4647829792",
    "verificado": "2026-12-09",
@@ -4635,17 +4664,17 @@
    "horario": "Oct-Mar: 09:30-17:00; Apr-Sep: 09:30-19:00",
    "wikipedia": "es:Real Alcázar de Sevilla",
    "wikidata": "Q498261",
+   "commons": "File:Manuel Garcia y Rodriguez (1863-1925) - Tuinen van het Alcázar te Sevilla 22-03-2011 11-54-34.jpg",
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/22747187",
-   "verificado": "2026-12-03",
+   "verificado": "2026-12-09",
    "etiquetas": [
-    "con-ninos",
     "patrimonio"
    ],
    "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Patio_de_las_doncellas001.JPG?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Patio_de_las_doncellas001.JPG",
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Garcia_y_Rodriguez_%281863-1925%29_-_Tuinen_van_het_Alc%C3%A1zar_te_Sevilla_22-03-2011_11-54-34.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Manuel_Garcia_y_Rodriguez_%281863-1925%29_-_Tuinen_van_het_Alc%C3%A1zar_te_Sevilla_22-03-2011_11-54-34.jpg",
     "credito": "Wikimedia Commons"
    }
   },
@@ -4684,6 +4713,7 @@
    "km_casa": 91.5,
    "wikipedia": "es:Palacio de San Telmo",
    "wikidata": "Q2665595",
+   "commons": "Category:Palacio de San Telmo",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/441795089",
    "verificado": "2026-12-09",
@@ -4774,6 +4804,7 @@
    "km_casa": 91.8,
    "wikipedia": "es:Caños de Carmona",
    "wikidata": "Q5759632",
+   "commons": "Category:Acueducto de Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/147371042",
    "verificado": "2026-12-09",
@@ -4871,6 +4902,7 @@
    "horario": "Mo-Fr 09:30-14:00; Sa 10:00-14:00; PH off; Aug off",
    "wikipedia": "es:Museo Histórico Militar de Sevilla",
    "wikidata": "Q2880514",
+   "commons": "Category:Museo Histórico Militar de Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4161820389",
    "verificado": "2026-12-09",
@@ -4897,10 +4929,8 @@
    "wikidata": "Q956018",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/40670357",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "patrimonio"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
@@ -4919,10 +4949,8 @@
    "wikidata": "Q6055649",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/6054646",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "arte"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/P%C3%B3rticos_del_Patio_interior_del_Pabell%C3%B3n_de_Argentina.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:P%C3%B3rticos_del_Patio_interior_del_Pabell%C3%B3n_de_Argentina.jpg",
@@ -4943,6 +4971,7 @@
    "horario": "Tu-Sa 10:00-17:00",
    "wikipedia": "en:Archeological Museum of Seville",
    "wikidata": "Q637061",
+   "commons": "Category:Museo Arqueológico de Sevilla",
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/35781524",
@@ -4974,8 +5003,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "tradiciones"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/MolinomarealPozo_II.jpg?width=240",
@@ -5061,9 +5089,7 @@
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/186808882",
    "verificado": "2026-12-09",
-   "etiquetas": [
-    "patrimonio"
-   ]
+   "etiquetas": []
   },
   {
    "id": "esc-n1654248724",
@@ -5199,6 +5225,7 @@
    "fuente_url": "https://www.openstreetmap.org/node/767997778",
    "verificado": "2026-12-09",
    "etiquetas": [
+    "arte",
     "lluvia",
     "museos",
     "portugal"
@@ -5244,6 +5271,8 @@
    "km_casa": 94.4,
    "wikipedia": "es:Torre de Isla Canela",
    "wikidata": "Q43136286",
+   "commons": "File:Torre_de_Isla_Canela.jpg",
+   "imagen": "https://commons.wikimedia.org/wiki/File:Torre_de_Isla_Canela.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/184714622",
    "verificado": "2026-12-09",
@@ -5327,6 +5356,7 @@
     "iglesias",
     "lluvia",
     "museos",
+    "patrimonio",
     "portugal"
    ],
    "foto": {
@@ -5415,14 +5445,14 @@
    "km_casa": 95.0,
    "wikipedia": "es:Casa museo de Blas Infante",
    "wikidata": "Q5755628",
+   "commons": "Category:Casa museo de Blas Infante",
    "localidad": "Coria del Río",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/10784706010",
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Casablasinfante.jpg?width=240",
@@ -5679,7 +5709,7 @@
    "fuente_url": "https://www.openstreetmap.org/way/1055791366",
    "verificado": "2026-12-09",
    "etiquetas": [
-    "patrimonio",
+    "arqueologia",
     "portugal"
    ]
   },
@@ -5773,6 +5803,7 @@
    "verificado": "2026-12-09",
    "etiquetas": [
     "arqueologia",
+    "patrimonio",
     "portugal"
    ],
    "foto": {
@@ -5840,7 +5871,8 @@
    "etiquetas": [
     "agua",
     "bano",
-    "portugal"
+    "portugal",
+    "pueblos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Monte_Gordo_-_panoramio.jpg?width=240",
@@ -6160,6 +6192,7 @@
    "km_casa": 101.3,
    "wikipedia": "pt:Castelo de Valongo",
    "wikidata": "Q5049840",
+   "commons": "Category:Castelo de Valongo",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/relation/21466659",
    "verificado": "2026-12-09",
@@ -6255,10 +6288,8 @@
    "wikidata": "Q97628148",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/436461454",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "patrimonio"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Tapon_de_Matalasca%C3%B1as.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Tapon_de_Matalasca%C3%B1as.jpg",
@@ -6275,6 +6306,7 @@
    "lon": -5.948628,
    "km_casa": 102.0,
    "wikidata": "Q43139101",
+   "commons": "Category:Castle of la Serrezuela",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/409785991",
    "verificado": "2026-12-09",
@@ -6625,14 +6657,14 @@
    "km_casa": 104.9,
    "web": "http://www.ciudadalcala.org/portal/cultura/informaci-n-sobre-el-museo-de-la-ciudad.html?Itemid=84",
    "wikidata": "Q107456419",
+   "commons": "Category:Museo de Alcalá de Guadaíra",
    "localidad": "Alcalá de Guadaíra",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/143817665",
    "verificado": "2026-12-09",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "patrimonio"
+    "museos"
    ],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Alcal%C3%A1_de_Guada%C3%ADra_-_Museo_de_Alcal%C3%A1_De_Guada%C3%ADra_3.jpg?width=240",
@@ -6650,6 +6682,7 @@
    "lon": -7.56578,
    "km_casa": 105.0,
    "wikidata": "Q90943151",
+   "commons": "File:Túmulo Megalítico de Santa Rita.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7047430525",
    "verificado": "2026-12-09",
@@ -7197,10 +7230,8 @@
    "localidad": "Badajoz",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1089639224",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "patrimonio"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Giraldilla.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:La_Giraldilla.jpg",
@@ -7243,15 +7274,14 @@
    "lon": -6.975596,
    "km_casa": 110.0,
    "wikidata": "Q3399083",
+   "commons": "File:Badajoz - Puerta de Palmas - 01.jpg",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/96592196",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "patrimonio"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Puerta_de_Palmas%2C_Badajoz%2C_Espa%C3%B1a%2C_2020-07-22%2C_DD_82.jpg?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Puerta_de_Palmas%2C_Badajoz%2C_Espa%C3%B1a%2C_2020-07-22%2C_DD_82.jpg",
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Badajoz_-_Puerta_de_Palmas_-_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Badajoz_-_Puerta_de_Palmas_-_01.jpg",
     "credito": "Wikimedia Commons"
    }
   },
@@ -7267,11 +7297,8 @@
    "wikidata": "Q9060860",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/96634558",
-   "verificado": "2026-12-03",
-   "etiquetas": [
-    "patrimonio",
-    "pueblos"
-   ],
+   "verificado": "2026-12-09",
+   "etiquetas": [],
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_Alta%2C_Badajoz%2C_Espa%C3%B1a%2C_2020-07-22%2C_DD_35.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Plaza_Alta%2C_Badajoz%2C_Espa%C3%B1a%2C_2020-07-22%2C_DD_35.jpg",
