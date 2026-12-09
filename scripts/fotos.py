@@ -27,7 +27,7 @@ from comun import guardar_json, hoy, leer_json, pedir  # noqa: E402
 MAX_WEB = int(os.environ.get("MAX_WEBS_FOTOS", "500"))
 REPETIR_SIN_FOTO_DIAS = 28
 EXT_OK = re.compile(r"\.(jpe?g|png|webp)$", re.I)
-NO_FOTO = re.compile(r"(logo|icon|favicon|sprite|placeholder|default|escudo|blank|avatar|banner-cookie|loading|\.svg|\.gif)", re.I)
+NO_FOTO = re.compile(r"(apuesta|casino|slot|poker|betting|viagra|cbd|prestamo|loan|crypto|logo|icon|favicon|sprite|placeholder|default|escudo|blank|avatar|banner-cookie|loading|\.svg|\.gif)", re.I)
 NO_COMMONS = re.compile(r"(map|mapa|plano|logo|escudo|bandera|flag|coat.of.arms|locator|location|diagram|\.svg|\.pdf|\.tif)", re.I)
 REDES = re.compile(r"(facebook\.com|instagram\.com|fb\.me|tripadvisor|booking\.com|google\.[a-z.]+/maps|goo\.gl|wa\.me|twitter\.com|x\.com|tiktok)", re.I)
 VACIAS = {"de", "del", "la", "las", "el", "los", "y", "en", "a", "al", "da", "do", "das", "dos", "e"}
@@ -208,7 +208,7 @@ def main():
     hoy_d = date.fromisoformat(hoy())
 
     def clave_fuente(x):
-        return "|".join(str(x.get(k) or "") for k in ("commons", "imagen", "wikidata", "wikipedia", "web", "url", "nombre", "foto_manual"))
+        return ("v2|" if x.get("categoria") in ("comer", "productor") else "") + "|".join(str(x.get(k) or "") for k in ("commons", "imagen", "wikidata", "wikipedia", "web", "url", "nombre", "foto_manual"))
 
     pendientes = []
     for fid, x, tf in fichas:
@@ -294,9 +294,7 @@ def main():
         if img and len(usos[img]) == 1:
             tf = next(t for f2, _, t in webs if f2 == fid)
             encontradas[fid] = de_web(img, "web del evento" if tf == "evento" else "su web")
-    # 5. bares, restaurantes y tiendas sin web: foto de Commons hecha allí, si la hay
-    por_commons([(fid, x, tf) for fid, x, tf in pendientes
-                 if fid not in encontradas and tf == "sitio" and x.get("lat") is not None and negocio(x)])
+    # (bares y restaurantes: nada de fotos «de la zona»; un «Kiosco Plaza San Pedro» no es la iglesia de San Pedro)
 
     for fid, x, tf in pendientes:
         cache[fid] = {"k": clave_fuente(x), "f": encontradas.get(fid), "t": hoy()}
