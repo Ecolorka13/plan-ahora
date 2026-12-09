@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-09",
  "radio_km": 100,
  "fuente": "OpenStreetMap (Overpass API) · © colaboradores de OpenStreetMap, ODbL",
  "veterinarios": [
@@ -13,7 +13,7 @@
    "horario": "Mo-Fr 10:00-14:00,17:00-20:30; Sa 10:00-13:30",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4402524591",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n3962287467",
@@ -26,7 +26,7 @@
    "direccion": "Calle Noria",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3962287467",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n3984026857",
@@ -39,7 +39,7 @@
    "direccion": "Calle Rosal",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3984026857",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n4638197673",
@@ -49,7 +49,7 @@
    "km_casa": 22.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4638197673",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n8303954446",
@@ -59,7 +59,7 @@
    "km_casa": 43.7,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/8303954446",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n7089528487",
@@ -69,7 +69,7 @@
    "km_casa": 47.2,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7089528487",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12238902677",
@@ -81,7 +81,7 @@
    "localidad": "Vila Nova de São Bento",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12238902677",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n7091069286",
@@ -92,7 +92,7 @@
    "telefono": "+351 969 524 545",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7091069286",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-w689226054",
@@ -102,7 +102,7 @@
    "km_casa": 62.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/689226054",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6465672032",
@@ -114,7 +114,7 @@
    "hospital": true,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6465672032",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-w689226053",
@@ -124,7 +124,7 @@
    "km_casa": 62.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/689226053",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-w1392197236",
@@ -135,7 +135,7 @@
    "hospital": true,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1392197236",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n4172185341",
@@ -147,7 +147,7 @@
    "localidad": "Moura",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4172185341",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6352610055",
@@ -157,7 +157,7 @@
    "km_casa": 66.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6352610055",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n4379433791",
@@ -167,7 +167,7 @@
    "km_casa": 66.7,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4379433791",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6357090811",
@@ -177,7 +177,7 @@
    "km_casa": 66.7,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6357090811",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n9111341391",
@@ -188,7 +188,7 @@
    "direccion": "Courela do Outeiro",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9111341391",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n7994813589",
@@ -198,7 +198,7 @@
    "km_casa": 71.2,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7994813589",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12514118455",
@@ -208,7 +208,7 @@
    "km_casa": 71.7,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12514118455",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n7836913849",
@@ -218,7 +218,7 @@
    "km_casa": 72.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/7836913849",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-w1075070133",
@@ -231,7 +231,7 @@
    "localidad": "La Morera",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/way/1075070133",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6413879161",
@@ -241,7 +241,7 @@
    "km_casa": 72.9,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6413879161",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n1542694936",
@@ -253,7 +253,7 @@
    "urgencias": true,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1542694936",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12544230802",
@@ -263,7 +263,7 @@
    "km_casa": 73.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12544230802",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12544219337",
@@ -273,7 +273,7 @@
    "km_casa": 73.3,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12544219337",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12520743028",
@@ -283,7 +283,7 @@
    "km_casa": 75.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12520743028",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12539627489",
@@ -293,7 +293,7 @@
    "km_casa": 77.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12539627489",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12539634238",
@@ -303,7 +303,7 @@
    "km_casa": 79.9,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12539634238",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n11403190342",
@@ -314,7 +314,7 @@
    "direccion": "Cañada Real 7",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/11403190342",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n5465021032",
@@ -324,7 +324,7 @@
    "km_casa": 83.8,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/5465021032",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n2179665177",
@@ -334,7 +334,7 @@
    "km_casa": 84.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2179665177",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n1712571467",
@@ -347,7 +347,7 @@
    "direccion": "Calle Fuentepiña 38",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1712571467",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n4161483790",
@@ -357,7 +357,7 @@
    "km_casa": 85.2,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4161483790",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6357275744",
@@ -367,7 +367,7 @@
    "km_casa": 85.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6357275744",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n3922527731",
@@ -380,7 +380,7 @@
    "urgencias": true,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3922527731",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12539633360",
@@ -390,7 +390,7 @@
    "km_casa": 85.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12539633360",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n2497080363",
@@ -400,7 +400,7 @@
    "km_casa": 86.8,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2497080363",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12539614380",
@@ -410,7 +410,7 @@
    "km_casa": 86.8,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12539614380",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n3838245846",
@@ -420,7 +420,7 @@
    "km_casa": 87.2,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3838245846",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6707785445",
@@ -430,7 +430,7 @@
    "km_casa": 88.7,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6707785445",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n3730972778",
@@ -443,7 +443,7 @@
    "localidad": "Camas",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3730972778",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6538468766",
@@ -453,7 +453,7 @@
    "km_casa": 89.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6538468766",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n5669331164",
@@ -464,7 +464,7 @@
    "direccion": "Calle Juventud 14",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/5669331164",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n1713020614",
@@ -475,7 +475,7 @@
    "direccion": "Trovador 10",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1713020614",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n366533788",
@@ -485,7 +485,7 @@
    "km_casa": 90.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/366533788",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n3233551618",
@@ -498,7 +498,7 @@
    "direccion": "Alameda de Hércules 67",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3233551618",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n8230313555",
@@ -509,7 +509,7 @@
    "telefono": "+34854600426",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/8230313555",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6621481286",
@@ -520,7 +520,7 @@
    "telefono": "+34 955 13 25 47",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6621481286",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6621143191",
@@ -531,7 +531,7 @@
    "telefono": "+34 954 33 34 72; +34 638 19 33 87",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6621143191",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n1752148887",
@@ -541,7 +541,7 @@
    "km_casa": 90.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1752148887",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n11182077221",
@@ -551,7 +551,7 @@
    "km_casa": 90.6,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/11182077221",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n4059563203",
@@ -563,7 +563,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4059563203",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n11329677827",
@@ -577,7 +577,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/11329677827",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12897306599",
@@ -587,7 +587,7 @@
    "km_casa": 91.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12897306599",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n13109401670",
@@ -597,7 +597,7 @@
    "km_casa": 91.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/13109401670",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6589759192",
@@ -607,7 +607,7 @@
    "km_casa": 91.2,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6589759192",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6589759390",
@@ -619,7 +619,7 @@
    "web": "https://somosvet.com/",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6589759390",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n1434218485",
@@ -631,7 +631,7 @@
    "direccion": "Recaredo 38-40",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1434218485",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n9282688600",
@@ -644,7 +644,7 @@
    "web": "https://www.clinicanimal.vet/",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9282688600",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n3958894159",
@@ -654,7 +654,7 @@
    "km_casa": 91.4,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3958894159",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n6061790972",
@@ -664,7 +664,7 @@
    "km_casa": 91.5,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/6061790972",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n9714511986",
@@ -679,7 +679,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/9714511986",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n3060636272",
@@ -691,7 +691,7 @@
    "horario": "Mo-Fr 09:30-13:30,17:30-20:30",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/3060636272",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n5095556042",
@@ -704,7 +704,7 @@
    "localidad": "Almendralejo",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/5095556042",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12725194325",
@@ -717,7 +717,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12725194325",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n1873037285",
@@ -728,7 +728,7 @@
    "direccion": "Avenida Emilio Lemos",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1873037285",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n8345368644",
@@ -742,7 +742,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/8345368644",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n8554684000",
@@ -754,7 +754,7 @@
    "direccion": "Rua Infante Dom Henrique 27A",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/8554684000",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n1873037286",
@@ -764,7 +764,7 @@
    "km_casa": 95.0,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1873037286",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12331355301",
@@ -775,7 +775,7 @@
    "hospital": true,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12331355301",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n5536888828",
@@ -785,7 +785,7 @@
    "km_casa": 95.1,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/5536888828",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n5546543930",
@@ -800,7 +800,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/5546543930",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n8425886550",
@@ -815,7 +815,7 @@
    "hospital": true,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/8425886550",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n5536889009",
@@ -829,7 +829,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/5536889009",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n13650358341",
@@ -844,7 +844,7 @@
    "localidad": "Sevilla",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/13650358341",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n8429619728",
@@ -857,7 +857,7 @@
    "direccion": "Calle Rute",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/8429619728",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n4744786742",
@@ -867,7 +867,7 @@
    "km_casa": 95.9,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/4744786742",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   },
   {
    "id": "vet-n12504895393",
@@ -877,7 +877,7 @@
    "km_casa": 96.7,
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/12504895393",
-   "verificado": "2026-12-03"
+   "verificado": "2026-12-09"
   }
  ]
 }
