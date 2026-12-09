@@ -27,7 +27,12 @@
     "patrimonio",
     "fotografia"
    ],
-   "wikipedia": "es:Barrancos"
+   "wikipedia": "es:Barrancos",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Barrancos_-_Portugal_%28130408887%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Barrancos_-_Portugal_%28130408887%29.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "d-moura",
@@ -51,7 +56,12 @@
     "pueblos",
     "patrimonio"
    ],
-   "wikipedia": "es:Moura"
+   "wikipedia": "es:Moura",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Moura_houses_and_Alentejo_landscape.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Moura_houses_and_Alentejo_landscape.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "d-serpa",
@@ -75,7 +85,12 @@
     "pueblos",
     "patrimonio"
    ],
-   "wikipedia": "es:Serpa"
+   "wikipedia": "es:Serpa",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castle_walls_Serpa.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Castle_walls_Serpa.JPG",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "d-sao-domingos",
@@ -99,7 +114,12 @@
     "patrimonio",
     "fotografia"
    ],
-   "wikipedia": "pt:Mina de São Domingos"
+   "wikipedia": "pt:Mina de São Domingos",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Mina_de_S%C3%A3o_Domingos_-_Lagoa_%C3%A1cida.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Mina_de_S%C3%A3o_Domingos_-_Lagoa_%C3%A1cida.JPG",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "d-mertola",
@@ -127,7 +147,12 @@
     "arqueologia",
     "fotografia"
    ],
-   "wikipedia": "es:Mértola"
+   "wikipedia": "es:Mértola",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A9rtola%2C_na_margem_do_Guadiana.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:M%C3%A9rtola%2C_na_margem_do_Guadiana.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "d-monsaraz",
@@ -154,7 +179,12 @@
     "fotografia",
     "atardecer"
    ],
-   "wikipedia": "es:Monsaraz"
+   "wikipedia": "es:Monsaraz",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/2005.03.25._%2816%29_Monsaraz.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:2005.03.25._%2816%29_Monsaraz.JPG",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "d-riotinto",
@@ -180,7 +210,12 @@
     "con-ninos",
     "patrimonio"
    ],
-   "wikipedia": "es:Minas de Riotinto"
+   "wikipedia": "es:Minas de Riotinto",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto_02_malacate_museo_by-dpc.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto_02_malacate_museo_by-dpc.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "d-jerez-caballeros",
@@ -204,7 +239,12 @@
     "pueblos",
     "patrimonio"
    ],
-   "wikipedia": "es:Jerez de los Caballeros"
+   "wikipedia": "es:Jerez de los Caballeros",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerez_de_los_Caballeros_Blick_verkl.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Jerez_de_los_Caballeros_Blick_verkl.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "d-zafra",
@@ -228,7 +268,12 @@
     "patrimonio",
     "tapas"
    ],
-   "wikipedia": "es:Zafra"
+   "wikipedia": "es:Zafra",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Zafra_%28170630979%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Zafra_%28170630979%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "d-italica",
@@ -251,7 +296,12 @@
     "patrimonio",
     "museos"
    ],
-   "wikipedia": "es:Itálica"
+   "wikipedia": "es:Itálica",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Anfiteatro_de_las_ruinas_romanas_de_It%C3%A1lica%2C_Santiponce%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_34-45_PAN_HDR.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Anfiteatro_de_las_ruinas_romanas_de_It%C3%A1lica%2C_Santiponce%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_34-45_PAN_HDR.JPG",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "d-sevilla",
@@ -282,7 +332,12 @@
     "tapas",
     "lluvia"
    ],
-   "wikipedia": "es:Sevilla"
+   "wikipedia": "es:Sevilla",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Giralda_Catedral_De_Sevilla_%2857993992%29.jpeg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:La_Giralda_Catedral_De_Sevilla_%2857993992%29.jpeg",
+    "credito": "Wikimedia Commons"
+   }
   }
  ]
 }

@@ -61,7 +61,12 @@
    ],
    "etiquetas_manual": [
     "comer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Gurumelo.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Gurumelo.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-castanas",
@@ -93,7 +98,12 @@
     "naturaleza",
     "fotografia",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena23te.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena23te.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-montanera",
@@ -155,7 +165,12 @@
    ],
    "etiquetas_manual": [
     "tradiciones"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Foodprepmiddleages.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Foodprepmiddleages.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-grullas",
@@ -185,7 +200,12 @@
    "etiquetas_manual": [
     "fotografia",
     "naturaleza"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Grus_grus_2_%28Marek_Szczepanek%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Grus_grus_2_%28Marek_Szczepanek%29.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-berrea",
@@ -214,7 +234,12 @@
    "etiquetas_manual": [
     "fotografia",
     "naturaleza"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer_Stag_AdF.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Deer_Stag_AdF.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-jaras",
@@ -243,7 +268,12 @@
     "naturaleza",
     "fotografia",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena_-_Cistus_ladanifer_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena_-_Cistus_ladanifer_01.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-esparragos",
@@ -271,7 +301,12 @@
    "etiquetas_manual": [
     "naturaleza",
     "comer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Asparagus_acutifolius_habito.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Asparagus_acutifolius_habito.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-carnaval",
@@ -292,7 +327,12 @@
     "carnaval",
     "fiestas",
     "semana-santa"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Lingelbach_Karneval_in_Rom_001c.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Lingelbach_Karneval_in_Rom_001c.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-cruces",
@@ -343,7 +383,12 @@
    ],
    "etiquetas_manual": [
     "tradiciones"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pilgrims%2C_Benedictine_abbey%2C_Swiety_Krzyz.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Pilgrims%2C_Benedictine_abbey%2C_Swiety_Krzyz.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-bano",
@@ -374,7 +419,12 @@
    "etiquetas_manual": [
     "agua",
     "con-ninos"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena23te.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena23te.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-cascadas",
@@ -435,7 +485,12 @@
    "etiquetas_manual": [
     "fotografia",
     "atardecer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cloud_forest_mount_kinabalu.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cloud_forest_mount_kinabalu.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-via-lactea",
@@ -489,7 +544,12 @@
    ],
    "etiquetas_manual": [
     "fotografia"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Perseid_meteor_2007.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Perseid_meteor_2007.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-geminidas",
@@ -513,7 +573,12 @@
    ],
    "etiquetas_manual": [
     "fotografia"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Comet_holmes_and_Geminid121307.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Comet_holmes_and_Geminid121307.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-cuadrantidas",
@@ -536,7 +601,12 @@
    ],
    "etiquetas_manual": [
     "fotografia"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/QUADRANTID_meteor_on_January_3_2009.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:QUADRANTID_meteor_on_January_3_2009.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-navidad",
@@ -593,7 +663,12 @@
    ],
    "etiquetas_manual": [
     "comer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Raci%C3%B3nCoquinas.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Raci%C3%B3nCoquinas.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-gazpacho",
@@ -620,7 +695,12 @@
    ],
    "etiquetas_manual": [
     "comer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Raci%C3%B3nCoquinas.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Raci%C3%B3nCoquinas.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-jamon",
@@ -656,7 +736,12 @@
    ],
    "etiquetas_manual": [
     "productores"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/DOP_Jabugo_oficial.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:DOP_Jabugo_oficial.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-procesionaria",
@@ -679,7 +764,12 @@
    "verificado": "2026-11-30",
    "etiquetas": [
     "con-perro"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Thaumetopea.pityocampa.01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Thaumetopea.pityocampa.01.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-espigas",
@@ -702,7 +792,12 @@
    "verificado": "2026-11-30",
    "etiquetas": [
     "con-perro"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Wild_rye.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Wild_rye.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "t-garrapatas",
@@ -728,7 +823,12 @@
    "verificado": "2026-11-30",
    "etiquetas": [
     "con-perro"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Adult_deer_tick%28cropped%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Adult_deer_tick%28cropped%29.jpg",
+    "credito": "Wikipedia"
+   }
   }
  ]
 }

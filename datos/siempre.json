@@ -31,7 +31,12 @@
     "castillos",
     "fotografia",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castillo_Cortegana.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Castillo_Cortegana.JPG",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n2131989932",
@@ -214,7 +219,12 @@
     "gratis",
     "miradores",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/San_cristobal_-_panoramio.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:San_cristobal_-_panoramio.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w203218011",
@@ -422,7 +432,12 @@
    "etiquetas": [
     "jamon",
     "productores"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=www.industriasreunidas.es%2Fassets%2Fimages%2Fog-home.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://www.industriasreunidas.es/assets/images/og-home.jpg",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n9090871117",
@@ -474,7 +489,12 @@
     "castillos",
     "fotografia",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Mezquita_de_Almon%C3%A1ster_la_Real_%2821357468500%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Mezquita_de_Almon%C3%A1ster_la_Real_%2821357468500%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w504524420",
@@ -952,7 +972,12 @@
     "fotografia",
     "gratis",
     "miradores"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_Ana_La_Real_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Santa_Ana_La_Real_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n576681411",
@@ -1241,7 +1266,12 @@
     "agua",
     "con-perro",
     "gratis"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Galaroza_100.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Galaroza_100.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-r2731182",
@@ -1566,7 +1596,12 @@
     "fotografia",
     "gratis",
     "miradores"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pe%C3%B1a_de_Arias_Montano_-_Antiguo_edificio_tob%C3%A1ceo_2.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_de_Arias_Montano_-_Antiguo_edificio_tob%C3%A1ceo_2.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n2200332135",
@@ -1582,7 +1617,12 @@
    "editado_osm": "2013-03-13",
    "etiquetas": [
     "comer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pe%C3%B1a_de_Arias_Montano_-_Antiguo_edificio_tob%C3%A1ceo_2.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_de_Arias_Montano_-_Antiguo_edificio_tob%C3%A1ceo_2.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n1280973415",
@@ -1628,7 +1668,12 @@
    "editado_osm": "2021-09-15",
    "etiquetas": [
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pe%C3%B1a_de_Arias_Montano_-_Antiguo_edificio_tob%C3%A1ceo_2.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1a_de_Arias_Montano_-_Antiguo_edificio_tob%C3%A1ceo_2.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n9094952017",
@@ -1866,7 +1911,12 @@
    "commons": "File:Fuenteheridos - 012 (30713842685).jpg",
    "etiquetas": [
     "agua"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuenteheridos_-_012_%2830713842685%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Fuenteheridos_-_012_%2830713842685%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n1987559084",
@@ -1982,9 +2032,13 @@
    "web": "https://www.laplazita.es",
    "telefono": "+34 959 12 59 23;+34 674 98 93 23",
    "etiquetas": [
-    "comer",
-    "tapas"
-   ]
+    "comer"
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=laplazita.es%2Fwp-content%2Fuploads%2F2026%2F05%2Fla-plazita-1.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://laplazita.es/wp-content/uploads/2026/05/la-plazita-1.jpg",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n4401056529",
@@ -2080,7 +2134,12 @@
     "gratis",
     "naturaleza",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%C3%A1jar_-_La_Pe%C3%B1a_04.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Al%C3%A1jar_-_La_Pe%C3%B1a_04.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n2287951974",
@@ -2641,7 +2700,12 @@
    "etiquetas": [
     "comer",
     "cuchareo"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=www.fincaelchaparral.com%2Fwp-content%2Fuploads%2F2026%2F09%2F1-mejores-casas-de-apuestas-con-retiro-inmediato-en-espana-2026.webp&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://www.fincaelchaparral.com/wp-content/uploads/2026/09/1-mejores-casas-de-apuestas-con-retiro-inmediato-en-espana-2026.webp",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n3933856698",
@@ -3247,7 +3311,12 @@
     "gratis",
     "minas",
     "miradores"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_San_Telmo_II.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Minas_de_San_Telmo_II.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n10831769948",
@@ -3633,9 +3702,13 @@
    "verificado": "2026-12-09",
    "editado_osm": "2016-02-10",
    "etiquetas": [
-    "comer",
-    "tapas"
-   ]
+    "comer"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena_-_Plaza_de_San_Pedro_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena_-_Plaza_de_San_Pedro_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n3986832745",
@@ -3781,9 +3854,13 @@
    "localidad": "Aracena",
    "de_pago": true,
    "etiquetas": [
-    "cuevas",
-    "visitas-guiadas"
-   ]
+    "cuevas"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/14.10.02_Gruta_de_las_Maravillas.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:14.10.02_Gruta_de_las_Maravillas.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n1313419349",
@@ -3892,7 +3969,12 @@
    "localidad": "Aracena",
    "etiquetas": [
     "comer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=jesuscarrionrestaurante.com%2Fwp-content%2Fuploads%2F2022%2F11%2Frestaurante-salon-interior.webp&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://jesuscarrionrestaurante.com/wp-content/uploads/2022/11/restaurante-salon-interior.webp",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n4043621475",
@@ -4517,7 +4599,12 @@
     "castillos",
     "con-perro",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castelo_de_Aracena%2C_Espanha.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Castelo_de_Aracena%2C_Espanha.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w404691536",
@@ -4741,7 +4828,12 @@
     "fotografia",
     "gratis",
     "miradores"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Mirador_de_Casta%C3%B1uelo_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Mirador_de_Casta%C3%B1uelo_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w116529188",
@@ -4759,9 +4851,13 @@
    "wikidata": "Q43084735",
    "etiquetas": [
     "castillos",
-    "iglesias",
-    "patrimonio"
-   ]
+    "iglesias"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/RIMG0031.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:RIMG0031.JPG",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n1249943417",
@@ -4889,7 +4985,12 @@
    "etiquetas": [
     "lluvia",
     "museos"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena_-_Cabildo_Viejo_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena_-_Cabildo_Viejo_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n3995236708",
@@ -4937,9 +5038,12 @@
    "fuente_url": "https://www.openstreetmap.org/node/4938915665",
    "verificado": "2026-12-09",
    "editado_osm": "2018-04-12",
-   "etiquetas": [
-    "patrimonio"
-   ]
+   "etiquetas": [],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena_-_Cabildo_Viejo_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena_-_Cabildo_Viejo_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n5060038617",
@@ -4974,9 +5078,12 @@
    "editado_osm": "2018-05-30",
    "wikidata": "Q28962236",
    "localidad": "Aracena",
-   "etiquetas": [
-    "patrimonio"
-   ]
+   "etiquetas": [],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena_-_001_%2830081657264%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena_-_001_%2830081657264%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w401615179",
@@ -5291,7 +5398,12 @@
    "etiquetas": [
     "jamon",
     "productores"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=jamonesibercastano.com%2Fwp-content%2Fuploads%2F2022%2F01%2Fjamones%E2%80%93ibercastan%CC%83o%E2%80%93aracena%E2%80%93comprar-iberico.png&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "http://jamonesibercastano.com/wp-content/uploads/2022/01/jamones–ibercastaño–aracena–comprar-iberico.png",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n1990547024",
@@ -5414,7 +5526,12 @@
    "etiquetas": [
     "minas",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Instalaci%C3%B3n_Minera_-_La_Zarza.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Instalaci%C3%B3n_Minera_-_La_Zarza.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n14133250813",
@@ -5597,7 +5714,12 @@
     "gratis",
     "naturaleza",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena23te.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena23te.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n2054561835",
@@ -5669,7 +5791,12 @@
     "agua",
     "con-perro",
     "gratis"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuente_de_Carboneras%2C_Aracena_%28Huelva%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Fuente_de_Carboneras%2C_Aracena_%28Huelva%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n4368477968",
@@ -5971,7 +6098,12 @@
     "castillos",
     "fotografia",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castillo_de_Cumbres_Mayores_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Castillo_de_Cumbres_Mayores_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w1306112260",
@@ -6235,7 +6367,12 @@
     "gratis",
     "naturaleza",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2F8714AB1219934102258BE8FD8F2848599C216F8F.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/8714AB1219934102258BE8FD8F2848599C216F8F.jpg",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n6474046135",
@@ -6381,7 +6518,12 @@
     "fotografia",
     "gratis",
     "miradores"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Dique_de_Campofr%C3%ADo_-_cartel.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Dique_de_Campofr%C3%ADo_-_cartel.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n2485732040",
@@ -6854,7 +6996,12 @@
     "gratis",
     "naturaleza",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=www.herdadedacontenda.pt%2Fwp-content%2Fuploads%2F2020%2F03%2F1.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://www.herdadedacontenda.pt/wp-content/uploads/2020/03/1.jpg",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n5357494220",
@@ -6961,7 +7108,12 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia_de_San_Pedro_y_San_Pablo_%28Puerto_Moral%29._Fachada.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_y_San_Pablo_%28Puerto_Moral%29._Fachada.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w201385012",
@@ -7070,7 +7222,12 @@
     "agua",
     "con-perro",
     "fotografia"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Embalse_de_Aracena_-_panor%C3%A1mica.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Embalse_de_Aracena_-_panor%C3%A1mica.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n5315102222",
@@ -7156,7 +7313,12 @@
    "wikidata": "Q56682916",
    "etiquetas": [
     "mercados"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cala%C3%B1as_148.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cala%C3%B1as_148.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n5357497022",
@@ -7329,9 +7491,12 @@
    "verificado": "2026-12-09",
    "editado_osm": "2023-10-25",
    "web": "https://www.andalucia.com/province/huelva/riotintominingpark/casa21.htm",
-   "etiquetas": [
-    "pueblos"
-   ]
+   "etiquetas": [],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_victoriano%2C_Casa_21_-_Minas_de_Rio_Tinto.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Retrato_victoriano%2C_Casa_21_-_Minas_de_Rio_Tinto.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n4125719065",
@@ -7402,10 +7567,12 @@
    "verificado": "2026-12-09",
    "editado_osm": "2025-10-22",
    "commons": "File:Minas_de_Riotinto,_locomotora_1.jpg",
-   "etiquetas": [
-    "minas",
-    "patrimonio"
-   ]
+   "etiquetas": [],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto%2C_locomotora_1.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto%2C_locomotora_1.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n4928350964",
@@ -7445,7 +7612,12 @@
     "gratis",
     "minas",
     "miradores"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Nerva_11_pe%C3%B1a_del_hierro_by-dpc.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Nerva_11_pe%C3%B1a_del_hierro_by-dpc.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n10171548944",
@@ -7465,7 +7637,12 @@
    "etiquetas": [
     "minas",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Mina_de_Pe%C3%B1a_del_Hierro-Malacate.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Mina_de_Pe%C3%B1a_del_Hierro-Malacate.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w375200934",
@@ -7589,7 +7766,12 @@
     "lluvia",
     "minas",
     "museos"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto_02_malacate_museo_by-dpc.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto_02_malacate_museo_by-dpc.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n3760082334",
@@ -7675,7 +7857,12 @@
    "etiquetas": [
     "iglesias",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/ConventoDaTomina_StoAleixo.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:ConventoDaTomina_StoAleixo.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w402791659",
@@ -8134,9 +8321,13 @@
    "etiquetas": [
     "arqueologia",
     "lluvia",
-    "museos",
-    "portugal"
-   ]
+    "museos"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Museu_Arqueol%C3%B3gico_de_Barrancos_-_panoramio.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Museu_Arqueol%C3%B3gico_de_Barrancos_-_panoramio.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n1241552743",
@@ -8253,7 +8444,12 @@
    "etiquetas": [
     "minas",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto%2C_Pozo_Rotilio.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto%2C_Pozo_Rotilio.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w914307541",
@@ -8270,7 +8466,12 @@
    "etiquetas": [
     "minas",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pozo_Rotilio%2C_2026.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Pozo_Rotilio%2C_2026.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n948342737",
@@ -8344,10 +8545,12 @@
    "fuente_url": "https://www.openstreetmap.org/node/9106279403",
    "verificado": "2026-12-09",
    "editado_osm": "2024-11-20",
-   "etiquetas": [
-    "miradores",
-    "portugal"
-   ]
+   "etiquetas": [],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinho_Alto_-_panoramio.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Pinho_Alto_-_panoramio.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n9540260153",
@@ -8401,9 +8604,13 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia",
-    "naturaleza"
-   ]
+    "fotografia"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Embalse_de_Marismilla_-_seco.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Embalse_de_Marismilla_-_seco.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w462073670",
@@ -8421,7 +8628,12 @@
    "etiquetas": [
     "lluvia",
     "museos"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=destileriasmartessanto.com%2Fwp-content%2Fuploads%2F2017%2F08%2Fgin-frutos-rojos.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://destileriasmartessanto.com/wp-content/uploads/2017/08/gin-frutos-rojos.jpg",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-r3724933",
@@ -8460,7 +8672,12 @@
    "etiquetas": [
     "lluvia",
     "museos"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2FEEEF63CAF3BD58FA974E6151ECA08A462944CC05.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/EEEF63CAF3BD58FA974E6151ECA08A462944CC05.jpg",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n3460788974",
@@ -8772,9 +8989,13 @@
    "wikipedia": "es:Estación de Talleres Mina",
    "wikidata": "Q106242529",
    "etiquetas": [
-    "minas",
-    "talleres"
-   ]
+    "minas"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferrocarril_de_R%C3%ADo_Tinto_2.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Ferrocarril_de_R%C3%ADo_Tinto_2.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w840254465",
@@ -8813,9 +9034,13 @@
    "etiquetas": [
     "gratis",
     "lluvia",
-    "museos",
-    "patrimonio"
-   ]
+    "museos"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo_Vazquez_D%C3%ADaz_%28Nerva%2C_2018%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Museo_Vazquez_D%C3%ADaz_%28Nerva%2C_2018%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n4136309454",
@@ -9520,7 +9745,12 @@
    "wikidata": "Q63226591",
    "etiquetas": [
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fregenal_de_la_Sierra_-_006_%2830668665116%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Fregenal_de_la_Sierra_-_006_%2830668665116%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n5310113825",
@@ -9822,9 +10052,13 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia",
-    "naturaleza"
-   ]
+    "fotografia"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Embalse_del_Calabazar_-_52417125746.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Embalse_del_Calabazar_-_52417125746.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n5340857196",
@@ -10730,9 +10964,13 @@
    "wikidata": "Q10300190",
    "etiquetas": [
     "iglesias",
-    "patrimonio",
-    "portugal"
-   ]
+    "patrimonio"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Igreja_StoAleixo.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Igreja_StoAleixo.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-r5617607",
@@ -11099,9 +11337,12 @@
    "web": "https://andevaloaventura.com/",
    "telefono": "+34 959 10 92 09",
    "localidad": "Santa Bárbara de Casa",
-   "etiquetas": [
-    "deporte"
-   ]
+   "etiquetas": [],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=andevaloaventura.com%2Fwp-content%2Fuploads%2F2023%2F05%2FPARALLAX.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://andevaloaventura.com/wp-content/uploads/2023/05/PARALLAX.jpg",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n1241345905",
@@ -11187,7 +11428,12 @@
     "naturaleza",
     "portugal",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=www.tagis.pt%2Fuploads%2F4%2F7%2F9%2F5%2F47950987%2F4278364.png%3F469&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://www.tagis.pt/uploads/4/7/9/5/47950987/4278364.png?469",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-n1241300664",
@@ -11562,10 +11808,13 @@
    "editado_osm": "2026-11-24",
    "horario": "Oct 01-Mar 31 Tu-Su 10:00-16:30; Apr 01-Aug 30 Tu-Su 10:00-17:30",
    "etiquetas": [
-    "castillos",
-    "patrimonio",
-    "portugal"
-   ]
+    "castillos"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castelo_de_Noudar_-_Portugal_%28419939588%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Castelo_de_Noudar_-_Portugal_%28419939588%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w405153920",
@@ -11632,7 +11881,12 @@
     "con-perro",
     "gratis",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolmen_Los_Gabrieles_3_%2848717224593%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Dolmen_Los_Gabrieles_3_%2848717224593%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n10777394185",
@@ -11651,7 +11905,12 @@
     "con-perro",
     "gratis",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolmen_Los_Gabrieles_3_%2848717224593%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Dolmen_Los_Gabrieles_3_%2848717224593%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n10777394186",
@@ -11670,7 +11929,12 @@
     "con-perro",
     "gratis",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolmen_Los_Gabrieles_2_%2848717722202%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Dolmen_Los_Gabrieles_2_%2848717722202%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n5320213588",
@@ -12410,9 +12674,13 @@
    "etiquetas": [
     "agua",
     "con-perro",
-    "fotografia",
-    "naturaleza"
-   ]
+    "fotografia"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Desag%C3%BCe_presa_de_Zufre_-_panoramio.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Desag%C3%BCe_presa_de_Zufre_-_panoramio.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n7090549185",
@@ -12618,7 +12886,12 @@
     "fotografia",
     "gratis",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cala%2C_Huelva_58.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cala%2C_Huelva_58.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n8189038223",
@@ -13184,7 +13457,12 @@
     "gratis",
     "miradores",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/20190518-tentudia.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:20190518-tentudia.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n8189038059",
@@ -13407,7 +13685,12 @@
     "arqueologia",
     "con-perro",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Estaci%C3%B3n_de_Las_Ca%C3%B1as_abandonada.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Las_Ca%C3%B1as_abandonada.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n5412167408",
@@ -13500,9 +13783,13 @@
    "horario": "Mo-Fr 09:00-12:30,14:00-17:30",
    "etiquetas": [
     "lluvia",
-    "museos",
-    "portugal"
-   ]
+    "museos"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Vila_Verde_de_Ficalho_-_Portugal_%282415435543%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Vila_Verde_de_Ficalho_-_Portugal_%282415435543%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-r10868582",
@@ -13574,9 +13861,12 @@
    "editado_osm": "2025-01-04",
    "wikipedia": "pt:Lapiás",
    "wikidata": "Q729136",
-   "etiquetas": [
-    "naturaleza"
-   ]
+   "etiquetas": [],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Lapiaz-Limestone_Pavement.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Lapiaz-Limestone_Pavement.jpg",
+    "credito": "Wikipedia"
+   }
   },
   {
    "id": "osm-n5714952449",
@@ -13843,7 +14133,12 @@
    "etiquetas": [
     "iglesias",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Claustro_de_la_Conventual_Santiaguista_de_Calera_de_Le%C3%B3n_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Claustro_de_la_Conventual_Santiaguista_de_Calera_de_Le%C3%B3n_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n6740153407",
@@ -13911,7 +14206,12 @@
    "editado_osm": "2021-01-22",
    "etiquetas": [
     "comer"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia_de_Santa_Mar%C3%ADa_de_la_Encarnaci%C3%B3n._Jerez_de_los_Caballeros.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa_de_la_Encarnaci%C3%B3n._Jerez_de_los_Caballeros.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w898498213",
@@ -14003,7 +14303,12 @@
     "castillos",
     "fotografia",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/JerezCaballerosTemplario.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:JerezCaballerosTemplario.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n7089452386",
@@ -14350,7 +14655,12 @@
    "editado_osm": "2021-01-22",
    "etiquetas": [
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Puerta_de_Burgos._Jerez_de_los_Caballeros.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Puerta_de_Burgos._Jerez_de_los_Caballeros.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w899162550",
@@ -14802,9 +15112,13 @@
    "wikipedia": "es:Dolmen de Toriñuelo",
    "wikidata": "Q18342958",
    "etiquetas": [
-    "arqueologia",
-    "patrimonio"
-   ]
+    "arqueologia"
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Dolmen_de_Tori%C3%B1uelo_-_Corredor.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Tori%C3%B1uelo_-_Corredor.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n1249810860",
@@ -14845,7 +15159,12 @@
     "castillos",
     "con-perro",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/El_Castillo_da_las_Guardas.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:El_Castillo_da_las_Guardas.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n9048774730",
@@ -14978,7 +15297,12 @@
     "castillos",
     "fotografia",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castel_of_Santa_Olalla_del_Cala_Spain_2_Oct_2012.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Castel_of_Santa_Olalla_del_Cala_Spain_2_Oct_2012.JPG",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-w641971677",
@@ -14998,7 +15322,12 @@
     "castillos",
     "fotografia",
     "patrimonio"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa-Palacio_del_comendador._Valencia_del_Ventoso_%28Badajoz%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Casa-Palacio_del_comendador._Valencia_del_Ventoso_%28Badajoz%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-n1249818908",
@@ -15481,7 +15810,12 @@
     "gratis",
     "naturaleza",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=www.guadianatrails.com%2Fwp-content%2Fuploads%2F2025%2F12%2FDSCN5119a-150x150.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://www.guadianatrails.com/wp-content/uploads/2025/12/DSCN5119a-150x150.jpg",
+    "credito": "su web"
+   }
   },
   {
    "id": "osm-r20000284",
@@ -15524,7 +15858,12 @@
     "gratis",
     "naturaleza",
     "rutas"
-   ]
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/MonolitoViaPlataCarreteraPe%C3%B1ausendeZamora.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:MonolitoViaPlataCarreteraPe%C3%B1ausendeZamora.jpg",
+    "credito": "Wikimedia Commons"
+   }
   },
   {
    "id": "osm-r16490645",
