@@ -65,6 +65,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/etiquetas.py
 
+      - name: Miniaturas (Wikimedia Commons, Wikipedia, webs y carteles)
+        if: ${{ !inputs.prueba_gemini }}
+        timeout-minutes: 35
+        continue-on-error: true   # si falla, los planes se guardan igual (sin fotos nuevas)
+        run: python scripts/fotos.py
+
       - name: Guardar datos
         if: ${{ !inputs.prueba_gemini }}
         run: |

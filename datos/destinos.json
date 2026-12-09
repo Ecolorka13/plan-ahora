@@ -26,7 +26,8 @@
     "pueblos",
     "patrimonio",
     "fotografia"
-   ]
+   ],
+   "wikipedia": "es:Barrancos"
   },
   {
    "id": "d-moura",
@@ -49,7 +50,8 @@
    "etiquetas_manual": [
     "pueblos",
     "patrimonio"
-   ]
+   ],
+   "wikipedia": "es:Moura"
   },
   {
    "id": "d-serpa",
@@ -72,7 +74,8 @@
    "etiquetas_manual": [
     "pueblos",
     "patrimonio"
-   ]
+   ],
+   "wikipedia": "es:Serpa"
   },
   {
    "id": "d-sao-domingos",
@@ -95,7 +98,8 @@
    "etiquetas_manual": [
     "patrimonio",
     "fotografia"
-   ]
+   ],
+   "wikipedia": "pt:Mina de São Domingos"
   },
   {
    "id": "d-mertola",
@@ -122,7 +126,8 @@
     "patrimonio",
     "arqueologia",
     "fotografia"
-   ]
+   ],
+   "wikipedia": "es:Mértola"
   },
   {
    "id": "d-monsaraz",
@@ -148,7 +153,8 @@
     "pueblos",
     "fotografia",
     "atardecer"
-   ]
+   ],
+   "wikipedia": "es:Monsaraz"
   },
   {
    "id": "d-riotinto",
@@ -173,7 +179,8 @@
     "visitas-guiadas",
     "con-ninos",
     "patrimonio"
-   ]
+   ],
+   "wikipedia": "es:Minas de Riotinto"
   },
   {
    "id": "d-jerez-caballeros",
@@ -196,7 +203,8 @@
     "iglesias",
     "pueblos",
     "patrimonio"
-   ]
+   ],
+   "wikipedia": "es:Jerez de los Caballeros"
   },
   {
    "id": "d-zafra",
@@ -219,7 +227,8 @@
     "pueblos",
     "patrimonio",
     "tapas"
-   ]
+   ],
+   "wikipedia": "es:Zafra"
   },
   {
    "id": "d-italica",
@@ -241,7 +250,8 @@
    "etiquetas_manual": [
     "patrimonio",
     "museos"
-   ]
+   ],
+   "wikipedia": "es:Itálica"
   },
   {
    "id": "d-sevilla",
@@ -271,7 +281,8 @@
     "castillos",
     "tapas",
     "lluvia"
-   ]
+   ],
+   "wikipedia": "es:Sevilla"
   }
  ]
 }
