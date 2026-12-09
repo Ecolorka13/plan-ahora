@@ -13,7 +13,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilos.css?v=8">
+  <link rel="stylesheet" href="estilos.css?v=9">
 </head>
 <body class="en-inicio">
   <header>
@@ -37,6 +37,10 @@
     <div class="panel">
       <div class="cab-seccion">
         <h2 id="titulo-seccion"></h2>
+        <form id="caja-buscar" class="caja-buscar" role="search" hidden>
+          <input id="q" type="search" placeholder="Castillo, Aracena, queso, piscina…" aria-label="Buscar planes" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+          <button type="button" id="q-borrar" aria-label="Borrar búsqueda" hidden>✕</button>
+        </form>
       </div>
       <nav id="subpestanas" class="pestanas" role="tablist"></nav>
       <div id="filtros" class="filtros" role="group" aria-label="Tipo de plan"></div>
@@ -47,11 +51,12 @@
   <!-- Siempre visible: volver a Inicio y el botón independiente -->
   <nav class="barra" aria-label="Navegación principal">
     <a href="#" data-ir="inicio" class="b-inicio"><span class="ico">🏠</span><span>Inicio</span></a>
+    <a href="#buscar" data-ir="buscar" class="b-buscar"><span class="ico">🔎</span><span>Buscar</span></a>
     <a href="#ahora" data-ir="ahora" class="b-ahora"><span class="ico">⚡</span><span>¿Qué hago ahora?</span></a>
   </nav>
 
   <script src="vendor/leaflet/leaflet.js"></script>
   <script src="hechos.js?v=1"></script>
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

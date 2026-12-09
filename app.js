@@ -26,6 +26,7 @@
     comida: { icono: '🧀', titulo: 'Comida de verdad', color: '#c8901a' },
     escapadas: { icono: '🇵🇹', titulo: 'Portugal y escapadas', color: '#7a3fb0' },
     hechos: { icono: '✅', titulo: 'Lo que he hecho', color: '#1f8a3b' },
+    buscar: { icono: '🔎', titulo: 'Buscar', color: '#2f6b3a' },
     ahora: { icono: '⚡', titulo: '¿Qué hago ahora?', color: '#2f6b3a' }
   };
 
@@ -218,7 +219,7 @@
 
   function dibujarRadio(ajustar, puntos) {
     if (circulo) { circulo.remove(); circulo = null; }
-    const sinRadio = ['escapadas', 'ahora', 'hechos'].includes(estado.vista);
+    const sinRadio = ['escapadas', 'ahora', 'hechos', 'buscar'].includes(estado.vista);
     if (!sinRadio) circulo = L.circle([CASA.lat, CASA.lon], { radius: estado.km * 1000, color: '#2f6b3a', weight: 2, fill: true, fillOpacity: 0.04, interactive: false }).addTo(mapa);
     if (!ajustar) return;
     if (sinRadio && puntos && puntos.length) {
@@ -315,7 +316,7 @@
     const d = await cargarJSON('datos/veterinarios.json');
     estado.vets = ((d && d.veterinarios) || []).map((v) => Object.assign(v, { km: distancia(CASA, v) })).sort((a, b) => a.km - b.km);
     estado.vets.actualizado = d && d.actualizado;
-    if (estado.vista === 'perro') pintar(false);
+    if (estado.vista === 'perro' || (estado.vista === 'buscar' && estado.q)) pintar(false);
   }
 
   // ---------- filtros comunes ----------
@@ -965,6 +966,102 @@
   }
 
   // =====================================================================
+  //  BUSCAR: todo lo que tiene la app, sin tildes ni mayúsculas
+  // =====================================================================
+  const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const VACIAS = new Set(['de', 'del', 'la', 'las', 'el', 'los', 'en', 'y', 'a', 'al', 'con', 'por', 'para', 'un', 'una']);
+  const SINONIMOS = {
+    ruta: 'ruta rutas sendero senderismo caminar andar', comer: 'comer restaurante bar tapas comida', museo: 'museo museos',
+    agua: 'agua bano banarse', naturaleza: 'naturaleza campo', productor: 'productor comprar comida',
+    evento: 'evento eventos fiesta fiestas agenda', vet: 'veterinario veterinaria vet perro urgencias'
+  };
+  const indice = new WeakMap();
+  function textoBusqueda(x, tipo) {
+    if (indice.has(x)) return indice.get(x);
+    const partes = [x.nombre, x.titulo, x.tipo, x.localidad, x.municipio, x.lugar, x.descripcion, x.texto, x.consejo, x.cocina, x.mes,
+      NOMBRES_CAT[x.categoria], SINONIMOS[x.categoria], SINONIMOS[tipo], x.pais === 'PT' ? 'portugal' : ''];
+    if (x.lat != null && !x.localidad && !x.municipio) partes.push(pueblo(x));
+    if (x.perros === 'si' || x.perros === 'atado') partes.push('perro perros admite perros');
+    if (x.de_pago === false) partes.push('gratis');
+    if (x.terraza) partes.push('terraza');
+    const r = { todo: norm(partes.filter(Boolean).join(' ').replace(/[;_]/g, ' ')), nombre: norm(x.nombre || x.titulo) };
+    indice.set(x, r);
+    return r;
+  }
+  function palabrasBusqueda(q) {
+    return norm(q).split(/[^a-z0-9]+/).filter((w) => w && !VACIAS.has(w));
+  }
+  // Puntuación: 0 = no vale. Todas las palabras tienen que estar; vale más si están en el nombre.
+  function puntuar(x, palabras, tipo) {
+    const t = textoBusqueda(x, tipo);
+    let total = 0;
+    for (const w of palabras) {
+      const formas = [w];
+      if (w.length > 4 && w.endsWith('es')) formas.push(w.slice(0, -2));
+      if (w.length > 3 && w.endsWith('s')) formas.push(w.slice(0, -1));
+      const f = formas.find((v) => t.todo.includes(v));
+      if (!f) return 0;
+      const i = t.nombre.indexOf(f);
+      total += i === 0 ? 4 : i > 0 && /[^a-z0-9]/.test(t.nombre[i - 1]) ? 3 : i > 0 ? 2 : 1;
+    }
+    return total;
+  }
+  const SUGERENCIAS = ['Castillo', 'Aracena', 'Mirador', 'Queso', 'Jamón', 'Cascada', 'Piscina', 'Museo', 'Perros', 'Portugal'];
+
+  function pintarBuscar() {
+    const q = estado.q || '', palabras = palabrasBusqueda(q), puntos = [];
+    if (!palabras.length) {
+      $('#lista').innerHTML = `<p class="nota">Escribe un sitio, un pueblo o lo que te apetezca. Busca en toda la app, cerca y lejos, sin importar tildes.</p>
+        <div class="sugerencias">${SUGERENCIAS.map((s) => `<button type="button" data-q="${esc(s)}">${esc(s)}</button>`).join('')}</div>`;
+      return puntos;
+    }
+    if (!estado.vets) cargarVets();
+    const mejor = {};
+    const encontrar = (lista, tipo, clave) => {
+      const r = lista.map((x) => ({ x, s: puntuar(x, palabras, tipo) })).filter((y) => y.s > 0)
+        .sort((a, b) => b.s - a.s || (a.x.km == null ? 999 : a.x.km) - (b.x.km == null ? 999 : b.x.km));
+      mejor[clave] = r.length ? r[0].s : 0;
+      return r.map((y) => y.x);
+    };
+    const eventos = encontrar(estado.especiales.concat(estado.eventos), 'evento', 'eventos').sort((a, b) => a.inicio.localeCompare(b.inicio));
+    const sitios = encontrar(estado.siempre.concat(estado.destinos, estado.escapadas), null, 'sitios');
+    const temporada = encontrar(estado.temporada.filter((t) => t.meses.includes(mesActual())).concat(estado.temporada.filter((t) => !t.meses.includes(mesActual()))), null, 'temporada');
+    const vets = encontrar(estado.vets || [], 'vet', 'vets');
+    const total = eventos.length + sitios.length + temporada.length + vets.length;
+    let html = `<p class="nota">${total ? `${total} ${total === 1 ? 'resultado' : 'resultados'} para «${esc(q.trim())}»` : `Nada para «${esc(q.trim())}». Prueba con otra palabra o con el nombre del pueblo.`}</p>`;
+    const bloques = {};
+    if (eventos.length) {
+      bloques.eventos = `<div class="dia">🎉 Eventos (${eventos.length})</div>` + eventos.map((ev) => tarjetaEvento(ev, ev.por_que ? COLORES.especial : COLORES.evento)).join('');
+      eventos.forEach((ev) => puntos.push({ p: ev, color: COLORES.evento, sub: '🎉 ' + nombreDia(ev.inicio.slice(0, 10)) }));
+    }
+    if (sitios.length) {
+      const vis = sitios.slice(0, estado.mostrados);
+      bloques.sitios = `<div class="dia">📍 Sitios (${sitios.length})</div>` + vis.map((p) => p.texto ? tarjetaDestino(p) : tarjetaSiempre(p, p.pais ? { color: COLORES.especial } : {})).join('') +
+        (sitios.length > vis.length ? `<button class="mas" id="mas">Ver más (${sitios.length - vis.length})</button>` : '');
+      vis.forEach((p) => puntos.push({ p, color: p.pais ? COLORES.especial : COLORES[p.categoria] || COLORES.visitar, sub: p.tipo }));
+    }
+    if (temporada.length) bloques.temporada = `<div class="dia">🍂 Temporada (${temporada.length})</div>` + temporada.map(tarjetaTemporada).join('');
+    if (vets.length) {
+      bloques.vets = `<div class="dia">🐾 Veterinarios (${vets.length > 10 ? 'los 10 más cerca de ' + vets.length : vets.length})</div>` + vets.slice(0, 10).map(tarjetaVet).join('');
+      vets.slice(0, 10).forEach((v) => puntos.push({ p: v, color: '#d23a5a', sub: 'Veterinario' }));
+    }
+    // Primero el grupo que mejor encaja con lo escrito (a igualdad: eventos, sitios, temporada, veterinarios)
+    html += ['eventos', 'sitios', 'temporada', 'vets'].filter((k) => bloques[k]).sort((a, b) => mejor[b] - mejor[a]).map((k) => bloques[k]).join('');
+    if (!estado.listo) html += '<p class="vacio">Cargando planes…</p>';
+    $('#lista').innerHTML = html;
+    return puntos;
+  }
+
+  let esperaBusqueda = null;
+  function buscar(q, inmediato) {
+    estado.q = q;
+    clearTimeout(esperaBusqueda);
+    const hacer = () => { estado.mostrados = POR_PAGINA; $('#lista').scrollTop = 0; pintar(true); };
+    if (inmediato) hacer(); else esperaBusqueda = setTimeout(hacer, 180);
+    $('#q-borrar').hidden = !q;
+  }
+
+  // =====================================================================
   //  INICIO: todo de un vistazo
   // =====================================================================
   function pistaInicio(clave) {
@@ -1002,12 +1099,13 @@
   function pintarInicio() {
     const s = situacionHoy(), ahora = new Date();
     const dia = ahora.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
-    const tarjetas = Object.keys(VISTAS).filter((k) => k !== 'ahora').map((k) => {
+    const tarjetas = Object.keys(VISTAS).filter((k) => k !== 'ahora' && k !== 'buscar').map((k) => {
       const v = VISTAS[k];
       return `<a class="tarjeta-sec" href="#${k}" style="--c:${v.color}"><span class="ico">${v.icono}</span><span class="txt"><b>${esc(v.titulo)}</b><small>${esc(pistaInicio(k))}</small></span><span class="flecha">›</span></a>`;
     }).join('');
     $('#inicio').innerHTML = `<div class="inicio-in">
       <p class="saludo">${esc(dia[0].toUpperCase() + dia.slice(1))}${s.atardecer ? ` · 🌅 ${hora(s.atardecer)}` : ''}</p>
+      <a class="busca-inicio" href="#buscar" role="search"><span class="ico">🔎</span><span>Buscar un sitio, pueblo o plan…</span></a>
       <a class="boton-ahora" href="#ahora"><span class="ico">⚡</span><span><b>¿Qué hago ahora?</b><small>3 ideas para este momento, según la hora, el tiempo y lo que está abierto</small></span></a>
       <div class="rejilla">${tarjetas}</div>
       <a class="anadir" href="${URL_ANADIR}" target="_blank" rel="noopener">＋ Añadir un plan que he visto</a>
@@ -1020,13 +1118,13 @@
   // =====================================================================
   const PINTORES = {
     ahora: pintarAhora, hoy: pintarHoy, siempre: pintarSiempre, foto: pintarFoto, temporada: pintarTemporada,
-    perro: pintarPerro, agua: pintarAgua, comida: pintarComida, escapadas: pintarEscapadas
+    perro: pintarPerro, agua: pintarAgua, comida: pintarComida, escapadas: pintarEscapadas, buscar: pintarBuscar
   };
 
   function pintarControles() {
     document.querySelectorAll('.radios button').forEach((b) => b.classList.toggle('activo', Number(b.dataset.km) === estado.km));
     document.querySelectorAll('.barra a').forEach((a) => a.classList.toggle('activo', a.dataset.ir === estado.vista));
-    document.body.classList.toggle('sin-radio', ['escapadas', 'temporada', 'hechos'].includes(estado.vista));
+    document.body.classList.toggle('sin-radio', ['escapadas', 'temporada', 'hechos', 'buscar'].includes(estado.vista));
     const f = $('#filtros'), sp = $('#subpestanas');
     sp.innerHTML = estado.vista === 'escapadas'
       ? ['pt', 'es'].map((k) => `<button role="tab" data-sub="${k}" class="${(estado.sub || 'pt') === k ? 'activo' : ''}">${k === 'pt' ? '🇵🇹 Portugal' : '🇪🇸 Más lejos en España'}</button>`).join('')
@@ -1065,6 +1163,7 @@
     const act = v === 'hoy' ? estado.actualizado.hoy : v === 'escapadas' ? estado.actualizado.escapadas : v === 'temporada' ? estado.actualizado.temporada : estado.actualizado.siempre;
     const src = v === 'hoy' ? 'Agendas oficiales, prensa y lo que añades tú.'
       : v === 'temporada' ? 'Calendario tradicional y Andalucía Turismo.'
+      : v === 'buscar' ? 'Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, agendas oficiales y lo que añades tú.'
       : v === 'foto' ? 'Sol y luna calculados en tu móvil. Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.'
       : 'Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.';
     $('#lista').insertAdjacentHTML('beforeend', '<footer class="pie">' + (act ? `Datos revisados el ${fechaCorta(act)} · se actualizan cada jueves. ` : '') + src +
@@ -1098,6 +1197,9 @@
     if (vista !== 'inicio') {
       prepararMapa();
       $('#titulo-seccion').textContent = VISTAS[vista].icono + ' ' + VISTAS[vista].titulo;
+      $('#titulo-seccion').hidden = vista === 'buscar';
+      $('#caja-buscar').hidden = vista !== 'buscar';
+      if (vista === 'buscar') { $('#q').value = estado.q || ''; $('#q-borrar').hidden = !estado.q; }
       $('#lista').scrollTop = 0;
     } else $('#inicio').scrollTop = 0;
     pintar(true);
@@ -1133,6 +1235,7 @@
     const destino = a.getAttribute('href').slice(1) || 'inicio';
     if (destino === 'ahora' && estado.vista === 'ahora') { estado.semilla++; estado.ultimasIdeas = null; }
     irA(destino);
+    if (destino === 'buscar') $('#q').focus();
   });
   document.querySelector('.radios').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
@@ -1150,7 +1253,7 @@
     if (e.target.closest('a, summary')) return;
     if (e.target.id === 'mas') {
       estado.mostrados += POR_PAGINA;
-      const y = $('#lista').scrollTop; pintarMapa(pintarSiempre()); pintarPie(); $('#lista').scrollTop = y; return;
+      const y = $('#lista').scrollTop; pintarMapa(PINTORES[estado.vista]()); pintarPie(); $('#lista').scrollTop = y; return;
     }
     if (e.target.id === 'otra') {
       (estado.ultimasIdeas || []).forEach((id) => estado.vistosAhora.add(id));
@@ -1158,7 +1261,16 @@
       pintar(true);
       return;
     }
+    if (e.target.dataset.q) { $('#q').value = e.target.dataset.q; buscar(e.target.dataset.q, true); return; }
     const t = e.target.closest('.plan'); if (t && t.dataset.id) seleccionar(t.dataset.id, true);
+  });
+  $('#q').addEventListener('input', (e) => buscar(e.target.value));
+  $('#caja-buscar').addEventListener('submit', (e) => { e.preventDefault(); buscar($('#q').value, true); $('#q').blur(); });
+  $('#q-borrar').addEventListener('click', () => { $('#q').value = ''; buscar('', true); $('#q').focus(); });
+  // En el ordenador, la tecla «/» abre el buscador
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== '/' || e.metaKey || e.ctrlKey || /input|textarea|select/i.test(e.target.tagName) || e.target.isContentEditable) return;
+    e.preventDefault(); irA('buscar'); $('#q').focus();
   });
 
   // Lo que necesita hechos.js
