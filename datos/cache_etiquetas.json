@@ -6898,14 +6898,6 @@
    "portugal"
   ]
  },
- "esc-r3843715": {
-  "h": "b14dc27e0dc6",
-  "e": [
-   "castillos",
-   "patrimonio",
-   "portugal"
-  ]
- },
  "esc-n10784706010": {
   "h": "b771a641c8dd",
   "e": [
@@ -7496,9 +7488,10 @@
   ]
  },
  "ev-b8d6b75d4248": {
-  "h": "441ed8e504c0",
+  "h": "809ab487671d",
   "e": [
    "con-ninos",
+   "fiestas",
    "navidad"
   ]
  },
@@ -7523,9 +7516,10 @@
   ]
  },
  "ev-4902b491411c": {
-  "h": "7ddc6e999b80",
+  "h": "61e7f2479ee6",
   "e": [
-   "carnaval"
+   "carnaval",
+   "fiestas"
   ]
  },
  "an-ad993be29d4e": {
@@ -7581,43 +7575,6 @@
  "an-687426692d5a": {
   "h": "385f8866df00",
   "e": [
-   "agua",
-   "deporte",
-   "rutas"
-  ]
- },
- "an-2c64035bea5c": {
-  "h": "87e799b80ad7",
-  "e": [
-   "navidad",
-   "pueblos",
-   "tradiciones"
-  ]
- },
- "an-96c5f635f7ba": {
-  "h": "6d768a377918",
-  "e": [
-   "castanas",
-   "fiestas"
-  ]
- },
- "esc-r22939875": {
-  "h": "379bd8d9f351",
-  "e": [
-   "patrimonio"
-  ]
- },
- "ev-16d0b784c0b4": {
-  "h": "cde391605d61",
-  "e": [
-   "flamenco",
-   "musica",
-   "navidad"
-  ]
- },
- "an-687426692d5a": {
-  "h": "385f8866df00",
-  "e": [
    "deporte",
    "rutas"
   ]
@@ -7635,6 +7592,34 @@
   "e": [
    "castanas",
    "tradiciones"
+  ]
+ },
+ "esc-r22939875": {
+  "h": "379bd8d9f351",
+  "e": [
+   "patrimonio"
+  ]
+ },
+ "esc-w1592491636": {
+  "h": "b14dc27e0dc6",
+  "e": [
+   "castillos",
+   "portugal"
+  ]
+ },
+ "ev-7870a25277d1": {
+  "h": "64f33e5b6b78",
+  "e": [
+   "mercados",
+   "navidad"
+  ]
+ },
+ "ev-9d08dd8c33f3": {
+  "h": "3ee40f394f6c",
+  "e": [
+   "flamenco",
+   "musica",
+   "navidad"
   ]
  }
 }
