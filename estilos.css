@@ -359,3 +359,16 @@ body.colocando #mapa { cursor: crosshair; }
 .mini img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: var(--fondo-2); }
 @media (min-width: 900px) { .mini { width: 72px; height: 72px; } }
 .pop-foto { display: block; width: 100%; max-width: 240px; height: 120px; object-fit: cover; border-radius: 8px; margin-bottom: 6px; }
+
+/* ---------- Noche ---------- */
+.veredicto b { font-size: 15px; }
+.ir-seccion {
+  display: flex; align-items: center; gap: 12px; margin: 6px 0 10px; padding: 12px 14px; border-radius: 14px;
+  background: #2b3a67; color: #fff; text-decoration: none; font-size: 22px;
+}
+.ir-seccion span:not(.flecha) { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.ir-seccion b { font-size: 15px; }
+.ir-seccion small { font-size: 12.5px; opacity: .85; }
+.ir-seccion .flecha { font-size: 20px; opacity: .8; }
+.paso .detalle b { color: inherit; }
+.noches td:last-child { white-space: nowrap; }
