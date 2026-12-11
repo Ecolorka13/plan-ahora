@@ -7,7 +7,7 @@
   'use strict';
 
   const OBS = { lat: 37.90125, lon: -6.79731, altM: 600 };
-  const VENDOR = ['vendor/satellite/satellite.min.js?v=1', 'vendor/astronomy/astronomy.browser.min.js?v=1'];
+  const VENDOR = ['vendor/satellite/satellite.min.js?v=2', 'vendor/astronomy/astronomy.browser.min.js?v=1'];
   const CELESTRAK = 'https://celestrak.org/NORAD/elements/gp.php?FORMAT=json&GROUP=';
   const FUENTE_ORBITAS = 'https://celestrak.org/NORAD/elements/';
   const CACHE_HORAS = 6;          // CelesTrak pide no descargar lo mismo más de una vez cada pocas horas
@@ -92,6 +92,56 @@
     }
   }
 
+  // Starlink ya en funcionamiento: se baja la lista entera (TLE, ~1,5 MB) como mucho cada 3 días
+  // y se guarda solo una muestra de ~300 para contar cuántos pasan esta noche.
+  const MUESTRA = 300;
+  async function flotaStarlink() {
+    const g = leer('flota');
+    if (g && Date.now() - g.t < 3 * 864e5) return g;
+    try {
+      const txt = await fetch('https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=tle').then((r) => r.ok ? r.text() : Promise.reject(r.status));
+      const l = txt.split(/\r?\n/).map((x) => x.trim());
+      const tles = [];
+      for (let i = 0; i < l.length - 1; i++) if (l[i].startsWith('1 ') && l[i + 1] && l[i + 1].startsWith('2 ')) { tles.push([l[i], l[i + 1]]); i++; }
+      if (tles.length < 100) throw new Error('lista corta');
+      const k = Math.max(1, tles.length / MUESTRA), muestra = [];
+      for (let i = 0; i * k < tles.length && muestra.length < MUESTRA; i++) muestra.push(tles[Math.floor(i * k)]);
+      const nueva = { t: Date.now(), total: tles.length, tles: muestra };
+      escribir('flota', nueva);
+      return nueva;
+    } catch (e) {
+      return g || null;
+    }
+  }
+
+  async function contarFlota() {
+    const f = await flotaStarlink();
+    if (!f) return null;
+    const pa = P(), dia = diaNoche();
+    const desde = Math.max(Date.now(), Date.parse(dia + 'T17:00:00')), hasta = Date.parse(pa.masDias(dia, 1) + 'T08:00:00');
+    if (hasta <= desde) return null;
+    const objetos = f.tles.map((t) => ({ tle: t, info: { tipo: 'flota', std: 6 } }));
+    // Solo geometría (iluminado, cielo oscuro y a más de 30°): el brillo real de cada Starlink no se puede predecir bien
+    const pasos = await calcularPasos(objetos, { paso: 60, desde, hasta, minEl: 30 });
+    const escala = f.total / f.tles.length;
+    const porHora = {};
+    pasos.forEach((p) => { const h = p.tMax.getHours(); porHora[h] = (porHora[h] || 0) + escala; });
+    // Franja con más pasos al anochecer y al amanecer: la hora punta y sus vecinas con al menos la mitad
+    const franja = (lista) => {
+      const hs = lista.filter((h) => porHora[h]).sort((a, b) => porHora[b] - porHora[a]);
+      if (!hs.length) return null;
+      const umbral = porHora[hs[0]] / 2;
+      let a = hs[0], b = hs[0];
+      while (porHora[(a + 23) % 24] >= umbral && lista.includes((a + 23) % 24)) a = (a + 23) % 24;
+      while (porHora[(b + 1) % 24] >= umbral && lista.includes((b + 1) % 24)) b = (b + 1) % 24;
+      return [a, (b + 1) % 24];
+    };
+    const franjas = [franja([16, 17, 18, 19, 20, 21, 22, 23]), franja([0, 1, 2, 3, 4, 5, 6, 7, 8])].filter(Boolean);
+    const total = pasos.length * escala;
+    const redondeo = total < 10 ? 1 : total < 200 ? 10 : 100;
+    return { total: Math.round(total / redondeo) * redondeo, enOrbita: f.total, franjas, dia };
+  }
+
   // Lanzamientos de Starlink recientes: los satélites recién lanzados van bajos y en fila («tren»)
   function gruposStarlink(lista) {
     const g = {};
@@ -106,12 +156,14 @@
   }
 
   // ---------- pasos visibles: satélite iluminado por el sol, cielo oscuro en la casa y más de 10° sobre el horizonte ----------
-  async function calcularPasos(objetos) {
+  async function calcularPasos(objetos, opciones) {
+    opciones = opciones || {};
     const S = window.satellite;
     const gd = { latitude: OBS.lat * RAD, longitude: OBS.lon * RAD, height: OBS.altM / 1000 };
     const obsEcf = S.geodeticToEcf(gd);
-    const PASO = 30; // segundos
-    const ini = Date.now() - 10 * 60e3, n = Math.ceil(DIAS_PASOS * 86400 / PASO);
+    const PASO = opciones.paso || 30; // segundos
+    const ini = opciones.desde || Date.now() - 10 * 60e3;
+    const n = Math.ceil(((opciones.hasta || Date.now() + DIAS_PASOS * 864e5) - ini) / 1000 / PASO);
     // El sol, una vez para todos los satélites
     const pasos = [];
     for (let i = 0; i < n; i++) {
@@ -125,10 +177,11 @@
     const resultado = [];
     for (const o of objetos) {
       let rec;
-      try { rec = S.json2satrec(o.omm); } catch (e) { continue; }
+      try { rec = o.tle ? S.twoline2satrec(o.tle[0], o.tle[1]) : S.json2satrec(o.omm); } catch (e) { continue; }
       let seg = null;
+      const minEl = opciones.minEl || 15;
       const cerrar = () => {
-        if (seg && seg.maxEl >= 15 && seg.fin - seg.ini >= 50e3) resultado.push(Object.assign({}, o.info, seg, { norad: o.omm.NORAD_CAT_ID }));
+        if (seg && seg.maxEl >= minEl && seg.fin - seg.ini >= 50e3) resultado.push(Object.assign({}, o.info, seg));
         seg = null;
       };
       for (const p of pasos) {
@@ -340,6 +393,9 @@
       est.listo = true;
     } catch (e) { est.error = e.message || 'No he podido calcular los satélites.'; }
     avisar();
+    // La flota de Starlink, aparte y sin prisa (solo cuenta cuántos pasan)
+    try { est.flota = await contarFlota(); } catch (e) { est.flota = null; }
+    if (est.flota) avisar();
   }
   function avisar() {
     const pa = P(); if (!pa) return;
@@ -440,6 +496,13 @@
       html += `<p class="nota">Solo pasos de noche, con el satélite iluminado por el sol y por encima de 15°. Los horarios son fiables para ${DIAS_PASOS} días y pueden moverse un minuto; ve 5 minutos antes.</p>`;
       if (tren) html += `<div class="aviso ok">🚂 <b>¡Hay tren de Starlink!</b><div class="meta">Lanzamiento de hace ${Math.max(1, Math.round(tren.edad))} días: ${tren.n} satélites en fila. Se ve como una fila de luces que cruza el cielo y solo dura unos días, hasta que se separan.</div></div>`;
       else html += `<p class="nota">🚂 Ahora no hay «tren» de Starlink a la vista: solo se forma 1 o 2 semanas después de cada lanzamiento. La app lo detecta sola y te lo pondrá aquí.${proximos.some((p) => p.tipo === 'starlink') ? ' Abajo salen los Starlink de lanzamientos recientes que aún van bajos: son más débiles.' : ''}</p>`;
+      const f = est.flota;
+      if (f && f.dia === dia && f.total > 0) {
+        const h = (x) => String(x).padStart(2, '0') + ':00';
+        const fr = f.franjas.map((x) => `de ${h(x[0])} a ${h(x[1])}`).join(' y ');
+        html += `<div class="aviso">🛰️ <b>Esta noche pasan por encima unos ${f.total.toLocaleString('es-ES')} Starlink en funcionamiento</b>` +
+          `<div class="meta">${fr ? `Sobre todo ${fr}, cuando ya es de noche aquí pero a ellos aún les da el sol. ` : ''}Casi todos son muy débiles: con cielo muy oscuro, lejos de farolas y tras 15 minutos a oscuras, se distinguen algunos como estrellas tenues que avanzan en línea recta, sin parpadear. Cuenta aproximada, hecha con una muestra de los ${f.enOrbita.toLocaleString('es-ES')} que hay en órbita.</div></div>`;
+      }
       if (!proximos.length) html += '<p class="vacio">No hay pasos visibles en los próximos días.</p>';
       let diaAnt = '';
       proximos.forEach((p) => {
