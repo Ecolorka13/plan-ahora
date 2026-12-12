@@ -7384,15 +7384,6 @@
   },
   "t": "2026-12-09"
  },
- "ev-aefc089cb5d6": {
-  "k": "|||||https://www.andalucia.org/event/mercado-del-queso-artesano-de-aracena/6825102/||",
-  "f": {
-   "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2FB62B509F186AFF61908D4FE4508B0F88AEEE9A69.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-   "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/B62B509F186AFF61908D4FE4508B0F88AEEE9A69.jpg",
-   "credito": "web del evento"
-  },
-  "t": "2026-12-09"
- },
  "ev-92d388426063": {
   "k": "|||||https://www.andalucia.org/event/recreaci%c3%b3n-de-la-salida-de-los-reyes-magos/8534102/||",
   "f": {
@@ -7559,22 +7550,40 @@
   },
   "t": "2026-12-10"
  },
- "ev-7870a25277d1": {
-  "k": "|||||https://www.nerva.es/es/ayuntamiento/evento-detalle/1700h.-Mercadillo-navideno-y-encendido-del-alumbrado/||",
+ "ev-f95ea486af83": {
+  "k": "|||||https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/EL-ESPEJO-NEGRO-El-fantastico-viaje-de-Jonas-el-espermatozoide./||",
   "f": {
-   "mini": "https://wsrv.nl/?url=www.nerva.es%2Fexport%2Fsites%2Fnerva%2FPHOTO-2026-12-07-11-00-36.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-   "grande": "http://www.nerva.es/export/sites/nerva/PHOTO-2026-12-07-11-00-36.jpg",
+   "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FCartel-Jonas.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Cartel-Jonas.jpg",
    "credito": "web del evento"
   },
-  "t": "2026-12-10"
+  "t": "2026-12-12"
  },
- "ev-9d08dd8c33f3": {
-  "k": "|||||https://huelvabuenasnoticias.com/2026/12/09/minas-de-riotinto-celebra-la-navidad-con-argentina/||",
+ "ev-7bdc823a8dd9": {
+  "k": "|||||https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/CINE-SCROOGE-00001/||",
   "f": {
-   "mini": "https://wsrv.nl/?url=huelvabuenasnoticias.com%2Fwp-content%2Fuploads%2F2026%2F12%2FArgentina.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-   "grande": "https://huelvabuenasnoticias.com/wp-content/uploads/2026/12/Argentina.jpg",
+   "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FScrooge.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Scrooge.jpg",
    "credito": "web del evento"
   },
-  "t": "2026-12-10"
+  "t": "2026-12-12"
+ },
+ "ev-5caa141b2d87": {
+  "k": "|||||https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/EXPOSICION-DE-MANUEL-RODRIGUEZ-ESPIRI-Una-mirada-de-50-anos-00001/||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FExp.-Manuel-Rodriguez.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Exp.-Manuel-Rodriguez.jpg",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-12"
+ },
+ "an-0b3dd12cbac5": {
+  "k": "|||||https://www.andalucia.org/event/mercado-del-queso-artesano-de-aracena/6825102/||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2FB62B509F186AFF61908D4FE4508B0F88AEEE9A69.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/B62B509F186AFF61908D4FE4508B0F88AEEE9A69.jpg",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-12"
  }
 }
