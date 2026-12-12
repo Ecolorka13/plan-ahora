@@ -1,6 +1,6 @@
 {
  "_ayuda": "Palabras clave del buscador. Se edita a mano. 'sinonimos': lo que alguien podría escribir para llegar a esta palabra (sin importar tildes). El robot de los jueves pone a cada ficha las que le tocan (reglas fijas + Gemini) en el campo 'etiquetas'.",
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-11",
  "grupos": ["Comer y beber", "Ver y visitar", "Naturaleza", "Fiestas y cultura", "Para quién y cuándo"],
  "palabras": [
   {"id": "comer", "nombre": "Comer fuera", "icono": "🍽️", "grupo": "Comer y beber", "sinonimos": ["comer", "comida", "restaurante", "restaurantes", "almorzar", "almuerzo", "cenar", "cena", "meson", "venta"]},
@@ -38,7 +38,7 @@
   {"id": "picnic", "nombre": "Picnic", "icono": "🧺", "grupo": "Naturaleza", "sinonimos": ["picnic", "merendero", "merenderos", "area recreativa", "comer en el campo"]},
   {"id": "naturaleza", "nombre": "Bosques y campo", "icono": "🌳", "grupo": "Naturaleza", "sinonimos": ["naturaleza", "bosque", "bosques", "dehesa", "dehesas", "campo", "parque natural", "arbol", "arboles", "otono", "colores de otono", "flores", "primavera"]},
   {"id": "fauna", "nombre": "Animales y aves", "icono": "🦅", "grupo": "Naturaleza", "sinonimos": ["animales", "fauna", "aves", "pajaros", "ornitologia", "grullas", "ciervos", "berrea", "granja", "zoo"]},
-  {"id": "estrellas", "nombre": "Estrellas y noche", "icono": "🌌", "grupo": "Naturaleza", "sinonimos": ["estrellas", "astronomia", "cielo", "noche", "via lactea", "lluvia de estrellas", "perseidas", "starlight", "dark sky"]},
+  {"id": "estrellas", "nombre": "Estrellas y noche", "icono": "🌌", "grupo": "Naturaleza", "sinonimos": ["estrellas", "astronomia", "cielo", "noche", "via lactea", "lluvia de estrellas", "perseidas", "starlight", "dark sky", "satelite", "satelites", "starlink", "estacion espacial", "planeta", "planetas", "eclipse", "eclipses", "luna", "observacion astronomica", "telescopio", "observatorio", "nocturno", "nocturna"]},
   {"id": "atardecer", "nombre": "Atardecer", "icono": "🌅", "grupo": "Naturaleza", "sinonimos": ["atardecer", "atardeceres", "puesta de sol", "amanecer", "ocaso"]},
   {"id": "fotografia", "nombre": "Fotografía", "icono": "📷", "grupo": "Naturaleza", "sinonimos": ["foto", "fotos", "fotografia", "fotografias", "fotogenico", "niebla", "nieblas"]},
 

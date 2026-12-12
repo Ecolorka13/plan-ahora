@@ -20,6 +20,7 @@
     hoy: { icono: '🎉', titulo: 'Hoy y finde', color: '#d23a5a' },
     siempre: { icono: '🗺️', titulo: 'Explorar todo', color: '#2f6b3a' },
     foto: { icono: '📷', titulo: 'Modo fotógrafo', color: '#e0a100' },
+    noche: { icono: '🌙', titulo: 'Noche', color: '#2b3a67' },
     temporada: { icono: '🍂', titulo: 'Temporada', color: '#b5542d' },
     perro: { icono: '🐾', titulo: 'Con perro', color: '#a0522d' },
     agua: { icono: '💧', titulo: 'Agua y baño', color: '#1c8fc4' },
@@ -622,6 +623,7 @@
     const dia = ahora.toLocaleDateString('es-ES', { weekday: 'long' });
     const tiempoTxt = s.temp != null ? ` · ${WMO(estado.tiempo.current.weather_code)[0]} ${Math.round(s.temp)}°` : '';
     let html = `<p class="nota">Ahora: ${esc(dia)}, ${hora(ahora)}${tiempoTxt}${s.atardecer ? ` · el sol se pone a las ${hora(s.atardecer)}` : ''}</p>`;
+    if (window.PANoche) html += window.PANoche.avisoAhora();
     if (!estado.listo) html += '<p class="vacio">Cargando planes…</p>';
     else if (!elegidos.length) html += '<p class="vacio">No encuentro nada ahora mismo. Prueba con 50 km o mira Explorar todo.</p>';
     elegidos.forEach(({ p, porque }, i) => {
@@ -658,6 +660,8 @@
       html += estado.especiales.map((ev) => tarjetaEvento(ev, COLORES.especial)).join('');
       estado.especiales.forEach((ev) => puntos.push({ p: ev, color: COLORES.especial, sub: '✨ Merece el viaje' }));
     }
+    // Esta noche en el cielo (sección Noche)
+    if (window.PANoche) html += window.PANoche.resumenHoy();
     // De temporada este mes (para que nunca esté vacío)
     const tem = temporadaDelMes(mesActual()).filter((t) => t.tipo !== 'Perro').slice(0, 3);
     if (tem.length) html += '<h2 class="seccion">🍂 De temporada</h2>' + tem.map(tarjetaTemporada).join('') + '<a class="mas" href="#temporada" style="text-align:center;text-decoration:none">Ver todo el calendario de temporada</a>';
@@ -777,7 +781,8 @@
     const noches = nochesEstrellas();
     html += '<h2 class="seccion">🌌 Noches para estrellas</h2><p class="nota">Cielo oscuro = sin sol, sin luna (o casi) y con pocas nubes entre las 21:00 y las 5:00.</p><table class="noches">' +
       noches.map((x) => `<tr><td>${esc(diaSemanaCorto(x.dia))}</td><td>${x.valor[0]} ${esc(x.valor[1])}${x.sinDato ? ' (sin previsión de nubes)' : ''}${x.vl ? `<br><small>🌌 Vía Láctea ${x.vl}</small>` : ''}</td><td>${x.luna[0]} ${x.pct}%</td></tr>`).join('') +
-      '</table>';
+      '</table>' +
+      '<a class="mas" href="#noche" style="text-align:center;text-decoration:none">🌙 Satélites, planetas y lluvias de estrellas en la sección Noche</a>';
 
     // Miradores por orientación
     const mir = cerca((p) => p.tipo === 'Mirador');
@@ -1100,6 +1105,7 @@
     }
     const clave = palabraClaveDe(palabras);
     if (!estado.vets) cargarVets();
+    const deNoche = palabras.some((w) => /^(noche|nocturn|estrell|satelit|starlink|iss|espacial|planeta|luna|eclipse|cielo|astronom|perseid|geminid|cuadrantid|lactea|meteor|fugaz|telescop|observator|venus|jupiter|saturno|marte)/.test(w));
     const mejor = {};
     const encontrar = (lista, tipo, grupo) => {
       const r = lista.map((x) => ({ x, s: puntuar(x, palabras, tipo, clave) })).filter((y) => y.s > 0)
@@ -1113,7 +1119,8 @@
     const vets = encontrar(estado.vets || [], 'vet', 'vets');
     const total = eventos.length + sitios.length + temporada.length + vets.length;
     const nombreClave = clave ? clave.grupos.map((g) => g.ids.map((id) => PALABRA[id].icono + ' ' + PALABRA[id].nombre).join(' o ')).join(' + ') : '';
-    let html = `<p class="nota">${total ? `${total} ${total === 1 ? 'resultado' : 'resultados'} para «${esc(q.trim())}»${nombreClave ? ` · ${clave.grupos.length > 1 ? 'palabras clave' : 'palabra clave'} ${esc(nombreClave)}` : ''}` : `Nada para «${esc(q.trim())}». Prueba con otra palabra o con el nombre del pueblo.`}</p>`;
+    let html = (deNoche ? '<a class="ir-seccion" href="#noche">🌙 <span><b>Sección Noche</b><small>Satélites, planetas, luna, lluvias de estrellas y dónde mirar el cielo</small></span><span class="flecha">›</span></a>' : '') +
+      `<p class="nota">${total ? `${total} ${total === 1 ? 'resultado' : 'resultados'} para «${esc(q.trim())}»${nombreClave ? ` · ${clave.grupos.length > 1 ? 'palabras clave' : 'palabra clave'} ${esc(nombreClave)}` : ''}` : `Nada para «${esc(q.trim())}». Prueba con otra palabra o con el nombre del pueblo.`}</p>`;
     const bloques = {};
     if (eventos.length) {
       bloques.eventos = `<div class="dia">🎉 Eventos (${eventos.length})</div>` + eventos.map((ev) => tarjetaEvento(ev, ev.por_que ? COLORES.especial : COLORES.evento)).join('');
@@ -1161,6 +1168,7 @@
         const il = iluminacionLuna(new Date());
         return `Hora dorada ${hora(s.luz.doradaTar[0])} · ${nombreFase(il.fase, il.fraccion)[0]} luna ${Math.round(il.fraccion * 100)}%`;
       }
+      case 'noche': return window.PANoche ? window.PANoche.pista() : 'Satélites, planetas, luna y estrellas';
       case 'temporada': {
         const t = temporadaDelMes(mes).filter((x) => x.meses.length < 12 && x.tipo !== 'Perro').slice(0, 3);
         return t.length ? t.map((x) => x.icono + ' ' + x.titulo.split(/[:(]/)[0].trim()).join(' · ') : 'Lo que pasa cada año';
@@ -1203,6 +1211,7 @@
   // =====================================================================
   const PINTORES = {
     ahora: pintarAhora, hoy: pintarHoy, siempre: pintarSiempre, foto: pintarFoto, temporada: pintarTemporada,
+    noche: () => window.PANoche ? window.PANoche.pintar() : [],
     perro: pintarPerro, agua: pintarAgua, comida: pintarComida, escapadas: pintarEscapadas, buscar: pintarBuscar
   };
 
@@ -1251,6 +1260,7 @@
       : v === 'temporada' ? 'Calendario tradicional y Andalucía Turismo.'
       : v === 'buscar' ? 'Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, agendas oficiales y lo que añades tú.'
       : v === 'foto' ? 'Sol y luna calculados en tu móvil. Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.'
+      : v === 'noche' ? 'Cielo calculado en tu móvil al abrir la app (órbitas de <a href="https://celestrak.org/" target="_blank" rel="noopener">CelesTrak</a>, satellite.js y Astronomy Engine). Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.'
       : 'Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.';
     $('#lista').insertAdjacentHTML('beforeend', '<footer class="pie">' + (act ? `Datos revisados el ${fechaCorta(act)} · se actualizan cada jueves. ` : '') + src +
       ' Tiempo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.</footer>');
@@ -1362,12 +1372,20 @@
   });
 
   // Lo que necesita hechos.js
-  window.PA = { CASA, buscarPlan, irA, repintar: () => pintar(false), mapa: () => mapa, capa: () => capa };
+  window.PA = {
+    CASA, buscarPlan, irA, repintar: () => pintar(false), mapa: () => mapa, capa: () => capa,
+    // lo que necesita noche.js
+    vista: () => estado.vista, lista: () => $('#lista'), esc, hora, fechaCorta, nombreDia, diaSemanaCorto, hoyISO, hoyISOde: isoLocal, masDias, mesActual,
+    datoHora, nochesEstrellas, iluminacionLuna, nombreFase, cruces, alturaLuna, alturaSol, enlace, buscarGoogle, buscarMaps,
+    bloque, cerca, temporadaDelMes, tarjetaTemporada, eventosHoy, tarjetaEvento, abiertoAhora, COLORES
+  };
 
   irA(location.hash.slice(1) || 'inicio', true);
   if (window.PAHechos) window.PAHechos.iniciar();
   cargarDatos();
   cargarTiempo();
+  // El cielo de la noche se calcula un poco después, para no frenar la apertura
+  setTimeout(() => { if (window.PANoche) window.PANoche.iniciar(); }, 1500);
 
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 })();
