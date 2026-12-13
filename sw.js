@@ -1,6 +1,6 @@
 // Service worker mínimo: guarda la página para que abra rápido y sin conexión.
-const CACHE = 'plan-ahora-v15';
-const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'hechos.js?v=1', 'noche.js?v=2', 'app.js?v=13', 'estilos.css?v=13', 'vendor/satellite/satellite.min.js?v=2', 'vendor/astronomy/astronomy.browser.min.js?v=1', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'img/portada-800.webp', 'img/portada-1600.webp'];
+const CACHE = 'plan-ahora-v16';
+const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'hechos.js?v=1', 'brujula.js?v=1', 'noche.js?v=3', 'app.js?v=14', 'estilos.css?v=14', 'vendor/satellite/satellite.min.js?v=2', 'vendor/astronomy/astronomy.browser.min.js?v=1', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'img/portada-800.webp', 'img/portada-1600.webp'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)));

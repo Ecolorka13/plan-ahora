@@ -20,17 +20,17 @@
     48274: { nombre: 'Estación espacial china', corto: 'Tiangong', icono: '🛰️', std: -0.8 }
   };
 
-  // Lluvias de estrellas principales (fecha del máximo, mes-día) · Organización Internacional de Meteoros
+  // Lluvias de estrellas principales (fecha del máximo, mes-día; radiante en AR/Dec, grados) · Organización Internacional de Meteoros
   const LLUVIAS = [
-    { id: 'cuadrantidas', nombre: 'Cuadrántidas', pico: '01-04', thz: 80, hora: 'de madrugada, mirando al noreste' },
-    { id: 'liridas', nombre: 'Líridas', pico: '04-22', thz: 18, hora: 'de madrugada, mirando al este' },
-    { id: 'eta-acuaridas', nombre: 'Eta Acuáridas', pico: '05-06', thz: 40, hora: 'antes del amanecer, mirando al este' },
-    { id: 'delta-acuaridas', nombre: 'Delta Acuáridas', pico: '07-30', thz: 20, hora: 'de madrugada, mirando al sur' },
-    { id: 'perseidas', nombre: 'Perseidas', pico: '08-12', thz: 100, hora: 'de medianoche al amanecer, mirando al noreste' },
-    { id: 'orionidas', nombre: 'Oriónidas', pico: '10-21', thz: 20, hora: 'de madrugada, mirando al este' },
-    { id: 'leonidas', nombre: 'Leónidas', pico: '11-17', thz: 15, hora: 'de madrugada, mirando al este' },
-    { id: 'geminidas', nombre: 'Gemínidas', pico: '12-14', thz: 120, hora: 'toda la noche, mejor a partir de las 23:00' },
-    { id: 'ursidas', nombre: 'Úrsidas', pico: '12-22', thz: 10, hora: 'de madrugada, mirando al norte' }
+    { id: 'cuadrantidas', ra: 230, dec: 49, nombre: 'Cuadrántidas', pico: '01-04', thz: 80, hora: 'de madrugada, mirando al noreste' },
+    { id: 'liridas', ra: 272, dec: 33, nombre: 'Líridas', pico: '04-22', thz: 18, hora: 'de madrugada, mirando al este' },
+    { id: 'eta-acuaridas', ra: 338, dec: -1, nombre: 'Eta Acuáridas', pico: '05-06', thz: 40, hora: 'antes del amanecer, mirando al este' },
+    { id: 'delta-acuaridas', ra: 340, dec: -16, nombre: 'Delta Acuáridas', pico: '07-30', thz: 20, hora: 'de madrugada, mirando al sur' },
+    { id: 'perseidas', ra: 48, dec: 58, nombre: 'Perseidas', pico: '08-12', thz: 100, hora: 'de medianoche al amanecer, mirando al noreste' },
+    { id: 'orionidas', ra: 95, dec: 16, nombre: 'Oriónidas', pico: '10-21', thz: 20, hora: 'de madrugada, mirando al este' },
+    { id: 'leonidas', ra: 152, dec: 22, nombre: 'Leónidas', pico: '11-17', thz: 15, hora: 'de madrugada, mirando al este' },
+    { id: 'geminidas', ra: 112, dec: 33, nombre: 'Gemínidas', pico: '12-14', thz: 120, hora: 'toda la noche, mejor a partir de las 23:00' },
+    { id: 'ursidas', ra: 217, dec: 76, nombre: 'Úrsidas', pico: '12-22', thz: 10, hora: 'de madrugada, mirando al norte' }
   ];
   const PLANETAS = [
     ['Mercury', 'Mercurio', '☿️'], ['Venus', 'Venus', '✨'], ['Mars', 'Marte', '🔴'], ['Jupiter', 'Júpiter', '🪐'], ['Saturn', 'Saturno', '🪐']
@@ -181,7 +181,7 @@
       let seg = null;
       const minEl = opciones.minEl || 15;
       const cerrar = () => {
-        if (seg && seg.maxEl >= minEl && seg.fin - seg.ini >= 50e3) resultado.push(Object.assign({}, o.info, seg));
+        if (seg && seg.maxEl >= minEl && seg.fin - seg.ini >= 50e3) resultado.push(Object.assign({}, o.info, seg, { src: o }));
         seg = null;
       };
       for (const p of pasos) {
@@ -201,8 +201,8 @@
         const F = Math.max(1e-3, (Math.sin(fase) + (Math.PI - fase) * Math.cos(fase)));
         const mag = o.info.std + 5 * Math.log10(la.rangeSat / 1000) - 2.5 * Math.log10(F);
         const az = la.azimuth / RAD;
-        if (!seg) seg = { ini: p.fecha, azIni: az, maxEl: el, tMax: p.fecha, azMax: az, mag };
-        seg.fin = p.fecha; seg.azFin = az;
+        if (!seg) seg = { ini: p.fecha, azIni: az, elIni: el, maxEl: el, tMax: p.fecha, azMax: az, mag };
+        seg.fin = p.fecha; seg.azFin = az; seg.elFin = el;
         if (el > seg.maxEl) { seg.maxEl = el; seg.tMax = p.fecha; seg.azMax = az; }
         if (mag < seg.mag) seg.mag = mag;
       }
@@ -219,8 +219,8 @@
     lista.forEach((p) => {
       const ult = out[out.length - 1];
       if (ult && p.ini - ult.fin <= 5 * 60e3) {
-        if (p.fin >= ult.fin) { ult.fin = p.fin; ult.azFin = p.azFin; }
-        if (p.maxEl > ult.maxEl) { ult.maxEl = p.maxEl; ult.tMax = p.tMax; ult.azMax = p.azMax; }
+        if (p.fin >= ult.fin) { ult.fin = p.fin; ult.azFin = p.azFin; ult.elFin = p.elFin; }
+        if (p.maxEl > ult.maxEl) { ult.maxEl = p.maxEl; ult.tMax = p.tMax; ult.azMax = p.azMax; ult.src = p.src; }
         ult.mag = Math.min(ult.mag, p.mag); ult.n++;
       } else out.push(Object.assign({}, p, { n: 1 }));
     });
@@ -277,7 +277,11 @@
           : `Luna al ${Math.round(il * 100)}%: molesta bastante, solo se verán las más brillantes.`;
       out.push({ tipo: 'lluvia', id: l.id, fecha: pico, icono: '🌠', titulo: `Lluvia de estrellas: ${l.nombre}`,
         texto: `Máximo la noche del ${diaLargo(new Date(pico.getTime() - 864e5))} al ${diaLargo(pico)}, ${l.hora}. Hasta unas ${l.thz} estrellas fugaces por hora con cielo perfecto (en la práctica, bastantes menos).`,
-        extra: lunaTxt, bueno: il < 0.4 || !alta });
+        extra: lunaTxt, bueno: il < 0.4 || !alta,
+        brj: { objetivos: [
+          { nombre: 'Radiante ahora', icono: '🌠', vivo: (f) => B().fijo(l.ra, l.dec)(f), principal: true },
+          { nombre: 'En el máximo', icono: '⭐', vivo: () => B().fijo(l.ra, l.dec)(pico), hora: `Madrugada del ${diaLargo(pico)}, a las ${P().hora(pico)}.` }
+        ], nota: 'Las estrellas fugaces parecen salir de este punto (el radiante), pero cruzan todo el cielo: mira a unos 40° de él, hacia la zona más oscura. Cuanto más alto está el radiante, más se ven.' } });
     }));
     return out;
   }
@@ -292,7 +296,9 @@
           out.push({ tipo: 'eclipse', fecha: e.peak.date, icono: '🌘',
             titulo: e.kind === 'total' ? 'Eclipse total de Luna' : 'Eclipse parcial de Luna',
             texto: `Máximo a las ${P().hora(e.peak.date)}${e.kind === 'total' ? `; la Luna se pone rojiza durante unos ${Math.round(e.sd_total * 2)} minutos` : ''}. Se ve sin protección, a simple vista.`,
-            bueno: true });
+            bueno: true, brj: { objetivos: [
+              Object.assign({ nombre: 'En el máximo', icono: '🌘', principal: true, hora: `Máximo a las ${P().hora(e.peak.date)}.` }, vivoCuerpo('Moon')(e.peak.date)),
+              { nombre: 'La Luna ahora', icono: '🌙', vivo: vivoCuerpo('Moon') }] } });
         }
         e = A().NextLunarEclipse(e.peak);
       }
@@ -305,7 +311,9 @@
           out.push({ tipo: 'eclipse', fecha: s.peak.time.date, icono: '🌒',
             titulo: s.kind === 'total' ? 'Eclipse total de Sol' : s.kind === 'annular' ? 'Eclipse anular de Sol' : 'Eclipse parcial de Sol',
             texto: `Desde la casa, el Sol se tapa un ${pct}% a las ${P().hora(s.peak.time.date)}. ⚠️ Mirarlo solo con gafas de eclipse homologadas.`,
-            bueno: true });
+            bueno: true, brj: { objetivos: [
+              Object.assign({ nombre: 'En el máximo', icono: '🌒', principal: true, hora: `Máximo a las ${P().hora(s.peak.time.date)}.` }, vivoCuerpo('Sun')(s.peak.time.date)),
+              { nombre: 'El Sol ahora', icono: '☀️', vivo: vivoCuerpo('Sun') }], nota: '⚠️ No mires nunca al Sol sin gafas de eclipse homologadas: usa la brújula para orientarte y el trípode, no los ojos.' } });
         }
         s = A().NextLocalSolarEclipse(s.peak.time, obs);
       }
@@ -349,10 +357,51 @@
         out.push({ tipo: 'conjuncion', fecha: mejor.f, icono: a === 'Moon' ? '🌙' : '✨',
           titulo: `${NOMBRE_ASTRO[a][0].toUpperCase() + NOMBRE_ASTRO[a].slice(1)} y ${NOMBRE_ASTRO[b]}, juntos`,
           texto: `${diaLargo(mejor.f)} hacia las ${P().hora(mejor.f)}, mirando al ${rumbo(mejor.az)}: separados ${mejor.sep < 1 ? 'menos de 1°' : 'unos ' + Math.round(mejor.sep) + '°'} (un dedo con el brazo estirado mide 1°). Se ve a simple vista.`,
-          bueno: true });
+          bueno: true, brj: { objetivos: [
+            { nombre: 'Hacia las ' + P().hora(mejor.f), icono: a === 'Moon' ? '🌙' : '✨', az: mejor.az, alt: mejor.alt, principal: true, hora: `${diaLargo(mejor.f)} hacia las ${P().hora(mejor.f)}.` },
+            { nombre: NOMBRE_ASTRO[a][0].toUpperCase() + NOMBRE_ASTRO[a].slice(1) + ' ahora', icono: a === 'Moon' ? '🌙' : '⭐', vivo: vivoCuerpo(a) }] } });
       }
     }
     return out;
+  }
+
+  // ---------- brújula (brujula.js) ----------
+  const B = () => window.PABrujula;
+  const vivoCuerpo = (id) => (f) => { const h = horizonte(id, f, observador()); return { az: h.az, alt: h.alt }; };
+  function vivoSatelite(p) {
+    const S = window.satellite; if (!S || !p.src) return null;
+    let rec; try { rec = p.src.tle ? S.twoline2satrec(p.src.tle[0], p.src.tle[1]) : S.json2satrec(p.src.omm); } catch (e) { return null; }
+    const gd = { latitude: OBS.lat * RAD, longitude: OBS.lon * RAD, height: OBS.altM / 1000 };
+    return (f) => {
+      const pv = S.propagate(rec, f);
+      if (!pv || !pv.position || typeof pv.position !== 'object') return null;
+      const la = S.ecfToLookAngles(gd, S.eciToEcf(pv.position, S.gstime(f)));
+      return { az: la.azimuth / RAD, alt: la.elevation / RAD };
+    };
+  }
+  function botonPaso(p) {
+    if (!B()) return '';
+    const pa = P(), ahora = new Date(), obj = [];
+    const vivo = p.ini - ahora < 15 * 60e3 && p.fin > ahora ? vivoSatelite(p) : null;
+    const enCurso = vivo && p.ini <= ahora;
+    if (vivo) obj.push({ nombre: enCurso ? 'Ahora' : 'En directo', icono: '🛰️', vivo, principal: enCurso });
+    obj.push({ nombre: 'Aparece ' + pa.hora(p.ini), icono: '↗️', az: p.azIni, alt: p.elIni != null ? p.elIni : 10, principal: !enCurso, hora: `Sale a las ${pa.hora(p.ini)}.` });
+    obj.push({ nombre: 'Más alto ' + pa.hora(p.tMax), icono: '⬆️', az: p.azMax, alt: p.maxEl, hora: `A las ${pa.hora(p.tMax)}.` });
+    obj.push({ nombre: 'Se va ' + pa.hora(p.fin), icono: '↘️', az: p.azFin, alt: p.elFin != null ? p.elFin : 10, hora: `Desaparece a las ${pa.hora(p.fin)}.` });
+    return B().boton({
+      titulo: '🛰️ ' + p.nombre, sub: `${pa.nombreDia(pa.hoyISOde(p.ini))}, de ${pa.hora(p.ini)} a ${pa.hora(p.fin)}`, objetivos: obj, cada: vivo ? 1000 : 2000,
+      nota: 'Colócate un minuto antes mirando a «Aparece»: saldrá por ahí, cerca del horizonte, y cruzará el cielo hacia «Se va». Es un punto de luz que avanza sin parpadear.'
+    }, '🧭 Dónde mirar');
+  }
+  function botonPlaneta(x) {
+    if (!B()) return '';
+    const pa = P(), vivo = vivoCuerpo(x.id), ahora = new Date();
+    const alto = ahora >= x.desde && ahora <= new Date(x.hasta.getTime() + 15 * 60e3) && vivo(ahora).alt > 5;
+    return B().boton({
+      titulo: `${x.icono} ${x.nombre}`, sub: `Se ve de ${pa.hora(x.desde)} a ${pa.hora(new Date(x.hasta.getTime() + 15 * 60e3))}`,
+      objetivos: [{ nombre: 'Ahora', icono: x.icono, vivo, principal: alto }, { nombre: 'Mejor, ' + pa.hora(x.mejor.f), icono: '⭐', az: x.mejor.az, alt: x.mejor.alt, principal: !alto, hora: `Mejor hacia las ${pa.hora(x.mejor.f)}.` }],
+      nota: 'Los planetas brillan fijos, sin parpadear como las estrellas.'
+    }, '🧭 Dónde');
   }
 
   const diaLargo = (f) => f.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -447,6 +496,7 @@
       <div class="meta">${esc(pa.nombreDia(pa.hoyISOde(p.ini)))} · de ${pa.hora(p.ini)} a ${pa.hora(p.fin)} (${dur} min)${nubesA(p.tMax)}</div>
       <div class="detalle">${p.tipo === 'starlink' ? esc(quien) + '.<br>' : ''}↗️ Aparece por el <b>${rumbo(p.azIni)}</b>, pasa ${textoAltura(p.maxEl)} (${Math.round(p.maxEl)}°) por el ${rumbo(p.azMax)} a las ${pa.hora(p.tMax)} y se va por el <b>${rumbo(p.azFin)}</b>.<br>
       💡 ${textoBrillo(p.mag)} (magnitud ${fmtMag(p.mag)}). Es un punto de luz que avanza sin parpadear.</div>
+      ${botonPaso(p)}
       <div class="fuente">Órbitas: ${pa.enlace(FUENTE_ORBITAS, 'CelesTrak')} del ${pa.fechaCorta(est.epoca)} · calculado en tu móvil ${pa.hora(est.calculado)}</div>
     </article>`;
   }
@@ -456,6 +506,7 @@
     return `<article class="plan" style="--c:${COLOR}">
       <div class="fila"><h3>${x.icono} ${esc(x.titulo)}</h3><span class="km">${esc(cuando(x.fecha))}</span></div>
       <div class="detalle">${esc(x.texto)}${x.extra ? '<br>' + esc(x.extra) : ''}</div>
+      ${x.brj && B() ? B().boton(Object.assign({ titulo: `${x.icono} ${x.titulo}`, sub: cuando(x.fecha) }, x.brj), '🧭 Dónde mirar') : ''}
       <div class="fuente">Calculado en tu móvil con ${pa.enlace('https://github.com/cosinekitty/astronomy', 'Astronomy Engine')}${x.tipo === 'lluvia' ? ' · fechas de la ' + pa.enlace('https://www.imo.net/resources/calendar/', 'IMO') : ''} · ${pa.fechaCorta(pa.hoyISO())}</div>
     </article>`;
   }
@@ -479,9 +530,9 @@
     const noche = pa.nochesEstrellas().find((x) => x.dia === dia);
     const nubes = nubesNoche(dia);
     html += '<div class="datos-foto">' +
-      `<div class="dato"><small>${icoLuna} Luna</small><b>${esc(fase)} · ${Math.round(il.fraccion * 100)}%</b><span>sale ${horaLuna(luna.sube, lunaMan.sube)} · se pone ${horaLuna(luna.baja, lunaMan.baja)}</span></div>` +
+      `<div class="dato"><small>${icoLuna} Luna</small><b>${esc(fase)} · ${Math.round(il.fraccion * 100)}%</b><span>sale ${horaLuna(luna.sube, lunaMan.sube)} · se pone ${horaLuna(luna.baja, lunaMan.baja)}</span>${B() ? B().botonLuna() : ''}</div>` +
       `<div class="dato"><small>🌑 Noche cerrada</small><b>${pa.hora(astro.baja)} – ${pa.hora(astroMan.sube)}</b><span>sin rastro de luz del sol</span></div>` +
-      `<div class="dato"><small>🌌 Vía Láctea</small><b>${noche && noche.vl ? noche.vl : 'No se ve'}</b><span>${noche && noche.vl ? 'el centro, hacia el sur' : 'el centro sale de marzo a octubre'}</span></div>` +
+      `<div class="dato"><small>🌌 Vía Láctea</small><b>${noche && noche.vl ? noche.vl : 'No se ve'}</b><span>${noche && noche.vl ? 'el centro, hacia el sur' : 'el centro sale de marzo a octubre'}</span>${noche && noche.vl && B() ? B().botonViaLactea(noche.vl) : ''}</div>` +
       `<div class="dato"><small>☁️ Nubes de noche</small><b>${nubes == null ? '—' : nubes + '%'}</b><span>de 21:00 a 2:00 · Open-Meteo</span></div>` +
       '</div>';
 
@@ -517,7 +568,7 @@
       const pl = planetasNoche(dia);
       html += '<h2 class="seccion">🪐 Planetas esta noche</h2>';
       html += pl.length ? '<table class="noches">' + pl.map((x) =>
-        `<tr><td>${x.icono} ${esc(x.nombre)}</td><td>de ${pa.hora(x.desde)} a ${pa.hora(new Date(x.hasta.getTime() + 15 * 60e3))}<br><small>mejor hacia las ${pa.hora(x.mejor.f)}, ${textoAltura(x.mejor.alt)} al ${rumbo(x.mejor.az)}</small></td><td>${textoBrillo(x.mag).split(/[,:]/)[0]}</td></tr>`).join('') + '</table>' +
+        `<tr><td>${x.icono} ${esc(x.nombre)}</td><td>de ${pa.hora(x.desde)} a ${pa.hora(new Date(x.hasta.getTime() + 15 * 60e3))}<br><small>mejor hacia las ${pa.hora(x.mejor.f)}, ${textoAltura(x.mejor.alt)} al ${rumbo(x.mejor.az)}</small><br>${botonPlaneta(x)}</td><td>${textoBrillo(x.mag).split(/[,:]/)[0]}</td></tr>`).join('') + '</table>' +
         '<p class="nota">Los planetas no parpadean como las estrellas. Con prismáticos se ven las lunas de Júpiter.</p>'
         : '<p class="nota">Esta noche no hay planetas brillantes a buena altura.</p>';
 
