@@ -766,6 +766,12 @@
       `<div class="dato"><small>☀️ Sol</small><b>${hora(luz.amanecer)} · ${hora(luz.atardecer)}</b><span>sale · se pone</span></div>` +
       `<div class="dato"><small>${icoLuna} Luna</small><b>${esc(fase)} · ${Math.round(il.fraccion * 100)}%</b><span>sale ${horaLuna(luna.sube, lunaMan.sube)} · se pone ${horaLuna(luna.baja, lunaMan.baja)}</span></div>` +
       '</div>';
+    // Brújula: por dónde sale y se pone el sol, la luna y la Vía Láctea
+    const B = window.PABrujula;
+    if (B) {
+      const vl = nochesEstrellas().find((x) => x.dia === hoy && x.vl);
+      html += `<div class="fila-brujula">${B.botonSol()}${B.botonLuna('🧭 Dónde está la Luna')}${vl ? B.botonViaLactea(vl.vl, '🧭 Vía Láctea') : ''}</div>`;
+    }
 
     // Niebla al amanecer (mañana, o hoy si aún no ha amanecido)
     const diaNiebla = luz.amanecer && new Date() < luz.amanecer ? hoy : masDias(hoy, 1);
