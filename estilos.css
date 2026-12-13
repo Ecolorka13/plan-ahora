@@ -90,6 +90,13 @@ body.en-inicio .radios, body.sin-radio .radios { display: none; }
   background: var(--fondo-2);
 }
 .inicio-in { max-width: 760px; margin: 0 auto; }
+.portada {
+  position: relative; margin: 0 0 12px; border-radius: 14px; overflow: hidden;
+  background: #050307; box-shadow: 0 4px 14px rgba(0, 0, 0, .18);
+}
+.portada img { display: block; width: 100%; height: auto; }
+/* «PLANES EN» dibujado con la misma letra del cartel, en la franja negra de arriba */
+.portada .planes-en { position: absolute; left: 4.9%; top: 5%; height: 9.5%; width: auto; fill: #dcdad3; }
 .saludo { font-size: 14px; color: var(--suave); margin: 0 0 10px; }
 .boton-ahora {
   display: flex; align-items: center; gap: 14px; width: 100%;

@@ -1197,6 +1197,10 @@
       return `<a class="tarjeta-sec" href="#${k}" style="--c:${v.color}"><span class="ico">${v.icono}</span><span class="txt"><b>${esc(v.titulo)}</b><small>${esc(pistaInicio(k))}</small></span><span class="flecha">›</span></a>`;
     }).join('');
     $('#inicio').innerHTML = `<div class="inicio-in">
+      <div class="portada" role="img" aria-label="Planes en Los Gallos">
+        <img src="img/portada-800.webp" srcset="img/portada-800.webp 800w, img/portada-1600.webp 1600w" sizes="(max-width: 792px) 100vw, 760px" width="1600" height="648" alt="">
+        <svg class="planes-en" viewBox="0 0 405 100" aria-hidden="true"><path fill-rule="evenodd" d="M0,0 L31,0 L40,9 L40,49 L31,58 L14,58 L14,100 L0,100Z M14,14 L26,14 L26,44 L14,44Z M49,0 L63,0 L63,86 L89,86 L89,100 L49,100Z M111,0 L138,0 L138,100 L124,100 L124,62 L112,62 L112,100 L98,100 L98,13Z M118,14 L124,14 L124,48 L112,48 L112,20Z M147,0 L161,0 L173,60 L173,0 L187,0 L187,100 L173,100 L161,40 L161,100 L147,100Z M196,0 L236,0 L236,14 L210,14 L210,43 L231,43 L231,57 L210,57 L210,86 L236,86 L236,100 L196,100Z M254,0 L276,0 L285,9 L285,30 L271,30 L271,14 L259,14 L259,43 L276,43 L285,52 L285,91 L276,100 L254,100 L245,91 L245,70 L259,70 L259,86 L271,86 L271,57 L254,57 L245,48 L245,9Z M316,0 L356,0 L356,14 L330,14 L330,43 L351,43 L351,57 L330,57 L330,86 L356,86 L356,100 L316,100Z M365,0 L379,0 L391,60 L391,0 L405,0 L405,100 L391,100 L379,40 L379,100 L365,100Z"/></svg>
+      </div>
       <p class="saludo">${esc(dia[0].toUpperCase() + dia.slice(1))}${s.atardecer ? ` · 🌅 ${hora(s.atardecer)}` : ''}</p>
       <a class="busca-inicio" href="#buscar" role="search"><span class="ico">🔎</span><span>Buscar un sitio, pueblo o plan…</span></a>
       <a class="boton-ahora" href="#ahora"><span class="ico">⚡</span><span><b>¿Qué hago ahora?</b><small>3 ideas para este momento, según la hora, el tiempo y lo que está abierto</small></span></a>
@@ -1387,5 +1391,16 @@
   // El cielo de la noche se calcula un poco después, para no frenar la apertura
   setTimeout(() => { if (window.PANoche) window.PANoche.iniciar(); }, 1500);
 
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+  // Service worker: busca versión nueva al abrir y al volver a la app, y recarga una vez cuando la hay
+  if ('serviceWorker' in navigator) {
+    const habiaControl = !!navigator.serviceWorker.controller;
+    let recargado = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (habiaControl && !recargado) { recargado = true; location.reload(); }
+    });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
+      reg.update();
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update(); });
+    }).catch(() => {});
+  }
 })();
