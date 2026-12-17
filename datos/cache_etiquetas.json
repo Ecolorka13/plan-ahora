@@ -7480,11 +7480,12 @@
   ]
  },
  "ev-b8d6b75d4248": {
-  "h": "eeaa1851c0a4",
+  "h": "23dff7ef9830",
   "e": [
    "con-ninos",
-   "fiestas",
-   "navidad"
+   "navidad",
+   "pueblos",
+   "tradiciones"
   ]
  },
  "ev-72159d62b195": {
@@ -7508,10 +7509,10 @@
   ]
  },
  "ev-4902b491411c": {
-  "h": "d22faab0b1b8",
+  "h": "2e163ed80ddf",
   "e": [
    "carnaval",
-   "fiestas"
+   "pueblos"
   ]
  },
  "an-ad993be29d4e": {
@@ -7599,24 +7600,6 @@
    "portugal"
   ]
  },
- "ev-f95ea486af83": {
-  "h": "e3ad0abd8c76",
-  "e": [
-   "teatro"
-  ]
- },
- "ev-7bdc823a8dd9": {
-  "h": "16defdf8c614",
-  "e": [
-   "teatro"
-  ]
- },
- "ev-5caa141b2d87": {
-  "h": "ac356f398f58",
-  "e": [
-   "arte"
-  ]
- },
  "an-0b3dd12cbac5": {
   "h": "3dfc177922a5",
   "e": [
@@ -7624,6 +7607,59 @@
    "mercados",
    "productores",
    "queso"
+  ]
+ },
+ "ev-f0f79d78ec89": {
+  "h": "57f5db3c2b1f",
+  "e": [
+   "gratis"
+  ]
+ },
+ "ev-489ab24c11ec": {
+  "h": "0efe733bcd03",
+  "e": [
+   "con-ninos",
+   "navidad"
+  ]
+ },
+ "ev-b03bd1d9fd45": {
+  "h": "0efe733bcd03",
+  "e": [
+   "con-ninos",
+   "navidad"
+  ]
+ },
+ "ev-4ced752c7ca2": {
+  "h": "ac356f398f58",
+  "e": [
+   "arte"
+  ]
+ },
+ "ev-da515cfa6b2f": {
+  "h": "b7bf38299621",
+  "e": [
+   "con-ninos",
+   "gratis"
+  ]
+ },
+ "ev-854c673e89b3": {
+  "h": "ac356f398f58",
+  "e": [
+   "arte"
+  ]
+ },
+ "ev-4fd3928d8a00": {
+  "h": "d0a91b96d757",
+  "e": [
+   "fiestas",
+   "navidad"
+  ]
+ },
+ "ev-78c3179e8fd4": {
+  "h": "3df8b5e9b339",
+  "e": [
+   "fiestas",
+   "navidad"
   ]
  }
 }

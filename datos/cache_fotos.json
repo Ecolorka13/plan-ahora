@@ -7550,33 +7550,6 @@
   },
   "t": "2026-12-10"
  },
- "ev-f95ea486af83": {
-  "k": "|||||https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/EL-ESPEJO-NEGRO-El-fantastico-viaje-de-Jonas-el-espermatozoide./||",
-  "f": {
-   "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FCartel-Jonas.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-   "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Cartel-Jonas.jpg",
-   "credito": "web del evento"
-  },
-  "t": "2026-12-12"
- },
- "ev-7bdc823a8dd9": {
-  "k": "|||||https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/CINE-SCROOGE-00001/||",
-  "f": {
-   "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FScrooge.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-   "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Scrooge.jpg",
-   "credito": "web del evento"
-  },
-  "t": "2026-12-12"
- },
- "ev-5caa141b2d87": {
-  "k": "|||||https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/EXPOSICION-DE-MANUEL-RODRIGUEZ-ESPIRI-Una-mirada-de-50-anos-00001/||",
-  "f": {
-   "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FExp.-Manuel-Rodriguez.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-   "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Exp.-Manuel-Rodriguez.jpg",
-   "credito": "web del evento"
-  },
-  "t": "2026-12-12"
- },
  "an-0b3dd12cbac5": {
   "k": "|||||https://www.andalucia.org/event/mercado-del-queso-artesano-de-aracena/6825102/||",
   "f": {
@@ -7585,5 +7558,69 @@
    "credito": "web del evento"
   },
   "t": "2026-12-12"
+ },
+ "ev-f0f79d78ec89": {
+  "k": "|||||https://www.huelvainformacion.es/provincia/municipio-huelva-partieron-reyes-magos-belen-revive-fin-de-semana-entrega-oro-conoce-programacion_0_2008757144.html||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=static.grupojoly.com%2Fclip%2Fda82c458-8b13-4b91-8733-bd70027e3aa5_source-aspect-ratio_1600w_0.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "https://static.grupojoly.com/clip/da82c458-8b13-4b91-8733-bd70027e3aa5_source-aspect-ratio_1600w_0.jpg",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-17"
+ },
+ "ev-489ab24c11ec": {
+  "k": "|||||https://www.nerva.es/es/ayuntamiento/evento-detalle/1200h.-Casa-de-Papa-Noel/||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=www.nerva.es%2Fexport%2Fsites%2Fnerva%2Fphoto.JPG&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "http://www.nerva.es/export/sites/nerva/photo.JPG",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-17"
+ },
+ "ev-b03bd1d9fd45": {
+  "k": "|||||https://www.nerva.es/es/ayuntamiento/evento-detalle/1200h.-Casa-de-Papa-Noel-00001/||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=www.nerva.es%2Fexport%2Fsites%2Fnerva%2Fphoto.JPG&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "http://www.nerva.es/export/sites/nerva/photo.JPG",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-17"
+ },
+ "ev-4ced752c7ca2": {
+  "k": "|||||https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/EXPOSICION-DE-MANUEL-RODRIGUEZ-ESPIRI-Una-mirada-de-50-anos-00002/||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FExp.-Manuel-Rodriguez.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Exp.-Manuel-Rodriguez.jpg",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-17"
+ },
+ "ev-da515cfa6b2f": {
+  "k": "|||||https://www.huelvainformacion.es/provincia/tres-dias-celebracion-feria-infancia-juventud-aracena_0_2008755786.html||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=static.grupojoly.com%2Fclip%2F19aa78ed-2ca4-4f21-8144-62adb9fbe18b_source-aspect-ratio_1600w_0.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "https://static.grupojoly.com/clip/19aa78ed-2ca4-4f21-8144-62adb9fbe18b_source-aspect-ratio_1600w_0.jpg",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-17"
+ },
+ "ev-854c673e89b3": {
+  "k": "|||||https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/EXPOSICION-DE-MANUEL-RODRIGUEZ-ESPIRI-Una-mirada-de-50-anos-00003/||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FExp.-Manuel-Rodriguez.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Exp.-Manuel-Rodriguez.jpg",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-17"
+ },
+ "ev-4fd3928d8a00": {
+  "k": "|||||https://www.nerva.es/es/ayuntamiento/evento-detalle/1900h.-Pregon-y-coronacion-de-Reyes/||",
+  "f": null,
+  "t": "2026-12-17"
+ },
+ "ev-78c3179e8fd4": {
+  "k": "|||||https://www.nerva.es/es/ayuntamiento/evento-detalle/1600h.-Cabalgata-de-Reyes-Magos/||",
+  "f": null,
+  "t": "2026-12-17"
  }
 }
