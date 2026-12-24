@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-24",
  "eventos": [
   {
    "id": "ev-e84c75529e63",
@@ -13,7 +13,7 @@
    "url": "https://www.andalucia.org/event/bel%c3%a9n-viviente-de-galaroza/7850102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/bel%c3%a9n-viviente-de-galaroza/7850102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.9253,
    "lon": -6.70783,
    "km_casa": 8.3,
@@ -29,228 +29,6 @@
    }
   },
   {
-   "id": "ev-92d388426063",
-   "titulo": "Recreación de la salida de los Reyes Magos",
-   "inicio": "2026-12-16",
-   "fin": "2026-12-17",
-   "todo_el_dia": true,
-   "lugar": "Huelva",
-   "municipio": "Tharsis",
-   "descripcion": "Tharsis es un pequeño pueblo de la provincia de Huelva cuyo origen se remontan a milenios en la historia. Ya aparece en los textos de la biblia como un importante centro comercial, sobre todo por la relevancia minera de su entorno. La arqueología ha confirmado la presencia de fenicios y tartesios, y…",
-   "url": "https://www.andalucia.org/event/recreaci%c3%b3n-de-la-salida-de-los-reyes-magos/8534102/",
-   "fuente": "Andalucía Turismo (Junta de Andalucía)",
-   "fuente_url": "https://www.andalucia.org/event/recreaci%c3%b3n-de-la-salida-de-los-reyes-magos/8534102/",
-   "verificado": "2026-12-17",
-   "lat": 37.60072,
-   "lon": -7.12113,
-   "km_casa": 43.9,
-   "etiquetas": [
-    "arqueologia",
-    "minas",
-    "navidad"
-   ],
-   "foto": {
-    "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2F128689874DBE527259F7549929808F3227B4819C.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-    "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/128689874DBE527259F7549929808F3227B4819C.jpg",
-    "credito": "web del evento"
-   }
-  },
-  {
-   "id": "ev-2dfcfaea0fa3",
-   "titulo": "17:00h. Audición de Navidad Conservatorio",
-   "inicio": "2026-12-17T17:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "lugar": "",
-   "municipio": "Nerva",
-   "descripcion": "",
-   "url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/1700h.-Audicion-de-Navidad-Conservatorio-00001/",
-   "fuente": "Ayto. Nerva",
-   "fuente_url": "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-culturales/",
-   "verificado": "2026-12-17",
-   "lat": 37.69508,
-   "lon": -6.55048,
-   "km_casa": 31.6,
-   "etiquetas": [
-    "musica",
-    "navidad"
-   ]
-  },
-  {
-   "id": "ev-f0f79d78ec89",
-   "titulo": "Recreación de la entrega del oro de los Reyes de Tharsis",
-   "inicio": "2026-12-18",
-   "fin": "2026-12-20",
-   "todo_el_dia": true,
-   "lugar": "Entorno de la Corta Sierra Bullones · Tharsis",
-   "municipio": "Tharsis",
-   "descripcion": "Cita festiva gratuita organizada por la Asociación Cultural Reyes de Tharsis para recrear la partida y entrega del oro a Belén.",
-   "url": "https://www.huelvainformacion.es/provincia/municipio-huelva-partieron-reyes-magos-belen-revive-fin-de-semana-entrega-oro-conoce-programacion_0_2008757144.html",
-   "fuente": "Huelva Información (leído con Gemini)",
-   "fuente_url": "https://www.huelvainformacion.es/provincia/municipio-huelva-partieron-reyes-magos-belen-revive-fin-de-semana-entrega-oro-conoce-programacion_0_2008757144.html",
-   "verificado": "2026-12-17",
-   "lat": 37.60049,
-   "lon": -7.12009,
-   "km_casa": 43.9,
-   "etiquetas": [
-    "gratis",
-    "navidad"
-   ],
-   "foto": {
-    "mini": "https://wsrv.nl/?url=static.grupojoly.com%2Fclip%2Fda82c458-8b13-4b91-8733-bd70027e3aa5_source-aspect-ratio_1600w_0.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-    "grande": "https://static.grupojoly.com/clip/da82c458-8b13-4b91-8733-bd70027e3aa5_source-aspect-ratio_1600w_0.jpg",
-    "credito": "web del evento"
-   }
-  },
-  {
-   "id": "ev-489ab24c11ec",
-   "titulo": "12:00h. Casa de Papá Noel",
-   "inicio": "2026-12-19T12:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "lugar": "",
-   "municipio": "Nerva",
-   "descripcion": "",
-   "url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/1200h.-Casa-de-Papa-Noel/",
-   "fuente": "Ayto. Nerva",
-   "fuente_url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/",
-   "verificado": "2026-12-17",
-   "lat": 37.69508,
-   "lon": -6.55048,
-   "km_casa": 31.6,
-   "etiquetas": [
-    "con-ninos",
-    "navidad"
-   ],
-   "foto": {
-    "mini": "https://wsrv.nl/?url=www.nerva.es%2Fexport%2Fsites%2Fnerva%2Fphoto.JPG&w=240&h=240&fit=cover&output=webp&q=70",
-    "grande": "http://www.nerva.es/export/sites/nerva/photo.JPG",
-    "credito": "web del evento"
-   }
-  },
-  {
-   "id": "ev-bf4b9bd49141",
-   "titulo": "19:00h. Zambomba Centro Cultural",
-   "inicio": "2026-12-19T19:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "lugar": "",
-   "municipio": "Nerva",
-   "descripcion": "",
-   "url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/1900h.-Zambomba-Centro-Cultural/",
-   "fuente": "Ayto. Nerva",
-   "fuente_url": "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-culturales/",
-   "verificado": "2026-12-17",
-   "lat": 37.69508,
-   "lon": -6.55048,
-   "km_casa": 31.6,
-   "etiquetas": [
-    "flamenco",
-    "musica",
-    "navidad"
-   ]
-  },
-  {
-   "id": "ev-b03bd1d9fd45",
-   "titulo": "12:00h. Casa de Papá Noel",
-   "inicio": "2026-12-20T12:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "lugar": "",
-   "municipio": "Nerva",
-   "descripcion": "",
-   "url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/1200h.-Casa-de-Papa-Noel-00001/",
-   "fuente": "Ayto. Nerva",
-   "fuente_url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/",
-   "verificado": "2026-12-17",
-   "lat": 37.69508,
-   "lon": -6.55048,
-   "km_casa": 31.6,
-   "etiquetas": [
-    "con-ninos",
-    "navidad"
-   ],
-   "foto": {
-    "mini": "https://wsrv.nl/?url=www.nerva.es%2Fexport%2Fsites%2Fnerva%2Fphoto.JPG&w=240&h=240&fit=cover&output=webp&q=70",
-    "grande": "http://www.nerva.es/export/sites/nerva/photo.JPG",
-    "credito": "web del evento"
-   }
-  },
-  {
-   "id": "ev-cb9e735c72e8",
-   "titulo": "18:00h. Concierto Navideño",
-   "inicio": "2026-12-22T18:00",
-   "fin": null,
-   "todo_el_dia": false,
-   "lugar": "",
-   "municipio": "Nerva",
-   "descripcion": "",
-   "url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/1800h.-Concierto-Navideno/",
-   "fuente": "Ayto. Nerva",
-   "fuente_url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/",
-   "verificado": "2026-12-17",
-   "lat": 37.69508,
-   "lon": -6.55048,
-   "km_casa": 31.6,
-   "etiquetas": [
-    "musica",
-    "navidad"
-   ]
-  },
-  {
-   "id": "ev-4ced752c7ca2",
-   "titulo": "EXPOSICIÓN DE MANUEL RODRÍGUEZ ESPIRI: \"Una mirada de 50 años\"",
-   "inicio": "2026-12-23T18:30",
-   "fin": null,
-   "todo_el_dia": false,
-   "lugar": "",
-   "municipio": "Aracena",
-   "descripcion": "",
-   "url": "https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/EXPOSICION-DE-MANUEL-RODRIGUEZ-ESPIRI-Una-mirada-de-50-anos-00002/",
-   "fuente": "Ayto. Aracena",
-   "fuente_url": "https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/",
-   "verificado": "2026-12-17",
-   "lat": 37.89494,
-   "lon": -6.56245,
-   "km_casa": 20.6,
-   "etiquetas": [
-    "arte",
-    "lluvia"
-   ],
-   "foto": {
-    "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FExp.-Manuel-Rodriguez.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-    "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Exp.-Manuel-Rodriguez.jpg",
-    "credito": "web del evento"
-   }
-  },
-  {
-   "id": "ev-da515cfa6b2f",
-   "titulo": "Feria de la Infancia y Juventud de Aracena",
-   "inicio": "2026-12-28",
-   "fin": "2026-12-30",
-   "todo_el_dia": true,
-   "lugar": "Recinto Ferial · Aracena",
-   "municipio": "Aracena",
-   "descripcion": "Evento gratuito que reúne todo tipo de juegos y actividades dirigidas al público infantil y juvenil.",
-   "url": "https://www.huelvainformacion.es/provincia/tres-dias-celebracion-feria-infancia-juventud-aracena_0_2008755786.html",
-   "fuente": "Huelva Información (leído con Gemini)",
-   "fuente_url": "https://www.huelvainformacion.es/provincia/tres-dias-celebracion-feria-infancia-juventud-aracena_0_2008755786.html",
-   "verificado": "2026-12-17",
-   "lat": 37.89494,
-   "lon": -6.56245,
-   "km_casa": 20.6,
-   "etiquetas": [
-    "con-ninos",
-    "ferias",
-    "gratis"
-   ],
-   "foto": {
-    "mini": "https://wsrv.nl/?url=static.grupojoly.com%2Fclip%2F19aa78ed-2ca4-4f21-8144-62adb9fbe18b_source-aspect-ratio_1600w_0.jpg&w=240&h=240&fit=cover&output=webp&q=70",
-    "grande": "https://static.grupojoly.com/clip/19aa78ed-2ca4-4f21-8144-62adb9fbe18b_source-aspect-ratio_1600w_0.jpg",
-    "credito": "web del evento"
-   }
-  },
-  {
    "id": "ev-854c673e89b3",
    "titulo": "EXPOSICIÓN DE MANUEL RODRÍGUEZ ESPIRI: \"Una mirada de 50 años\"",
    "inicio": "2026-12-30T18:30",
@@ -262,7 +40,7 @@
    "url": "https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/EXPOSICION-DE-MANUEL-RODRIGUEZ-ESPIRI-Una-mirada-de-50-anos-00003/",
    "fuente": "Ayto. Aracena",
    "fuente_url": "https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.89494,
    "lon": -6.56245,
    "km_casa": 20.6,
@@ -288,7 +66,7 @@
    "url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/1900h.-Pregon-y-coronacion-de-Reyes/",
    "fuente": "Ayto. Nerva",
    "fuente_url": "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-culturales/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.69508,
    "lon": -6.55048,
    "km_casa": 31.6,
@@ -310,7 +88,7 @@
    "url": "https://www.andalucia.org/event/cabalgata-de-reyes-magos-en-higuera-de-la-sierra/8574102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/cabalgata-de-reyes-magos-en-higuera-de-la-sierra/8574102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.83536,
    "lon": -6.44635,
    "km_casa": 31.7,
@@ -332,18 +110,18 @@
    "todo_el_dia": true,
    "lugar": "Corteconcepción",
    "municipio": "Corteconcepción",
-   "descripcion": "Tradicional desfile de la Cabalgata de Reyes Magos en el municipio.",
+   "descripcion": "Celebración de la tradicional Cabalgata de Reyes Magos en Corteconcepción.",
    "url": "https://www.corteconcepcion.es/agenda",
    "fuente": "Ayto. Corteconcepción (leído con Gemini)",
    "fuente_url": "https://www.corteconcepcion.es/agenda",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.89633,
    "lon": -6.50733,
    "km_casa": 25.4,
    "etiquetas": [
     "con-ninos",
+    "fiestas",
     "navidad",
-    "pueblos",
     "tradiciones"
    ]
   },
@@ -359,7 +137,7 @@
    "url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/1600h.-Cabalgata-de-Reyes-Magos/",
    "fuente": "Ayto. Nerva",
    "fuente_url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.69508,
    "lon": -6.55048,
    "km_casa": 31.6,
@@ -380,7 +158,7 @@
    "url": "https://www.diphuelva.es/deportes/agenda/MONTANISMO-I-RUTA-VERTICAL-LA-SONRISA-DE-RAFA/",
    "fuente": "Diputación de Huelva",
    "fuente_url": "https://www.diphuelva.es/agenda/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.6088,
    "lon": -6.54222,
    "km_casa": 39.5,
@@ -406,7 +184,7 @@
    "url": "https://www.diphuelva.es/deportes/agenda/MONTANISMO-13-CXM-LA-SONRISA-DE-RAFA/",
    "fuente": "Diputación de Huelva",
    "fuente_url": "https://www.diphuelva.es/agenda/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.6088,
    "lon": -6.54222,
    "km_casa": 39.5,
@@ -432,7 +210,7 @@
    "url": "https://www.andalucia.org/event/carnaval-de-aracena/23896102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/carnaval-de-aracena/23896102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.89291,
    "lon": -6.56152,
    "km_casa": 20.7,
@@ -454,39 +232,35 @@
    "todo_el_dia": true,
    "lugar": "Corteconcepción",
    "municipio": "Corteconcepción",
-   "descripcion": "Celebración de las fiestas de Carnaval en Corteconcepción.",
+   "descripcion": "Celebración de las fiestas de Carnaval en el municipio.",
    "url": "https://www.corteconcepcion.es/agenda",
    "fuente": "Ayto. Corteconcepción (leído con Gemini)",
    "fuente_url": "https://www.corteconcepcion.es/agenda",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "lat": 37.89633,
    "lon": -6.50733,
    "km_casa": 25.4,
    "etiquetas": [
     "carnaval",
-    "fiestas",
-    "pueblos"
+    "fiestas"
    ]
-  }
- ],
- "especiales": [],
- "anuales": [
+  },
   {
-   "id": "an-ad993be29d4e",
+   "id": "ev-c8050025d03e",
    "titulo": "Semana Santa Aracena",
-   "municipio": "Aracena",
+   "inicio": "2027-03-21",
+   "fin": "2027-03-28",
+   "todo_el_dia": true,
    "lugar": "Aracena",
+   "municipio": "Aracena",
    "descripcion": "La Semana Santa de Aracena, en la provincia de Huelva, es una celebración de profunda tradición y fervor religioso. Durante estos días, seis cofradías procesionan por el conjunto histórico-artístico de la localidad, destacando por su rico patrimonio imaginero y la dedicación de las cuadrillas de cos…",
-   "mes": "marzo",
-   "proxima_aprox": "2027-03-21",
-   "dias": 8,
-   "lat": 37.89111,
-   "lon": -6.56577,
-   "km_casa": 20.3,
    "url": "https://www.andalucia.org/event/semana-santa-aracena/23786102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/semana-santa-aracena/23786102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
+   "lat": 37.89111,
+   "lon": -6.56577,
+   "km_casa": 20.3,
    "etiquetas": [
     "patrimonio",
     "semana-santa",
@@ -499,21 +273,21 @@
    }
   },
   {
-   "id": "an-285f59d39bb4",
+   "id": "ev-161f4141c392",
    "titulo": "Semana Santa Chica Aracena",
-   "municipio": "Aracena",
+   "inicio": "2027-03-21",
+   "fin": "2027-03-28",
+   "todo_el_dia": true,
    "lugar": "Aracena",
+   "municipio": "Aracena",
    "descripcion": "La Semana Santa Chica de Aracena es una manifestación cultural única en la que los niños del municipio recrean las procesiones de la Semana Santa tradicional. Organizados por barrios, los pequeños asumen roles de capataces, costaleros y músicos, confeccionando sus propios pasos y emulando con esmero…",
-   "mes": "marzo",
-   "proxima_aprox": "2027-03-21",
-   "dias": 8,
-   "lat": 37.89569,
-   "lon": -6.56139,
-   "km_casa": 20.7,
    "url": "https://www.andalucia.org/event/semana-santa-chica-aracena/23787102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/semana-santa-chica-aracena/23787102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
+   "lat": 37.89569,
+   "lon": -6.56139,
+   "km_casa": 20.7,
    "etiquetas": [
     "con-ninos",
     "semana-santa",
@@ -524,7 +298,10 @@
     "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/664AF7DFC35A5AFD5382F43EB65A75C70E711944.jpg",
     "credito": "web del evento"
    }
-  },
+  }
+ ],
+ "especiales": [],
+ "anuales": [
   {
    "id": "an-d323b1c70db0",
    "titulo": "La Mina Bike Marathon",
@@ -540,7 +317,7 @@
    "url": "https://www.andalucia.org/event/la-mina-bike-marathon/7755102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/la-mina-bike-marathon/7755102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "etiquetas": [
     "bici",
     "deporte",
@@ -567,7 +344,7 @@
    "url": "https://www.andalucia.org/event/jornadas-medievales-de-cortegana/7131102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/jornadas-medievales-de-cortegana/7131102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "etiquetas": [
     "castillos",
     "fiestas",
@@ -594,7 +371,7 @@
    "url": "https://www.andalucia.org/event/noche-de-las-velas-de-aroche/31614102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/noche-de-las-velas-de-aroche/31614102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "etiquetas": [
     "castillos",
     "patrimonio",
@@ -621,7 +398,7 @@
    "url": "https://www.andalucia.org/event/jornadas-de-cultura-isl%c3%a1mica-de-almonaster-la-real/14947102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/jornadas-de-cultura-isl%c3%a1mica-de-almonaster-la-real/14947102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "etiquetas": [
     "gastronomia",
     "iglesias",
@@ -649,7 +426,7 @@
    "url": "https://www.andalucia.org/event/feria-regional-del-jam%c3%b3n-y-del-cerdo-ib%c3%a9rico-de-aracena/6804102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/feria-regional-del-jam%c3%b3n-y-del-cerdo-ib%c3%a9rico-de-aracena/6804102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "etiquetas": [
     "arte",
     "ferias",
@@ -677,7 +454,7 @@
    "url": "https://www.andalucia.org/event/cross-del-agua/6618102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/cross-del-agua/6618102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "etiquetas": [
     "deporte",
     "rutas"
@@ -698,7 +475,7 @@
    "url": "https://www.andalucia.org/event/bel%c3%a9n-viviente-de-puerto-moral/7591102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/bel%c3%a9n-viviente-de-puerto-moral/7591102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "etiquetas": [
     "con-ninos",
     "navidad",
@@ -720,7 +497,7 @@
    "url": "https://www.andalucia.org/event/mercado-del-queso-artesano-de-aracena/6825102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/mercado-del-queso-artesano-de-aracena/6825102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "etiquetas": [
     "gastronomia",
     "mercados",
@@ -748,7 +525,7 @@
    "url": "https://www.andalucia.org/event/rehiletes-de-aracena/8438102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/rehiletes-de-aracena/8438102/",
-   "verificado": "2026-12-17",
+   "verificado": "2026-12-24",
    "etiquetas": [
     "castanas",
     "con-ninos",
@@ -756,6 +533,33 @@
     "flamenco",
     "tradiciones"
    ]
+  },
+  {
+   "id": "an-d0b4a934ee19",
+   "titulo": "Recreación de la salida de los Reyes Magos",
+   "municipio": "",
+   "lugar": "Huelva",
+   "descripcion": "Tharsis es un pequeño pueblo de la provincia de Huelva cuyo origen se remontan a milenios en la historia. Ya aparece en los textos de la biblia como un importante centro comercial, sobre todo por la relevancia minera de su entorno. La arqueología ha confirmado la presencia de fenicios y tartesios, y…",
+   "mes": "diciembre",
+   "proxima_aprox": "2027-12-16",
+   "dias": 2,
+   "lat": 37.60072,
+   "lon": -7.12113,
+   "km_casa": 43.9,
+   "url": "https://www.andalucia.org/event/recreaci%c3%b3n-de-la-salida-de-los-reyes-magos/8534102/",
+   "fuente": "Andalucía Turismo (Junta de Andalucía)",
+   "fuente_url": "https://www.andalucia.org/event/recreaci%c3%b3n-de-la-salida-de-los-reyes-magos/8534102/",
+   "verificado": "2026-12-24",
+   "etiquetas": [
+    "arqueologia",
+    "minas",
+    "navidad"
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2F128689874DBE527259F7549929808F3227B4819C.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/128689874DBE527259F7549929808F3227B4819C.jpg",
+    "credito": "web del evento"
+   }
   }
  ]
 }

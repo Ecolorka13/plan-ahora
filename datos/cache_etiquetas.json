@@ -5567,7 +5567,7 @@
   ]
  },
  "esc-w985288691": {
-  "h": "3275a7b180b8",
+  "h": "1c64e1104ba7",
   "e": [
    "museos",
    "portugal"
@@ -5581,7 +5581,7 @@
   ]
  },
  "esc-w984690081": {
-  "h": "749c1c9afaae",
+  "h": "9aabc060ccaa",
   "e": [
    "iglesias",
    "patrimonio",
@@ -5611,15 +5611,14 @@
   ]
  },
  "esc-w489778509": {
-  "h": "57cfce1247bb",
+  "h": "ece52b058a52",
   "e": [
    "castillos",
-   "patrimonio",
    "portugal"
   ]
  },
  "esc-w1348254275": {
-  "h": "c18cef550f3d",
+  "h": "e595200b2935",
   "e": [
    "arte",
    "museos",
@@ -5635,10 +5634,9 @@
   ]
  },
  "esc-w790441135": {
-  "h": "fe150a8ba32b",
+  "h": "199306029b4a",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
@@ -6090,10 +6088,9 @@
   "e": []
  },
  "esc-w434354673": {
-  "h": "e05684134ab3",
+  "h": "bad7b6c92787",
   "e": [
-   "arqueologia",
-   "teatro"
+   "arqueologia"
   ]
  },
  "esc-w764519660": {
@@ -6107,7 +6104,7 @@
   ]
  },
  "esc-w434354674": {
-  "h": "a8432e68d556",
+  "h": "26100dfbbae3",
   "e": [
    "arqueologia"
   ]
@@ -6115,14 +6112,6 @@
  "esc-w457219903": {
   "h": "d33157054dc4",
   "e": []
- },
- "esc-r6013141": {
-  "h": "2741fbedc4ee",
-  "e": [
-   "castillos",
-   "patrimonio",
-   "portugal"
-  ]
  },
  "esc-w302604663": {
   "h": "e685fb20e204",
@@ -6807,10 +6796,9 @@
   "e": []
  },
  "esc-n1654248724": {
-  "h": "81cbdbdc93aa",
+  "h": "1e0f14362625",
   "e": [
-   "arqueologia",
-   "patrimonio"
+   "arqueologia"
   ]
  },
  "esc-w1457327654": {
@@ -7054,9 +7042,9 @@
   ]
  },
  "esc-w1103428497": {
-  "h": "5a6e06aab754",
+  "h": "71c943429592",
   "e": [
-   "patrimonio",
+   "arqueologia",
    "portugal"
   ]
  },
@@ -7120,10 +7108,9 @@
   ]
  },
  "esc-w279140463": {
-  "h": "059715064ea5",
+  "h": "3add23387cca",
   "e": [
    "arqueologia",
-   "patrimonio",
    "portugal"
   ]
  },
@@ -7286,9 +7273,8 @@
   ]
  },
  "esc-w39669390": {
-  "h": "956cb52d0854",
+  "h": "6cb0b4c3f7a1",
   "e": [
-   "arqueologia",
    "portugal",
    "pueblos"
   ]
@@ -7443,35 +7429,6 @@
    "navidad"
   ]
  },
- "ev-92d388426063": {
-  "h": "8b939dd58a79",
-  "e": [
-   "arqueologia",
-   "minas"
-  ]
- },
- "ev-2dfcfaea0fa3": {
-  "h": "dcc883e7db92",
-  "e": [
-   "musica",
-   "navidad"
-  ]
- },
- "ev-bf4b9bd49141": {
-  "h": "99d251808d8d",
-  "e": [
-   "flamenco",
-   "musica",
-   "navidad"
-  ]
- },
- "ev-cb9e735c72e8": {
-  "h": "66dfdb08957c",
-  "e": [
-   "musica",
-   "navidad"
-  ]
- },
  "ev-8a2dfc6cfd89": {
   "h": "6198305567a8",
   "e": [
@@ -7480,12 +7437,11 @@
   ]
  },
  "ev-b8d6b75d4248": {
-  "h": "23dff7ef9830",
+  "h": "c9d80b58bc2b",
   "e": [
    "con-ninos",
-   "navidad",
-   "pueblos",
-   "tradiciones"
+   "fiestas",
+   "navidad"
   ]
  },
  "ev-72159d62b195": {
@@ -7509,24 +7465,10 @@
   ]
  },
  "ev-4902b491411c": {
-  "h": "2e163ed80ddf",
+  "h": "7ddc6e999b80",
   "e": [
    "carnaval",
-   "pueblos"
-  ]
- },
- "an-ad993be29d4e": {
-  "h": "a96c5e2b6f8d",
-  "e": [
-   "patrimonio",
-   "semana-santa"
-  ]
- },
- "an-285f59d39bb4": {
-  "h": "f06a3c8743ff",
-  "e": [
-   "con-ninos",
-   "semana-santa"
+   "fiestas"
   ]
  },
  "an-d323b1c70db0": {
@@ -7609,39 +7551,6 @@
    "queso"
   ]
  },
- "ev-f0f79d78ec89": {
-  "h": "57f5db3c2b1f",
-  "e": [
-   "gratis"
-  ]
- },
- "ev-489ab24c11ec": {
-  "h": "0efe733bcd03",
-  "e": [
-   "con-ninos",
-   "navidad"
-  ]
- },
- "ev-b03bd1d9fd45": {
-  "h": "0efe733bcd03",
-  "e": [
-   "con-ninos",
-   "navidad"
-  ]
- },
- "ev-4ced752c7ca2": {
-  "h": "ac356f398f58",
-  "e": [
-   "arte"
-  ]
- },
- "ev-da515cfa6b2f": {
-  "h": "b7bf38299621",
-  "e": [
-   "con-ninos",
-   "gratis"
-  ]
- },
  "ev-854c673e89b3": {
   "h": "ac356f398f58",
   "e": [
@@ -7659,6 +7568,62 @@
   "h": "3df8b5e9b339",
   "e": [
    "fiestas",
+   "navidad"
+  ]
+ },
+ "osm-w338652993": {
+  "h": "f8f5c52dc7e8",
+  "e": [
+   "castillos",
+   "portugal"
+  ]
+ },
+ "esc-w338652992": {
+  "h": "8562fcbb24b7",
+  "e": [
+   "castillos",
+   "portugal"
+  ]
+ },
+ "esc-w297538986": {
+  "h": "2741fbedc4ee",
+  "e": [
+   "castillos",
+   "portugal"
+  ]
+ },
+ "esc-w132676390": {
+  "h": "96802ec9b57c",
+  "e": [
+   "iglesias",
+   "portugal"
+  ]
+ },
+ "esc-w1596612815": {
+  "h": "22acd9f523cc",
+  "e": [
+   "portugal"
+  ]
+ },
+ "ev-c8050025d03e": {
+  "h": "a96c5e2b6f8d",
+  "e": [
+   "patrimonio",
+   "semana-santa"
+  ]
+ },
+ "ev-161f4141c392": {
+  "h": "f06a3c8743ff",
+  "e": [
+   "con-ninos",
+   "semana-santa"
+  ]
+ },
+ "an-d0b4a934ee19": {
+  "h": "ccd16da77ef2",
+  "e": [
+   "arqueologia",
+   "minas",
    "navidad"
   ]
  }
