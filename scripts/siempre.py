@@ -8,6 +8,7 @@ import sys
 import time
 import urllib.parse
 
+from copas import aplicar as marcar_copas
 from comun import CASA, RADIO_KM, guardar_json, hoy, km, pedir, leer_json
 
 SERVIDORES = [
@@ -23,7 +24,7 @@ CONSULTA = f"""
   nwr({A})["tourism"~"^(attraction|viewpoint|museum|gallery|picnic_site|zoo|theme_park)$"]["name"];
   nwr({A})["historic"]["historic"!~"^(boundary_stone|milestone|wayside_cross|wayside_shrine|memorial|yes|district|railway|pillory|marker)$"]["name"];
   nwr({A})["amenity"="place_of_worship"]["heritage"]["name"];
-  nwr({A})["amenity"~"^(restaurant|cafe|bar|pub|biergarten)$"]["name"];
+  nwr({A})["amenity"~"^(restaurant|cafe|bar|pub|biergarten|nightclub)$"]["name"];
   nwr({A})["natural"~"^(peak|waterfall|cave_entrance|spring|gorge)$"]["name"];
   nwr({A})["leisure"~"^(nature_reserve|swimming_area|bird_hide|bathing_place)$"]["name"];
   nwr({A})["natural"="beach"]["name"];
@@ -47,6 +48,7 @@ CATEGORIAS = {
     "naturaleza": "Naturaleza",
     "agua": "Agua y baño",
     "productor": "Productores",
+    "copas": "Copas",
 }
 
 PRODUCTO = re.compile(r"jam[oó]n|ib[eé]ric|embutid|chacin|secadero|queso|miel", re.I)
@@ -68,6 +70,8 @@ def categoria(t):
         return "museo"
     if t.get("amenity") in ("restaurant", "cafe", "bar", "pub", "biergarten"):
         return "comer"
+    if t.get("amenity") == "nightclub":
+        return "copas"
     if t.get("route"):
         return "ruta"
     if t.get("natural") or t.get("leisure") or t.get("tourism") in ("viewpoint", "picnic_site"):
@@ -99,6 +103,7 @@ def tipo_legible(t):
         ("amenity", "place_of_worship"): "Templo histórico",
         ("amenity", "restaurant"): "Restaurante", ("amenity", "cafe"): "Cafetería",
         ("amenity", "bar"): "Bar", ("amenity", "pub"): "Pub", ("amenity", "biergarten"): "Terraza",
+        ("amenity", "nightclub"): "Discoteca",
         ("natural", "peak"): "Cumbre", ("natural", "waterfall"): "Cascada",
         ("natural", "cave_entrance"): "Cueva", ("natural", "spring"): "Fuente",
         ("natural", "gorge"): "Garganta", ("leisure", "nature_reserve"): "Espacio natural",
@@ -365,7 +370,7 @@ def main():
     if len(planes) < 50:
         raise SystemExit(f"Solo {len(planes)} planes: algo ha ido mal, no sobrescribo los datos.")
 
-    planes.sort(key=lambda p: p["km_casa"])
+    planes = marcar_copas(planes)
     municipios.sort(key=lambda m: m["nombre"])
     guardar_json("siempre.json", {
         "actualizado": fecha,

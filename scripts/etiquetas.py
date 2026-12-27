@@ -38,7 +38,7 @@ def vocabulario():
 # ---------- 1. reglas fijas ----------
 
 POR_TIPO = {
-    "Restaurante": ["comer"], "Bar": ["tapas"], "Pub": ["copas", "tapas"], "Cafetería": ["cafe"], "Terraza": ["terraza", "tapas"],
+    "Restaurante": ["comer"], "Bar": ["tapas"], "Pub": ["tapas"], "Cafetería": ["cafe"], "Terraza": ["terraza", "tapas"],
     "Museo": ["museos", "lluvia"], "Galería de arte": ["arte", "lluvia"],
     "Castillo": ["castillos", "patrimonio", "fotografia"], "Fortaleza": ["castillos", "patrimonio", "fotografia"],
     "Torre": ["castillos", "patrimonio"], "Muralla": ["castillos", "patrimonio"],
@@ -118,6 +118,8 @@ def texto_de(x):
 def reglas(x, tipo_ficha):
     e = set(POR_TIPO.get(x.get("tipo"), []))
     cat = x.get("categoria")
+    if x.get("copas"):  # lo decide scripts/copas.py: muchos amenity=pub de OpenStreetMap son bares de tapas
+        e.add("copas")
     if cat == "productor":
         e.add("productores")
     if cat == "comer" and not e & {"comer", "tapas", "cafe", "copas"}:
@@ -149,7 +151,7 @@ def reglas(x, tipo_ficha):
         e.discard("con-perro")
     if tipo_ficha == "evento" and e & {"teatro", "talleres", "museos", "arte"}:
         e.add("lluvia")
-    if cat in ("comer", "productor"):  # «Bar La Fuente» o «Mesón La Ermita» no son una fuente ni una ermita
+    if cat in ("comer", "productor", "copas"):  # «Bar La Fuente» o «Mesón La Ermita» no son una fuente ni una ermita
         e -= {"agua", "bano", "castillos", "iglesias", "museos", "miradores", "cuevas", "minas", "arqueologia",
               "rutas", "bici", "picnic", "patrimonio", "fotografia", "atardecer"}
     if tipo_ficha == "sitio":  # un bar llamado «La Feria» no es una feria
@@ -288,7 +290,10 @@ def main():
     extra = (leer_json("etiquetas_extra.json", {}) or {}).get("por_id", {})
     cuenta = {}
     for fid, x, tf in fichas:
-        e = reglas(x, tf) | ia.get(fid, set()) | set(x.get("etiquetas_manual") or [])
+        de_ia = ia.get(fid, set())
+        if tf == "sitio" and not x.get("copas"):  # «Copas» en un sitio solo la ponen copas.py o Eco
+            de_ia = de_ia - {"copas"}
+        e = reglas(x, tf) | de_ia | set(x.get("etiquetas_manual") or [])
         corr = extra.get(fid) or {}
         e = (e | set(corr.get("poner", []))) - set(corr.get("quitar", []))
         e &= set(voc)

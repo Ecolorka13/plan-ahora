@@ -8,7 +8,8 @@
   "ruta": "Rutas",
   "naturaleza": "Naturaleza",
   "agua": "Agua y baño",
-  "productor": "Productores"
+  "productor": "Productores",
+  "copas": "Copas"
  },
  "planes": [
   {
@@ -51,7 +52,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-04-24",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -68,7 +68,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-04-24",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -101,7 +100,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-04-24",
    "etiquetas": [
-    "copas",
     "tapas",
     "vino"
    ]
@@ -179,7 +177,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-04-24",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -342,7 +339,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-04-18",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -359,7 +355,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-04-18",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -555,7 +550,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2025-12-07",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -800,7 +794,6 @@
    "terraza": true,
    "etiquetas": [
     "cafe",
-    "copas",
     "tapas",
     "terraza"
    ]
@@ -907,7 +900,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-11-26",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -1014,7 +1006,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-07-28",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -1031,7 +1022,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-07-28",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -1176,7 +1166,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-03-24",
    "etiquetas": [
-    "copas",
     "tapas",
     "vino"
    ]
@@ -1194,7 +1183,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-03-24",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -1324,7 +1312,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -1341,7 +1328,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-07-28",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -1736,7 +1722,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-05-09",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -1769,7 +1754,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-05-09",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -1889,7 +1873,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-07-03",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -1962,7 +1945,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-07-03",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -2073,7 +2055,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-07-03",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -2342,7 +2323,6 @@
    "editado_osm": "2023-11-16",
    "telefono": "+34 625 68 94 85",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -2787,7 +2767,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2022-11-29",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -2805,7 +2784,6 @@
    "editado_osm": "2024-09-05",
    "telefono": "+34 681388945",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -3319,7 +3297,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-04-22",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -4305,7 +4282,7 @@
    "id": "osm-n3936933846",
    "nombre": "Alquimia",
    "categoria": "comer",
-   "tipo": "Bar",
+   "tipo": "Café y copas",
    "lat": 37.893125,
    "lon": -6.564188,
    "km_casa": 20.5,
@@ -4314,8 +4291,14 @@
    "verificado": "2026-12-24",
    "editado_osm": "2016-01-10",
    "etiquetas": [
-    "tapas"
-   ]
+    "copas"
+   ],
+   "referencia": "Wanderlog",
+   "referencia_url": "https://wanderlog.com/place/details/3129636/alquimia-caf%C3%A9--copas",
+   "consultado": "2026-12-27",
+   "telefono": "+34 665 61 66 33",
+   "horario": "Mo-Th off; Fr 17:00-06:00; Sa 16:00-06:00; Su 16:00-24:00",
+   "copas": "si"
   },
   {
    "id": "osm-n3946639466",
@@ -4431,6 +4414,42 @@
    ]
   },
   {
+   "id": "osm-n4200215836",
+   "nombre": "Anekara",
+   "categoria": "copas",
+   "tipo": "Discoteca",
+   "lat": 37.892536,
+   "lon": -6.564332,
+   "km_casa": 20.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4200215836",
+   "verificado": "2026-12-27",
+   "editado_osm": "2016-05-22",
+   "etiquetas": [
+    "copas"
+   ],
+   "copas": "por_confirmar"
+  },
+  {
+   "id": "copas-happy-aracena",
+   "nombre": "Happy",
+   "tipo": "Discoteca",
+   "copas": "por_confirmar",
+   "lat": 37.892764,
+   "lon": -6.564368,
+   "localidad": "Aracena",
+   "telefono": "+34 697 20 96 75",
+   "descripcion": "C. Juan del Cid López, 4. En el mapa, posición aproximada de la calle.",
+   "fuente": "Cities Huelva",
+   "fuente_url": "https://citieshuelva.nomadspro.com/turismo-y-gastronomia/ocio-en-aracena/",
+   "verificado": "2026-12-27",
+   "categoria": "copas",
+   "km_casa": 20.5,
+   "etiquetas": [
+    "copas"
+   ]
+  },
+  {
    "id": "osm-n3926018085",
    "nombre": "De Jabugo La Cañada",
    "categoria": "productor",
@@ -4467,7 +4486,7 @@
    "id": "osm-n3991396325",
    "nombre": "Bronze",
    "categoria": "comer",
-   "tipo": "Bar",
+   "tipo": "Pub",
    "lat": 37.893833,
    "lon": -6.562178,
    "km_casa": 20.6,
@@ -4476,8 +4495,15 @@
    "verificado": "2026-12-24",
    "editado_osm": "2016-03-02",
    "etiquetas": [
+    "copas",
     "tapas"
-   ]
+   ],
+   "referencia": "Restaurant Guru",
+   "referencia_url": "https://es.restaurantguru.com/Bronze-Aracena-Aracena",
+   "consultado": "2026-12-27",
+   "telefono": "+34 648 25 12 93",
+   "horario": "Mo off; Tu-Th 16:30-02:00; Fr-Sa 16:30-03:00; Su 16:30-24:00",
+   "copas": "si"
   },
   {
    "id": "osm-n3994442649",
@@ -4525,8 +4551,10 @@
    "editado_osm": "2020-02-23",
    "localidad": "Aracena",
    "etiquetas": [
+    "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-n6727531837",
@@ -4608,6 +4636,24 @@
    "etiquetas": [
     "lluvia",
     "museos"
+   ]
+  },
+  {
+   "id": "copas-hello-paris-aracena",
+   "nombre": "Hello París",
+   "tipo": "Bar de copas",
+   "copas": "por_confirmar",
+   "lat": 37.893006,
+   "lon": -6.562772,
+   "localidad": "Aracena",
+   "descripcion": "Calle Rosal, s/n. En el mapa, posición aproximada de la calle.",
+   "fuente": "Cities Huelva",
+   "fuente_url": "https://citieshuelva.nomadspro.com/turismo-y-gastronomia/ocio-en-aracena/",
+   "verificado": "2026-12-27",
+   "categoria": "copas",
+   "km_casa": 20.6,
+   "etiquetas": [
+    "copas"
    ]
   },
   {
@@ -5163,7 +5209,6 @@
    "editado_osm": "2021-10-23",
    "etiquetas": [
     "cafe",
-    "copas",
     "tapas"
    ]
   },
@@ -5270,7 +5315,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -5585,7 +5629,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2024-04-29",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -5602,7 +5645,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2024-04-29",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -5691,7 +5733,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-06-13",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -5851,7 +5892,8 @@
     "cafe",
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "si"
   },
   {
    "id": "osm-n2107269683",
@@ -5992,7 +6034,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2024-06-19",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -6045,7 +6086,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "si"
   },
   {
    "id": "osm-n11992217225",
@@ -6067,6 +6109,23 @@
    ]
   },
   {
+   "id": "osm-n2107269689",
+   "nombre": "Elitedisc Cumbres Mayores",
+   "categoria": "copas",
+   "tipo": "Discoteca",
+   "lat": 38.062244,
+   "lon": -6.644046,
+   "km_casa": 22.4,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2107269689",
+   "verificado": "2026-12-27",
+   "editado_osm": "2024-06-19",
+   "etiquetas": [
+    "copas"
+   ],
+   "copas": "si"
+  },
+  {
    "id": "osm-n2107609363",
    "nombre": "Tasca La Cruz",
    "categoria": "comer",
@@ -6079,7 +6138,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2024-06-19",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -6774,7 +6832,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -6898,7 +6955,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-11-22",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -6906,7 +6962,7 @@
    "id": "osm-n2171701014",
    "nombre": "Comic",
    "categoria": "comer",
-   "tipo": "Pub",
+   "tipo": "Pub con tapas",
    "lat": 37.678412,
    "lon": -6.660291,
    "km_casa": 27.5,
@@ -6917,7 +6973,13 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "referencia": "Restaurant Guru",
+   "referencia_url": "https://es.restaurantguru.com/Comic-Zalamea-la-Real",
+   "consultado": "2026-12-27",
+   "telefono": "+34 647 55 47 59",
+   "horario": "Mo-Th off; Fr 19:00-02:00; Sa 12:00-16:00,19:00-02:00; Su 12:00-16:00",
+   "copas": "si"
   },
   {
    "id": "osm-n2171701015",
@@ -6932,7 +6994,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-11-22",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -7082,7 +7143,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-03-13",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -7120,7 +7180,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-03-13",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -7289,7 +7348,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-n5357497033",
@@ -7306,7 +7366,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-w866346931",
@@ -7451,7 +7512,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-w372274404",
@@ -7907,7 +7969,7 @@
    "id": "osm-w408702501",
    "nombre": "Piter Pab",
    "categoria": "comer",
-   "tipo": "Bar",
+   "tipo": "Pub",
    "lat": 38.066584,
    "lon": -6.540231,
    "km_casa": 29.1,
@@ -7918,7 +7980,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "si"
   },
   {
    "id": "osm-n2169683013",
@@ -7971,7 +8034,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-n10180257019",
@@ -7986,7 +8050,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2022-11-13",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -8601,7 +8664,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-03-14",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -8726,7 +8788,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-05-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -8797,7 +8858,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -8884,7 +8944,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2019-11-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -8901,7 +8960,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-05-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -8918,7 +8976,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -8952,7 +9009,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2022-03-21",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -9222,7 +9278,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2020-08-24",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -10271,7 +10326,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-n5340857204",
@@ -10288,7 +10344,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-w338665167",
@@ -10477,7 +10534,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-04-14",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -10750,7 +10806,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2023-03-13",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -10767,7 +10822,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -10803,7 +10857,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -10919,7 +10972,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -10946,7 +10998,7 @@
    "id": "osm-n7282290896",
    "nombre": "Ottawa",
    "categoria": "comer",
-   "tipo": "Restaurante",
+   "tipo": "Pub",
    "lat": 37.576244,
    "lon": -6.755206,
    "km_casa": 36.3,
@@ -10955,8 +11007,14 @@
    "verificado": "2026-12-24",
    "editado_osm": "2020-03-10",
    "etiquetas": [
-    "comer"
-   ]
+    "copas",
+    "tapas"
+   ],
+   "referencia": "Restaurant Guru",
+   "referencia_url": "https://es.restaurantguru.com/Ottawa-Valverde-del-Camino",
+   "consultado": "2026-12-27",
+   "telefono": "+34 959 55 27 29",
+   "copas": "si"
   },
   {
    "id": "osm-w374355235",
@@ -11015,7 +11073,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2022-04-28",
    "etiquetas": [
-    "copas",
     "jamon",
     "tapas"
    ]
@@ -11056,7 +11113,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -11090,7 +11146,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-10-23",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -11137,7 +11192,7 @@
    "id": "osm-n7282290890",
    "nombre": "Sala Manhattan",
    "categoria": "comer",
-   "tipo": "Bar",
+   "tipo": "Bar y discoteca",
    "lat": 37.574549,
    "lon": -6.750643,
    "km_casa": 36.6,
@@ -11147,14 +11202,20 @@
    "editado_osm": "2020-03-10",
    "localidad": "Valverde del Camino",
    "etiquetas": [
-    "tapas"
-   ]
+    "copas"
+   ],
+   "referencia": "TodoBares",
+   "referencia_url": "https://www.todobares.com/bar/sala-manhattan-valverdedelcamino/",
+   "consultado": "2026-12-27",
+   "telefono": "+34 615 10 00 27",
+   "horario": "Mo off; Tu-Su 15:00-24:00",
+   "copas": "si"
   },
   {
    "id": "osm-n7282290893",
    "nombre": "El Sitio",
    "categoria": "comer",
-   "tipo": "Restaurante",
+   "tipo": "Pub con tapas",
    "lat": 37.574171,
    "lon": -6.749939,
    "km_casa": 36.6,
@@ -11163,8 +11224,15 @@
    "verificado": "2026-12-24",
    "editado_osm": "2020-03-10",
    "etiquetas": [
-    "comer"
-   ]
+    "copas",
+    "tapas"
+   ],
+   "referencia": "Restaurant Guru",
+   "referencia_url": "https://es.restaurantguru.com/Gastrobar-El-Sitio-Valverde-del-Camino",
+   "consultado": "2026-12-27",
+   "telefono": "+34 666 57 12 03",
+   "horario": "Mo-Tu off; We-Th 18:30-02:00; Fr-Sa 18:30-03:00; Su 16:30-02:00",
+   "copas": "si"
   },
   {
    "id": "osm-n9909939757",
@@ -12185,7 +12253,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2025-05-03",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -12746,7 +12813,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-01-10",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -12975,7 +13041,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-w880822488",
@@ -13057,7 +13124,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2020-12-02",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -13092,7 +13158,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-n8192448902",
@@ -13194,9 +13261,11 @@
    "editado_osm": "2020-12-02",
    "etiquetas": [
     "cafe",
+    "copas",
     "musica",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-n8189038222",
@@ -13259,7 +13328,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-01-17",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -14117,7 +14185,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-n5322628144",
@@ -14134,7 +14203,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-n6468810501",
@@ -14356,7 +14426,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2026-12-15",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -14374,7 +14443,6 @@
    "editado_osm": "2026-12-15",
    "etiquetas": [
     "comer",
-    "copas",
     "tapas"
    ]
   },
@@ -14944,6 +15012,23 @@
    ]
   },
   {
+   "id": "osm-w546307473",
+   "nombre": "Sala Ventorillo",
+   "categoria": "copas",
+   "tipo": "Discoteca",
+   "lat": 38.330398,
+   "lon": -6.758405,
+   "km_casa": 47.8,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/way/546307473",
+   "verificado": "2026-12-27",
+   "editado_osm": "2021-01-22",
+   "etiquetas": [
+    "copas"
+   ],
+   "copas": "por_confirmar"
+  },
+  {
    "id": "osm-n11416623529",
    "nombre": "Álamo",
    "categoria": "visitar",
@@ -15052,7 +15137,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "por_confirmar"
   },
   {
    "id": "osm-w1342408624",
@@ -15267,7 +15353,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-04-05",
    "etiquetas": [
-    "copas",
     "tapas",
     "terraza"
    ]
@@ -15396,7 +15481,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-04-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -15413,7 +15497,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-04-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -15450,7 +15533,8 @@
    "etiquetas": [
     "copas",
     "tapas"
-   ]
+   ],
+   "copas": "si"
   },
   {
    "id": "osm-n1249813100",
@@ -15489,7 +15573,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-04-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -15625,7 +15708,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-04-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -15690,7 +15772,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-04-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -15724,7 +15805,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-04-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
@@ -15741,7 +15821,6 @@
    "verificado": "2026-12-24",
    "editado_osm": "2021-04-05",
    "etiquetas": [
-    "copas",
     "tapas"
    ]
   },
