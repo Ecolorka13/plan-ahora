@@ -7,7 +7,7 @@
   {"id": "cuchareo", "nombre": "Cuchareo", "icono": "🥄", "grupo": "Comer y beber", "sinonimos": ["cuchara", "cocina de cuchara", "guiso", "guisos", "potaje", "cocido", "puchero", "sopa", "migas", "caldereta", "comida casera", "cocina tradicional", "comida tradicional"]},
   {"id": "tapas", "nombre": "Tapas y bares", "icono": "🍷", "grupo": "Comer y beber", "sinonimos": ["tapa", "tapas", "tapeo", "tapear", "bar", "bares", "taberna", "raciones", "cerveza"]},
   {"id": "cafe", "nombre": "Desayuno y café", "icono": "☕", "grupo": "Comer y beber", "sinonimos": ["desayuno", "desayunar", "cafe", "cafeteria", "churros", "merienda", "merendar", "tostada"]},
-  {"id": "copas", "nombre": "Copas", "icono": "🍸", "grupo": "Comer y beber", "sinonimos": ["copa", "copas", "pub", "pubs", "salir", "noche de copas"]},
+  {"id": "copas", "nombre": "Copas", "icono": "🍸", "grupo": "Comer y beber", "sinonimos": ["copa", "copas", "pub", "pubs", "salir", "salir de noche", "salir de copas", "noche de copas", "bar de copas", "bares de copas", "discoteca", "discotecas", "ocio nocturno", "vida nocturna", "coctel", "cocteles", "gin tonic"]},
   {"id": "terraza", "nombre": "Con terraza", "icono": "☀️", "grupo": "Comer y beber", "sinonimos": ["terraza", "terrazas", "comer fuera al sol"]},
   {"id": "jamon", "nombre": "Jamón e ibéricos", "icono": "🍖", "grupo": "Comer y beber", "sinonimos": ["jamon", "jamones", "iberico", "ibericos", "chacina", "chacinas", "embutido", "embutidos", "secadero", "secaderos", "montanera", "matanza", "cerdo iberico", "jabugo"]},
   {"id": "queso", "nombre": "Queso", "icono": "🧀", "grupo": "Comer y beber", "sinonimos": ["queso", "quesos", "queseria", "quesería"]},

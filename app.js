@@ -5,7 +5,7 @@
   const CASA = { lat: 37.90125, lon: -6.79731, nombre: 'Casas Rurales Antigua Estación' };
   const COLORES = {
     visitar: '#b5542d', comer: '#c8901a', ruta: '#2f6b3a', museo: '#6a4fa3', naturaleza: '#2f7fa8',
-    agua: '#1c8fc4', productor: '#9a5b1e', evento: '#d23a5a', foto: '#e0a100', especial: '#7a3fb0', perro: '#a0522d'
+    agua: '#1c8fc4', productor: '#9a5b1e', copas: '#a3277f', evento: '#d23a5a', foto: '#e0a100', especial: '#7a3fb0', perro: '#a0522d'
   };
   const NOMBRES_CAT = {
     todo: 'Todo', visitar: 'Visitar', comer: 'Comer', ruta: 'Rutas', museo: 'Museos',
@@ -19,6 +19,7 @@
   const VISTAS = {
     hoy: { icono: '🎉', titulo: 'Hoy y finde', color: '#d23a5a' },
     siempre: { icono: '🗺️', titulo: 'Explorar todo', color: '#2f6b3a' },
+    copas: { icono: '🍸', titulo: 'De copas', color: '#a3277f' },
     foto: { icono: '📷', titulo: 'Modo fotógrafo', color: '#e0a100' },
     noche: { icono: '🌙', titulo: 'Noche', color: '#2b3a67' },
     temporada: { icono: '🍂', titulo: 'Temporada', color: '#b5542d' },
@@ -111,10 +112,9 @@
 
   // ---------- horario de OpenStreetMap: ¿abierto ahora? (formatos sencillos) ----------
   const DIAS = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
-  function abiertoAhora(oh) {
-    if (!oh) return null;
-    if (/24\/7/.test(oh)) return true;
-    const ahora = new Date(), dia = ahora.getDay(), min = ahora.getHours() * 60 + ahora.getMinutes();
+  // Franjas [inicio, fin] en minutos de un día de la semana; si cruza la medianoche, fin pasa de 1440.
+  // [] = ese día cierra; null = no se sabe.
+  function franjasDia(oh, dia) {
     let resultado = null;
     for (const regla of oh.split(';').map((r) => r.trim()).filter(Boolean)) {
       const m = regla.match(/^((?:(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?,?)+)?\s*(.*)$/);
@@ -130,15 +130,24 @@
       }
       if (/^(PH|SH)/.test(regla)) continue;
       if (!aplica) continue;
-      if (/off|closed/i.test(horas)) { resultado = false; continue; }
+      if (/off|closed/i.test(horas)) { resultado = []; continue; }
       const franjas = [...horas.matchAll(/(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})/g)];
       if (!franjas.length) return null;
-      resultado = franjas.some((f) => {
+      resultado = franjas.map((f) => {
         const ini = +f[1] * 60 + +f[2]; let fin = +f[3] * 60 + +f[4]; if (fin <= ini) fin += 1440;
-        return min >= ini && min < fin;
+        return [ini, fin];
       });
     }
-    return resultado === null && /^(?:(?:Mo|Tu|We|Th|Fr|Sa|Su)[-,]?)+\s/.test(oh) ? false : resultado;
+    return resultado === null && /^(?:(?:Mo|Tu|We|Th|Fr|Sa|Su)[-,]?)+\s/.test(oh) ? [] : resultado;
+  }
+  function abiertoAhora(oh) {
+    if (!oh) return null;
+    if (/24\/7/.test(oh)) return true;
+    const ahora = new Date(), dia = ahora.getDay(), min = ahora.getHours() * 60 + ahora.getMinutes();
+    // De madrugada puede seguir abierto lo que abrió ayer (p. ej. 22:00-04:00)
+    const ayer = franjasDia(oh, (dia + 6) % 7), hoy = franjasDia(oh, dia);
+    if (ayer && ayer.some(([, fin]) => min + 1440 < fin)) return true;
+    return hoy && hoy.some(([ini, fin]) => min >= ini && min < fin);
   }
 
   // ---------- sol, luna y Vía Láctea (cálculo astronómico sencillo, en el móvil) ----------
@@ -366,7 +375,7 @@
 
   function accionesPlan(p) {
     const acc = [];
-    if (p.lat != null) acc.push(enlace(enlaceGoogleMaps(p.nombre, p), ['comer', 'productor'].includes(p.categoria) ? '⭐ Reseñas y fotos' : '📍 Google Maps'));
+    if (p.lat != null) acc.push(enlace(enlaceGoogleMaps(p.nombre, p), ['comer', 'productor', 'copas'].includes(p.categoria) ? '⭐ Reseñas y fotos' : '📍 Google Maps'));
     const ll = enlaceLlegar(p); if (ll) acc.push(enlace(ll, '🚗 Cómo llegar'));
     const web = urlSegura(p.web || (p.manual && p.url), p.manual); if (web) acc.push(enlace(web, '🌐 Web'));
     if (p.telefono) acc.push(llamar(p.telefono, '📞 Llamar'));
@@ -396,7 +405,7 @@
   }
 
   // Miniatura: la foto (se abre en grande al tocarla) o, si no hay, el icono de su palabra clave
-  const ICONO_CAT = { visitar: '📍', comer: '🍽️', ruta: '🥾', museo: '🏛️', naturaleza: '🌳', agua: '💧', productor: '🧺' };
+  const ICONO_CAT = { visitar: '📍', comer: '🍽️', ruta: '🥾', museo: '🏛️', naturaleza: '🌳', agua: '💧', productor: '🧺', copas: '🍸' };
   const GENERICAS = new Set(['gratis', 'con-perro', 'con-ninos', 'fotografia', 'lluvia', 'atardecer', 'patrimonio', 'portugal', 'escapada', 'terraza', 'tradiciones']);
   function iconoDe(x) {
     const et = (x.etiquetas || []).filter((e) => PALABRA[e]);
@@ -420,7 +429,8 @@
     if (extra.nota) det.push(extra.nota);
     if (p.descripcion) det.push(esc(p.descripcion));
     const ab = abiertoAhora(p.horario);
-    if (p.horario) det.push((ab === true ? '<b class="abierto">Abierto ahora</b> · ' : ab === false ? '<b class="cerrado">Cerrado ahora</b> · ' : '') + '🕒 ' + esc(p.horario));
+    if (extra.horario) det.push(extra.horario);
+    else if (p.horario) det.push((ab === true ? '<b class="abierto">Abierto ahora</b> · ' : ab === false ? '<b class="cerrado">Cerrado ahora</b> · ' : '') + '🕒 ' + esc(p.horario));
     if (p.cocina) det.push('🍽️ ' + esc(p.cocina.replace(/;/g, ', ').replace(/_/g, ' ')));
     if (p.distancia_ruta) det.push('🥾 ' + esc(p.distancia_ruta) + (/km/i.test(p.distancia_ruta) ? '' : ' km'));
     if (p.altura) det.push('⛰️ ' + esc(p.altura) + ' m');
@@ -436,11 +446,11 @@
       ${extra.porque ? `<div class="porque">${extra.porque}</div>` : ''}
       ${miniatura(p)}
       <div class="fila"><h3>${esc(p.nombre)}</h3>${p.km != null ? `<span class="km">${fmtKm(p.km)}</span>` : ''}</div>
-      <div class="meta">${esc(p.tipo || '')}${p.localidad ? ' · ' + esc(p.localidad) : ''}</div>
+      <div class="meta">${esc(p.tipo || '')}${p.localidad ? ' · ' + esc(p.localidad) : ''}${p.copas === 'por_confirmar' ? ' · ⚠️ sin confirmar' : ''}</div>
       ${det.length ? `<div class="detalle">${det.join('<br>')}</div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
       ${botonHecho(p)}
-      <div class="fuente">Fuente: ${textoFuente(p)} · verificado ${fechaCorta(p.verificado)}${creditoFoto(p)}</div>
+      <div class="fuente">Fuente: ${textoFuente(p)} · verificado ${fechaCorta(p.verificado)}${extra.fuente || ''}${creditoFoto(p)}</div>
     </article>`;
   }
 
@@ -971,6 +981,69 @@
   }
 
   // =====================================================================
+  //  DE COPAS (locales marcados por scripts/copas.py y los que añade Eco con la palabra «Copas»)
+  // =====================================================================
+  const esCopas = (p) => p.copas === 'si' || (p.manual && (p.etiquetas || []).includes('copas'));
+  const DIAS_ES = { Mo: 'lun', Tu: 'mar', We: 'mié', Th: 'jue', Fr: 'vie', Sa: 'sáb', Su: 'dom', PH: 'festivos', off: 'cerrado', closed: 'cerrado' };
+  const horarioLegible = (oh) => oh.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH|off|closed)\b/g, (d) => DIAS_ES[d]).replace(/\s*;\s*/g, ' · ').replace(/,(?=\d)/g, ' y ');
+  const horaMin = (m) => `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+
+  // ¿Y esta noche? Hasta las 6:00 cuenta todavía la noche de ayer. orden: 0 abierto, 1 abre luego, 2 no se sabe, 3 cerrado
+  function estaNoche(p) {
+    if (!p.horario) return { orden: 2, txt: '🕒 Sin horario publicado: llama o mira Google Maps antes de ir' };
+    const ref = new Date(Date.now() - 6 * 3600000);
+    const ahora = new Date(), min = ahora.getHours() * 60 + ahora.getMinutes() + (isoLocal(ref) !== isoLocal(ahora) ? 1440 : 0);
+    const franjas = franjasDia(p.horario, ref.getDay()), detalle = '<br>🕒 ' + esc(horarioLegible(p.horario));
+    if (!franjas) return { orden: 2, txt: '🕒 ' + esc(horarioLegible(p.horario)) };
+    const abierta = franjas.find(([ini, fin]) => min >= ini && min < fin);
+    if (abierta) return { orden: 0, txt: `<b class="abierto">Abierto ahora</b> · cierra a las ${horaMin(abierta[1])}${detalle}` };
+    const luego = franjas.find(([ini]) => ini > min);
+    if (luego) return { orden: 1, txt: `<b class="abierto">Hoy abre a las ${horaMin(luego[0])}</b> · cierra a las ${horaMin(luego[1])}${detalle}` };
+    return { orden: 3, txt: `<b class="cerrado">${franjas.length ? 'Ya ha cerrado' : 'Hoy no abre'}</b>${detalle}` };
+  }
+
+  // Eventos hasta el domingo que son de salir: palabra clave «Copas», o música y fiesta a partir de las 21:00
+  function eventosDeNoche() {
+    return eventosHoy().proximos.filter((ev) => {
+      const et = ev.etiquetas || [], h = ev.inicio.length > 10 ? +ev.inicio.slice(11, 13) : null;
+      return et.includes('copas') || (h != null && (h >= 21 || h < 5) && et.some((e) => ['musica', 'fiestas', 'flamenco', 'carnaval'].includes(e)));
+    });
+  }
+
+  function pintarCopas() {
+    const puntos = [], evs = eventosDeNoche();
+    let html = '';
+    if (evs.length) {
+      html += '<h2 class="seccion">🎶 Fiesta y música hasta el domingo</h2>' + listaPorDias(evs, hoyISO());
+      evs.forEach((ev) => puntos.push({ p: ev, color: COLORES.evento, sub: nombreDia(ev.inicio.slice(0, 10)) }));
+    }
+    const locales = cerca(esCopas).map((p) => ({ p, n: estaNoche(p) }));
+    const tarjeta = ({ p, n }) => {
+      puntos.push({ p, color: COLORES.copas, sub: p.tipo });
+      const ref = p.referencia ? ` · Horario y datos: ${enlace(p.referencia_url, esc(p.referencia))}, consultado ${fechaCorta(p.consultado)}` : '';
+      const donde = p.localidad || pueblo(p);
+      return tarjetaSiempre(p.localidad ? p : Object.assign({}, p, { localidad: donde }), { color: COLORES.copas, horario: n.txt, fuente: ref });
+    };
+    const grupo = (titulo, ordenes) => {
+      const l = locales.filter((x) => ordenes.includes(x.n.orden)).sort((a, b) => a.n.orden - b.n.orden || a.p.km - b.p.km);
+      return l.length ? `<div class="dia">${titulo}</div>` + l.map(tarjeta).join('') : '';
+    };
+    html += grupo('🍸 Abren esta noche', [0, 1]) + grupo('📞 Sin horario publicado', [2]) + grupo('🚪 Cerrados esta noche', [3]);
+    if (!locales.length) html += `<p class="vacio">${estado.listo ? 'No hay locales de copas confirmados a esta distancia.' : 'Cargando…'}</p>`;
+    const lejos = estado.siempre.filter((p) => esCopas(p) && p.km > estado.km && p.km <= 50).length;
+    if (lejos) html += `<p class="nota">Hay ${lejos} más entre ${estado.km} y 50 km: cambia la distancia arriba.</p>`;
+    const dudosos = cerca((p) => p.copas === 'por_confirmar').map((p) => ({ p, n: estaNoche(p) }));
+    if (dudosos.length) {
+      html += `<details class="despues"><summary>Por confirmar (${dudosos.length})</summary><p class="nota">Figuran como pub o local de copas, pero no hemos podido comprobar que sigan abiertos.</p>${dudosos.map(tarjeta).join('')}</details>`;
+    }
+    html += `<div class="acciones grande">${enlace(buscarMaps('bar de copas'), '🔎 Bares de copas en Google Maps')}${enlace(buscarMaps('discoteca'), '🔎 Discotecas en Google Maps')}</div>`;
+    html += '<p class="nota">En los pueblos muchos solo abren viernes, sábado y vísperas de festivo. Si vas en coche, que alguien no beba.</p>';
+    html += `<a class="anadir" href="${URL_ANADIR}" target="_blank" rel="noopener">＋ Añadir un local o una fiesta (marca «Copas»)</a>`;
+    $('#lista').innerHTML = html;
+    return puntos;
+  }
+
+  // =====================================================================
   //  PORTUGAL Y ESCAPADAS
   // =====================================================================
   function tarjetaEscapada(p) { return tarjetaSiempre(p, { color: COLORES.especial }); }
@@ -1125,7 +1198,8 @@
     const vets = encontrar(estado.vets || [], 'vet', 'vets');
     const total = eventos.length + sitios.length + temporada.length + vets.length;
     const nombreClave = clave ? clave.grupos.map((g) => g.ids.map((id) => PALABRA[id].icono + ' ' + PALABRA[id].nombre).join(' o ')).join(' + ') : '';
-    let html = (deNoche ? '<a class="ir-seccion" href="#noche">🌙 <span><b>Sección Noche</b><small>Satélites, planetas, luna, lluvias de estrellas y dónde mirar el cielo</small></span><span class="flecha">›</span></a>' : '') +
+    const deCopas = clave && clave.grupos.some((g) => g.ids.includes('copas'));
+    let html = (deCopas ? '<a class="ir-seccion copas" href="#copas">🍸 <span><b>Sección De copas</b><small>Pubs, bares de copas y discotecas, y cuáles abren esta noche</small></span><span class="flecha">›</span></a>' : deNoche ? '<a class="ir-seccion" href="#noche">🌙 <span><b>Sección Noche</b><small>Satélites, planetas, luna, lluvias de estrellas y dónde mirar el cielo</small></span><span class="flecha">›</span></a>' : '') +
       `<p class="nota">${total ? `${total} ${total === 1 ? 'resultado' : 'resultados'} para «${esc(q.trim())}»${nombreClave ? ` · ${clave.grupos.length > 1 ? 'palabras clave' : 'palabra clave'} ${esc(nombreClave)}` : ''}` : `Nada para «${esc(q.trim())}». Prueba con otra palabra o con el nombre del pueblo.`}</p>`;
     const bloques = {};
     if (eventos.length) {
@@ -1170,6 +1244,10 @@
         return n ? `${n} ${n === 1 ? 'evento' : 'eventos'} hasta el domingo` : 'Eventos, fiestas y lo especial';
       }
       case 'siempre': return `${estado.siempre.filter((p) => p.km <= estado.km).length || '…'} sitios: visitar, rutas, comer`;
+      case 'copas': {
+        const n = cerca(esCopas).length;
+        return n ? `${n} ${n === 1 ? 'local' : 'locales'} a ${estado.km} km · pubs y discotecas` : 'Pubs, bares de copas y discotecas';
+      }
       case 'foto': {
         const il = iluminacionLuna(new Date());
         return `Hora dorada ${hora(s.luz.doradaTar[0])} · ${nombreFase(il.fase, il.fraccion)[0]} luna ${Math.round(il.fraccion * 100)}%`;
@@ -1222,7 +1300,7 @@
   const PINTORES = {
     ahora: pintarAhora, hoy: pintarHoy, siempre: pintarSiempre, foto: pintarFoto, temporada: pintarTemporada,
     noche: () => window.PANoche ? window.PANoche.pintar() : [],
-    perro: pintarPerro, agua: pintarAgua, comida: pintarComida, escapadas: pintarEscapadas, buscar: pintarBuscar
+    perro: pintarPerro, agua: pintarAgua, comida: pintarComida, copas: pintarCopas, escapadas: pintarEscapadas, buscar: pintarBuscar
   };
 
   function pintarControles() {

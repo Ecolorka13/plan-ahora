@@ -174,7 +174,7 @@ def commons_cerca(x):
     pal = palabras_nombre(x.get("nombre"))
     if not pal:
         return None
-    radio = 300 if x.get("categoria") in ("visitar", "museo", "comer", "productor") else 800
+    radio = 300 if x.get("categoria") in ("visitar", "museo", "comer", "copas", "productor") else 800
     d = api("https://commons.wikimedia.org/w/api.php?action=query&format=json&list=geosearch&gsnamespace=6"
             f"&gslimit=40&gsradius={radio}&gscoord={x['lat']}|{x['lon']}")
     necesarias = min(2, len(pal))
@@ -208,7 +208,7 @@ def main():
     hoy_d = date.fromisoformat(hoy())
 
     def clave_fuente(x):
-        return ("v2|" if x.get("categoria") in ("comer", "productor") else "") + "|".join(str(x.get(k) or "") for k in ("commons", "imagen", "wikidata", "wikipedia", "web", "url", "nombre", "foto_manual"))
+        return ("v2|" if x.get("categoria") in ("comer", "copas", "productor") else "") + "|".join(str(x.get(k) or "") for k in ("commons", "imagen", "wikidata", "wikipedia", "web", "url", "nombre", "foto_manual"))
 
     pendientes = []
     for fid, x, tf in fichas:
@@ -263,7 +263,7 @@ def main():
             if f:
                 encontradas[fid] = f
             time.sleep(0.2)
-    negocio = lambda x: x.get("categoria") in ("comer", "productor")  # noqa: E731
+    negocio = lambda x: x.get("categoria") in ("comer", "copas", "productor")  # noqa: E731
     por_commons([(fid, x, tf) for fid, x, tf in pendientes
                  if fid not in encontradas and tf == "sitio" and x.get("lat") is not None and not negocio(x)])
     # 4. web propia o página del evento (en paralelo, con límite)
