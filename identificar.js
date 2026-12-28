@@ -17,6 +17,13 @@
     cantos: { url: 'modelos/cantos.onnx?v=1', bytes: 68058418 }
   };
   const PAQUETES = { foto: ['wasm', 'vida', 'plantas'], audio: ['wasm', 'cantos'] };
+  // Archivos pequeños que también hacen falta sin cobertura (al pedirlos, sw.js los guarda)
+  const PEQUENOS = {
+    foto: ['modelos/especies_vectores.bin?v=1', 'modelos/plantas_etiquetas.json?v=1'],
+    audio: ['modelos/cantos_etiquetas.json?v=1'],
+    todos: ['datos/especies.json', 'datos/especies_epoca.json', 'vendor/onnxruntime/ort.wasm.min.js', 'vendor/onnxruntime/ort-wasm-simd-threaded.mjs', 'identificar-motor.js?v=1']
+  };
+  const pequenos = (p) => PEQUENOS[p].concat(PEQUENOS.todos);
   const megas = (p) => Math.round(PAQUETES[p].reduce((s, k) => s + PIEZAS[k].bytes, 0) / MB);
 
   const SR = 32000, VENTANA = 3 * SR, PASO = 1.5 * SR, MAX_SEG = 60;
@@ -46,13 +53,15 @@
     'Arum italicum': 'Aro: planta tóxica, sobre todo los frutos.',
     'Amanita phalloides': 'Oronja verde: seta mortal.'
   };
+  const DOMESTICOS = new Set(['Canis familiaris', 'Felis catus', 'Equus caballus', 'Equus asinus', 'Bos taurus', 'Ovis aries', 'Capra hircus', 'Gallus gallus']);
+  const NOMBRES = { 'Sus scrofa': 'Jabalí o cerdo ibérico' };
   const RUIDOS = ['Gun', 'Chainsaw', 'Aircraft', 'Boat', 'Explosion', 'Engine', 'Fire', 'Fireworks', 'Hammer', 'Motor vehicle', 'Music', 'Power tool', 'Train', 'Sawing', 'Siren', 'Vehicle horn'];
 
   const P = () => window.PA;
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const est = { fase: 'inicio', tipo: null, img: null, foco: null, resultados: [], aviso: '', error: '', progreso: '', listo: {} };
   // Ajustes medidos con fotos reales de la comarca (iNaturalist, 2026)
-  const ZONA_A = 0.8, ZONA_B = 0.5, ZONA_PN = 0.5, PESO_PN = 0.75, COS_MINIMO = 0;
+  const ZONA_A = 0.8, ZONA_B = 0.5, ZONA_PN = 1, PESO_PN = 0.75, TEMP = 45, SUAVE = 0.65, PARECIDO_MINIMO = 0.45;
   let turno = 0;    // cada análisis nuevo invalida el anterior
 
   // ---------------------------------------------------------------------
@@ -68,7 +77,7 @@
     if (!datos) {
       datos = Promise.all([leer('datos/especies.json', 'json'), leer('datos/especies_epoca.json', 'json')]).then(([e, ep]) => {
         const lista = e.especies.map((x, i) => ({
-          i, id: x[0], sci: x[1], comun: x[2], grupo: x[3], cerca: x[4], amplio: x[5], meses: x[6],
+          i, id: x[0], sci: x[1], comun: NOMBRES[x[1]] || x[2], grupo: x[3], cerca: x[4], amplio: x[5], meses: x[6],
           foto: x[7] ? { url: x[7][0], autor: x[7][1], lic: x[7][2] } : null, wiki: x[8]
         }));
         return { lista, porNombre: new Map(lista.map((x) => [x.sci, x])), epoca: ep.especies, actualizado: e.actualizado };
@@ -132,7 +141,7 @@
     return fuera;
   }
   async function comprobarListo() {
-    for (const p of Object.keys(PAQUETES)) est.listo[p] = (await Promise.all(PAQUETES[p].map(guardada))).every(Boolean);
+    for (const p of Object.keys(PAQUETES)) est.listo[p] = (await Promise.all(PAQUETES[p].map(guardada).concat(pequenos(p).map((u) => caches.match(u).catch(() => null))))).every(Boolean);
   }
 
   // El motor vive en un hilo aparte. Solo uno a la vez, para no agotar la memoria del iPhone.
@@ -212,13 +221,16 @@
   async function cargarFoto() {
     if (!vectores) {
       const [b, et] = await Promise.all([leer('modelos/especies_vectores.bin?v=1', 'arrayBuffer'), leer('modelos/plantas_etiquetas.json?v=1', 'json')]);
+      const d = await cargarDatos();
+      if (b.byteLength !== d.lista.length * DIM) throw new Error('vectores y especies no coinciden');
       vectores = new Int8Array(b); etPlantas = et;
     }
   }
-  const DIM = 512, TEMP = 100;
+  const DIM = 512, ESCALA = 250.638;   // la escala con la que especies_vectores.py guarda los vectores en int8
   const suave = (l) => { let m = -Infinity; for (const x of l) if (x > m) m = x; let s = 0; const r = l.map((x) => { const e = Math.exp(x - m); s += e; return e; }); return r.map((x) => x / s); };
   // Peso de cada especie según cuánto se ve en la zona y en este mes
   function peso(e, mes) {
+    if (DOMESTICOS.has(e.sci)) return ZONA_A * Math.log(500) + ZONA_B * Math.log(0.25);   // hay muchos, pero casi nadie los apunta en iNaturalist
     const tot = e.meses.reduce((a, b) => a + b, 0), cerca = e.meses[mes] + e.meses[(mes + 1) % 12] + e.meses[(mes + 11) % 12];
     return ZONA_A * Math.log(e.cerca * 4 + e.amplio + 1) + ZONA_B * Math.log((cerca + 1) / (tot + 4));
   }
@@ -227,9 +239,9 @@
     let n = 0; for (const x of emb) n += x * x; n = Math.sqrt(n);
     const total = vectores.length / DIM, r = new Array(total);
     for (let i = 0; i < total; i++) {
-      let s = 0, q = 0; const o = i * DIM;
-      for (let k = 0; k < DIM; k++) { const v = vectores[o + k]; s += v * emb[k]; q += v * v; }
-      r[i] = s / (Math.sqrt(q) * n);
+      let s = 0; const o = i * DIM;
+      for (let k = 0; k < DIM; k++) s += vectores[o + k] * emb[k];
+      r[i] = s / (ESCALA * n);
     }
     return r;
   }
@@ -282,11 +294,14 @@
         if (yo !== turno) return;
         r = combinar(cos, pn, d.lista, mes);
       }
+      // Sin suavizar, el modelo se cree más seguro de lo que acierta
+      const tot = r.reduce((s, x) => s + Math.pow(x.conf, SUAVE), 0);
+      r.forEach((x) => { x.conf = Math.pow(x.conf, SUAVE) / tot; });
       r.sort((a, b) => b.conf - a.conf);
       est.resultados = []; est.maximo = maximo;
-      if (maximo < COS_MINIMO) est.aviso = 'No veo claro ningún animal ni planta. Toca la foto justo encima, o haz otra más cerca y con buena luz.';
+      if (maximo < PARECIDO_MINIMO) est.aviso = 'No veo claro ningún animal ni planta. Toca la foto justo encima, o haz otra más cerca y con buena luz.';
       else {
-        est.resultados = r.filter((x, i) => i < 5 && (i < 3 || x.conf > 0.03));
+        est.resultados = r.filter((x, i) => i < 5 && (i === 0 || x.conf > 0.015));
         if (r[0].conf < 0.25) est.aviso = 'No lo tengo claro. Estas son las que más se parecen; una foto más cerca y enfocada ayuda mucho.';
       }
       est.fase = 'resultado'; repintar();
@@ -411,7 +426,7 @@
     return 1 / (1 + Math.exp(-x));
   }
   async function cargarEtiquetasCanto() {
-    if (!etiquetasCanto) etiquetasCanto = await leer('modelos/cantos_etiquetas.json', 'json');
+    if (!etiquetasCanto) etiquetasCanto = await leer('modelos/cantos_etiquetas.json?v=1', 'json');
     return etiquetasCanto;
   }
   async function archivoAudio(file) {
@@ -450,7 +465,7 @@
     if (m === 'formato') return 'No puedo abrir esa foto. Prueba con otra (JPG, PNG o HEIC del iPhone).';
     return 'El móvil se ha quedado sin memoria o algo ha fallado. Cierra otras apps y vuelve a probar.';
   }
-  const palabra = (r) => r.raro ? 'Muy raro por aquí' : r.grupo === 'hongo' ? (r.conf >= 0.5 ? 'Se parece' : 'Se parece algo') : r.conf >= 0.8 ? 'Muy probable' : r.conf >= 0.5 ? 'Probable' : r.conf >= 0.25 ? 'Posible' : 'Poco probable';
+  const palabra = (r) => r.raro ? 'Muy raro por aquí' : r.grupo === 'hongo' ? (r.conf >= 0.5 ? 'Se parece' : 'Se parece algo') : r.conf >= 0.85 ? 'Muy probable' : r.conf >= 0.5 ? 'Probable' : r.conf >= 0.25 ? 'Posible' : 'Poco probable';
   const nombre = (r) => { const n = r.comun || r.sci; return n[0].toUpperCase() + n.slice(1); };
   const SERPIENTES = /^(Vipera|Natrix|Coronella|Malpolon|Hemorrhois|Zamenis|Macroprotodon) /;
 
@@ -465,7 +480,7 @@
     return `<article class="id-esp" data-esp="${n}" role="button" tabindex="0">
       <span class="id-mini">${f ? `<img src="${esc(f.url.replace('/medium.', '/small.'))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<i>${g[0]}</i></span>
       <span class="id-txt"><b>${esc(nombre(r))}</b>${r.comun ? `<em>${esc(r.sci)}</em>` : ''}
-        <small><span class="id-conf c${r.raro ? 1 : r.conf >= 0.8 && r.grupo !== 'hongo' ? 3 : r.conf >= 0.5 ? 2 : 1}">${palabra(r)}</span> ${esc(zonaTexto(r))}</small></span>
+        <small><span class="id-conf c${r.raro ? 1 : r.conf >= 0.85 && r.grupo !== 'hongo' ? 3 : r.conf >= 0.5 ? 2 : 1}">${palabra(r)}</span> ${esc(zonaTexto(r))}</small></span>
       <span class="flecha">›</span></article>`;
   }
 
@@ -504,7 +519,7 @@
         if (est.aviso) h += `<div class="aviso">${esc(est.aviso)}</div>`;
         const r = est.resultados;
         if (r.length) {
-          h += `<h2 class="seccion">${est.tipo === 'audio' ? 'Lo que se oye' : r[0].conf >= 0.8 && r[0].grupo !== 'hongo' && !SERPIENTES.test(r[0].sci) ? 'Lo más probable' : 'Podría ser'}</h2>`;
+          h += `<h2 class="seccion">${est.tipo === 'audio' ? 'Lo que se oye' : r[0].conf >= 0.85 && r[0].grupo !== 'hongo' && !SERPIENTES.test(r[0].sci) ? 'Lo más probable' : 'Podría ser'}</h2>`;
           if (r.some((x) => x.grupo === 'hongo')) h += '<div class="aviso peligro"><b>🍄 No comas ninguna seta por lo que diga esta app.</b> Con una foto no se distinguen las venenosas de sus parecidas. Llévala a un experto o a una asociación micológica.</div>';
           if (r.slice(0, 3).some((x) => SERPIENTES.test(x.sci))) h += '<div class="aviso peligro"><b>🐍 No la cojas ni la acorrales.</b> En la zona hay víboras y algunas culebras se les parecen mucho: no te fíes del resultado. Si muerde, llama al 112.</div>';
           h += r.map(tarjeta).join('');
@@ -681,6 +696,7 @@
       const caja = document.querySelector('.id-preparar .id-prog'); if (caja) caja.hidden = false;
       try {
         for (const p of ['foto', 'audio']) if (!est.listo[p]) {
+          await Promise.all(pequenos(p).map((u) => leer(u, 'arrayBuffer')));
           await descargar(p, (n, t) => { const i = document.querySelector('#id-prog-barra2'), s = document.querySelector('#id-prog2'); if (i) i.style.width = n / t * 100 + '%'; if (s) s.textContent = `${p === 'foto' ? 'Fotos' : 'Cantos'}: ${Math.round(n)} de ${Math.round(t)} MB`; });
         }
         await comprobarListo();

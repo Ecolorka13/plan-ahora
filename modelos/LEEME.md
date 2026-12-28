@@ -9,7 +9,7 @@ Se ejecutan dentro del móvil (ONNX Runtime Web, licencia MIT). Ni las fotos ni 
 | `plantas.onnx` | MobileNetV4-Hybrid-M PlantCLEF 2024; pesos guardados en 16 bits (modificado) | [PlantNet en Hugging Face](https://huggingface.co/PlantNet/mobilenetv4-hybrid-m-plantclef2024) | Apache 2.0 |
 | `plantas_etiquetas.json` | Especies de ese modelo, con sinónimos pasados a iNaturalist | igual | Apache 2.0 |
 | `vida.onnx` | Codificador de imagen de BioCLIP en int8 | [bioclip-vision-onnx](https://huggingface.co/TomHarteveld/bioclip-vision-onnx), a partir de [imageomics/bioclip](https://huggingface.co/imageomics/bioclip) | MIT |
-| `especies_vectores.bin` | Un vector BioCLIP por especie de `datos/especies.json`, en el mismo orden | `scripts/especies_vectores.py` | — |
+| `especies_vectores.bin` | Un vector BioCLIP por especie (nombre + fotos de referencia de iNaturalist Open Data) de `datos/especies.json`, en el mismo orden | `scripts/especies_referencias.py` y `scripts/especies_vectores.py` | — |
 
 `datos/especies.json` sale de iNaturalist y `datos/especies_epoca.json` del BirdNET+ Geomodel V4.0 (Apache 2.0).
 Si se regenera `especies.json`, hay que regenerar también los vectores: van en el mismo orden.
