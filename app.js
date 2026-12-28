@@ -20,6 +20,7 @@
     hoy: { icono: '🎉', titulo: 'Hoy y finde', color: '#d23a5a' },
     siempre: { icono: '🗺️', titulo: 'Explorar todo', color: '#2f6b3a' },
     copas: { icono: '🍸', titulo: 'De copas', color: '#a3277f' },
+    especies: { icono: '🦉', titulo: '¿Qué planta o animal es?', color: '#1f8a6d' },
     foto: { icono: '📷', titulo: 'Modo fotógrafo', color: '#e0a100' },
     noche: { icono: '🌙', titulo: 'Noche', color: '#2b3a67' },
     temporada: { icono: '🍂', titulo: 'Temporada', color: '#b5542d' },
@@ -1252,6 +1253,7 @@
         const il = iluminacionLuna(new Date());
         return `Hora dorada ${hora(s.luz.doradaTar[0])} · ${nombreFase(il.fase, il.fraccion)[0]} luna ${Math.round(il.fraccion * 100)}%`;
       }
+      case 'especies': return 'Haz una foto o graba un canto y mira qué es';
       case 'noche': return window.PANoche ? window.PANoche.pista() : 'Satélites, planetas, luna y estrellas';
       case 'temporada': {
         const t = temporadaDelMes(mes).filter((x) => x.meses.length < 12 && x.tipo !== 'Perro').slice(0, 3);
@@ -1300,13 +1302,14 @@
   const PINTORES = {
     ahora: pintarAhora, hoy: pintarHoy, siempre: pintarSiempre, foto: pintarFoto, temporada: pintarTemporada,
     noche: () => window.PANoche ? window.PANoche.pintar() : [],
+    especies: () => window.PAEspecies ? window.PAEspecies.pintar() : [],
     perro: pintarPerro, agua: pintarAgua, comida: pintarComida, copas: pintarCopas, escapadas: pintarEscapadas, buscar: pintarBuscar
   };
 
   function pintarControles() {
     document.querySelectorAll('.radios button').forEach((b) => b.classList.toggle('activo', Number(b.dataset.km) === estado.km));
     document.querySelectorAll('.barra a').forEach((a) => a.classList.toggle('activo', a.dataset.ir === estado.vista));
-    document.body.classList.toggle('sin-radio', ['escapadas', 'temporada', 'hechos', 'buscar'].includes(estado.vista));
+    document.body.classList.toggle('sin-radio', ['escapadas', 'temporada', 'hechos', 'buscar', 'especies'].includes(estado.vista));
     const f = $('#filtros'), sp = $('#subpestanas');
     sp.innerHTML = estado.vista === 'escapadas'
       ? ['pt', 'es'].map((k) => `<button role="tab" data-sub="${k}" class="${(estado.sub || 'pt') === k ? 'activo' : ''}">${k === 'pt' ? '🇵🇹 Portugal' : '🇪🇸 Más lejos en España'}</button>`).join('')
@@ -1354,6 +1357,13 @@
       ' Tiempo: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.</footer>');
   }
 
+  function pintarPieEspecies() {
+    const e = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+    $('#lista').insertAdjacentHTML('beforeend', '<footer class="pie">Reconocimiento: ' + e('https://github.com/birdnet-team/birdnet-live-app', 'BirdNET+ V3.0') + ' (cantos), ' +
+      e('https://huggingface.co/imageomics/bioclip', 'BioCLIP') + ' y ' + e('https://huggingface.co/PlantNet/mobilenetv4-hybrid-m-plantclef2024', 'Pl@ntNet') +
+      ' (fotos). Especies de la zona: ' + e('https://www.inaturalist.org/', 'iNaturalist') + '.</footer>');
+  }
+
   // Pinta la vista actual. ajustar = recolocar el mapa.
   function pintar(ajustar) {
     pintarControles();
@@ -1365,6 +1375,7 @@
     if (estado.vista === 'hechos') { dibujarRadio(false); if (window.PAHechos) window.PAHechos.pintar(ajustar); return; }
     estado.mostrados = estado.mostrados || POR_PAGINA;
     const puntos = PINTORES[estado.vista]();
+    if (estado.vista === 'especies') { pintarPieEspecies(); return; }
     pintarPie();
     dibujarRadio(ajustar, puntos);
     pintarMapa(puntos);
@@ -1373,6 +1384,7 @@
   function irA(vista, desdeHash) {
     if (!VISTAS[vista]) vista = 'inicio';
     const cambia = vista !== estado.vista;
+    if (cambia && estado.vista === 'especies' && window.PAEspecies) window.PAEspecies.salir();
     estado.vista = vista;
     if (cambia) { estado.cat = 'todo'; estado.mostrados = POR_PAGINA; estado.ultimasIdeas = null; }
     document.body.classList.toggle('en-inicio', vista === 'inicio');
@@ -1465,6 +1477,7 @@
     // lo que necesita noche.js
     vista: () => estado.vista, lista: () => $('#lista'), esc, hora, fechaCorta, nombreDia, diaSemanaCorto, hoyISO, hoyISOde: isoLocal, masDias, mesActual,
     datoHora, nochesEstrellas, iluminacionLuna, nombreFase, cruces, alturaLuna, alturaSol, enlace, buscarGoogle, buscarMaps,
+    distancia, fmtKm, // lo que necesita identificar.js
     bloque, cerca, temporadaDelMes, tarjetaTemporada, eventosHoy, tarjetaEvento, abiertoAhora, COLORES
   };
 
