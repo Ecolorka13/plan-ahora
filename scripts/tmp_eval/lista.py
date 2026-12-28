@@ -12,7 +12,7 @@ def add(tipo, **p):
             if n and n not in vis: vis[n]=o
     ks=list(vis); random.shuffle(ks); return [(k,vis[k]) for k in ks]
 for g in ["Plantae","Aves","Insecta","Arachnida","Mammalia","Reptilia","Amphibia","Fungi","Mollusca"]:
-    for k,o in add("f", iconic_taxa=g, photo_license="cc0,cc-by,cc-by-nc,cc-by-sa,cc-by-nc-sa", radius=150)[:(110 if g in("Plantae","Insecta","Aves") else 45)]:
+    for k,o in add("f", iconic_taxa=g, radius=150)[:(110 if g in("Plantae","Insecta","Aves") else 45)]:
         fs=[p for p in o["photos"] if p.get("license_code")]
         if fs: out.append(["foto",g,k,o["observed_on"],fs[0]["url"].replace("square","medium"),o["location"]])
 for g in ["Aves","Amphibia","Insecta"]:

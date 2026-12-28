@@ -3,7 +3,7 @@ name: Especies de la zona (identificador)
 on:
   push:
     branches: ["claude/project-thread-ei6ebk"]
-    paths: ["scripts/especies.py"]
+    paths: ["scripts/tmp_eval/**"]
   workflow_dispatch:
 
 permissions:
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/tmp_eval/lista.py & python scripts/especies.py; wait
+      - run: pip -q install onnxruntime numpy; (which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)); python scripts/tmp_eval/lista.py && python scripts/tmp_eval/audio.py
       - name: Guardar
         run: |
           git config user.name "plan-ahora-bot"
