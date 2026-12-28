@@ -5,8 +5,8 @@ random.seed(1)
 out=[]
 def add(tipo, **p):
     vis={}
-    for pag in (1,2):
-        r=api("observations", lat=CASA[0], lng=CASA[1], quality_grade="research", per_page=200, page=pag, created_d1="2026-01-01", **p)
+    for pag in (1,2,3,4):
+        r=api("observations", lat=CASA[0], lng=CASA[1], quality_grade="research", per_page=80, page=pag, created_d1="2026-01-01", **p)
         for o in r["results"]:
             n=binomio(o["taxon"]) if o.get("taxon") else None
             if n and n not in vis: vis[n]=o
