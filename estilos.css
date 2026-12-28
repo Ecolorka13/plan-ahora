@@ -69,6 +69,15 @@ header {
 h1 { font-size: 17px; margin: 0; letter-spacing: .5px; }
 h1 a { color: var(--verde); text-decoration: none; }
 .tiempo { font-size: 12px; color: var(--suave); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.b-casa {
+  display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; margin-left: auto; min-height: 36px; padding: 5px 12px;
+  border: 0; border-radius: 999px; background: var(--verde-suave); color: var(--verde); font-weight: 700; font-size: 14px; cursor: pointer;
+}
+.b-casa:active { transform: scale(.97); }
+@media (max-width: 599px) {
+  body:not(.en-inicio) .b-casa { padding: 5px 9px; font-size: 17px; }
+  body:not(.en-inicio) .b-casa span { display: none; }
+}
 .radios { display: flex; gap: 4px; flex-shrink: 0; }
 .radios button {
   border: 1px solid var(--linea);
@@ -79,6 +88,7 @@ h1 a { color: var(--verde); text-decoration: none; }
   cursor: pointer;
 }
 .radios button.activo { background: var(--verde); border-color: var(--verde); color: #fff; }
+@media (max-width: 389px) { header { gap: 6px; } h1 { font-size: 16px; white-space: nowrap; } .radios { gap: 3px; } .radios button { padding: 6px 5px; } }
 body.en-inicio .radios, body.sin-radio .radios { display: none; }
 
 /* ---------- inicio ---------- */
