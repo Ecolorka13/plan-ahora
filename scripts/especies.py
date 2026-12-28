@@ -46,6 +46,33 @@ def recuento(radio, **extra):
         pag += 1
 
 
+def foto_libre(taxon):
+    """Foto con licencia Creative Commons de una especie cuya foto principal no la tiene."""
+    r = json.loads(pedir("https://api.inaturalist.org/v2/observations?" + urllib.parse.urlencode({
+        "taxon_id": taxon, "quality_grade": "research", "photo_license": "cc0,cc-by,cc-by-nc,cc-by-sa,cc-by-nc-sa",
+        "order_by": "votes", "per_page": 3, "fields": "(photos:(url:!t,attribution:!t,license_code:!t))"}), timeout=60))
+    for o in r["results"]:
+        for f in o.get("photos", []):
+            if f.get("license_code") and f.get("url"):
+                return [f["url"].replace("/square.", "/medium."), f.get("attribution") or "", f["license_code"]]
+    return None
+
+
+def completar_fotos(filas):
+    """Busca foto libre para las especies de los 60 km y para todos los vertebrados terrestres."""
+    n = 0
+    for x in filas:
+        if x[7] or not (x[4] or x[3] in ("ave", "mamifero", "reptil", "anfibio")):
+            continue
+        time.sleep(1.1)
+        try:
+            x[7] = foto_libre(x[0])
+            n += bool(x[7])
+        except Exception as e:
+            print("  sin foto:", x[1], e)
+    print("Fotos libres añadidas:", n)
+
+
 def binomio(t):
     """Nombre de especie («Género especie») o None si es género, híbrido, etc."""
     p = t["name"].split()
@@ -93,6 +120,11 @@ def main():
         if comun and comun == ingles and " " in comun:
             comun = ""    # iNaturalist devuelve el inglés cuando no hay nombre español
         filas.append([t["id"], nombre, comun, e["grupo"], e["cerca"], max(e["amplio"], e["cerca"]), e["meses"], foto, t.get("wikipedia_url") or ""])
+    completar_fotos(filas)
+    guardar(filas)
+
+
+def guardar(filas):
     filas.sort(key=lambda x: (-x[4], -x[5], x[1]))
     os.makedirs(DATOS, exist_ok=True)
     with open(os.path.join(DATOS, "especies.json"), "w", encoding="utf-8") as f:
