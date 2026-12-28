@@ -13,7 +13,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilos.css?v=15">
+  <link rel="stylesheet" href="estilos.css?v=16">
 </head>
 <body class="en-inicio">
   <header>
@@ -21,6 +21,7 @@
       <h1><a href="#" id="logo">PLAN AHORA</a></h1>
       <span id="tiempo" class="tiempo" aria-live="polite"></span>
     </div>
+    <button type="button" class="b-casa" data-brujula="casa" aria-label="Hacia dónde está mi casa">🧭<span>Mi casa</span></button>
     <div class="radios" role="group" aria-label="Distancia máxima">
       <button data-km="30">30 km</button>
       <button data-km="40">40 km</button>
@@ -58,7 +59,7 @@
 
   <script src="vendor/leaflet/leaflet.js"></script>
   <script src="hechos.js?v=1"></script>
-  <script src="brujula.js?v=1"></script>
+  <script src="brujula.js?v=2"></script>
   <script src="noche.js?v=3"></script>
   <script src="app.js?v=15"></script>
 </body>

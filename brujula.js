@@ -1,5 +1,6 @@
 /* PLAN AHORA · Brújula para encontrar en el cielo lo que dice cada ficha (satélites, planetas, Luna, Sol, Vía Láctea…).
    - En el móvil usa la orientación del teléfono (DeviceOrientation). En iPhone hay que pedir permiso con un toque.
+   - El botón 🧭 de la cabecera usa la misma ventana para señalar hacia la casa desde donde esté el móvil (GPS). Funciona sin cobertura.
    - En el ordenador (o sin sensor) se ve una brújula fija con el norte arriba.
    Todo se calcula en el móvil; no se guarda nada. */
 (function () {
@@ -127,6 +128,50 @@
     return `<button type="button" class="b-brujula" data-brujula="${id}">${esc(texto || '🧭 Ver en la brújula')}</button>`;
   }
 
+  // ---------- hacia casa ----------
+  // Rumbo inicial y distancia en línea recta de un punto a otro
+  function haciaPunto(de, a) {
+    const f1 = de.lat * RAD, f2 = a.lat * RAD, dl = (a.lon - de.lon) * RAD;
+    const az = norm(Math.atan2(Math.sin(dl) * Math.cos(f2), Math.cos(f1) * Math.sin(f2) - Math.sin(f1) * Math.cos(f2) * Math.cos(dl)) / RAD);
+    const h = Math.sin((f2 - f1) / 2) ** 2 + Math.cos(f1) * Math.cos(f2) * Math.sin(dl / 2) ** 2;
+    return { az, m: 2 * 6371000 * Math.asin(Math.min(1, Math.sqrt(h))) };
+  }
+  const distancia = (m) => m < 1000 ? Math.max(10, Math.round(m / 10) * 10) + ' m'
+    : (m / 1000).toLocaleString('es-ES', { maximumFractionDigits: m < 100000 ? 1 : 0 }) + ' km';
+  const gps = { vigia: null, pos: null, error: 0, desde: 0, reintento: null };
+  function pararGPS() {
+    if (gps.vigia != null) navigator.geolocation.clearWatch(gps.vigia);
+    clearTimeout(gps.reintento);
+    gps.vigia = null;
+  }
+  function seguirGPS() {
+    pararGPS();
+    if (!navigator.geolocation) { gps.error = 2; return; }
+    gps.vigia = navigator.geolocation.watchPosition((p) => {
+      gps.pos = { lat: p.coords.latitude, lon: p.coords.longitude, precision: p.coords.accuracy }; gps.error = 0;
+      recalcular();
+    }, (e) => {
+      gps.error = e.code;
+      if (e.code === 1) gps.pos = null; // sin permiso
+      else gps.reintento = setTimeout(() => { if (abierta && abierta.cfg === HACIA_CASA) seguirGPS(); }, 3000);
+      recalcular();
+    }, { enableHighAccuracy: true, maximumAge: 10000 });
+  }
+  const HACIA_CASA = {
+    titulo: '🏡 Hacia casa', sub: 'Los Gallos, en línea recta desde donde estás', suelo: true,
+    objetivos: [{ nombre: 'Casa', icono: '🏡', vivo: () => gps.pos && haciaPunto(gps.pos, CASA) }],
+    alAbrir: (permiso) => {
+      gps.pos = null; gps.error = 0; gps.desde = Date.now();
+      // Primero la brújula y luego la ubicación, para que el iPhone no junte las dos preguntas
+      permiso.then(() => { if (abierta && abierta.cfg === HACIA_CASA) { gps.desde = Date.now(); seguirGPS(); } });
+    },
+    alCerrar: pararGPS
+  };
+  // Al volver a la app tras un rato en el bolsillo, la posición guardada ya no vale
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && abierta && abierta.cfg === HACIA_CASA && gps.error !== 1) { gps.pos = null; gps.desde = Date.now(); recalcular(); seguirGPS(); }
+  });
+
   // ---------- ventana ----------
   let abierta = null; // { cfg, sel, cuadro, temporizador, alineado }
   function posicion(o, f) {
@@ -151,8 +196,8 @@
     </svg>`;
   }
 
-  function abrir(id) {
-    const cfg = fichas.get(id); if (!cfg) return;
+  function abrir(id, permiso) {
+    const cfg = id === 'casa' ? HACIA_CASA : fichas.get(id); if (!cfg) return;
     cerrar();
     const caja = document.createElement('div');
     caja.className = 'brj-fondo';
@@ -161,12 +206,13 @@
       ${cfg.objetivos.length > 1 ? `<div class="brj-chips">${cfg.objetivos.map((o, i) => `<button type="button" data-i="${i}">${esc(o.icono || '•')} ${esc(o.nombre)}</button>`).join('')}</div>` : ''}
       <div class="brj-cuerpo">
         <div class="brj-dial">${dial()}</div>
-        <div class="brj-altura" aria-hidden="true"><span class="cenit">90°</span><div class="barra"><i class="obj"></i><i class="movil"></i></div><span>0°</span></div>
+        ${cfg.suelo ? '' : '<div class="brj-altura" aria-hidden="true"><span class="cenit">90°</span><div class="barra"><i class="obj"></i><i class="movil"></i></div><span>0°</span></div>'}
       </div>
       <div class="brj-instr" aria-live="polite"></div>
       <div class="brj-alt"></div>
       <button type="button" class="brj-activar" hidden>🧭 Activar la brújula del móvil</button>
       <p class="brj-nota"></p>
+      ${cfg.suelo ? '<p class="brj-nota extra">Es la dirección en línea recta, no un camino: para volver, sigue el sendero o la carretera.</p>' : ''}
       ${cfg.nota ? `<p class="brj-nota extra">${esc(cfg.nota)}</p>` : ''}
     </div>`;
     document.body.appendChild(caja);
@@ -184,6 +230,7 @@
     // (escuchar sin permiso no molesta: si el navegador no lo deja, simplemente no llegan datos)
     escuchar();
     if (necesitaPermiso() && !permisoPedido) { let ya = false; try { ya = localStorage.getItem('pa-brujula') === '1'; } catch (e) { /* nada */ } if (ya) pedirPermiso(); }
+    if (cfg.alAbrir) cfg.alAbrir(permiso || Promise.resolve());
     recalcular();
     abierta.temporizador = setInterval(recalcular, cfg.cada || 2000);
     bucle();
@@ -193,6 +240,7 @@
     if (!abierta) return;
     clearInterval(abierta.temporizador);
     cancelAnimationFrame(abierta.raf);
+    if (abierta.cfg.alCerrar) abierta.cfg.alCerrar();
     abierta.caja.remove();
     document.body.classList.remove('con-brujula');
     abierta = null;
@@ -215,6 +263,50 @@
     pintarEstado();
   }
 
+  const avisoPrecision = () => sen.precision != null && (sen.precision < 0 || sen.precision > 25)
+    ? ' ⚠️ La brújula está poco precisa: aléjate de coches y metales y mueve el móvil dibujando un 8.'
+    : ' Aléjate de coches y metales: desvían la brújula.';
+  const sinSensor = (az) => necesitaPermiso() ? 'Toca «Activar la brújula» para que la flecha siga al móvil. Mientras, el norte está arriba.'
+    : hayTactil() ? 'Este móvil no da la orientación al navegador: la brújula está fija con el norte arriba. Usa la brújula del móvil y busca los ' + az + '°.'
+      : 'En el ordenador la brújula está fija con el norte arriba. Ábrela en el móvil para que gire contigo.';
+
+  // Un sitio en tierra (la casa): sin altura, con distancia y avisos del GPS
+  function pintarSuelo(p, vivo, esperando, instr, alt, nota) {
+    instr.className = 'brj-instr';
+    if (!p) {
+      const lento = Date.now() - gps.desde > 20000;
+      instr.textContent = gps.error === 1 ? 'No tengo permiso para ver tu ubicación' : 'Buscando tu posición…';
+      alt.textContent = gps.error === 1 ? 'En el iPhone: Ajustes › Privacidad y seguridad › Localización › Sitios web de Safari › «Al usar la app». Luego cierra esta ventana y toca otra vez 🧭.'
+        : gps.error || lento ? 'Está tardando. Ponte a cielo abierto y comprueba que la localización del móvil está encendida.' : '';
+      nota.textContent = 'El GPS no necesita cobertura, pero sin ella puede tardar un minuto en encontrarte.';
+      return;
+    }
+    const az = Math.round(p.az) % 360, prec = Math.round(gps.pos.precision || 0);
+    if (p.m < 60 && prec < 200) {
+      instr.className = 'brj-instr ok'; instr.textContent = '🏡 ¡Ya estás en casa!'; alt.textContent = ''; nota.textContent = '';
+      return;
+    }
+    alt.innerHTML = `La casa está a <b>${distancia(p.m)}</b> en línea recta, al ${rumbo(p.az)} (${az}°).`;
+    // Si el error del GPS desvía mucho el rumbo, no se da por bueno
+    if (prec > p.m / 3) {
+      instr.textContent = 'Afinando tu posición…';
+      nota.textContent = `De momento el GPS solo te sitúa con un margen de ${distancia(prec)}, y la flecha puede fallar. Ponte a cielo abierto. Si no mejora, activa «Ubicación exacta» en los ajustes de localización.`;
+      abierta.alineado = false;
+      return;
+    }
+    if (vivo) {
+      const d = Math.round(norm180(p.az - sen.heading)), ok = Math.abs(d) <= 8;
+      instr.className = 'brj-instr' + (ok ? ' ok' : '');
+      instr.textContent = ok ? '✅ ¡Está para allá!' : `Gira ${Math.abs(d)}° a la ${d > 0 ? 'derecha ➡️' : 'izquierda ⬅️'}`;
+      if (ok && !abierta.alineado && navigator.vibrate) navigator.vibrate(60);
+      abierta.alineado = ok;
+      nota.textContent = (sen.modo === 'apuntar' ? 'La flecha sigue hacia dónde mira la cámara de atrás.' : 'Sujeta el móvil plano y gira sobre ti hasta que la flecha apunte arriba.') + avisoPrecision();
+    } else {
+      instr.textContent = `Mira al ${rumbo(p.az)} (${az}°)`;
+      nota.textContent = esperando ? 'Buscando la brújula del móvil…' : sinSensor(az);
+    }
+  }
+
   function pintarEstado() {
     if (!abierta) return;
     const { caja } = abierta, p = abierta.pos, o = abierta.cfg.objetivos[abierta.sel];
@@ -222,6 +314,7 @@
     const instr = caja.querySelector('.brj-instr'), alt = caja.querySelector('.brj-alt'), nota = caja.querySelector('.brj-nota'), activar = caja.querySelector('.brj-activar');
     const esperando = Date.now() - abierta.abiertaEn < 1500;
     activar.hidden = vivo || !necesitaPermiso();
+    if (abierta.cfg.suelo) { pintarSuelo(p, vivo, esperando, instr, alt, nota); return; }
     if (!p) { instr.textContent = 'No he podido calcular dónde está.'; alt.textContent = ''; return; }
     const az = Math.round(p.az), altura = Math.round(p.alt);
     const puños = Math.round(Math.max(0, p.alt) / 10 * 2) / 2;
@@ -247,15 +340,11 @@
       hint = sen.modo === 'apuntar'
         ? 'Modo apuntar: la flecha sigue hacia dónde mira la cámara de atrás. Levanta el móvil hasta que la altura coincida.'
         : 'Sujeta el móvil plano, con la pantalla hacia arriba, y gira sobre ti hasta que la flecha apunte arriba. Luego levántalo como para hacer una foto y te guía también en altura.';
-      if (sen.precision != null && (sen.precision < 0 || sen.precision > 25)) hint += ' ⚠️ La brújula está poco precisa: aléjate de coches y metales y mueve el móvil dibujando un 8.';
-      else hint += ' Aléjate de coches y metales: desvían la brújula.';
+      hint += avisoPrecision();
     } else {
       instr.className = 'brj-instr';
       instr.textContent = `Mira al ${rumbo(p.az)} (${az}°)`;
-      hint = esperando ? 'Buscando la brújula del móvil…'
-        : necesitaPermiso() ? 'Toca «Activar la brújula» para que la flecha siga al móvil. Mientras, el norte está arriba.'
-          : hayTactil() ? 'Este móvil no da la orientación al navegador: la brújula está fija con el norte arriba. Usa la brújula del móvil y busca los ' + az + '°.'
-            : 'En el ordenador la brújula está fija con el norte arriba. Ábrela en el móvil para que gire contigo.';
+      hint = esperando ? 'Buscando la brújula del móvil…' : sinSensor(az);
     }
     alt.innerHTML = p.alt < 0
       ? `<b>${esc(o.nombre)}</b>: ${o.vivo ? 'ahora está bajo el horizonte' : 'bajo el horizonte'} (${altura}°), al ${rumbo(p.az)}.`
@@ -286,6 +375,7 @@
           const g = +t.dataset.g, y = t.getAttribute('y');
           t.setAttribute('transform', `rotate(${(h - g).toFixed(1)} 0 ${y})`);
         });
+        abierta.caja.querySelector('.flecha').style.display = p ? '' : 'none'; // sin posición no se señala a ningún lado
         abierta.caja.querySelector('.flecha').setAttribute('transform', `rotate(${p ? (p.az - h).toFixed(1) : 0})`);
         if (t - (abierta.ultEstado || 0) > 200) { abierta.ultEstado = t; pintarEstado(); }
       }
@@ -300,8 +390,9 @@
     e.preventDefault(); e.stopPropagation();
     // En iPhone el permiso se pide con este mismo toque
     permisoPedido = false;
-    if (necesitaPermiso() && sen.ultimo === 0) { permisoPedido = true; pedirPermiso().then(() => pintarEstado()); }
-    abrir(b.dataset.brujula);
+    let permiso = null;
+    if (necesitaPermiso() && sen.ultimo === 0) { permisoPedido = true; permiso = pedirPermiso(); permiso.then(() => pintarEstado()); }
+    abrir(b.dataset.brujula, permiso);
   }, true);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') cerrar(); });
   window.addEventListener('hashchange', cerrar);
