@@ -13,7 +13,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilos.css?v=17">
+  <link rel="stylesheet" href="estilos.css?v=18">
 </head>
 <body class="en-inicio">
   <header>
@@ -46,6 +46,12 @@
       </div>
       <nav id="subpestanas" class="pestanas" role="tablist"></nav>
       <div id="filtros" class="filtros" role="group" aria-label="Tipo de plan"></div>
+      <div id="orden" class="orden" role="group" aria-label="Ordenar por cercanía" hidden>
+        <span class="orden-txt">Más cerca de</span>
+        <button type="button" data-desde="casa">🏡 La casa</button>
+        <button type="button" data-desde="mi">📍 Mí ahora</button>
+        <p id="orden-estado" class="orden-estado" aria-live="polite"></p>
+      </div>
       <main id="lista" aria-live="polite"><p class="vacio">Cargando planes…</p></main>
     </div>
   </section>
@@ -62,6 +68,6 @@
   <script src="brujula.js?v=2"></script>
   <script src="noche.js?v=3"></script>
   <script src="identificar.js?v=1"></script>
-  <script src="app.js?v=16"></script>
+  <script src="app.js?v=17"></script>
 </body>
 </html>

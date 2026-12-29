@@ -53,6 +53,8 @@
     semilla: 1,
     vistosAhora: new Set(),
     palabras: [],
+    desde: 'casa', // desde dónde se mide: 'casa' o 'mi' (tu posición de ahora; nunca se guarda)
+    yo: null,
     listo: false
   };
 
@@ -67,6 +69,15 @@
     return 2 * r * Math.asin(Math.sqrt(h));
   }
 
+  // Punto desde el que se mide todo: la casa o donde estás ahora
+  const origen = () => estado.desde === 'mi' && estado.yo ? estado.yo : CASA;
+  const DATOS_KM = 50; // la app solo tiene sitios hasta esta distancia de la casa
+  const lejosDeTodo = () => origen() !== CASA && distancia(CASA, origen()) > DATOS_KM;
+  // Radio elegido. Si estás fuera de la zona no se corta: si no, la lista saldría vacía
+  const limite = () => lejosDeTodo() ? Infinity : estado.km;
+  const kmOrden = (p) => p.km == null ? Infinity : p.km;
+  const porKm = (a, b) => { const x = kmOrden(a), y = kmOrden(b); return x === y ? 0 : x - y; };
+
   // ---------- utilidades ----------
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -76,6 +87,8 @@
   const fechaCorta = (iso) => { if (!iso) return ''; const [y, m, d] = iso.slice(0, 10).split('-'); return `${d}/${m}/${y}`; };
   const urlSegura = (u, manual) => /^https?:\/\//i.test(u || '') && (manual || !/instagram\.com|facebook\.com/i.test(u)) ? u : null;
   const fmtKm = (k) => (k < 10 ? k.toFixed(1).replace('.', ',') : Math.round(k)) + ' km';
+  const kmCorto = (k) => k < 0.95 ? Math.max(10, Math.round(k * 100) * 10) + ' m' : fmtKm(k); // andando por un pueblo importan los metros
+  const chipKm = (p) => p.km == null ? '' : `<span class="km">${origen() === CASA ? '🏡' : '📍'} ${kmCorto(p.km)}</span>`;
   const hhmm = (iso) => iso ? iso.slice(11, 16) : '';
   const hora = (d) => d ? d.toTimeString().slice(0, 5) : '—';
   const mesActual = () => new Date().getMonth() + 1;
@@ -215,7 +228,7 @@
   }
 
   // ---------- mapa (se crea al abrir la primera sección) ----------
-  let mapa = null, circulo = null, capa = null;
+  let mapa = null, circulo = null, capa = null, marcaYo = null;
   const marcadores = new Map();
   function prepararMapa() {
     if (mapa) { mapa.invalidateSize(); return; }
@@ -231,11 +244,13 @@
 
   function dibujarRadio(ajustar, puntos) {
     if (circulo) { circulo.remove(); circulo = null; }
-    const sinRadio = ['escapadas', 'ahora', 'hechos', 'buscar'].includes(estado.vista);
-    if (!sinRadio) circulo = L.circle([CASA.lat, CASA.lon], { radius: estado.km * 1000, color: '#2f6b3a', weight: 2, fill: true, fillOpacity: 0.04, interactive: false }).addTo(mapa);
+    if (marcaYo) { marcaYo.remove(); marcaYo = null; }
+    const o = origen(), sinRadio = lejosDeTodo() || ['escapadas', 'ahora', 'hechos', 'buscar'].includes(estado.vista);
+    if (o !== CASA) marcaYo = L.marker([o.lat, o.lon], { zIndexOffset: 1100, icon: L.divIcon({ className: '', iconSize: [20, 20], iconAnchor: [10, 10], html: '<div class="pin-yo"></div>' }) }).addTo(mapa).bindPopup('<b>Estás aquí</b>');
+    if (!sinRadio) circulo = L.circle([o.lat, o.lon], { radius: estado.km * 1000, color: '#2f6b3a', weight: 2, fill: true, fillOpacity: 0.04, interactive: false }).addTo(mapa);
     if (!ajustar) return;
     if (sinRadio && puntos && puntos.length) {
-      const b = L.latLngBounds([[CASA.lat, CASA.lon]].concat(puntos.filter((x) => x.p.lat != null).map((x) => [x.p.lat, x.p.lon])));
+      const b = L.latLngBounds([[o.lat, o.lon]].concat(puntos.filter((x) => x.p.lat != null).slice(0, lejosDeTodo() ? 30 : undefined).map((x) => [x.p.lat, x.p.lon])));
       mapa.fitBounds(b, { padding: [24, 24], maxZoom: 12 });
     } else if (circulo) mapa.fitBounds(circulo.getBounds(), { padding: [6, 6] });
   }
@@ -294,7 +309,11 @@
   }
 
   // ---------- datos ----------
-  const conDist = (p) => (p.lat != null && p.lon != null) ? Object.assign(p, { km: distancia(CASA, p) }) : Object.assign(p, { km: null });
+  const conDist = (p) => (p.lat != null && p.lon != null) ? Object.assign(p, { km: distancia(origen(), p) }) : Object.assign(p, { km: null });
+  function recalcularKm() {
+    [estado.siempre, estado.eventos, estado.especiales, estado.anuales, estado.destinos, estado.escapadas, estado.vets || []].forEach((l) => l.forEach(conDist));
+    if (estado.vets) estado.vets.sort(porKm);
+  }
 
   async function cargarDatos() {
     const [s, e, m, mu, t, de, es] = await Promise.all([
@@ -327,14 +346,14 @@
   async function cargarVets() {
     if (estado.vets) return;
     const d = await cargarJSON('datos/veterinarios.json');
-    estado.vets = ((d && d.veterinarios) || []).map((v) => Object.assign(v, { km: distancia(CASA, v) })).sort((a, b) => a.km - b.km);
+    estado.vets = ((d && d.veterinarios) || []).map(conDist).sort(porKm);
     estado.vets.actualizado = d && d.actualizado;
     if (estado.vista === 'perro' || (estado.vista === 'buscar' && estado.q)) pintar(false);
   }
 
   // ---------- filtros comunes ----------
-  const dentro = (p) => p.km == null || p.km <= estado.km;
-  const cerca = (filtro) => estado.siempre.filter((p) => p.km <= estado.km && filtro(p)).sort((a, b) => a.km - b.km);
+  const dentro = (p) => p.km == null || p.km <= limite();
+  const cerca = (filtro) => estado.siempre.filter((p) => p.km <= limite() && filtro(p)).sort(porKm);
   const temporadaDelMes = (mes, seccion) => estado.temporada.filter((t) => t.meses.includes(mes) && (!seccion || (t.secciones || []).includes(seccion)));
 
   function eventosHoy() {
@@ -348,7 +367,7 @@
   const enlaceLlegar = (p) => p.lat != null ? `https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}` : null;
   const enlace = (url, txt) => `<a href="${esc(url)}" target="_blank" rel="noopener">${txt}</a>`;
   const llamar = (tel, txt) => `<a href="tel:${esc(String(tel).split(/[;,]/)[0].replace(/[^\d+]/g, ''))}">${txt || 'Llamar'}</a>`;
-  const buscarMaps = (q, zoom) => `https://www.google.com/maps/search/${encodeURIComponent(q)}/@${CASA.lat},${CASA.lon},${zoom || 11}z`;
+  const buscarMaps = (q, zoom) => `https://www.google.com/maps/search/${encodeURIComponent(q)}/@${origen().lat.toFixed(3)},${origen().lon.toFixed(3)},${zoom || 11}z`;
   const buscarGoogle = (q) => `https://www.google.com/search?q=${encodeURIComponent(q)}`;
 
   function pueblo(p) {
@@ -446,7 +465,7 @@
     return `<article class="plan" data-id="${esc(p.id)}" style="--c:${color}">
       ${extra.porque ? `<div class="porque">${extra.porque}</div>` : ''}
       ${miniatura(p)}
-      <div class="fila"><h3>${esc(p.nombre)}</h3>${p.km != null ? `<span class="km">${fmtKm(p.km)}</span>` : ''}</div>
+      <div class="fila"><h3>${esc(p.nombre)}</h3>${chipKm(p)}</div>
       <div class="meta">${esc(p.tipo || '')}${p.localidad ? ' · ' + esc(p.localidad) : ''}${p.copas === 'por_confirmar' ? ' · ⚠️ sin confirmar' : ''}</div>
       ${det.length ? `<div class="detalle">${det.join('<br>')}</div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
@@ -465,7 +484,7 @@
     return `<article class="plan" data-id="${esc(ev.id)}" style="--c:${color || COLORES.evento}">
       ${porque ? `<div class="porque">${porque}</div>` : ''}
       ${miniatura(ev)}
-      <div class="fila"><h3>${esc(ev.titulo)}</h3>${ev.km != null ? `<span class="km">${fmtKm(ev.km)}</span>` : ''}</div>
+      <div class="fila"><h3>${esc(ev.titulo)}</h3>${chipKm(ev)}</div>
       <div class="fila"><div class="meta">${color ? esc(nombreDia(dia < hoy ? hoy : dia)) + ' · ' : ''}${esc(h)}${varios}${ev.municipio ? ' · ' + esc(ev.municipio) : ''}</div>${pron}</div>
       ${ev.lugar && ev.lugar !== ev.municipio ? `<div class="meta">📍 ${esc(ev.lugar)}</div>` : ''}
       ${ev.descripcion ? `<div class="detalle">${esc(ev.descripcion)}</div>` : ''}
@@ -498,7 +517,7 @@
     const acc = accionesEvento(a);
     return `<article class="plan" data-id="${esc(a.id)}" style="--c:${COLORES.evento}">
       ${miniatura(a)}
-      <div class="fila"><h3>🎉 ${esc(a.titulo)}</h3>${a.km != null ? `<span class="km">${fmtKm(a.km)}</span>` : ''}</div>
+      <div class="fila"><h3>🎉 ${esc(a.titulo)}</h3>${chipKm(a)}</div>
       <div class="meta">Cada año en ${esc(a.mes)}${a.municipio ? ' · ' + esc(a.municipio) : ''}${a.proxima_aprox ? ' · próxima hacia el ' + fechaCorta(a.proxima_aprox) : ''}</div>
       ${a.descripcion ? `<div class="detalle">${esc(a.descripcion)}</div>` : ''}
       ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
@@ -511,7 +530,7 @@
     const acc = [enlace(enlaceGoogleMaps(d.nombre.split(' y ')[0], d), '📍 Google Maps'), enlace(enlaceLlegar(d), '🚗 Cómo llegar')];
     return `<article class="plan" data-id="${esc(d.id)}" style="--c:${COLORES.especial}">
       ${miniatura(d)}
-      <div class="fila"><h3>${d.pais === 'PT' ? '🇵🇹' : '🇪🇸'} ${esc(d.nombre)}</h3><span class="km">${fmtKm(d.km)}</span></div>
+      <div class="fila"><h3>${d.pais === 'PT' ? '🇵🇹' : '🇪🇸'} ${esc(d.nombre)}</h3>${chipKm(d)}</div>
       <div class="detalle">${esc(d.texto)}</div>
       <div class="acciones">${acc.join('')}</div>
       ${botonHecho(d)}
@@ -521,8 +540,10 @@
 
   function listaPorDias(lista, desde) {
     let html = '', diaActual = '';
-    lista.forEach((ev) => {
-      const d = ev.inicio.slice(0, 10) < desde ? desde : ev.inicio.slice(0, 10);
+    const diaDe = (ev) => ev.inicio.slice(0, 10) < desde ? desde : ev.inicio.slice(0, 10);
+    // Dentro de cada día, primero lo más cercano
+    lista.slice().sort((a, b) => diaDe(a).localeCompare(diaDe(b)) || porKm(a, b)).forEach((ev) => {
+      const d = diaDe(ev);
       if (d !== diaActual) { diaActual = d; html += `<div class="dia">${esc(nombreDia(d))}</div>`; }
       html += tarjetaEvento(ev);
     });
@@ -552,7 +573,7 @@
     const despejado = s.nubesAhora != null ? s.nubesAhora < 35 : true;
     const rnd = azar(estado.semilla * 7919 + Number(hoy.replace(/-/g, '')));
     const abiertoOk = (p) => abiertoAhora(p.horario) !== false;
-    const base = estado.siempre.filter((p) => p.km <= Math.max(estado.km, 30) && !estado.vistosAhora.has(p.id));
+    const base = estado.siempre.filter((p) => p.km <= Math.max(limite(), 30) && !estado.vistosAhora.has(p.id)).sort(porKm);
     const de = (f) => base.filter((p) => f(p) && abiertoOk(p));
 
     const fmt = (d) => hora(d);
@@ -624,6 +645,7 @@
       elegidos.push({ p, porque: t.porque, clave: t.clave });
       usados.add(grupo);
     }
+    elegidos.sort((a, b) => porKm(a.p, b.p)); // las 3 ideas, de más cerca a más lejos
     return { s, elegidos };
   }
 
@@ -668,7 +690,7 @@
     }
     if (estado.especiales.length) {
       html += '<h2 class="seccion">✨ Merece el viaje</h2><p class="nota">Algo especial a menos de 100 km, aunque quede fuera de tu radio.</p>';
-      html += estado.especiales.map((ev) => tarjetaEvento(ev, COLORES.especial)).join('');
+      html += estado.especiales.slice().sort(porKm).map((ev) => tarjetaEvento(ev, COLORES.especial)).join('');
       estado.especiales.forEach((ev) => puntos.push({ p: ev, color: COLORES.especial, sub: '✨ Merece el viaje' }));
     }
     // Esta noche en el cielo (sección Noche)
@@ -696,8 +718,9 @@
   // =====================================================================
   //  EXPLORAR TODO (antes «Siempre»)
   // =====================================================================
+  const listaSiempre = () => cerca((p) => estado.cat === 'todo' || p.categoria === estado.cat);
   function pintarSiempre() {
-    const lista = estado.siempre.filter((p) => p.km <= estado.km && (estado.cat === 'todo' || p.categoria === estado.cat)).sort((a, b) => a.km - b.km);
+    const lista = listaSiempre();
     $('#lista').innerHTML = !lista.length
       ? `<p class="vacio">${estado.listo ? 'Nada en esta categoría a esta distancia.' : 'Cargando planes…'}</p>`
       : lista.slice(0, estado.mostrados).map((p) => tarjetaSiempre(p)).join('') +
@@ -878,7 +901,7 @@
     const web = urlSegura(v.web); if (web) acc.push(enlace(web, '🌐 Web'));
     const etiquetas = (v.urgencias ? '<span class="etiqueta urg">Urgencias</span>' : '') + (v.hospital ? '<span class="etiqueta">Hospital</span>' : '');
     return `<article class="plan" data-id="${esc(v.id)}" style="--c:#d23a5a">
-      <div class="fila"><h3>${esc(v.nombre)}</h3><span class="km">${fmtKm(v.km)}</span></div>
+      <div class="fila"><h3>${esc(v.nombre)}</h3>${chipKm(v)}</div>
       <div class="meta">${etiquetas}${esc(v.localidad || pueblo(v))}</div>
       ${det.length ? `<div class="detalle">${det.join('<br>')}</div>` : ''}
       <div class="acciones">${acc.join('')}</div>
@@ -915,7 +938,7 @@
       const cercanos = estado.vets.filter((v) => !urg.includes(v)).slice(0, 8);
       html += '<p class="nota">Llama siempre antes de ir: horarios y teléfonos vienen de OpenStreetMap y pueden no estar al día.</p>';
       if (urg.length) html += '<div class="dia">Urgencias y hospitales</div>' + urg.map(tarjetaVet).join('');
-      if (cercanos.length) html += '<div class="dia">Los más cercanos a la casa</div>' + cercanos.map(tarjetaVet).join('');
+      if (cercanos.length) html += `<div class="dia">Los más cercanos a ${origen() === CASA ? 'la casa' : 'ti'}</div>` + cercanos.map(tarjetaVet).join('');
       urg.concat(cercanos).forEach((v) => puntos.push({ p: v, color: '#d23a5a', sub: 'Veterinario' }));
     }
     $('#lista').innerHTML = html;
@@ -976,7 +999,7 @@
     const rest = cerca((p) => p.categoria === 'comer' && p.tipo === 'Restaurante');
     const abiertos = rest.filter((p) => abiertoAhora(p.horario) === true);
     html += bloque('🍽️ Restaurantes abiertos ahora', abiertos.slice(0, 8), puntos);
-    html += bloque('🍽️ Restaurantes más cerca de la casa', rest.filter((p) => !abiertos.includes(p)).slice(0, 15), puntos, { plegado: true });
+    html += bloque(`🍽️ Restaurantes más cerca de ${origen() === CASA ? 'la casa' : 'ti'}`, rest.filter((p) => !abiertos.includes(p)).slice(0, 15), puntos, { plegado: true });
     $('#lista').innerHTML = html;
     return puntos;
   }
@@ -1026,12 +1049,12 @@
       return tarjetaSiempre(p.localidad ? p : Object.assign({}, p, { localidad: donde }), { color: COLORES.copas, horario: n.txt, fuente: ref });
     };
     const grupo = (titulo, ordenes) => {
-      const l = locales.filter((x) => ordenes.includes(x.n.orden)).sort((a, b) => a.n.orden - b.n.orden || a.p.km - b.p.km);
+      const l = locales.filter((x) => ordenes.includes(x.n.orden)).sort((a, b) => porKm(a.p, b.p));
       return l.length ? `<div class="dia">${titulo}</div>` + l.map(tarjeta).join('') : '';
     };
-    html += grupo('🍸 Abren esta noche', [0, 1]) + grupo('📞 Sin horario publicado', [2]) + grupo('🚪 Cerrados esta noche', [3]);
+    html += grupo('🍸 Abiertos ahora', [0]) + grupo('🌙 Abren luego', [1]) + grupo('📞 Sin horario publicado', [2]) + grupo('🚪 Cerrados esta noche', [3]);
     if (!locales.length) html += `<p class="vacio">${estado.listo ? 'No hay locales de copas confirmados a esta distancia.' : 'Cargando…'}</p>`;
-    const lejos = estado.siempre.filter((p) => esCopas(p) && p.km > estado.km && p.km <= 50).length;
+    const lejos = estado.siempre.filter((p) => esCopas(p) && p.km > limite() && p.km <= 50).length;
     if (lejos) html += `<p class="nota">Hay ${lejos} más entre ${estado.km} y 50 km: cambia la distancia arriba.</p>`;
     const dudosos = cerca((p) => p.copas === 'por_confirmar').map((p) => ({ p, n: estaNoche(p) }));
     if (dudosos.length) {
@@ -1053,14 +1076,14 @@
     const puntos = [];
     let html = '';
     if (estado.especiales.length) {
-      html += '<h2 class="seccion">✨ Algo gordo estos días</h2>' + estado.especiales.map((ev) => tarjetaEvento(ev, COLORES.especial)).join('');
+      html += '<h2 class="seccion">✨ Algo gordo estos días</h2>' + estado.especiales.slice().sort(porKm).map((ev) => tarjetaEvento(ev, COLORES.especial)).join('');
       estado.especiales.forEach((ev) => puntos.push({ p: ev, color: COLORES.especial, sub: '✨ Merece el viaje' }));
     }
     const sec = estado.sub === 'es' ? 'ES' : 'PT';
-    const dest = estado.destinos.filter((d) => d.pais === sec).sort((a, b) => a.km - b.km);
-    const osm = estado.escapadas.filter((x) => x.pais === sec).sort((a, b) => a.km - b.km);
+    const dest = estado.destinos.filter((d) => d.pais === sec).sort(porKm);
+    const osm = estado.escapadas.filter((x) => x.pais === sec).sort(porKm);
     if (sec === 'PT') html += '<div class="aviso">⏰ En Portugal es <b>una hora menos</b> que en España. La frontera está a unos 30 km de la casa.</div>';
-    else html += '<p class="nota">Lo que queda a más de 50 km pero merece un día entero.</p>';
+    else html += '<p class="nota">Lo que queda a más de 50 km de la casa pero merece un día entero.</p>';
     html += dest.map(tarjetaDestino).join('');
     dest.forEach((d) => puntos.push({ p: d, color: COLORES.especial, sub: d.pais === 'PT' ? '🇵🇹 Portugal' : 'Escapada' }));
     if (osm.length) {
@@ -1187,10 +1210,12 @@
     if (!estado.vets) cargarVets();
     const deNoche = palabras.some((w) => /^(noche|nocturn|estrell|satelit|starlink|iss|espacial|planeta|luna|eclipse|cielo|astronom|perseid|geminid|cuadrantid|lactea|meteor|fugaz|telescop|observator|venus|jupiter|saturno|marte)/.test(w));
     const mejor = {};
+    // Primero lo que encaja de lleno (tiene la palabra clave, o lo escrito está en su nombre); dentro de eso, lo más cercano
+    const deLleno = (s) => +(clave ? s >= 10 * clave.grupos.length : s >= 3 * palabras.length);
     const encontrar = (lista, tipo, grupo) => {
       const r = lista.map((x) => ({ x, s: puntuar(x, palabras, tipo, clave) })).filter((y) => y.s > 0)
-        .sort((a, b) => b.s - a.s || (a.x.km == null ? 999 : a.x.km) - (b.x.km == null ? 999 : b.x.km));
-      mejor[grupo] = r.length ? r[0].s : 0;
+        .sort((a, b) => deLleno(b.s) - deLleno(a.s) || porKm(a.x, b.x) || b.s - a.s);
+      mejor[grupo] = r.reduce((m, y) => Math.max(m, y.s), 0);
       return r.map((y) => y.x);
     };
     const eventos = encontrar(estado.especiales.concat(estado.eventos), 'evento', 'eventos').sort((a, b) => a.inicio.localeCompare(b.inicio));
@@ -1204,7 +1229,7 @@
       `<p class="nota">${total ? `${total} ${total === 1 ? 'resultado' : 'resultados'} para «${esc(q.trim())}»${nombreClave ? ` · ${clave.grupos.length > 1 ? 'palabras clave' : 'palabra clave'} ${esc(nombreClave)}` : ''}` : `Nada para «${esc(q.trim())}». Prueba con otra palabra o con el nombre del pueblo.`}</p>`;
     const bloques = {};
     if (eventos.length) {
-      bloques.eventos = `<div class="dia">🎉 Eventos (${eventos.length})</div>` + eventos.map((ev) => tarjetaEvento(ev, ev.por_que ? COLORES.especial : COLORES.evento)).join('');
+      bloques.eventos = `<div class="dia">🎉 Eventos por fecha (${eventos.length})</div>` + eventos.map((ev) => tarjetaEvento(ev, ev.por_que ? COLORES.especial : COLORES.evento)).join('');
       eventos.forEach((ev) => puntos.push({ p: ev, color: COLORES.evento, sub: '🎉 ' + nombreDia(ev.inicio.slice(0, 10)) }));
     }
     if (sitios.length) {
@@ -1244,10 +1269,10 @@
         const n = eventosHoy().proximos.length;
         return n ? `${n} ${n === 1 ? 'evento' : 'eventos'} hasta el domingo` : 'Eventos, fiestas y lo especial';
       }
-      case 'siempre': return `${estado.siempre.filter((p) => p.km <= estado.km).length || '…'} sitios: visitar, rutas, comer`;
+      case 'siempre': return `${estado.siempre.filter(dentro).length || '…'} sitios: visitar, rutas, comer`;
       case 'copas': {
         const n = cerca(esCopas).length;
-        return n ? `${n} ${n === 1 ? 'local' : 'locales'} a ${estado.km} km · pubs y discotecas` : 'Pubs, bares de copas y discotecas';
+        return n ? `${n} ${n === 1 ? 'local' : 'locales'}${lejosDeTodo() ? '' : ` a ${estado.km} km`} · pubs y discotecas` : 'Pubs, bares de copas y discotecas';
       }
       case 'foto': {
         const il = iluminacionLuna(new Date());
@@ -1309,18 +1334,18 @@
   function pintarControles() {
     document.querySelectorAll('.radios button').forEach((b) => b.classList.toggle('activo', Number(b.dataset.km) === estado.km));
     document.querySelectorAll('.barra a').forEach((a) => a.classList.toggle('activo', a.dataset.ir === estado.vista));
-    document.body.classList.toggle('sin-radio', ['escapadas', 'temporada', 'hechos', 'buscar', 'especies'].includes(estado.vista));
+    document.body.classList.toggle('sin-radio', lejosDeTodo() || ['escapadas', 'temporada', 'hechos', 'buscar', 'especies'].includes(estado.vista));
     const f = $('#filtros'), sp = $('#subpestanas');
     sp.innerHTML = estado.vista === 'escapadas'
       ? ['pt', 'es'].map((k) => `<button role="tab" data-sub="${k}" class="${(estado.sub || 'pt') === k ? 'activo' : ''}">${k === 'pt' ? '🇵🇹 Portugal' : '🇪🇸 Más lejos en España'}</button>`).join('')
       : '';
     if (estado.vista === 'siempre') {
       const cuentas = { todo: 0 };
-      estado.siempre.forEach((p) => { if (p.km <= estado.km) { cuentas.todo++; cuentas[p.categoria] = (cuentas[p.categoria] || 0) + 1; } });
+      estado.siempre.forEach((p) => { if (dentro(p)) { cuentas.todo++; cuentas[p.categoria] = (cuentas[p.categoria] || 0) + 1; } });
       f.innerHTML = Object.keys(NOMBRES_CAT).filter((c) => cuentas[c]).map((c) =>
         `<button data-cat="${c}" class="${c === estado.cat ? 'activo' : ''}">${NOMBRES_CAT[c]} <span class="cuenta">${cuentas[c]}</span></button>`).join('');
     } else if (estado.vista === 'comida') {
-      const prod = estado.siempre.filter((p) => p.km <= estado.km && p.categoria === 'productor');
+      const prod = estado.siempre.filter((p) => dentro(p) && p.categoria === 'productor');
       f.innerHTML = prod.length ? Object.keys(GRUPOS_PRODUCTOR).map((g) => {
         const n = prod.filter(GRUPOS_PRODUCTOR[g][1]).length;
         return n ? `<button data-cat="${g}" class="${g === (GRUPOS_PRODUCTOR[estado.cat] ? estado.cat : 'todo') ? 'activo' : ''}">${GRUPOS_PRODUCTOR[g][0]} <span class="cuenta">${n}</span></button>` : '';
@@ -1336,7 +1361,7 @@
       const m = L.circleMarker([p.lat, p.lon], { radius: 7, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
       const acc = p.titulo ? accionesEvento(p) : accionesPlan(p);
       const img = p.foto && /^https:\/\//.test(p.foto.mini || '') ? `<a href="${esc(p.foto.grande)}" target="_blank" rel="noopener"><img class="pop-foto" src="${esc(p.foto.mini)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()"></a>` : '';
-      m.bindPopup(img + `<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ' · ' + fmtKm(p.km) : ''}` +
+      m.bindPopup(img + `<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ` · a ${kmCorto(p.km)} de ${origen() === CASA ? 'la casa' : 'ti'}` : ''}` +
         (acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''), { maxWidth: 260 });
       m.on('click', () => seleccionar(p.id, false));
       m.addTo(capa);
@@ -1364,9 +1389,78 @@
       ' (fotos). Especies de la zona: ' + e('https://www.inaturalist.org/', 'iNaturalist') + '.</footer>');
   }
 
+  // ---------- «Más cerca de»: la casa o mí ahora ----------
+  // Secciones sin lugares, o con otro orden propio (temporada va por meses; lo hecho, por fecha), no lo llevan
+  const CON_ORDEN = ['ahora', 'hoy', 'siempre', 'copas', 'foto', 'noche', 'perro', 'agua', 'comida', 'escapadas', 'buscar'];
+  const geo = { buscando: false, error: 0, turno: 0 };
+
+  function pintarOrden() {
+    const caja = $('#orden');
+    caja.hidden = !CON_ORDEN.includes(estado.vista) || (estado.vista === 'buscar' && !palabrasBusqueda(estado.q || '').length);
+    if (caja.hidden) return;
+    const mi = estado.desde === 'mi';
+    caja.querySelectorAll('button').forEach((b) => {
+      const activo = b.dataset.desde === estado.desde;
+      b.classList.toggle('activo', activo); b.setAttribute('aria-pressed', activo);
+    });
+    let txt = '';
+    if (geo.buscando) txt = mi ? '📡 Actualizando tu ubicación…' : '📡 Buscando dónde estás… Mientras, mido desde la casa.';
+    else if (geo.error === 1) txt = '⚠️ No tengo permiso para ver tu ubicación, así que mido desde la casa. En el iPhone: Ajustes › Privacidad y seguridad › Localización › Sitios web de Safari › «Al usar la app». Luego toca otra vez «Mí ahora».';
+    else if (geo.error) txt = '⚠️ No he podido encontrarte, así que mido desde la casa. Sal a cielo abierto y toca otra vez «Mí ahora».';
+    else if (mi) {
+      const y = estado.yo, kmCasa = distancia(CASA, y);
+      let cercano = null, dm = 3;
+      estado.pueblos.forEach((x) => { const d = distancia(x, y); if (d < dm) { dm = d; cercano = x; } });
+      txt = `Desde donde estás${kmCasa < 0.3 ? ' (en la casa)' : cercano ? ` (${esc(cercano.nombre)})` : ''}, a las ${hora(new Date(y.t))}, en línea recta.`;
+      if (y.precision > 1000) txt += ` ⚠️ Ubicación aproximada (±${fmtKm(y.precision / 1000)}): activa «Ubicación exacta» en los ajustes.`;
+      if (kmCasa > DATOS_KM) txt += ` Estás a ${fmtKm(kmCasa)} de la casa, y la app solo tiene sitios de esa zona.`;
+    }
+    $('#orden-estado').innerHTML = txt;
+  }
+
+  function cambiarOrigen(desde, yo, arriba) {
+    estado.desde = desde; estado.yo = yo;
+    recalcularKm();
+    estado.ultimasIdeas = null;
+    if (arriba) { estado.mostrados = POR_PAGINA; $('#lista').scrollTop = 0; }
+    pintar(true);
+  }
+
+  // Pide la posición de este momento. Si falla se vuelve a la casa: nunca se da por buena una posición vieja.
+  function ubicarme(tocado) {
+    const turno = ++geo.turno;
+    geo.buscando = true; geo.error = 0;
+    pintarOrden();
+    const bien = (p) => {
+      if (turno !== geo.turno) return;
+      geo.buscando = false;
+      const yo = { lat: p.coords.latitude, lon: p.coords.longitude, precision: p.coords.accuracy, t: Date.now() };
+      // Si no te has movido, no se toca la lista que estás leyendo
+      if (!tocado && estado.yo && distancia(estado.yo, yo) < 0.1) { estado.yo.t = yo.t; pintarOrden(); return; }
+      cambiarOrigen('mi', yo, tocado);
+    };
+    const mal = (codigo) => {
+      if (turno !== geo.turno) return;
+      geo.buscando = false; geo.error = codigo;
+      if (estado.desde === 'mi') cambiarOrigen('casa', null, true); else pintarOrden();
+    };
+    if (!navigator.geolocation) { mal(2); return; }
+    navigator.geolocation.getCurrentPosition(bien, (e) => {
+      if (e.code === 1) { mal(1); return; }
+      if (turno !== geo.turno) return;
+      // Bajo techo el GPS puede no llegar: segundo intento con wifi y antenas
+      navigator.geolocation.getCurrentPosition(bien, (e2) => mal(e2.code), { enableHighAccuracy: false, timeout: 10000, maximumAge: 0 });
+    }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 0 });
+  }
+  // Al cambiar de sección o volver a la app, la posición de hace más de un minuto se vuelve a pedir
+  function refrescarUbicacion() {
+    if (estado.desde === 'mi' && !geo.buscando && Date.now() - estado.yo.t > 60000) ubicarme(false);
+  }
+
   // Pinta la vista actual. ajustar = recolocar el mapa.
   function pintar(ajustar) {
     pintarControles();
+    pintarOrden();
     if (estado.vista === 'inicio') { pintarInicio(); return; }
     // en «¿Qué hago ahora?» no cambiamos las ideas solo porque lleguen datos nuevos… salvo si aún no había ninguna
     if (!ajustar && estado.vista === 'ahora' && estado.ultimasIdeas && estado.ultimasIdeas.length && estado.ideasCompletas) {
@@ -1400,6 +1494,7 @@
       $('#lista').scrollTop = 0;
     } else $('#inicio').scrollTop = 0;
     pintar(true);
+    refrescarUbicacion();
     if (!desdeHash) {
       const h = vista === 'inicio' ? '' : '#' + vista;
       if (location.hash !== h) history.pushState(null, '', h || location.pathname);
@@ -1410,7 +1505,7 @@
     document.querySelectorAll('.plan.sel').forEach((e) => e.classList.remove('sel'));
     let el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`);
     if (!el && !desdeLista && estado.vista === 'siempre') {
-      const i = estado.siempre.filter((p) => p.km <= estado.km && (estado.cat === 'todo' || p.categoria === estado.cat)).sort((a, b) => a.km - b.km).findIndex((p) => p.id === id);
+      const i = listaSiempre().findIndex((p) => p.id === id);
       if (i >= 0) { estado.mostrados = i + 20; pintarSiempre(); el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`); }
     }
     if (el) {
@@ -1438,6 +1533,13 @@
     const b = e.target.closest('button'); if (!b) return;
     estado.km = Number(b.dataset.km); guardar('km', estado.km); estado.ultimasIdeas = null; pintar(true);
   });
+  $('#orden').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.desde === 'mi') { ubicarme(true); return; }
+    geo.turno++; geo.buscando = false; geo.error = 0;
+    cambiarOrigen('casa', null, true);
+  });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refrescarUbicacion(); });
   $('#subpestanas').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
     estado.sub = b.dataset.sub; $('#lista').scrollTop = 0; pintar(true);
