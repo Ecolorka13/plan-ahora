@@ -78,12 +78,7 @@
    "habitantes_fecha": "2025",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/2062881254",
-   "verificado": "2026-12-29",
-   "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Amphibolite_-_Acebuches%2C_Huelva%2C_Spain_01.jpg?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Amphibolite_-_Acebuches%2C_Huelva%2C_Spain_01.jpg",
-    "credito": "Wikimedia Commons"
-   }
+   "verificado": "2026-12-29"
   },
   {
    "id": "pueblo-n1470838234",
@@ -590,6 +585,28 @@
      "lon": -6.724859
     }
    ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita_de_la_Divina_Pastora%2C_Las_Chinas.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Ermita_de_la_Divina_Pastora%2C_Las_Chinas.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10228037730",
+   "nombre": "Las Chinas",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Galaroza",
+   "lat": 37.932055,
+   "lon": -6.724322,
+   "km_casa": 7.3,
+   "habitantes": 18,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Las Chinas (Huelva)",
+   "wikidata": "Q5970335",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037730",
+   "verificado": "2026-12-29",
    "foto": {
     "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita_de_la_Divina_Pastora%2C_Las_Chinas.jpg?width=240",
     "grande": "https://commons.wikimedia.org/wiki/File:Ermita_de_la_Divina_Pastora%2C_Las_Chinas.jpg",
@@ -1680,12 +1697,7 @@
    "habitantes_fecha": "2025",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1988936873",
-   "verificado": "2026-12-29",
-   "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Corterrangel_02.jpg?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Corterrangel_02.jpg",
-    "credito": "Wikimedia Commons"
-   }
+   "verificado": "2026-12-29"
   },
   {
    "id": "pueblo-n1241325704",
@@ -2942,12 +2954,7 @@
      "lat": 37.714906,
      "lon": -6.582894
     }
-   ],
-   "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Dehesa_01_necropolis_by-dpc.jpg?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:La_Dehesa_01_necropolis_by-dpc.jpg",
-    "credito": "Wikimedia Commons"
-   }
+   ]
   },
   {
    "id": "pueblo-n890247614",
@@ -3170,7 +3177,6 @@
    "habitantes": 2098,
    "habitantes_fecha": "2025",
    "web": "https://fuentesdeleon.es/",
-   "wikipedia": "ceb:Fuentes de León (kapital sa munisipyo)",
    "wikidata": "Q24008783",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/919859900",
@@ -3224,12 +3230,7 @@
      "lat": 38.067301,
      "lon": -6.539167
     }
-   ],
-   "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuentes_de_Le%C3%B3n1.png?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Fuentes_de_Le%C3%B3n1.png",
-    "credito": "Wikipedia"
-   }
+   ]
   },
   {
    "id": "pueblo-n2084905412",
@@ -5048,12 +5049,7 @@
    "habitantes_fecha": "2025",
    "fuente": "OpenStreetMap",
    "fuente_url": "https://www.openstreetmap.org/node/1389977304",
-   "verificado": "2026-12-29",
-   "foto": {
-    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Balearica_regulorum%2C_Reserva_Natural_Castillo_de_las_Guardas.jpg?width=240",
-    "grande": "https://commons.wikimedia.org/wiki/File:Balearica_regulorum%2C_Reserva_Natural_Castillo_de_las_Guardas.jpg",
-    "credito": "Wikimedia Commons"
-   }
+   "verificado": "2026-12-29"
   },
   {
    "id": "pueblo-n11962554697",
