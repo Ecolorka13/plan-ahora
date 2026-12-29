@@ -7615,5 +7615,23 @@
   "k": "v2|||||||Sala Ventorillo|",
   "f": null,
   "t": "2026-12-27"
+ },
+ "ev-604eaae62c8c": {
+  "k": "|||||https://www.huelvainformacion.es/provincia/jabugo-despedira-ano-doce-lonchas-jamon-espectaculo-drones_0_2008833050.html||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=static.grupojoly.com%2Fclip%2F29d134f7-8ec1-427d-a6dc-a62285d96b2e_source-aspect-ratio_1600w_0.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "https://static.grupojoly.com/clip/29d134f7-8ec1-427d-a6dc-a62285d96b2e_source-aspect-ratio_1600w_0.jpg",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-29"
+ },
+ "ev-32b373493c2d": {
+  "k": "|||||https://www.huelvahoy.com/provincia/jabugo-despedira-2026-doce-lonchas-jamon-ritmo-campanadas-mediodia-31-diciembre/20261228180635410478.html||",
+  "f": {
+   "mini": "https://wsrv.nl/?url=www.huelvahoy.com%2Fmedia%2Fhuelvahoy%2Fimages%2F2026%2F12%2F28%2F2026122818052894673.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+   "grande": "https://www.huelvahoy.com/media/huelvahoy/images/2026/12/28/2026122818052894673.jpg",
+   "credito": "web del evento"
+  },
+  "t": "2026-12-29"
  }
 }

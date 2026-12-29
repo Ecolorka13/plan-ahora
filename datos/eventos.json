@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-29",
  "eventos": [
   {
    "id": "ev-e84c75529e63",
@@ -13,7 +13,7 @@
    "url": "https://www.andalucia.org/event/bel%c3%a9n-viviente-de-galaroza/7850102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/bel%c3%a9n-viviente-de-galaroza/7850102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "lat": 37.9253,
    "lon": -6.70783,
    "km_casa": 8.3,
@@ -25,6 +25,35 @@
    "foto": {
     "mini": "https://wsrv.nl/?url=assets.simpleviewinc.com%2Fsv-andalucia%2Fimage%2Ffetch%2Fc_limit%2Ch_1200%2Cq_75%2Cw_1200%2Fhttps%3A%2F%2Fspaindmsmedia.newmindmedia.com%2Fwsimgs%2F93378E3BD331E189E729DBA6952FD61476420A00.jpg&w=240&h=240&fit=cover&output=webp&q=70",
     "grande": "https://assets.simpleviewinc.com/sv-andalucia/image/fetch/c_limit,h_1200,q_75,w_1200/https://spaindmsmedia.newmindmedia.com/wsimgs/93378E3BD331E189E729DBA6952FD61476420A00.jpg",
+    "credito": "web del evento"
+   }
+  },
+  {
+   "id": "ev-604eaae62c8c",
+   "titulo": "Despedida del año con doce lonchas de jamón y espectáculo de drones",
+   "inicio": "2026-12-30T12:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "lugar": "Plaza del Jamón · Jabugo",
+   "municipio": "Jabugo",
+   "descripcion": "Celebración de fin de año en Jabugo con doce lonchas de jamón y un espectáculo de drones.",
+   "url": "https://www.huelvainformacion.es/provincia/jabugo-despedira-ano-doce-lonchas-jamon-espectaculo-drones_0_2008833050.html",
+   "fuente": "Huelva Información (leído con Gemini)",
+   "fuente_url": "https://www.huelvainformacion.es/provincia/jabugo-despedira-ano-doce-lonchas-jamon-espectaculo-drones_0_2008833050.html",
+   "verificado": "2026-12-29",
+   "lat": 37.91681,
+   "lon": -6.72916,
+   "km_casa": 6.2,
+   "etiquetas": [
+    "fiestas",
+    "jamon",
+    "lluvia",
+    "navidad",
+    "teatro"
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=static.grupojoly.com%2Fclip%2F29d134f7-8ec1-427d-a6dc-a62285d96b2e_source-aspect-ratio_1600w_0.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://static.grupojoly.com/clip/29d134f7-8ec1-427d-a6dc-a62285d96b2e_source-aspect-ratio_1600w_0.jpg",
     "credito": "web del evento"
    }
   },
@@ -51,6 +80,33 @@
    "foto": {
     "mini": "https://wsrv.nl/?url=www.aracena.es%2Fexport%2Fsites%2Faracena%2Fes%2F.galleries%2Fagosto-2026%2FExp.-Manuel-Rodriguez.jpg&w=240&h=240&fit=cover&output=webp&q=70",
     "grande": "http://www.aracena.es/export/sites/aracena/es/.galleries/agosto-2026/Exp.-Manuel-Rodriguez.jpg",
+    "credito": "web del evento"
+   }
+  },
+  {
+   "id": "ev-32b373493c2d",
+   "titulo": "Precampanadas de Jabugo con doce lonchas de jamón",
+   "inicio": "2026-12-31T12:00",
+   "fin": null,
+   "todo_el_dia": false,
+   "lugar": "Jabugo",
+   "municipio": "Jabugo",
+   "descripcion": "Celebración de las Precampanadas a mediodía con doce lonchas de jamón para despedir el año.",
+   "url": "https://www.huelvahoy.com/provincia/jabugo-despedira-2026-doce-lonchas-jamon-ritmo-campanadas-mediodia-31-diciembre/20261228180635410478.html",
+   "fuente": "Huelva Hoy (leído con Gemini)",
+   "fuente_url": "https://www.huelvahoy.com/provincia/jabugo-despedira-2026-doce-lonchas-jamon-ritmo-campanadas-mediodia-31-diciembre/20261228180635410478.html",
+   "verificado": "2026-12-29",
+   "lat": 37.91681,
+   "lon": -6.72916,
+   "km_casa": 6.2,
+   "etiquetas": [
+    "fiestas",
+    "jamon",
+    "navidad"
+   ],
+   "foto": {
+    "mini": "https://wsrv.nl/?url=www.huelvahoy.com%2Fmedia%2Fhuelvahoy%2Fimages%2F2026%2F12%2F28%2F2026122818052894673.jpg&w=240&h=240&fit=cover&output=webp&q=70",
+    "grande": "https://www.huelvahoy.com/media/huelvahoy/images/2026/12/28/2026122818052894673.jpg",
     "credito": "web del evento"
    }
   },
@@ -88,7 +144,7 @@
    "url": "https://www.andalucia.org/event/cabalgata-de-reyes-magos-en-higuera-de-la-sierra/8574102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/cabalgata-de-reyes-magos-en-higuera-de-la-sierra/8574102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "lat": 37.83536,
    "lon": -6.44635,
    "km_casa": 31.7,
@@ -110,16 +166,15 @@
    "todo_el_dia": true,
    "lugar": "Corteconcepción",
    "municipio": "Corteconcepción",
-   "descripcion": "Celebración de la tradicional Cabalgata de Reyes Magos en Corteconcepción.",
+   "descripcion": "Tradicional cabalgata de Reyes Magos en el municipio.",
    "url": "https://www.corteconcepcion.es/agenda",
    "fuente": "Ayto. Corteconcepción (leído con Gemini)",
    "fuente_url": "https://www.corteconcepcion.es/agenda",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "lat": 37.89633,
    "lon": -6.50733,
    "km_casa": 25.4,
    "etiquetas": [
-    "con-ninos",
     "fiestas",
     "navidad",
     "tradiciones"
@@ -158,7 +213,7 @@
    "url": "https://www.diphuelva.es/deportes/agenda/MONTANISMO-I-RUTA-VERTICAL-LA-SONRISA-DE-RAFA/",
    "fuente": "Diputación de Huelva",
    "fuente_url": "https://www.diphuelva.es/agenda/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "lat": 37.6088,
    "lon": -6.54222,
    "km_casa": 39.5,
@@ -184,7 +239,7 @@
    "url": "https://www.diphuelva.es/deportes/agenda/MONTANISMO-13-CXM-LA-SONRISA-DE-RAFA/",
    "fuente": "Diputación de Huelva",
    "fuente_url": "https://www.diphuelva.es/agenda/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "lat": 37.6088,
    "lon": -6.54222,
    "km_casa": 39.5,
@@ -210,7 +265,7 @@
    "url": "https://www.andalucia.org/event/carnaval-de-aracena/23896102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/carnaval-de-aracena/23896102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "lat": 37.89291,
    "lon": -6.56152,
    "km_casa": 20.7,
@@ -232,18 +287,17 @@
    "todo_el_dia": true,
    "lugar": "Corteconcepción",
    "municipio": "Corteconcepción",
-   "descripcion": "Celebración de las fiestas de Carnaval en Corteconcepción.",
+   "descripcion": "Celebración de las fiestas de carnaval.",
    "url": "https://www.corteconcepcion.es/agenda",
    "fuente": "Ayto. Corteconcepción (leído con Gemini)",
    "fuente_url": "https://www.corteconcepcion.es/agenda",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "lat": 37.89633,
    "lon": -6.50733,
    "km_casa": 25.4,
    "etiquetas": [
     "carnaval",
-    "fiestas",
-    "pueblos"
+    "fiestas"
    ]
   },
   {
@@ -258,7 +312,7 @@
    "url": "https://www.andalucia.org/event/semana-santa-aracena/23786102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/semana-santa-aracena/23786102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "lat": 37.89111,
    "lon": -6.56577,
    "km_casa": 20.3,
@@ -285,7 +339,7 @@
    "url": "https://www.andalucia.org/event/semana-santa-chica-aracena/23787102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/semana-santa-chica-aracena/23787102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "lat": 37.89569,
    "lon": -6.56139,
    "km_casa": 20.7,
@@ -318,7 +372,7 @@
    "url": "https://www.andalucia.org/event/la-mina-bike-marathon/7755102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/la-mina-bike-marathon/7755102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "bici",
     "deporte",
@@ -345,7 +399,7 @@
    "url": "https://www.andalucia.org/event/jornadas-medievales-de-cortegana/7131102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/jornadas-medievales-de-cortegana/7131102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "castillos",
     "fiestas",
@@ -372,7 +426,7 @@
    "url": "https://www.andalucia.org/event/noche-de-las-velas-de-aroche/31614102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/noche-de-las-velas-de-aroche/31614102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "castillos",
     "patrimonio",
@@ -399,7 +453,7 @@
    "url": "https://www.andalucia.org/event/jornadas-de-cultura-isl%c3%a1mica-de-almonaster-la-real/14947102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/jornadas-de-cultura-isl%c3%a1mica-de-almonaster-la-real/14947102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "gastronomia",
     "iglesias",
@@ -427,7 +481,7 @@
    "url": "https://www.andalucia.org/event/feria-regional-del-jam%c3%b3n-y-del-cerdo-ib%c3%a9rico-de-aracena/6804102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/feria-regional-del-jam%c3%b3n-y-del-cerdo-ib%c3%a9rico-de-aracena/6804102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "arte",
     "ferias",
@@ -455,7 +509,7 @@
    "url": "https://www.andalucia.org/event/cross-del-agua/6618102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/cross-del-agua/6618102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "deporte",
     "rutas"
@@ -476,7 +530,7 @@
    "url": "https://www.andalucia.org/event/bel%c3%a9n-viviente-de-puerto-moral/7591102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/bel%c3%a9n-viviente-de-puerto-moral/7591102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "con-ninos",
     "navidad",
@@ -498,7 +552,7 @@
    "url": "https://www.andalucia.org/event/mercado-del-queso-artesano-de-aracena/6825102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/mercado-del-queso-artesano-de-aracena/6825102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "gastronomia",
     "mercados",
@@ -526,7 +580,7 @@
    "url": "https://www.andalucia.org/event/rehiletes-de-aracena/8438102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/rehiletes-de-aracena/8438102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "castanas",
     "con-ninos",
@@ -550,7 +604,7 @@
    "url": "https://www.andalucia.org/event/recreaci%c3%b3n-de-la-salida-de-los-reyes-magos/8534102/",
    "fuente": "Andalucía Turismo (Junta de Andalucía)",
    "fuente_url": "https://www.andalucia.org/event/recreaci%c3%b3n-de-la-salida-de-los-reyes-magos/8534102/",
-   "verificado": "2026-12-27",
+   "verificado": "2026-12-29",
    "etiquetas": [
     "arqueologia",
     "minas",
