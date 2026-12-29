@@ -75,7 +75,8 @@
   const lejosDeTodo = () => origen() !== CASA && distancia(CASA, origen()) > DATOS_KM;
   // Radio elegido. Si estás fuera de la zona no se corta: si no, la lista saldría vacía
   const limite = () => lejosDeTodo() ? Infinity : estado.km;
-  const kmOrden = (p) => p.km == null ? Infinity : p.km;
+  // Un sitio suelto sin carretera conocida va en línea recta: para no colarlo delante, al ordenar se le suma un 40 %
+  const kmOrden = (p) => p.km == null ? Infinity : p.recta ? p.km * 1.4 : p.km;
   const porKm = (a, b) => { const x = kmOrden(a), y = kmOrden(b); return x === y ? 0 : x - y; };
 
   // ---------- utilidades ----------
@@ -88,7 +89,8 @@
   const urlSegura = (u, manual) => /^https?:\/\//i.test(u || '') && (manual || !/instagram\.com|facebook\.com/i.test(u)) ? u : null;
   const fmtKm = (k) => (k < 10 ? k.toFixed(1).replace('.', ',') : Math.round(k)) + ' km';
   const kmCorto = (k) => k < 0.95 ? Math.max(10, Math.round(k * 100) * 10) + ' m' : fmtKm(k); // andando por un pueblo importan los metros
-  const chipKm = (p) => p.km == null ? '' : `<span class="km">${origen() === CASA ? '🏡' : '📍'} ${kmCorto(p.km)}</span>`;
+  const RECTA = ' en línea recta';
+  const chipKm = (p) => p.km == null ? '' : `<span class="km">${origen() === CASA ? '🏡' : '📍'} ${kmCorto(p.km)}${p.recta ? `<small>${RECTA}</small>` : ''}</span>`;
   const hhmm = (iso) => iso ? iso.slice(11, 16) : '';
   const hora = (d) => d ? d.toTimeString().slice(0, 5) : '—';
   const mesActual = () => new Date().getMonth() + 1;
@@ -309,17 +311,32 @@
   }
 
   // ---------- datos ----------
-  const conDist = (p) => (p.lat != null && p.lon != null) ? Object.assign(p, { km: distancia(origen(), p) }) : Object.assign(p, { km: null });
+  // Km por carretera (carreteras.js, calculados aquí mismo). Donde no llega el mapa de carreteras, línea recta y marcado: p.recta
+  let medidor = { o: null, por: null };
+  function conDist(p) {
+    if (p.lat == null || p.lon == null) return Object.assign(p, { km: null, radio: null, recta: false });
+    const o = origen(), C = window.PACarreteras;
+    if (medidor.o !== o || (!medidor.por && C && C.lista())) medidor = { o, por: C && C.lista() ? C.desde(o) : null };
+    const k = medidor.por ? medidor.por(p) : null;
+    // radio: en línea recta, para el círculo de 30/40/50 km (por carretera se quedarían fuera casi la mitad de los sitios)
+    const radio = distancia(o, p);
+    return Object.assign(p, { radio, km: k == null ? radio : k, recta: k == null });
+  }
   function recalcularKm() {
     [estado.siempre, estado.eventos, estado.especiales, estado.anuales, estado.destinos, estado.escapadas, estado.vets || []].forEach((l) => l.forEach(conDist));
     if (estado.vets) estado.vets.sort(porKm);
   }
 
   async function cargarDatos() {
+    const carreteras = window.PACarreteras ? window.PACarreteras.cargar() : Promise.resolve(false);
+    let aTiempo = false;
+    carreteras.then((ok) => { if (ok && estado.listo && !aTiempo) { recalcularKm(); estado.ultimasIdeas = null; pintar(false); } });
     const [s, e, m, mu, t, de, es] = await Promise.all([
       cargarJSON('datos/siempre.json'), cargarJSON('datos/eventos.json'), cargarJSON('datos/manual.json'),
       cargarJSON('datos/municipios.json'), cargarJSON('datos/temporada.json'), cargarJSON('datos/destinos.json'),
-      cargarJSON('datos/escapadas.json')
+      cargarJSON('datos/escapadas.json'),
+      // Con mala cobertura no se espera a las carreteras: se empieza en línea recta y se corrige al llegar
+      Promise.race([carreteras, new Promise((ok) => setTimeout(ok, 3000))])
     ]);
     cargarJSON('datos/palabras_clave.json').then((pc) => { prepararPalabras(pc); pintar(false); });
     estado.pueblos = ((mu && mu.municipios) || []).filter((x) => x.tipo !== 'hamlet');
@@ -339,6 +356,7 @@
     estado.destinos = ((de && de.destinos) || []).map(conDist);
     estado.escapadas = ((es && es.lugares) || []).map(conDist);
     estado.actualizado = { siempre: s && s.actualizado, hoy: e && e.actualizado, escapadas: es && es.actualizado, temporada: t && t.actualizado };
+    aTiempo = !!(window.PACarreteras && window.PACarreteras.lista());
     estado.listo = true;
     pintar(false);
   }
@@ -352,8 +370,8 @@
   }
 
   // ---------- filtros comunes ----------
-  const dentro = (p) => p.km == null || p.km <= limite();
-  const cerca = (filtro) => estado.siempre.filter((p) => p.km <= limite() && filtro(p)).sort(porKm);
+  const dentro = (p) => p.radio == null || p.radio <= limite();
+  const cerca = (filtro) => estado.siempre.filter((p) => p.radio <= limite() && filtro(p)).sort(porKm);
   const temporadaDelMes = (mes, seccion) => estado.temporada.filter((t) => t.meses.includes(mes) && (!seccion || (t.secciones || []).includes(seccion)));
 
   function eventosHoy() {
@@ -573,7 +591,7 @@
     const despejado = s.nubesAhora != null ? s.nubesAhora < 35 : true;
     const rnd = azar(estado.semilla * 7919 + Number(hoy.replace(/-/g, '')));
     const abiertoOk = (p) => abiertoAhora(p.horario) !== false;
-    const base = estado.siempre.filter((p) => p.km <= Math.max(limite(), 30) && !estado.vistosAhora.has(p.id)).sort(porKm);
+    const base = estado.siempre.filter((p) => p.radio <= Math.max(limite(), 30) && !estado.vistosAhora.has(p.id)).sort(porKm);
     const de = (f) => base.filter((p) => f(p) && abiertoOk(p));
 
     const fmt = (d) => hora(d);
@@ -1054,7 +1072,7 @@
     };
     html += grupo('🍸 Abiertos ahora', [0]) + grupo('🌙 Abren luego', [1]) + grupo('📞 Sin horario publicado', [2]) + grupo('🚪 Cerrados esta noche', [3]);
     if (!locales.length) html += `<p class="vacio">${estado.listo ? 'No hay locales de copas confirmados a esta distancia.' : 'Cargando…'}</p>`;
-    const lejos = estado.siempre.filter((p) => esCopas(p) && p.km > limite() && p.km <= 50).length;
+    const lejos = estado.siempre.filter((p) => esCopas(p) && p.radio > limite() && p.radio <= 50).length;
     if (lejos) html += `<p class="nota">Hay ${lejos} más entre ${estado.km} y 50 km: cambia la distancia arriba.</p>`;
     const dudosos = cerca((p) => p.copas === 'por_confirmar').map((p) => ({ p, n: estaNoche(p) }));
     if (dudosos.length) {
@@ -1361,7 +1379,7 @@
       const m = L.circleMarker([p.lat, p.lon], { radius: 7, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
       const acc = p.titulo ? accionesEvento(p) : accionesPlan(p);
       const img = p.foto && /^https:\/\//.test(p.foto.mini || '') ? `<a href="${esc(p.foto.grande)}" target="_blank" rel="noopener"><img class="pop-foto" src="${esc(p.foto.mini)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()"></a>` : '';
-      m.bindPopup(img + `<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ` · a ${kmCorto(p.km)} de ${origen() === CASA ? 'la casa' : 'ti'}` : ''}` +
+      m.bindPopup(img + `<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ` · a ${kmCorto(p.km)}${p.recta ? RECTA : ''} de ${origen() === CASA ? 'la casa' : 'ti'}` : ''}` +
         (acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''), { maxWidth: 260 });
       m.on('click', () => seleccionar(p.id, false));
       m.addTo(capa);
@@ -1411,11 +1429,17 @@
       const y = estado.yo, kmCasa = distancia(CASA, y);
       let cercano = null, dm = 3;
       estado.pueblos.forEach((x) => { const d = distancia(x, y); if (d < dm) { dm = d; cercano = x; } });
-      txt = `Desde donde estás${kmCasa < 0.3 ? ' (en la casa)' : cercano ? ` (${esc(cercano.nombre)})` : ''}, a las ${hora(new Date(y.t))}, en línea recta.`;
+      txt = `Por carretera desde donde estás${kmCasa < 0.3 ? ' (en la casa)' : cercano ? ` (${esc(cercano.nombre)})` : ''}, a las ${hora(new Date(y.t))}.`;
       if (y.precision > 1000) txt += ` ⚠️ Ubicación aproximada (±${fmtKm(y.precision / 1000)}): activa «Ubicación exacta» en los ajustes.`;
       if (kmCasa > DATOS_KM) txt += ` Estás a ${fmtKm(kmCasa)} de la casa, y la app solo tiene sitios de esa zona.`;
     }
-    $('#orden-estado').innerHTML = txt;
+    const conCirculo = medidor.por && !document.body.classList.contains('sin-radio');
+    if (conCirculo && !geo.buscando && !geo.error) txt = (txt || 'Km por carretera.') + ` El círculo de ${estado.km} km es en línea recta.`;
+    if (estado.listo && !medidor.por) {
+      txt += window.PACarreteras && window.PACarreteras.lista() ? ' ⚠️ Estás fuera del mapa de carreteras de la app: los km son en línea recta.' : ' ⚠️ No se ha cargado el mapa de carreteras: los km son en línea recta.';
+      txt = txt.replace('Por carretera desde', 'Desde');
+    }
+    $('#orden-estado').innerHTML = txt.trim();
   }
 
   function cambiarOrigen(desde, yo, arriba) {
@@ -1454,6 +1478,7 @@
   }
   // Al cambiar de sección o volver a la app, la posición de hace más de un minuto se vuelve a pedir
   function refrescarUbicacion() {
+    if (window.PACarreteras && !window.PACarreteras.lista() && estado.listo) window.PACarreteras.cargar().then((ok) => { if (ok) { recalcularKm(); pintar(false); } });
     if (estado.desde === 'mi' && !geo.buscando && Date.now() - estado.yo.t > 60000) ubicarme(false);
   }
 
