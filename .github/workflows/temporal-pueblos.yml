@@ -1,0 +1,25 @@
+name: Pueblos (temporal)
+on:
+  push:
+    branches: [claude/project-thread-r4hgdo]
+    paths: ["scripts/pueblos.py", ".github/workflows/temporal-pueblos.yml"]
+permissions:
+  contents: write
+jobs:
+  pueblos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/pueblos.py
+      - run: python scripts/fotos.py
+        continue-on-error: true
+      - run: |
+          git config user.name "plan-ahora-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/pueblos.json
+          git commit -m "Datos de pueblos y aldeas"
+          git push

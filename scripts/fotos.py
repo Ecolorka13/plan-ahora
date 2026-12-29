@@ -192,7 +192,7 @@ def commons_cerca(x):
 def main():
     archivos = {
         "siempre.json": [("planes", "sitio")], "escapadas.json": [("lugares", "sitio")],
-        "destinos.json": [("destinos", "sitio")], "temporada.json": [("temporada", "temporada")],
+        "pueblos.json": [("lugares", "sitio")], "destinos.json": [("destinos", "sitio")], "temporada.json": [("temporada", "temporada")],
         "eventos.json": [("eventos", "evento"), ("especiales", "evento"), ("anuales", "evento")],
         "manual.json": [("planes", "sitio"), ("eventos", "evento")],
     }
