@@ -112,9 +112,11 @@ def leer_nucleos(elementos, fecha):
         if clave in portugal:
             continue
         nombre, m = nombre_de(t), municipio.get(clave, {})
-        if any(x["nombre"].lower() == nombre.lower() and km(pos, (x["lat"], x["lon"])) < 1 for x in lugares):
-            continue
         nombre_mun = nombre_de(m)
+        # Mismo nombre y mismo municipio, pegados: es el mismo. En otro municipio, no (hay dos Las Chinas juntas)
+        if any(x["nombre"].lower() == nombre.lower() and x.get("municipio", "") == nombre_mun
+               and km(pos, (x["lat"], x["lon"])) < 1 for x in lugares):
+            continue
         cabecera = nombre.lower() == nombre_mun.lower()
         habitantes = re.sub(r"[.\s]", "", t.get("population", ""))
         lugar = {
@@ -136,6 +138,8 @@ def leer_nucleos(elementos, fecha):
             "fuente_url": f"https://www.openstreetmap.org/{clave[0]}/{clave[1]}",
             "verificado": fecha,
         }
+        if not lugar["wikipedia"] or not lugar["wikipedia"].startswith("es:"):
+            lugar["wikipedia"] = None  # la app llega a la española con wikidata
         lugares.append({k: v for k, v in lugar.items() if v is not None})
     lugares.sort(key=lambda x: x["km_casa"])
     return lugares

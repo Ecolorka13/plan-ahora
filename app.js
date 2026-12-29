@@ -1138,7 +1138,7 @@
   function metaPueblo(x) {
     const suyo = x.municipio && norm(x.municipio) === norm(x.nombre);
     return x.tipo + (x.municipio && !suyo ? ' de ' + esc(x.municipio) : '') +
-      (x.habitantes ? ` · ${x.habitantes.toLocaleString('es-ES')} habitantes${x.habitantes_fecha ? ` (${esc(x.habitantes_fecha)})` : ''}` : '');
+      (x.habitantes ? ` · ${x.habitantes < 10 ? 'menos de 10' : x.habitantes.toLocaleString('es-ES')} habitantes${x.habitantes_fecha ? ` (${esc(x.habitantes_fecha)})` : ''}` : '');
   }
 
   function tarjetaPueblo(x) {
