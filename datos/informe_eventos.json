@@ -3,9 +3,9 @@
  "gemini_activo": true,
  "gemini_modelos": {
   "gemini-3.7-flash": 1,
-  "gemini-3.6-flash": 4,
-  "gemini-flash-latest": 1,
-  "gemini-3.5-flash-lite": 1
+  "gemini-flash-latest": 2,
+  "gemini-3.5-flash-lite": 3,
+  "gemini-3.1-flash-lite": 1
  },
  "fuentes": [
   {
@@ -82,7 +82,7 @@
      "url": "https://www.huelvabuenasnoticias.com/feed/",
      "ok": true,
      "noticias": 20,
-     "de_la_zona": 1
+     "de_la_zona": 2
     }
    ],
    "eventos": 0,
@@ -121,8 +121,8 @@
      "url": "sitemap.xml",
      "ok": true,
      "fichas": 2808,
-     "pendientes": 835,
-     "a_descargar": 835
+     "pendientes": 0,
+     "a_descargar": 0
     }
    ],
    "eventos": 15,
@@ -133,34 +133,94 @@
    "intentos": [
     {
      "url": "https://www.almonasterlareal.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://almonasterlareal.es/",
+     "url": "https://www.almonasterlareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.almonasterlareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.almonasterlareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.almonasterlareal.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.almonasterlareal.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.almonasterlareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/Fiesta-del-Pirulito/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.almonasterlareal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 16,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Aracena",
    "intentos": [
     {
      "url": "https://www.aracena.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://aracena.es/",
+     "url": "https://www.aracena.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.aracena.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.aracena.es/es/areas-tematicas/cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.aracena.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.aracena.es/es/areas-tematicas/cultura/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.aracena.es/es/areas-tematicas/cultura/teatro-sierra/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.aracena.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 13,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Aroche",
@@ -204,17 +264,47 @@
    "intentos": [
     {
      "url": "https://www.cortegana.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cortegana.es/",
+     "url": "https://www.cortegana.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortegana.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortegana.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortegana.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortegana.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortegana.es/es/municipio/que-hacer/rutas-y-actividades/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortegana.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 2,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Jabugo",
@@ -263,51 +353,141 @@
    "intentos": [
     {
      "url": "https://www.galaroza.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://galaroza.es/",
+     "url": "https://www.galaroza.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.galaroza.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.galaroza.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.galaroza.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.galaroza.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.galaroza.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 20,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Alájar",
    "intentos": [
     {
      "url": "https://www.alajar.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://alajar.es/",
+     "url": "https://www.alajar.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.alajar.es/es/Ciudadania/Deportes/actividades-y-eventos-00001/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.alajar.es/es/Ayuntamiento/sala-de-prensa/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.alajar.es/es/Turismo/senderosyrutas/rutas-y-actividades/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.alajar.es/es/Turismo/senderosyrutas/patrimonio-natural-y-cultural/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.alajar.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 26,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Fuenteheridos",
    "intentos": [
     {
      "url": "https://www.fuenteheridos.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://fuenteheridos.es/",
+     "url": "https://www.fuenteheridos.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fuenteheridos.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.fuenteheridos.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.fuenteheridos.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.fuenteheridos.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.fuenteheridos.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.fuenteheridos.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 20,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Castaño del Robledo",
@@ -351,34 +531,94 @@
    "intentos": [
     {
      "url": "https://www.linaresdelasierra.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://linaresdelasierra.es/",
+     "url": "https://www.linaresdelasierra.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.linaresdelasierra.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 3,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Santa Ana la Real",
    "intentos": [
     {
      "url": "https://www.santaanalareal.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://santaanalareal.es/",
+     "url": "https://www.santaanalareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.santaanalareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.santaanalareal.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.santaanalareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.santaanalareal.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.santaanalareal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 5,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Minas de Riotinto",
@@ -402,51 +642,141 @@
    "intentos": [
     {
      "url": "https://www.nerva.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://nerva.es/",
+     "url": "https://www.nerva.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.nerva.es/es/ayuntamiento/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-culturales/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.nerva.es/es/areas-tematicas/actividades-y-eventos-deportivos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.nerva.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.nerva.es/es/areas-tematicas/centros-municipales/centros-culturales/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.nerva.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 31,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. El Campillo",
    "intentos": [
     {
      "url": "https://www.elcampillo.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://elcampillo.es/",
+     "url": "https://www.elcampillo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcampillo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcampillo.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcampillo.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcampillo.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcampillo.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 6,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Zalamea la Real",
    "intentos": [
     {
      "url": "https://www.zalamealareal.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://zalamealareal.es/",
+     "url": "https://www.zalamealareal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "The read operation timed out"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.zalamealareal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.zalamealareal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.zalamealareal.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.zalamealareal.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.zalamealareal.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.zalamealareal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 19,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Valverde del Camino",
@@ -470,119 +800,329 @@
    "intentos": [
     {
      "url": "https://www.calanas.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://calanas.es/",
+     "url": "https://www.calanas.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.calanas.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.calanas.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.calanas.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.calanas.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.calanas.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.calanas.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 31,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Cabezas Rubias",
    "intentos": [
     {
      "url": "https://www.cabezasrubias.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cabezasrubias.es/",
+     "url": "https://www.cabezasrubias.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cabezasrubias.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cabezasrubias.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cabezasrubias.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cabezasrubias.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cabezasrubias.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cabezasrubias.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 3,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Encinasola",
    "intentos": [
     {
      "url": "https://www.encinasola.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://encinasola.es/",
+     "url": "https://www.encinasola.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.encinasola.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.encinasola.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.encinasola.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.encinasola.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.encinasola.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.encinasola.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 7,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Cumbres Mayores",
    "intentos": [
     {
      "url": "https://www.cumbresmayores.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cumbresmayores.es/",
+     "url": "https://www.cumbresmayores.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cumbresmayores.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cumbresmayores.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cumbresmayores.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cumbresmayores.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cumbresmayores.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 23,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Higuera de la Sierra",
    "intentos": [
     {
      "url": "https://www.higueradelasierra.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://higueradelasierra.es/",
+     "url": "https://www.higueradelasierra.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.higueradelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.higueradelasierra.es/es/servicios-y-actividades/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.higueradelasierra.es/es/disfruta-higuera/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.higueradelasierra.es/es/ayuntamiento/sala-de-prensa/evento-detalle/CABALGATA-DE-REYES-MAGOS-00001/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.higueradelasierra.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 2,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Los Marines",
    "intentos": [
     {
      "url": "https://www.losmarines.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://losmarines.es/",
+     "url": "https://www.losmarines.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.losmarines.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.losmarines.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.losmarines.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.losmarines.es/es/areas-tematicas/ocio-y-cultura/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.losmarines.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 22,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Cortelazor",
    "intentos": [
     {
      "url": "https://www.cortelazor.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cortelazor.es/",
+     "url": "https://www.cortelazor.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cortelazor.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortelazor.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortelazor.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortelazor.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortelazor.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cortelazor.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 19,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Corteconcepción",
@@ -631,17 +1171,47 @@
    "intentos": [
     {
      "url": "https://www.puertomoral.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://puertomoral.es/",
+     "url": "https://www.puertomoral.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.puertomoral.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.puertomoral.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.puertomoral.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.puertomoral.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.puertomoral.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.puertomoral.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 4,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Campofrío",
@@ -686,85 +1256,235 @@
    "intentos": [
     {
      "url": "https://www.lagranadaderiotinto.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://lagranadaderiotinto.es/",
+     "url": "https://www.lagranadaderiotinto.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lagranadaderiotinto.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 5,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. La Nava",
    "intentos": [
     {
      "url": "https://www.lanava.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://lanava.es/",
+     "url": "https://www.lanava.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.lanava.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lanava.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lanava.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lanava.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lanava.es/es/ayuntamiento/saluda-alcaldesa/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.lanava.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 19,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Cala",
    "intentos": [
     {
      "url": "https://www.cala.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://cala.es/",
+     "url": "https://www.cala.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.cala.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cala.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cala.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cala.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cala.es/es/ayuntamiento/alcalde/agenda-del-alcalde/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.cala.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 31,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. Berrocal",
    "intentos": [
     {
      "url": "https://www.berrocal.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://berrocal.es/",
+     "url": "https://www.berrocal.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.berrocal.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.berrocal.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.berrocal.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.berrocal.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.berrocal.es/es/ayuntamiento/alcaldia/agenda-de-la-alcaldia/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.berrocal.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 27,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Ayto. El Cerro de Andévalo",
    "intentos": [
     {
      "url": "https://www.elcerrodeandevalo.es/",
-     "ok": false,
-     "error": "The read operation timed out"
+     "ok": true,
+     "eventos": 0
     },
     {
-     "url": "https://elcerrodeandevalo.es/",
+     "url": "https://www.elcerrodeandevalo.es/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-29",
      "ok": false,
-     "error": "<urlopen error [Errno -5] No address associated with hostname>"
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/es/areas-tematicas/ocio-y-cultura/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/es/areas-tematicas/deportes/actividades-y-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/es/municipio/que-hacer/calendario-de-eventos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/es/ayuntamiento/sala-de-prensa/evento-detalle/Plazo-de-Admision-y-Reserva-Escuela-Infantil-Los-Pitufos/",
+     "ok": true,
+     "eventos": 0
+    },
+    {
+     "url": "https://www.elcerrodeandevalo.es/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "ok": true,
+     "eventos": 0
     }
    ],
-   "eventos": 0,
-   "metodo": null
+   "eventos": 15,
+   "metodo": "listado municipal"
   },
   {
    "nombre": "Parque Minero de Riotinto",
