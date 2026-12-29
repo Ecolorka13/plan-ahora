@@ -1649,6 +1649,9 @@
     let [vista, pueblo] = ruta.split('/');
     if (!VISTAS[vista]) vista = 'inicio';
     pueblo = vista === 'pueblos' && pueblo || null;
+    // «Atrás» avisa dos veces (popstate y hashchange): la segunda no debe mover la lista
+    if (desdeHash && irA.hecho && vista === estado.vista && pueblo === estado.pueblo) return;
+    irA.hecho = true;
     // Al volver de un pueblo a la lista, se queda donde estabas
     if (estado.vista === 'pueblos' && !estado.pueblo && pueblo) estado.dondeIba = $('#lista').scrollTop;
     const alVolver = vista === 'pueblos' && !pueblo && estado.pueblo ? estado.dondeIba || 0 : 0;
