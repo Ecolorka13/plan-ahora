@@ -1,8 +1,8 @@
 // Service worker mínimo: guarda la página para que abra rápido y sin conexión.
 // Los modelos del identificador (cientos de MB) los guarda identificar.js en su propia caja: aquí ni se copian ni se borran.
 const CACHE_MODELOS = 'plan-ahora-modelos';
-const CACHE = 'plan-ahora-v19';
-const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'hechos.js?v=1', 'brujula.js?v=2', 'noche.js?v=3', 'identificar.js?v=1', 'identificar-motor.js?v=1', 'app.js?v=16', 'estilos.css?v=17', 'vendor/satellite/satellite.min.js?v=2', 'vendor/astronomy/astronomy.browser.min.js?v=1', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'img/portada-800.webp', 'img/portada-1600.webp'];
+const CACHE = 'plan-ahora-v20';
+const ARCHIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'hechos.js?v=1', 'brujula.js?v=2', 'noche.js?v=3', 'identificar.js?v=1', 'identificar-motor.js?v=1', 'carreteras.js?v=1', 'datos/carreteras.bin', 'app.js?v=17', 'estilos.css?v=18', 'vendor/satellite/satellite.min.js?v=2', 'vendor/astronomy/astronomy.browser.min.js?v=1', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'img/portada-800.webp', 'img/portada-1600.webp'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)));
