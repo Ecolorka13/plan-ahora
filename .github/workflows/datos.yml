@@ -47,6 +47,12 @@ jobs:
         if: ${{ !inputs.prueba_gemini }}
         run: python scripts/siempre.py
 
+      - name: Red de carreteras (solo se rehace cada 90 días)
+        if: ${{ !inputs.prueba_gemini }}
+        timeout-minutes: 30
+        continue-on-error: true   # si falla, se queda la anterior
+        run: python scripts/carreteras.py
+
       - name: Capa Eventos (agendas oficiales + Gemini)
         if: ${{ !inputs.solo_siempre && !inputs.prueba_gemini }}
         timeout-minutes: 75

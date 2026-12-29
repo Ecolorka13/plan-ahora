@@ -28,7 +28,7 @@ CERCA_KM, LEJOS_KM, DIAS = 62, 128, 90
 PRINCIPALES = "motorway|motorway_link|trunk|trunk_link|primary|primary_link|secondary|secondary_link|tertiary|tertiary_link"
 MENORES = "unclassified|residential|living_street|road"
 # Velocidad media realista por tipo (la sierra tiene muchas curvas), en km/h
-VEL = {"motorway": 112, "trunk": 90, "primary": 70, "secondary": 60, "tertiary": 50, "unclassified": 38, "road": 35,
+VEL = {"motorway": 112, "trunk": 90, "primary": 70, "secondary": 60, "tertiary": 50, "unclassified": 28, "road": 28,
        "residential": 25, "living_street": 15, "service": 18, "track": 20}
 
 
