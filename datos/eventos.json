@@ -126,7 +126,7 @@
    "todo_el_dia": true,
    "lugar": "Corteconcepción",
    "municipio": "Corteconcepción",
-   "descripcion": "Celebración de la tradicional Cabalgata de Reyes Magos.",
+   "descripcion": "Celebración de la tradicional Cabalgata de Reyes Magos en Corteconcepción.",
    "url": "https://www.corteconcepcion.es/agenda",
    "fuente": "Ayto. Corteconcepción (leído con Gemini)",
    "fuente_url": "https://www.corteconcepcion.es/agenda",
@@ -136,7 +136,6 @@
    "km_casa": 25.4,
    "etiquetas": [
     "con-ninos",
-    "fiestas",
     "navidad",
     "tradiciones"
    ]
@@ -248,7 +247,7 @@
    "todo_el_dia": true,
    "lugar": "Corteconcepción",
    "municipio": "Corteconcepción",
-   "descripcion": "Celebración de la fiesta de Carnaval en el municipio.",
+   "descripcion": "Celebración de las fiestas de Carnaval en Corteconcepción.",
    "url": "https://www.corteconcepcion.es/agenda",
    "fuente": "Ayto. Corteconcepción (leído con Gemini)",
    "fuente_url": "https://www.corteconcepcion.es/agenda",
@@ -258,7 +257,8 @@
    "km_casa": 25.4,
    "etiquetas": [
     "carnaval",
-    "fiestas"
+    "fiestas",
+    "tradiciones"
    ]
   },
   {

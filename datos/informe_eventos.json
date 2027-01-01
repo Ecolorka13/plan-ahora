@@ -2,7 +2,8 @@
  "actualizado": "2027-01-01",
  "gemini_activo": true,
  "gemini_modelos": {
-  "gemini-3.8-flash": 6
+  "gemini-3.8-flash": 2,
+  "gemini-3.6-flash": 4
  },
  "fuentes": [
   {
