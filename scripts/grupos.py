@@ -18,11 +18,11 @@ from comun import CASA, UA, guardar_json, hoy, km, leer_json, pedir
 
 FUENTES = [
     {"grupo": "g-enclave", "nombre": "Enclave Deportivo", "calendario": "https://enclavedeportivo.com/",
-     "enlaces": r"/actividades/[^/]+/?$"},
+     "enlace": r'<a\b[^>]*eael-grid-post-link[^>]*href="([^"#?]+)"'},
     {"grupo": "g-senderismo-sevilla", "nombre": "Senderismo Sevilla",
-     "calendario": "https://senderismosevilla.net/calendario-proximas-excursiones", "enlaces": r"\.net/[a-z0-9-]+/?$"},
+     "calendario": "https://senderismosevilla.net/calendario-proximas-excursiones", "enlace": r'<a\b[^>]*\bhref="([^"#?]+)"[^>]*>\s*Ver\s*</a>'},
 ]
-MAX_PAGINAS = 30
+MAX_PAGINAS = 50
 MESES = {m: i + 1 for i, m in enumerate(
     "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
 DIAS = ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"]
@@ -122,10 +122,10 @@ def leer_fuente(fuente, municipios):
         raise RuntimeError("su robots.txt no permite leer el calendario")
     portada = pedir(base)
     urls = []
-    for h in re.findall(r'<a\b[^>]*\bhref="([^"#?]+)"', portada):
+    for h in re.findall(fuente["enlace"], portada):
         u = urljoin(base, html.unescape(h))
-        if urlsplit(u).netloc == partes.netloc and u != base and re.search(fuente["enlaces"], u) \
-                and u not in urls and robots.can_fetch(UA, u):
+        if urlsplit(u).netloc == partes.netloc and u != base and u not in urls \
+                and robots.can_fetch(UA, u):
             urls.append(u)
     if not urls:
         raise RuntimeError("el calendario no tiene enlaces a salidas (¿ha cambiado la web?)")
@@ -141,6 +141,8 @@ def leer_fuente(fuente, municipios):
         s = leer_salida(htm, u, fuente, municipios)
         if s:
             salidas.append(s)
+        elif "aracena" in plano(titulo_de(htm)):
+            print("  Aracena en el título, pero sin fecha futura o sin pueblo de salida:", u)
     if not leidas:
         raise RuntimeError("no se pudo abrir ninguna salida")
     print(f"{fuente['nombre']}: {len(urls)} páginas, {len(salidas)} salidas en la zona")
@@ -149,6 +151,8 @@ def leer_fuente(fuente, municipios):
 
 def main():
     municipios = (leer_json("municipios.json", {}) or {}).get("municipios", [])
+    # sin aldeas: «La Presa» o «La Corte» aparecen en el nombre de rutas de cualquier otro sitio
+    municipios = [m for m in municipios if m.get("tipo") != "hamlet"]
     anteriores = (leer_json("salidas_grupo.json", {}) or {}).get("salidas", [])
     salidas = []
     for f in FUENTES:
