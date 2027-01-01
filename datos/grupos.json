@@ -1,0 +1,176 @@
+{
+ "_ayuda": "Sección «Planes en grupo». Se edita a mano. 'bloque': repite (se ve a la misma gente varias veces), ayuda (voluntariado), pregunta (activo, pero sin próxima fecha publicada) o confirmar (no se ha visto actividad reciente o faltan datos). 'solo': lo que dice la entidad sobre ir por tu cuenta; si no lo dice, se escribe así. 'clases': día (1 = lunes) y hora, entre 'desde' y 'hasta'. 'mensaje' rellena el correo o WhatsApp. Solo contactos públicos de la entidad, nunca de particulares. Al revisar una ficha, cambia 'verificado'. Las salidas con fecha las pone scripts/grupos.py cada jueves en salidas_grupo.json.",
+ "actualizado": "2027-01-01",
+ "grupos": [
+  {
+   "id": "g-enclave", "bloque": "repite", "icono": "🥾", "nombre": "Enclave Deportivo y club Activa-T", "tipo": "Rutas guiadas en grupo", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
+   "que": "Rutas a pie con guía por la sierra y escapadas de fin de semana. Los socios del club Activa-T tienen un grupo de WhatsApp donde se avisan las salidas antes de publicarlas.",
+   "cuando": "Varias rutas sueltas a lo largo del año. Las próximas están arriba, en «Con fecha».",
+   "solo": "Sí: la inscripción es individual o en grupo.",
+   "precio": "12 € por ruta, con guía y seguro. Socio: 96 € al año, con 10 rutas incluidas.",
+   "paso": "Prueba con una ruta suelta. Si te gusta la gente, hazte socio y entras en el grupo de WhatsApp.",
+   "whatsapp": "34671917179", "telefono": "+34 671 91 71 79", "email": "enclavedeportivo@gmail.com", "web": "https://enclavedeportivo.com/hazte-socio/",
+   "enlaces": [["🚗 Grupo para compartir coche", "https://enclavedeportivo.com/comparte-coche/"]],
+   "mensaje": "Hola. Me gustaría ir a una de vuestras rutas por mi cuenta. ¿Cuál me recomendáis para empezar? También me interesa saber cómo funciona el club Activa-T.",
+   "actividad": "Rutas abiertas para el 9 y el 16 de enero de 2027.",
+   "fuente": "Enclave Deportivo", "fuente_url": "https://enclavedeportivo.com/hazte-socio/", "verificado": "2027-01-01", "etiquetas": ["grupo", "rutas", "deporte", "naturaleza"]
+  },
+  {
+   "id": "g-clases-aracena", "bloque": "repite", "icono": "🤸", "nombre": "Clases municipales de deporte", "tipo": "Actividad semanal", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
+   "que": "Fitness en grupo, aquagym y natación para adultos (desde 16 años). Mismo grupo y mismo horario cada semana.",
+   "cuando": "Fitness: de lunes a jueves por la tarde (18:30 a 21:00, en sesiones de 45-50 min), viernes a las 18:00, y mañanas de lunes, martes y jueves a las 9:30. Aquagym: lunes y miércoles a las 20:00, o lunes y viernes a las 9:30. Natación: martes y jueves a las 20:00, o lunes y miércoles a las 21:00.",
+   "clases": [
+    {"dia": 1, "hora": "18:30", "que": "Fitness", "desde": "2026-10-01", "hasta": "2027-05-30"}, {"dia": 2, "hora": "18:30", "que": "Fitness", "desde": "2026-10-01", "hasta": "2027-05-30"},
+    {"dia": 3, "hora": "18:30", "que": "Fitness", "desde": "2026-10-01", "hasta": "2027-05-30"}, {"dia": 4, "hora": "18:30", "que": "Fitness", "desde": "2026-10-01", "hasta": "2027-05-30"},
+    {"dia": 5, "hora": "18:00", "que": "Fitness", "desde": "2026-10-01", "hasta": "2027-05-30"}
+   ],
+   "solo": "Sí: la inscripción es individual.",
+   "precio": "De pago, según la ordenanza municipal. La web no enseña el importe.",
+   "paso": "Apúntate en la web de reservas del Ayuntamiento. En agua las plazas son limitadas y los empadronados tienen preferencia.",
+   "telefono": "+34 959 12 62 76", "web": "https://play.sporttia.com/sportcenters/3137/home",
+   "actividad": "Inscripción abierta para 2027.",
+   "fuente": "Ayto. de Aracena (Sporttia)", "fuente_url": "https://sporttia.com/centros/excmo-ayuntamiento-de-aracena", "verificado": "2027-01-01", "etiquetas": ["grupo", "deporte", "lluvia"]
+  },
+  {
+   "id": "g-albuhera", "bloque": "repite", "icono": "💬", "nombre": "Asociación Cultural Albuhera", "tipo": "Charlas, senderos y viajes", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
+   "que": "Charlas sobre la sierra, paseos a pie y excursiones. Temas de este último curso: historia de la fotografía en la sierra, murales de Aracena y cuadernos de viaje.",
+   "cuando": "Charlas casi cada mes a finales de mes, en temporada. No publican el calendario por adelantado.",
+   "solo": "No lo dicen, pero su web invita a hacerse socio y a acompañarlos a los senderos.",
+   "precio": "No lo publican.",
+   "paso": "Escríbeles desde su formulario y pregunta la fecha de la próxima charla o del próximo sendero.",
+   "web": "https://www.asociacionalbuhera.es/junta-directiva/contacto/", "web_txt": "✍️ Escribirles",
+   "mensaje": "Hola. Me gustaría asistir a vuestra próxima charla o sendero, por mi cuenta. ¿Qué tenéis previsto y cómo puedo hacerme socio?",
+   "actividad": "Última charla publicada: 29 de abril de 2026. Último sendero: 31 de enero de 2026.",
+   "fuente": "Asociación Albuhera", "fuente_url": "https://www.asociacionalbuhera.es/charlas-fin-de-mes/2026/", "verificado": "2027-01-01", "etiquetas": ["grupo", "talleres", "rutas", "tradiciones"]
+  },
+  {
+   "id": "g-senderismo-sevilla", "bloque": "repite", "icono": "🎒", "nombre": "Senderismo Sevilla: Reto Aracena", "tipo": "Rutas por etapas", "localidad": "Alájar", "lat": 37.87461, "lon": -6.66506,
+   "que": "Un grupo que sale de Sevilla y cruza la sierra de pueblo en pueblo, una etapa al mes. Son etapas largas, de 20 a 24 km.",
+   "cuando": "Una etapa al mes: 17 de enero, 21 de febrero y 14 de marzo de 2027.",
+   "solo": "Sí, y no hace falta ser socio.",
+   "precio": "Entre 36 y 39 € con transporte desde Sevilla; socios, entre 26 y 29 €.",
+   "paso": "Pregunta si puedes unirte directamente en el pueblo de salida, sin ir a Sevilla.",
+   "email": "info@senderismosevilla.net", "telefono": "+34 640 35 46 73", "web": "https://senderismosevilla.net/calendario-proximas-excursiones",
+   "mensaje": "Hola. Me interesa la próxima etapa del Reto Aracena. Iría por mi cuenta y ya estoy en la sierra. ¿Puedo unirme en el pueblo de salida? ¿Qué precio tendría sin el transporte desde Sevilla?",
+   "actividad": "Etapas de enero a marzo de 2027 a la venta.",
+   "fuente": "Senderismo Sevilla", "fuente_url": "https://senderismosevilla.net/calendario-proximas-excursiones", "verificado": "2027-01-01", "etiquetas": ["grupo", "rutas", "pueblos", "deporte"]
+  },
+  {
+   "id": "g-peludos", "bloque": "ayuda", "palabras_extra": "voluntariado voluntario voluntaria voluntarios colaborar ayudar", "icono": "🐶", "nombre": "Peludos Sierra de Aracena", "tipo": "Protectora de animales", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
+   "que": "Rescatan perros y gatos y los cuidan en casas de acogida hasta que encuentran familia. No tienen refugio propio, así que no hay un sitio fijo al que ir.",
+   "cuando": "Todo el año, sin horario.",
+   "solo": "Sí: el equipo lo forman voluntarios.",
+   "precio": "Gratis.",
+   "paso": "Escríbeles ofreciendo algo concreto: acoger, llevar animales en coche o hacer fotos para las adopciones.",
+   "web": "https://peludossierradearacena.org/contacto.php", "web_txt": "✍️ Escribirles",
+   "mensaje": "Hola. Me gustaría colaborar con vosotros. Puedo ayudar con traslados en coche o haciendo fotos para las adopciones. ¿Qué necesitáis ahora?",
+   "actividad": "Última adopción publicada: 2 de diciembre de 2026.",
+   "fuente": "Peludos Sierra de Aracena", "fuente_url": "https://peludossierradearacena.org/adoptados", "verificado": "2027-01-01", "etiquetas": ["grupo", "fauna", "gratis"]
+  },
+  {
+   "id": "g-trail-voluntario", "bloque": "ayuda", "palabras_extra": "voluntariado voluntario voluntaria voluntarios colaborar ayudar", "icono": "🎽", "nombre": "Voluntariado en el Sierra de Aracena Trail", "tipo": "Voluntariado deportivo", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
+   "que": "La carrera de montaña de Aracena admite voluntarios. No hace falta correr.",
+   "cuando": "Sábado 17 de abril de 2027.", "fecha": "2027-04-17",
+   "solo": "Sí: te apuntas tú directamente.",
+   "precio": "Gratis.",
+   "paso": "Escribe con el asunto «Voluntariado» y pide un puesto con más gente, como un avituallamiento.",
+   "email": "contacto@sierradearacenatrail.com", "web": "https://sierradearacenatrail.com/",
+   "asunto": "Voluntariado", "mensaje": "Hola. Me gustaría colaborar en el voluntariado del Sierra de Aracena Trail del 17 de abril. Iría por mi cuenta. ¿Podría estar en un puesto con más gente, por ejemplo un avituallamiento?",
+   "actividad": "Edición de 2027 anunciada.",
+   "fuente": "Sierra de Aracena Trail", "fuente_url": "https://sierradearacenatrail.com/", "verificado": "2027-01-01", "etiquetas": ["grupo", "deporte", "gratis"]
+  },
+  {
+   "id": "g-cabriles", "bloque": "pregunta", "icono": "🥾", "nombre": "Club de Senderismo Los Cabriles", "tipo": "Club de senderismo", "localidad": "Encinasola", "lat": 38.13692, "lon": -6.87181,
+   "que": "Rutas por la sierra y por la raya con Portugal. Organizan una concentración de senderistas que ya va por la XIV edición.",
+   "cuando": "La última concentración fue a mediados de enero de 2026. No hemos encontrado la fecha de 2027: pregunta ya, por si vuelve a ser en enero.", "meses_ojo": [12, 1],
+   "solo": "No lo dicen expresamente, pero admiten a no socios.",
+   "precio": "Un precio para socios y otro para no socios.",
+   "paso": "Pregunta por la concentración de 2027. Es un día con mucha gente nueva.",
+   "email": "encinasolaloscabriles@hotmail.com",
+   "mensaje": "Hola. ¿Vais a hacer este año la concentración de senderismo? Me gustaría ir por mi cuenta, sin ser socio. ¿Qué día es y cómo me apunto?",
+   "actividad": "XIV concentración, enero de 2026.",
+   "fuente": "Deporte y Ocio Huelva", "fuente_url": "https://www.deporteyociohuelva.es/2023/09/03/15-13-rutas-de-senderismo-por-la-provincia-de-huelva/", "verificado": "2027-01-01", "etiquetas": ["grupo", "rutas", "deporte"]
+  },
+  {
+   "id": "g-trepamundo", "bloque": "pregunta", "icono": "⛰️", "nombre": "Grupo de Montaña Trepamundo", "tipo": "Club de montaña y marcha nórdica", "localidad": "Santa Ana la Real", "lat": 37.86392, "lon": -6.72443,
+   "que": "Senderismo, marcha nórdica, bici de montaña, escalada y alta montaña. Llevan el proyecto solidario «Montañas contra el cáncer».",
+   "cuando": "No publican calendario de salidas.",
+   "solo": "No lo dicen. Cualquiera puede hacerse socio con un formulario.",
+   "precio": "Cuota de 12 € al año más la licencia de montaña (última tarifa publicada, confírmala).",
+   "paso": "Pregunta si hay salidas de marcha nórdica o senderismo para empezar, antes de hacerte socio.",
+   "email": "gmtrepamundo@gmail.com", "web": "http://www.gmtrepamundo.com/p/federate-con-gm-trepamundo.html", "web_txt": "🌐 Hacerse socio",
+   "mensaje": "Hola. Me gustaría conocer el club. ¿Hacéis salidas de senderismo o marcha nórdica a las que pueda ir por mi cuenta antes de hacerme socio?",
+   "actividad": "Última noticia en su web: diciembre de 2026.",
+   "fuente": "GM y MN Trepamundo", "fuente_url": "http://www.gmtrepamundo.com/2026/", "verificado": "2027-01-01", "etiquetas": ["grupo", "rutas", "bici", "deporte"]
+  },
+  {
+   "id": "g-jabugo", "bloque": "pregunta", "icono": "🎭", "nombre": "Circuito de senderos de Jabugo", "tipo": "Rutas teatralizadas", "localidad": "Jabugo", "lat": 37.91681, "lon": -6.72916,
+   "que": "Rutas del Ayuntamiento con teatro por el camino y un taller al final, de 12 a 60 personas. Pensadas para familias, pero abiertas a todos.",
+   "cuando": "En 2026 hubo cinco, de marzo a noviembre. El calendario de 2027 no está publicado.", "meses_ojo": [2, 3],
+   "solo": "No lo dicen. Es para todos los públicos, con inscripción previa.",
+   "precio": "No lo publican.",
+   "paso": "Pregunta en febrero en el Ayuntamiento de Jabugo, o en las bibliotecas de Los Romeros y El Repilado.",
+   "web": "https://jabugo.es/senderos/",
+   "actividad": "Última ruta prevista: 21 de noviembre de 2026.",
+   "fuente": "Huelva Hoy", "fuente_url": "https://www.huelvahoy.com/provincia/jabugo-impulsa-senderismo-circuito-rutas-teatralizadas/20260317183927384232.html", "verificado": "2027-01-01", "etiquetas": ["grupo", "rutas", "teatro", "con-ninos"]
+  },
+  {
+   "id": "g-huelva-senda", "bloque": "pregunta", "icono": "🚌", "nombre": "Huelva y Senda", "tipo": "Rutas con monitores", "localidad": "Varios pueblos", "lat": 37.90349, "lon": -6.66174,
+   "que": "Programa de la Diputación con salidas de 35 a 100 personas, monitores y autobús desde Huelva.",
+   "cuando": "En 2026 hubo dos en la sierra: Fuenteheridos (3 de octubre) y Cumbres Mayores (28 de noviembre). Las de 2027 no están publicadas.", "meses_ojo": [1, 2],
+   "solo": "No lo dicen. La inscripción se hace por internet.",
+   "precio": "No lo publican.",
+   "paso": "Llama y pregunta cuándo sale el calendario de 2027 y si puedes unirte en el punto de salida.",
+   "telefono": "+34 959 49 46 00", "web": "https://www.diphuelva.es/deportes/contenidos/HUELVA-Y-SENDA/",
+   "actividad": "Última ruta prevista: 28 de noviembre de 2026.",
+   "fuente": "Diputación de Huelva", "fuente_url": "https://www.diphuelva.es/deportes/contenidos/HUELVA-Y-SENDA/", "verificado": "2027-01-01", "etiquetas": ["grupo", "rutas", "deporte"]
+  },
+  {
+   "id": "g-naturaleza-sin-fronteras", "bloque": "pregunta", "icono": "🌿", "nombre": "Festival Naturaleza Sin Fronteras", "tipo": "Talleres y rutas pequeñas", "localidad": "Aracena y alrededores", "lat": 37.89494, "lon": -6.56245,
+   "que": "Una semana de actividades en varios pueblos: diario de naturaleza, plantas silvestres, apicultura, pigmentos naturales y rutas.",
+   "cuando": "En 2026 fue del 22 al 28 de junio. La edición de 2027 no está anunciada.", "meses_ojo": [5, 6],
+   "solo": "No lo dicen. Cada actividad se reserva por separado.",
+   "precio": "Muchas gratis; los talleres de pago, unos 30 €.",
+   "paso": "Elige un taller y no solo una visita: se habla mucho más.",
+   "email": "info@naturalezasinfronteras.es", "web": "https://naturalezasinfronteras.es/programa-para-particulares/",
+   "mensaje": "Hola. ¿Habrá festival en 2027? Me gustaría recibir el programa cuando salga. Iría por mi cuenta.",
+   "actividad": "Edición de junio de 2026.",
+   "fuente": "Naturaleza Sin Fronteras", "fuente_url": "https://naturalezasinfronteras.es/programa-para-particulares/", "verificado": "2027-01-01", "etiquetas": ["grupo", "talleres", "naturaleza", "rutas"]
+  },
+  {
+   "id": "g-aula-experiencia", "bloque": "pregunta", "icono": "🎓", "nombre": "Aula de la Experiencia (mayores de 55 años)", "tipo": "Clases de la Universidad de Huelva", "localidad": "Cortegana", "lat": 37.9093, "lon": -6.81962,
+   "que": "Clases de la Universidad de Huelva para mayores de 55 años. Cortegana estrenó sede en la biblioteca municipal.",
+   "cuando": "Empezó en marzo de 2026. No hemos podido confirmar los días de este curso.",
+   "solo": "Sí: la matrícula es individual.",
+   "precio": "No lo hemos encontrado.",
+   "paso": "Solo si tienes 55 años o más: pregunta en el Ayuntamiento de Cortegana por el curso 2026-27.",
+   "telefono": "+34 959 13 15 50", "web": "https://www.uhu.es/aula-experiencia/",
+   "actividad": "Apertura de la sede en marzo de 2026.",
+   "fuente": "Huelva Buenas Noticias", "fuente_url": "https://huelvabuenasnoticias.com/2026/02/14/el-aula-de-la-experiencia-de-la-uhu-abre-sede-en-cortegana/", "verificado": "2027-01-01", "etiquetas": ["grupo", "talleres", "lluvia"]
+  },
+  {
+   "id": "g-artes-aracena", "bloque": "confirmar", "icono": "📷", "nombre": "Talleres municipales de fotografía y pintura", "tipo": "Curso de varios meses", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
+   "que": "Fotografía y pintura en la Factoría Cultural, con el mismo grupo durante seis o siete meses.",
+   "cuando": "La última información publicada es del curso 2024-25: fotografía de noviembre a abril y pintura de octubre a abril, martes o jueves de 16:30 a 20:30.",
+   "solo": "Sí: la inscripción es individual.",
+   "precio": "No lo publican.",
+   "paso": "Pregunta si este curso hay talleres y si se puede entrar a mitad.",
+   "telefono": "+34 663 93 78 79", "email": "cultura@ayto-aracena.es", "web": "https://www.aracena.es/es/areas-tematicas/cultura/Aula-artes-plasticas-visuales/",
+   "mensaje": "Hola. ¿Hay este curso taller de fotografía o de pintura en la Factoría Cultural? ¿Se puede entrar ya empezado? ¿Qué horario y precio tienen?",
+   "actividad": "Sin datos posteriores al curso 2024-25.",
+   "fuente": "Ayto. de Aracena", "fuente_url": "https://www.aracena.es/es/areas-tematicas/cultura/Aula-artes-plasticas-visuales/", "verificado": "2027-01-01", "etiquetas": ["grupo", "talleres", "fotografia", "arte", "lluvia"]
+  },
+  {
+   "id": "g-amanita", "bloque": "confirmar", "icono": "🍄", "nombre": "Sociedad Micológica Amanita", "tipo": "Setas", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
+   "que": "Salidas al campo a buscar setas, charlas y exposiciones. Sus jornadas micológicas son a mediados de noviembre.", "meses_ojo": [10, 11],
+   "cuando": "Otoño.",
+   "solo": "No lo dicen.",
+   "precio": "No lo publican.",
+   "paso": "En octubre, pregunta en el Ayuntamiento de Aracena por las jornadas de noviembre.",
+   "telefono": "+34 959 12 62 76",
+   "actividad": "No hemos encontrado convocatorias recientes; la última que hemos podido abrir es de 2017.",
+   "fuente": "Setacor", "fuente_url": "https://www.setacor.com/sociedad-micologica-aracena/", "verificado": "2027-01-01", "etiquetas": ["grupo", "setas", "naturaleza"]
+  }
+ ],
+ "_descartados": "Revisados el 2027-01-01 y fuera por falta de actividad: grupo senderista de Sierra eXtreme (cerrado, lo dice su web), Zorropie de Cortelazor (última entrada 2017), La Pasión de los Fuertes, BTT Aracena (última entrada 2019), Asociación Lieva de Galaroza (blog parado en 2013), grupo local SEO-Huelva (sin eventos)."
+}

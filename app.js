@@ -5,7 +5,7 @@
   const CASA = { lat: 37.90125, lon: -6.79731, nombre: 'Casas Rurales Antigua Estación' };
   const COLORES = {
     visitar: '#b5542d', comer: '#c8901a', ruta: '#2f6b3a', museo: '#6a4fa3', naturaleza: '#2f7fa8',
-    agua: '#1c8fc4', productor: '#9a5b1e', copas: '#a3277f', evento: '#d23a5a', foto: '#e0a100', especial: '#7a3fb0', perro: '#a0522d'
+    agua: '#1c8fc4', productor: '#9a5b1e', copas: '#a3277f', evento: '#d23a5a', foto: '#e0a100', especial: '#7a3fb0', perro: '#a0522d', grupo: '#c2410c'
   };
   const NOMBRES_CAT = {
     todo: 'Todo', visitar: 'Visitar', comer: 'Comer', ruta: 'Rutas', museo: 'Museos',
@@ -19,6 +19,7 @@
   const VISTAS = {
     hoy: { icono: '🎉', titulo: 'Hoy y finde', color: '#d23a5a' },
     siempre: { icono: '🗺️', titulo: 'Explorar todo', color: '#2f6b3a' },
+    grupo: { icono: '🤝', titulo: 'Planes en grupo', color: '#c2410c' },
     copas: { icono: '🍸', titulo: 'De copas', color: '#a3277f' },
     especies: { icono: '🦉', titulo: '¿Qué planta o animal es?', color: '#1f8a6d' },
     foto: { icono: '📷', titulo: 'Modo fotógrafo', color: '#e0a100' },
@@ -44,6 +45,8 @@
     temporada: [],
     destinos: [],
     escapadas: [],
+    grupos: [],
+    salidas: [], // salidas de los grupos con fecha (también van en eventos)
     pueblos: [],
     vets: null,
     actualizado: {},
@@ -247,7 +250,7 @@
   function dibujarRadio(ajustar, puntos) {
     if (circulo) { circulo.remove(); circulo = null; }
     if (marcaYo) { marcaYo.remove(); marcaYo = null; }
-    const o = origen(), sinRadio = lejosDeTodo() || ['escapadas', 'ahora', 'hechos', 'buscar'].includes(estado.vista);
+    const o = origen(), sinRadio = lejosDeTodo() || ['escapadas', 'ahora', 'hechos', 'buscar', 'grupo'].includes(estado.vista);
     if (o !== CASA) marcaYo = L.marker([o.lat, o.lon], { zIndexOffset: 1100, icon: L.divIcon({ className: '', iconSize: [20, 20], iconAnchor: [10, 10], html: '<div class="pin-yo"></div>' }) }).addTo(mapa).bindPopup('<b>Estás aquí</b>');
     if (!sinRadio) circulo = L.circle([o.lat, o.lon], { radius: estado.km * 1000, color: '#2f6b3a', weight: 2, fill: true, fillOpacity: 0.04, interactive: false }).addTo(mapa);
     if (!ajustar) return;
@@ -323,7 +326,7 @@
     return Object.assign(p, { radio, km: k == null ? radio : k, recta: k == null });
   }
   function recalcularKm() {
-    [estado.siempre, estado.eventos, estado.especiales, estado.anuales, estado.destinos, estado.escapadas, estado.vets || []].forEach((l) => l.forEach(conDist));
+    [estado.siempre, estado.eventos, estado.especiales, estado.anuales, estado.destinos, estado.escapadas, estado.grupos, estado.salidas, estado.vets || []].forEach((l) => l.forEach(conDist));
     if (estado.vets) estado.vets.sort(porKm);
   }
 
@@ -331,10 +334,10 @@
     const carreteras = window.PACarreteras ? window.PACarreteras.cargar() : Promise.resolve(false);
     let aTiempo = false;
     carreteras.then((ok) => { if (ok && estado.listo && !aTiempo) { recalcularKm(); estado.ultimasIdeas = null; pintar(false); } });
-    const [s, e, m, mu, t, de, es] = await Promise.all([
+    const [s, e, m, mu, t, de, es, gr, sg] = await Promise.all([
       cargarJSON('datos/siempre.json'), cargarJSON('datos/eventos.json'), cargarJSON('datos/manual.json'),
       cargarJSON('datos/municipios.json'), cargarJSON('datos/temporada.json'), cargarJSON('datos/destinos.json'),
-      cargarJSON('datos/escapadas.json'),
+      cargarJSON('datos/escapadas.json'), cargarJSON('datos/grupos.json'), cargarJSON('datos/salidas_grupo.json'),
       // Con mala cobertura no se espera a las carreteras: se empieza en línea recta y se corrige al llegar
       Promise.race([carreteras, new Promise((ok) => setTimeout(ok, 3000))])
     ]);
@@ -346,7 +349,9 @@
     }, p, { manual: true }))).filter((p) => p.lat != null).map(conDist);
 
     const hoy = hoyISO();
-    estado.eventos = ((e && e.eventos) || []).concat(((m && m.eventos) || []).map((p, i) => Object.assign({
+    estado.grupos = ((gr && gr.grupos) || []).map(conDist);
+    estado.salidas = ((sg && sg.salidas) || []).filter((x) => x.inicio.slice(0, 10) >= hoy).map(conDist);
+    estado.eventos = ((e && e.eventos) || []).concat(estado.salidas, ((m && m.eventos) || []).map((p, i) => Object.assign({
       id: 'manual-e' + i, fuente: 'Añadido a mano'
     }, p, { manual: true }))).filter((ev) => ev.inicio && (ev.fin || ev.inicio).slice(0, 10) >= hoy).map(conDist)
       .sort((a, b) => a.inicio.localeCompare(b.inicio));
@@ -355,7 +360,7 @@
     estado.temporada = (t && t.temporada) || [];
     estado.destinos = ((de && de.destinos) || []).map(conDist);
     estado.escapadas = ((es && es.lugares) || []).map(conDist);
-    estado.actualizado = { siempre: s && s.actualizado, hoy: e && e.actualizado, escapadas: es && es.actualizado, temporada: t && t.actualizado };
+    estado.actualizado = { siempre: s && s.actualizado, hoy: e && e.actualizado, grupo: sg && sg.actualizado, escapadas: es && es.actualizado, temporada: t && t.actualizado };
     aTiempo = !!(window.PACarreteras && window.PACarreteras.lista());
     estado.listo = true;
     pintar(false);
@@ -412,6 +417,7 @@
   }
 
   function accionesPlan(p) {
+    if (p.bloque) return accionesGrupo(p);
     const acc = [];
     if (p.lat != null) acc.push(enlace(enlaceGoogleMaps(p.nombre, p), ['comer', 'productor', 'copas'].includes(p.categoria) ? '⭐ Reseñas y fotos' : '📍 Google Maps'));
     const ll = enlaceLlegar(p); if (ll) acc.push(enlace(ll, '🚗 Cómo llegar'));
@@ -436,7 +442,7 @@
   // Botón «Lo hice» (capa privada de cada dispositivo, ver hechos.js)
   const botonHecho = (p) => window.PAHechos ? window.PAHechos.boton(p) : '';
   function buscarPlan(id) {
-    for (const l of [estado.siempre, estado.eventos, estado.especiales, estado.escapadas, estado.anuales, estado.destinos]) {
+    for (const l of [estado.siempre, estado.eventos, estado.especiales, estado.escapadas, estado.anuales, estado.destinos, estado.grupos]) {
       const p = l.find((x) => x.id === id); if (p) return p;
     }
     return null;
@@ -1086,6 +1092,107 @@
   }
 
   // =====================================================================
+  //  PLANES EN GRUPO (datos/grupos.json a mano + datos/salidas_grupo.json, scripts/grupos.py)
+  // =====================================================================
+  const diasHasta = (iso) => Math.round((Date.parse(iso.slice(0, 10) + 'T12:00:00') - Date.parse(hoyISO() + 'T12:00:00')) / 864e5);
+  const cuantoFalta = (iso) => { const n = diasHasta(iso); return n === 0 ? 'Es hoy' : n === 1 ? 'Es mañana' : `Faltan ${n} días`; };
+  const NOMBRE_BLOQUE = { repite: 'Te ves con la misma gente', ayuda: 'Voluntariado', pregunta: 'Sin fecha publicada', confirmar: 'Sin actividad reciente confirmada' };
+
+  // Abre WhatsApp o el correo con el mensaje ya escrito; no se envía nada hasta que lo manda la persona
+  function escribirA(g, mensaje, asunto) {
+    if (!mensaje) return [];
+    const acc = [];
+    if (g.whatsapp) acc.push(enlace(`https://wa.me/${g.whatsapp}?text=${encodeURIComponent(mensaje)}`, '💬 WhatsApp ya escrito'));
+    else if (g.email) acc.push(`<a href="mailto:${esc(g.email)}?subject=${encodeURIComponent(asunto || g.asunto || g.nombre)}&amp;body=${encodeURIComponent(mensaje)}">✉️ Correo ya escrito</a>`);
+    else acc.push(`<button type="button" class="b-copiar" data-copiar="${esc(mensaje)}">📋 Copiar mensaje</button>`);
+    return acc;
+  }
+  function accionesGrupo(g) {
+    const acc = escribirA(g, g.mensaje);
+    const web = urlSegura(g.web); if (web) acc.push(enlace(web, g.web_txt || '🌐 Web'));
+    if (g.telefono) acc.push(llamar(g.telefono, '📞 Llamar'));
+    (g.enlaces || []).forEach(([txt, u]) => { if (urlSegura(u)) acc.push(enlace(u, esc(txt))); });
+    return acc;
+  }
+  // Próxima clase de una actividad semanal
+  // Festivos de fecha fija en Andalucía; los locales y los que cambian de día no están, por eso se avisa
+  const FESTIVOS = ['01-01', '01-06', '02-28', '05-01', '08-15', '10-12', '11-01', '12-06', '12-08', '12-25'];
+  function proximaClase(g) {
+    const ahora = new Date(), hm = hora(ahora);
+    for (let i = 0; i < 8; i++) {
+      const iso = masDias(hoyISO(), i), dia = new Date(iso + 'T12:00:00').getDay() || 7;
+      if (FESTIVOS.includes(iso.slice(5))) continue;
+      const c = (g.clases || []).filter((x) => x.dia === dia && iso >= x.desde && iso <= x.hasta && (i > 0 || x.hora > hm)).sort((a, b) => a.hora.localeCompare(b.hora))[0];
+      if (c) return `📅 <b>Próximo día: ${esc(nombreDia(iso).toLowerCase())} a las ${esc(c.hora)}</b> (${esc(c.que)}, si no es festivo local)`;
+    }
+    return '';
+  }
+
+  function tarjetaGrupo(g) {
+    const meses = (Date.now() - Date.parse(g.verificado)) / 2629746e3, acc = accionesGrupo(g), det = [];
+    if (g.fecha && g.fecha >= hoyISO()) det.push(`📅 <b>${cuantoFalta(g.fecha)}</b>`);
+    const clase = proximaClase(g); if (clase) det.push(clase);
+    det.push('🗓️ ' + esc(g.cuando), '🙋 <b>¿Puedo ir por mi cuenta?</b> ' + esc(g.solo), '🎟️ ' + esc(g.precio), '👣 <b>Primer paso:</b> ' + esc(g.paso));
+    return `<article class="plan" data-id="${esc(g.id)}" style="--c:${g.bloque === 'confirmar' ? '#8a8a8a' : COLORES.grupo}">
+      ${g.meses_ojo && g.meses_ojo.includes(mesActual()) && g.bloque !== 'confirmar' ? '<div class="porque">⏰ Buen momento para preguntar</div>' : ''}
+      ${miniatura(g)}
+      <div class="fila"><h3>${esc(g.nombre)}</h3>${chipKm(g)}</div>
+      <div class="meta">${esc(g.tipo)} · ${esc(g.localidad)}</div>
+      <div class="detalle grupo-det"><p>${esc(g.que)}</p>${det.map((d) => `<p>${d}</p>`).join('')}</div>
+      ${acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''}
+      ${botonHecho(g)}
+      <div class="fuente">${esc(g.actividad)} Fuente: ${textoFuente(g)} · verificado ${fechaCorta(g.verificado)}${meses > 6 ? ' · ⚠️ hace más de 6 meses: confírmalo antes de ir' : ''}</div>
+    </article>`;
+  }
+
+  function tarjetaSalida(x) {
+    const g = estado.grupos.find((y) => y.id === x.grupo) || {}, dia = x.inicio.slice(0, 10), h = hhmm(x.inicio);
+    const cerrada = x.cierre && x.cierre < hoyISO(), p = estado.pronostico[dia];
+    const acc = [enlace(x.url, cerrada ? '🌐 Ver la salida' : '✍️ Apuntarme')].concat(
+      escribirA(g, `Hola. He visto «${x.titulo}», del ${nombreDiaLargo(dia)}. Iría por mi cuenta. ¿Queda sitio? ¿Alguien sale desde la zona de Almonaster la Real para compartir coche?`, x.titulo),
+      enlace(enlaceLlegar(x), '🚗 Cómo llegar'));
+    return `<article class="plan" data-id="${esc(x.id)}" style="--c:${COLORES.evento}">
+      <div class="porque">${cuantoFalta(dia)}${x.cierre ? (cerrada ? ' · plazo cerrado, pregunta si queda sitio' : ` · apúntate hasta el ${esc(nombreDiaLargo(x.cierre))}`) : ''}</div>
+      <div class="fila"><h3>${esc(x.titulo)}</h3>${chipKm(x)}</div>
+      <div class="fila"><div class="meta">${esc(nombreDiaLargo(dia))}${h ? ` · ${h}` : ''} · sale de ${esc(x.municipio)}</div>${p ? `<span class="pron">${p.icono} ${p.min}°/${p.max}°</span>` : ''}</div>
+      <div class="detalle">${[x.descripcion && '🥾 ' + esc(x.descripcion), x.precio && '🎟️ ' + esc(x.precio), g.solo && '🙋 ' + esc(g.nombre) + '. ¿Por tu cuenta? ' + esc(g.solo)].filter(Boolean).join('<br>')}</div>
+      <div class="acciones">${acc.join('')}</div>
+      ${botonHecho(x)}
+      <div class="fuente">Fuente: ${textoFuente(x)} · verificado ${fechaCorta(x.verificado)}</div>
+    </article>`;
+  }
+  const nombreDiaLargo = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }).replace(',', '');
+
+  function pintarGrupo() {
+    const puntos = [];
+    if (!estado.grupos.length) { $('#lista').innerHTML = `<p class="vacio">${estado.listo ? 'No se han podido cargar los grupos.' : 'Cargando…'}</p>`; return puntos; }
+    const de = (b) => estado.grupos.filter((g) => g.bloque === b).sort(porKm);
+    // Varios grupos comparten pueblo: en el mapa se separan unos 500 m para que se puedan tocar todos
+    const enMapa = (g) => {
+      const mismos = estado.grupos.filter((x) => x.lat === g.lat && x.lon === g.lon), i = mismos.indexOf(g), a = 2 * Math.PI * i / mismos.length;
+      return mismos.length < 2 ? g : Object.assign({}, g, { lat: g.lat + 0.0045 * Math.sin(a), lon: g.lon + 0.0057 * Math.cos(a) });
+    };
+    let html = '<div class="aviso ok">🤝 <b>Para ir por tu cuenta.</b><div class="meta">Para conocer gente funciona mejor repetir con el mismo grupo que probar uno distinto cada semana. Los botones «ya escrito» abren un mensaje preparado: lo revisas y lo mandas tú.</div></div>';
+    if (estado.salidas.length) html += '<h2 class="seccion">📅 Con fecha</h2>' + estado.salidas.map(tarjetaSalida).join('');
+    estado.salidas.forEach((x) => puntos.push({ p: x, color: COLORES.evento, sub: nombreDiaLargo(x.inicio.slice(0, 10)) }));
+    const seccion = (b, titulo, nota) => {
+      const l = de(b);
+      l.forEach((g) => puntos.push({ p: enMapa(g), color: COLORES.grupo, sub: NOMBRE_BLOQUE[b] }));
+      return l.length ? `<h2 class="seccion">${titulo}</h2>${nota ? `<p class="nota">${nota}</p>` : ''}${l.map(tarjetaGrupo).join('')}` : '';
+    };
+    html += seccion('repite', '🔁 Para ver a la misma gente') + seccion('ayuda', '🙌 Echar una mano') +
+      seccion('pregunta', '✉️ Pregunta por la próxima', 'Han tenido actividad en el último año, pero no publican la próxima fecha.');
+    const dudosos = de('confirmar');
+    if (dudosos.length) {
+      dudosos.forEach((g) => puntos.push({ p: enMapa(g), color: '#8a8a8a', sub: NOMBRE_BLOQUE.confirmar }));
+      html += `<details class="despues"><summary>Por confirmar (${dudosos.length})</summary><p class="nota">Existen o han existido, pero no hemos podido comprobar que sigan activos. Pregunta antes.</p>${dudosos.map(tarjetaGrupo).join('')}</details>`;
+    }
+    html += `<a class="anadir" href="${URL_ANADIR}" target="_blank" rel="noopener">＋ Añadir una quedada (marca «En grupo»)</a>`;
+    $('#lista').innerHTML = html;
+    return puntos;
+  }
+
+  // =====================================================================
   //  PORTUGAL Y ESCAPADAS
   // =====================================================================
   function tarjetaEscapada(p) { return tarjetaSiempre(p, { color: COLORES.especial }); }
@@ -1124,7 +1231,7 @@
   const indice = new WeakMap();
   function textoBusqueda(x, tipo) {
     if (indice.has(x)) return indice.get(x);
-    const partes = [x.nombre, x.titulo, x.tipo, x.localidad, x.municipio, x.lugar, x.descripcion, x.texto, x.consejo, x.cocina, x.mes,
+    const partes = [x.nombre, x.titulo, x.tipo, x.localidad, x.municipio, x.lugar, x.descripcion, x.que, x.texto, x.consejo, x.cocina, x.mes,
       NOMBRES_CAT[x.categoria], SINONIMOS[x.categoria], SINONIMOS[tipo], x.pais === 'PT' ? 'portugal' : ''];
     if (x.lat != null && !x.localidad && !x.municipio) partes.push(pueblo(x));
     if (x.perros === 'si' || x.perros === 'atado') partes.push('perro perros admite perros');
@@ -1207,7 +1314,7 @@
   // Botón «Palabras clave»: las que tienen algo disponible ahora, con cuántos planes
   function panelPalabras() {
     const cuenta = {};
-    estado.siempre.concat(estado.destinos, estado.escapadas, estado.eventos, estado.especiales, estado.temporada)
+    estado.siempre.concat(estado.destinos, estado.escapadas, estado.grupos, estado.eventos, estado.especiales, estado.temporada)
       .forEach((x) => (x.etiquetas || []).forEach((e) => { cuenta[e] = (cuenta[e] || 0) + 1; }));
     if (!estado.palabras.length) return '<p class="vacio">Cargando palabras clave…</p>';
     return estado.gruposPalabras.map((g) => {
@@ -1237,13 +1344,14 @@
       return r.map((y) => y.x);
     };
     const eventos = encontrar(estado.especiales.concat(estado.eventos), 'evento', 'eventos').sort((a, b) => a.inicio.localeCompare(b.inicio));
-    const sitios = encontrar(estado.siempre.concat(estado.destinos, estado.escapadas), null, 'sitios');
+    const sitios = encontrar(estado.siempre.concat(estado.destinos, estado.escapadas, estado.grupos), null, 'sitios');
     const temporada = encontrar(estado.temporada.filter((t) => t.meses.includes(mesActual())).concat(estado.temporada.filter((t) => !t.meses.includes(mesActual()))), null, 'temporada');
     const vets = encontrar(estado.vets || [], 'vet', 'vets');
     const total = eventos.length + sitios.length + temporada.length + vets.length;
     const nombreClave = clave ? clave.grupos.map((g) => g.ids.map((id) => PALABRA[id].icono + ' ' + PALABRA[id].nombre).join(' o ')).join(' + ') : '';
     const deCopas = clave && clave.grupos.some((g) => g.ids.includes('copas'));
-    let html = (deCopas ? '<a class="ir-seccion copas" href="#copas">🍸 <span><b>Sección De copas</b><small>Pubs, bares de copas y discotecas, y cuáles abren esta noche</small></span><span class="flecha">›</span></a>' : deNoche ? '<a class="ir-seccion" href="#noche">🌙 <span><b>Sección Noche</b><small>Satélites, planetas, luna, lluvias de estrellas y dónde mirar el cielo</small></span><span class="flecha">›</span></a>' : '') +
+    const enGrupo = clave && clave.grupos.some((g) => g.ids.includes('grupo'));
+    let html = (enGrupo ? '<a class="ir-seccion grupo" href="#grupo">🤝 <span><b>Sección Planes en grupo</b><small>Salidas, clubes, asociaciones y voluntariado a los que puedes ir por tu cuenta</small></span><span class="flecha">›</span></a>' : deCopas ? '<a class="ir-seccion copas" href="#copas">🍸 <span><b>Sección De copas</b><small>Pubs, bares de copas y discotecas, y cuáles abren esta noche</small></span><span class="flecha">›</span></a>' : deNoche ? '<a class="ir-seccion" href="#noche">🌙 <span><b>Sección Noche</b><small>Satélites, planetas, luna, lluvias de estrellas y dónde mirar el cielo</small></span><span class="flecha">›</span></a>' : '') +
       `<p class="nota">${total ? `${total} ${total === 1 ? 'resultado' : 'resultados'} para «${esc(q.trim())}»${nombreClave ? ` · ${clave.grupos.length > 1 ? 'palabras clave' : 'palabra clave'} ${esc(nombreClave)}` : ''}` : `Nada para «${esc(q.trim())}». Prueba con otra palabra o con el nombre del pueblo.`}</p>`;
     const bloques = {};
     if (eventos.length) {
@@ -1252,9 +1360,9 @@
     }
     if (sitios.length) {
       const vis = sitios.slice(0, estado.mostrados);
-      bloques.sitios = `<div class="dia">📍 Sitios (${sitios.length})</div>` + vis.map((p) => p.texto ? tarjetaDestino(p) : tarjetaSiempre(p, p.pais ? { color: COLORES.especial } : {})).join('') +
+      bloques.sitios = `<div class="dia">📍 Sitios (${sitios.length})</div>` + vis.map((p) => p.bloque ? tarjetaGrupo(p) : p.texto ? tarjetaDestino(p) : tarjetaSiempre(p, p.pais ? { color: COLORES.especial } : {})).join('') +
         (sitios.length > vis.length ? `<button class="mas" id="mas">Ver más (${sitios.length - vis.length})</button>` : '');
-      vis.forEach((p) => puntos.push({ p, color: p.pais ? COLORES.especial : COLORES[p.categoria] || COLORES.visitar, sub: p.tipo }));
+      vis.forEach((p) => puntos.push({ p, color: p.bloque ? COLORES.grupo : p.pais ? COLORES.especial : COLORES[p.categoria] || COLORES.visitar, sub: p.tipo }));
     }
     if (temporada.length) bloques.temporada = `<div class="dia">🍂 Temporada (${temporada.length})</div>` + temporada.map(tarjetaTemporada).join('');
     if (vets.length) {
@@ -1291,6 +1399,10 @@
       case 'copas': {
         const n = cerca(esCopas).length;
         return n ? `${n} ${n === 1 ? 'local' : 'locales'}${lejosDeTodo() ? '' : ` a ${estado.km} km`} · pubs y discotecas` : 'Pubs, bares de copas y discotecas';
+      }
+      case 'grupo': {
+        const x = estado.salidas[0];
+        return x ? `Próxima salida: ${diaSemanaCorto(x.inicio.slice(0, 10))}, ${x.municipio} · clubes y voluntariado` : 'Salidas, clubes, asociaciones y voluntariado';
       }
       case 'foto': {
         const il = iluminacionLuna(new Date());
@@ -1346,13 +1458,13 @@
     ahora: pintarAhora, hoy: pintarHoy, siempre: pintarSiempre, foto: pintarFoto, temporada: pintarTemporada,
     noche: () => window.PANoche ? window.PANoche.pintar() : [],
     especies: () => window.PAEspecies ? window.PAEspecies.pintar() : [],
-    perro: pintarPerro, agua: pintarAgua, comida: pintarComida, copas: pintarCopas, escapadas: pintarEscapadas, buscar: pintarBuscar
+    perro: pintarPerro, agua: pintarAgua, comida: pintarComida, copas: pintarCopas, grupo: pintarGrupo, escapadas: pintarEscapadas, buscar: pintarBuscar
   };
 
   function pintarControles() {
     document.querySelectorAll('.radios button').forEach((b) => b.classList.toggle('activo', Number(b.dataset.km) === estado.km));
     document.querySelectorAll('.barra a').forEach((a) => a.classList.toggle('activo', a.dataset.ir === estado.vista));
-    document.body.classList.toggle('sin-radio', lejosDeTodo() || ['escapadas', 'temporada', 'hechos', 'buscar', 'especies'].includes(estado.vista));
+    document.body.classList.toggle('sin-radio', lejosDeTodo() || ['escapadas', 'temporada', 'hechos', 'buscar', 'especies', 'grupo'].includes(estado.vista));
     const f = $('#filtros'), sp = $('#subpestanas');
     sp.innerHTML = estado.vista === 'escapadas'
       ? ['pt', 'es'].map((k) => `<button role="tab" data-sub="${k}" class="${(estado.sub || 'pt') === k ? 'activo' : ''}">${k === 'pt' ? '🇵🇹 Portugal' : '🇪🇸 Más lejos en España'}</button>`).join('')
@@ -1389,9 +1501,10 @@
 
   function pintarPie() {
     const v = estado.vista;
-    const act = v === 'hoy' ? estado.actualizado.hoy : v === 'escapadas' ? estado.actualizado.escapadas : v === 'temporada' ? estado.actualizado.temporada : estado.actualizado.siempre;
+    const act = v === 'hoy' ? estado.actualizado.hoy : v === 'escapadas' ? estado.actualizado.escapadas : v === 'temporada' ? estado.actualizado.temporada : v === 'grupo' ? estado.actualizado.grupo : estado.actualizado.siempre;
     const src = v === 'hoy' ? 'Agendas oficiales, prensa y lo que añades tú.'
       : v === 'temporada' ? 'Calendario tradicional y Andalucía Turismo.'
+      : v === 'grupo' ? 'Webs de los propios grupos y prensa. Las salidas con fecha se leen cada jueves; las fichas de los grupos se revisan a mano.'
       : v === 'buscar' ? 'Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, agendas oficiales y lo que añades tú.'
       : v === 'foto' ? 'Sol y luna calculados en tu móvil. Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.'
       : v === 'noche' ? 'Cielo calculado en tu móvil al abrir la app (órbitas de <a href="https://celestrak.org/" target="_blank" rel="noopener">CelesTrak</a>, satellite.js y Astronomy Engine). Lugares de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>.'
@@ -1409,7 +1522,7 @@
 
   // ---------- «Más cerca de»: la casa o mí ahora ----------
   // Secciones sin lugares, o con otro orden propio (temporada va por meses; lo hecho, por fecha), no lo llevan
-  const CON_ORDEN = ['ahora', 'hoy', 'siempre', 'copas', 'foto', 'noche', 'perro', 'agua', 'comida', 'escapadas', 'buscar'];
+  const CON_ORDEN = ['ahora', 'hoy', 'siempre', 'grupo', 'copas', 'foto', 'noche', 'perro', 'agua', 'comida', 'escapadas', 'buscar'];
   const geo = { buscando: false, error: 0, turno: 0 };
 
   function pintarOrden() {
@@ -1575,6 +1688,11 @@
   });
   $('#lista').addEventListener('click', (e) => {
     if (e.target.closest('a, summary')) return;
+    if (e.target.dataset.copiar) {
+      const b = e.target, fin = (t) => { b.textContent = t; setTimeout(() => { b.textContent = '📋 Copiar mensaje'; }, 2500); };
+      (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.copiar) : Promise.reject()).then(() => fin('✓ Copiado: pégalo en su formulario'), () => fin('No se ha podido copiar'));
+      return;
+    }
     if (e.target.id === 'mas') {
       estado.mostrados += POR_PAGINA;
       const y = $('#lista').scrollTop; pintarMapa(PINTORES[estado.vista]()); pintarPie(); $('#lista').scrollTop = y; return;

@@ -63,6 +63,12 @@ jobs:
         run: |
           python scripts/eventos.py || git checkout -- datos/eventos.json datos/informe_eventos.json
 
+      - name: Salidas de los grupos (Planes en grupo)
+        if: ${{ !inputs.prueba_gemini }}
+        timeout-minutes: 10
+        continue-on-error: true   # si falla, se quedan las anteriores
+        run: python scripts/grupos.py
+
       - name: Palabras clave del buscador (reglas + Gemini)
         if: ${{ !inputs.prueba_gemini }}
         timeout-minutes: 20
