@@ -47,6 +47,12 @@ jobs:
         if: ${{ !inputs.prueba_gemini }}
         run: python scripts/siempre.py
 
+      - name: Pueblos y aldeas (OpenStreetMap)
+        if: ${{ !inputs.prueba_gemini }}
+        timeout-minutes: 15
+        continue-on-error: true   # si falla, se queda la lista anterior
+        run: python scripts/pueblos.py
+
       - name: Red de carreteras (solo se rehace cada 90 días)
         if: ${{ !inputs.prueba_gemini }}
         timeout-minutes: 30

@@ -30,6 +30,8 @@ EXT_OK = re.compile(r"\.(jpe?g|png|webp)$", re.I)
 NO_FOTO = re.compile(r"(apuesta|casino|slot|poker|betting|viagra|cbd|prestamo|loan|crypto|logo|icon|favicon|sprite|placeholder|default|escudo|blank|avatar|banner-cookie|loading|\.svg|\.gif)", re.I)
 NO_COMMONS = re.compile(r"(map|mapa|plano|logo|escudo|bandera|flag|coat.of.arms|locator|location|diagram|\.svg|\.pdf|\.tif)", re.I)
 REDES = re.compile(r"(facebook\.com|instagram\.com|fb\.me|tripadvisor|booking\.com|google\.[a-z.]+/maps|goo\.gl|wa\.me|twitter\.com|x\.com|tiktok)", re.I)
+# En un pueblo, una foto hecha allí solo vale si es del pueblo (no una roca, un animal o una máquina de la zona)
+DE_PUEBLO = re.compile(r"\b(vista|panoramica?|iglesia|ermita|plaza|calle|puente|castillo|aldea|pueblo)\b")
 VACIAS = {"de", "del", "la", "las", "el", "los", "y", "en", "a", "al", "da", "do", "das", "dos", "e"}
 
 
@@ -182,6 +184,12 @@ def commons_cerca(x):
     for r in d.get("query", {}).get("geosearch", []):
         titulo = norm(r["title"])
         puntos = sum(1 for w in pal if re.search(r"\b" + re.escape(w), titulo))
+        if x.get("categoria") == "pueblo":
+            entero = r"\b" + r"\W+(?:\w+\W+)?".join(map(re.escape, pal)) + r"(?![a-z])"
+            limpio = re.sub(r"^file:|_", " ", titulo).strip()
+            donde = re.search(entero, limpio)
+            if not donde or not (re.match(r"(?:(?:el|la|los|las)\W+)?$", limpio[:donde.start()]) or DE_PUEBLO.search(limpio[:donde.start()])):
+                continue
         if puntos >= necesarias and puntos > puntos_mejor and not NO_COMMONS.search(r["title"]):
             mejor, puntos_mejor = r["title"], puntos
     return de_commons(mejor) if mejor else None
@@ -192,7 +200,7 @@ def commons_cerca(x):
 def main():
     archivos = {
         "siempre.json": [("planes", "sitio")], "escapadas.json": [("lugares", "sitio")],
-        "destinos.json": [("destinos", "sitio")], "temporada.json": [("temporada", "temporada")],
+        "pueblos.json": [("lugares", "sitio")], "destinos.json": [("destinos", "sitio")], "temporada.json": [("temporada", "temporada")],
         "eventos.json": [("eventos", "evento"), ("especiales", "evento"), ("anuales", "evento")],
         "manual.json": [("planes", "sitio"), ("eventos", "evento")],
     }
@@ -208,7 +216,7 @@ def main():
     hoy_d = date.fromisoformat(hoy())
 
     def clave_fuente(x):
-        return ("v2|" if x.get("categoria") in ("comer", "copas", "productor") else "") + "|".join(str(x.get(k) or "") for k in ("commons", "imagen", "wikidata", "wikipedia", "web", "url", "nombre", "foto_manual"))
+        return ("v2|" if x.get("categoria") in ("comer", "copas", "productor", "pueblo") else "") + "|".join(str(x.get(k) or "") for k in ("commons", "imagen", "wikidata", "wikipedia", "web", "url", "nombre", "foto_manual"))
 
     pendientes = []
     for fid, x, tf in fichas:

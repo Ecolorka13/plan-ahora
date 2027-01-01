@@ -5,7 +5,8 @@
   const CASA = { lat: 37.90125, lon: -6.79731, nombre: 'Casas Rurales Antigua Estación' };
   const COLORES = {
     visitar: '#b5542d', comer: '#c8901a', ruta: '#2f6b3a', museo: '#6a4fa3', naturaleza: '#2f7fa8',
-    agua: '#1c8fc4', productor: '#9a5b1e', copas: '#a3277f', evento: '#d23a5a', foto: '#e0a100', especial: '#7a3fb0', perro: '#a0522d', grupo: '#c2410c'
+    agua: '#1c8fc4', productor: '#9a5b1e', copas: '#a3277f', evento: '#d23a5a', foto: '#e0a100', especial: '#7a3fb0', perro: '#a0522d', grupo: '#c2410c',
+    pueblo: '#2c5fa8', aldea: '#5c9a2e'
   };
   const NOMBRES_CAT = {
     todo: 'Todo', visitar: 'Visitar', comer: 'Comer', ruta: 'Rutas', museo: 'Museos',
@@ -19,6 +20,7 @@
   const VISTAS = {
     hoy: { icono: '🎉', titulo: 'Hoy y finde', color: '#d23a5a' },
     siempre: { icono: '🗺️', titulo: 'Explorar todo', color: '#2f6b3a' },
+    pueblos: { icono: '🏘️', titulo: 'Pueblos y aldeas', color: '#2c5fa8' },
     grupo: { icono: '🤝', titulo: 'Planes en grupo', color: '#c2410c' },
     copas: { icono: '🍸', titulo: 'De copas', color: '#a3277f' },
     especies: { icono: '🦉', titulo: '¿Qué planta o animal es?', color: '#1f8a6d' },
@@ -47,7 +49,9 @@
     escapadas: [],
     grupos: [],
     salidas: [], // salidas de los grupos con fecha (también van en eventos)
-    pueblos: [],
+    pueblos: [], // solo para poner nombre a los sitios
+    nucleos: [], // sección «Pueblos y aldeas»
+    pueblo: null, // id del pueblo abierto dentro de su sección
     vets: null,
     actualizado: {},
     tiempo: null,
@@ -250,10 +254,15 @@
   function dibujarRadio(ajustar, puntos) {
     if (circulo) { circulo.remove(); circulo = null; }
     if (marcaYo) { marcaYo.remove(); marcaYo = null; }
-    const o = origen(), sinRadio = lejosDeTodo() || ['escapadas', 'ahora', 'hechos', 'buscar', 'grupo'].includes(estado.vista);
+    const o = origen(), sinRadio = lejosDeTodo() || ['escapadas', 'ahora', 'hechos', 'buscar', 'grupo'].includes(estado.vista) || !!estado.pueblo;
     if (o !== CASA) marcaYo = L.marker([o.lat, o.lon], { zIndexOffset: 1100, icon: L.divIcon({ className: '', iconSize: [20, 20], iconAnchor: [10, 10], html: '<div class="pin-yo"></div>' }) }).addTo(mapa).bindPopup('<b>Estás aquí</b>');
     if (!sinRadio) circulo = L.circle([o.lat, o.lon], { radius: estado.km * 1000, color: '#2f6b3a', weight: 2, fill: true, fillOpacity: 0.04, interactive: false }).addTo(mapa);
     if (!ajustar) return;
+    if (estado.pueblo) {
+      // Dentro de un pueblo: el mapa se acerca a sus calles y a lo que tiene al lado
+      if (puntos && puntos.length) mapa.fitBounds(L.latLngBounds(puntos.map((x) => [x.p.lat, x.p.lon])), { padding: [24, 24], maxZoom: 15 });
+      return;
+    }
     if (sinRadio && puntos && puntos.length) {
       const b = L.latLngBounds([[o.lat, o.lon]].concat(puntos.filter((x) => x.p.lat != null).slice(0, lejosDeTodo() ? 30 : undefined).map((x) => [x.p.lat, x.p.lon])));
       mapa.fitBounds(b, { padding: [24, 24], maxZoom: 12 });
@@ -326,7 +335,7 @@
     return Object.assign(p, { radio, km: k == null ? radio : k, recta: k == null });
   }
   function recalcularKm() {
-    [estado.siempre, estado.eventos, estado.especiales, estado.anuales, estado.destinos, estado.escapadas, estado.grupos, estado.salidas, estado.vets || []].forEach((l) => l.forEach(conDist));
+    [estado.siempre, estado.eventos, estado.especiales, estado.anuales, estado.destinos, estado.escapadas, estado.nucleos, estado.grupos, estado.salidas, estado.vets || []].forEach((l) => l.forEach(conDist));
     if (estado.vets) estado.vets.sort(porKm);
   }
 
@@ -334,10 +343,10 @@
     const carreteras = window.PACarreteras ? window.PACarreteras.cargar() : Promise.resolve(false);
     let aTiempo = false;
     carreteras.then((ok) => { if (ok && estado.listo && !aTiempo) { recalcularKm(); estado.ultimasIdeas = null; pintar(false); } });
-    const [s, e, m, mu, t, de, es, gr, sg] = await Promise.all([
+    const [s, e, m, mu, t, de, es, gr, sg, pu] = await Promise.all([
       cargarJSON('datos/siempre.json'), cargarJSON('datos/eventos.json'), cargarJSON('datos/manual.json'),
       cargarJSON('datos/municipios.json'), cargarJSON('datos/temporada.json'), cargarJSON('datos/destinos.json'),
-      cargarJSON('datos/escapadas.json'), cargarJSON('datos/grupos.json'), cargarJSON('datos/salidas_grupo.json'),
+      cargarJSON('datos/escapadas.json'), cargarJSON('datos/grupos.json'), cargarJSON('datos/salidas_grupo.json'), cargarJSON('datos/pueblos.json'),
       // Con mala cobertura no se espera a las carreteras: se empieza en línea recta y se corrige al llegar
       Promise.race([carreteras, new Promise((ok) => setTimeout(ok, 3000))])
     ]);
@@ -360,7 +369,9 @@
     estado.temporada = (t && t.temporada) || [];
     estado.destinos = ((de && de.destinos) || []).map(conDist);
     estado.escapadas = ((es && es.lugares) || []).map(conDist);
-    estado.actualizado = { siempre: s && s.actualizado, hoy: e && e.actualizado, grupo: sg && sg.actualizado, escapadas: es && es.actualizado, temporada: t && t.actualizado };
+    estado.nucleos = ((pu && pu.lugares) || []).map((x) => Object.assign(x, { etiquetas: ['pueblos'] })).map(conDist);
+    juntarPueblos();
+    estado.actualizado = { pueblos: pu && pu.actualizado, grupo: sg && sg.actualizado, siempre: s && s.actualizado, hoy: e && e.actualizado, escapadas: es && es.actualizado, temporada: t && t.actualizado };
     aTiempo = !!(window.PACarreteras && window.PACarreteras.lista());
     estado.listo = true;
     pintar(false);
@@ -442,7 +453,7 @@
   // Botón «Lo hice» (capa privada de cada dispositivo, ver hechos.js)
   const botonHecho = (p) => window.PAHechos ? window.PAHechos.boton(p) : '';
   function buscarPlan(id) {
-    for (const l of [estado.siempre, estado.eventos, estado.especiales, estado.escapadas, estado.anuales, estado.destinos, estado.grupos]) {
+    for (const l of [estado.siempre, estado.eventos, estado.especiales, estado.escapadas, estado.anuales, estado.destinos, estado.nucleos, estado.grupos]) {
       const p = l.find((x) => x.id === id); if (p) return p;
     }
     return null;
@@ -1092,6 +1103,122 @@
   }
 
   // =====================================================================
+  //  PUEBLOS Y ALDEAS (scripts/pueblos.py): qué hay en cada uno, juntando lo que ya tiene la app
+  // =====================================================================
+  const SERVICIOS = {
+    iglesia: ['⛪', 'Iglesia o ermita'], agua: ['🚰', 'Agua potable'], fuente: ['⛲', 'Fuente'], merendero: ['🧺', 'Merendero'], parque: ['🛝', 'Parque infantil'],
+    tienda: ['🛒', 'Tienda'], panaderia: ['🥖', 'Panadería'], farmacia: ['💊', 'Farmacia'], medico: ['🩺', 'Centro médico'],
+    cajero: ['🏧', 'Cajero'], gasolinera: ['⛽', 'Gasolinera'], tren: ['🚉', 'Tren'], bus: ['🚌', 'Parada de autobús']
+  };
+  const GRUPOS_PUEBLO = [
+    ['🏰', 'para visitar', 'Para visitar', (p) => p.categoria === 'visitar' || p.categoria === 'museo'],
+    ['🥾', 'rutas', 'Rutas', (p) => p.categoria === 'ruta', 'ruta'],
+    ['🌳', 'de naturaleza y agua', 'Naturaleza y agua', (p) => p.categoria === 'naturaleza' || p.categoria === 'agua'],
+    ['🍽️', 'para comer o tomar algo', 'Para comer o tomar algo', (p) => p.categoria === 'comer' || p.categoria === 'copas'],
+    ['🧺', 'productores', 'Productores', (p) => p.categoria === 'productor', 'productor']
+  ];
+  const FILTROS_PUEBLO = { todo: ['Todo', () => true], pueblo: ['Pueblos', (x) => x.tipo === 'Pueblo'], aldea: ['Aldeas', (x) => x.tipo === 'Aldea'] };
+  const ALCANCE = { Pueblo: 2.5, Aldea: 1.5 }; // km en línea recta hasta los que un sitio cuenta como suyo
+  const ALREDEDOR = 4;
+  const colorPueblo = (x) => x.tipo === 'Pueblo' ? COLORES.pueblo : COLORES.aldea;
+  const enlacePueblo = (x, txt) => `<a href="#pueblos/${esc(x.id)}">${txt}</a>`;
+
+  // Cada sitio y cada evento va a su núcleo más cercano. Se hace una vez, al cargar los datos.
+  function juntarPueblos() {
+    const porNombre = {};
+    estado.nucleos.forEach((x) => { x.sitios = []; x.eventos = []; x.anuales = []; if (x.tipo === 'Pueblo') porNombre[norm(x.nombre)] = x; });
+    const masCercano = (p) => {
+      let mejor = null, dm = Infinity;
+      if (p.lat != null) estado.nucleos.forEach((x) => { const d = distancia(x, p); if (d < dm) { dm = d; mejor = x; } });
+      return mejor && dm <= ALCANCE[mejor.tipo] ? mejor : null;
+    };
+    estado.siempre.forEach((p) => { const x = masCercano(p); if (x) x.sitios.push(p); });
+    ['eventos', 'anuales'].forEach((k) => estado[k].forEach((ev) => { const x = porNombre[norm(ev.municipio)] || masCercano(ev); if (x) x[k].push(ev); }));
+  }
+
+  const listaPueblos = () => estado.nucleos.filter((x) => x.radio <= limite() && (FILTROS_PUEBLO[estado.cat] || FILTROS_PUEBLO.todo)[1](x)).sort(porKm);
+  // Lo de alrededor que merece el paseo, de más cerca a más lejos del pueblo (no de la casa)
+  const alrededorDe = (x) => estado.siempre.filter((p) => !x.sitios.includes(p) && ['visitar', 'museo', 'ruta', 'naturaleza', 'agua'].includes(p.categoria))
+    .map((p) => ({ p, d: distancia(x, p) })).filter((y) => y.d <= ALREDEDOR).sort((a, b) => a.d - b.d);
+
+  function metaPueblo(x) {
+    const suyo = x.municipio && norm(x.municipio) === norm(x.nombre);
+    return x.tipo + (x.municipio && !suyo ? ' de ' + esc(x.municipio) : '') +
+      (x.habitantes ? ` · ${x.habitantes < 10 ? 'menos de 10' : x.habitantes.toLocaleString('es-ES')} habitantes${x.habitantes_fecha ? ` (${esc(x.habitantes_fecha)})` : ''}` : '');
+  }
+
+  function tarjetaPueblo(x) {
+    const det = [], fin = finDeFinde();
+    const evs = x.eventos.filter((ev) => ev.inicio.slice(0, 10) <= fin).length;
+    if (evs) det.push(`<b>🎉 ${evs} ${evs === 1 ? 'evento' : 'eventos'} hasta el domingo</b>`);
+    const cuentas = GRUPOS_PUEBLO.map(([ico, txt, , f, uno]) => { const n = x.sitios.filter(f).length; return n ? `${ico} ${n} ${n === 1 && uno ? uno : txt}` : ''; }).filter(Boolean);
+    if (cuentas.length) det.push(cuentas.join(' · '));
+    // Nombres propios: primero lo más conocido (con foto o Wikipedia)
+    const vale = (p) => (p.foto ? 2 : 0) + (p.wikidata || p.wikipedia ? 2 : 0) + (p.categoria === 'visitar' || p.categoria === 'museo' ? 1 : 0);
+    const ver = x.sitios.filter((p) => ['visitar', 'museo', 'naturaleza', 'agua', 'ruta'].includes(p.categoria)).sort((a, b) => vale(b) - vale(a)).slice(0, 3);
+    if (ver.length) det.push('👀 ' + ver.map((p) => esc(p.nombre)).join(', '));
+    const serv = Object.keys(SERVICIOS).filter((k) => (x.servicios || []).some((v) => v.clase === k));
+    if (serv.length) det.push(serv.map((k) => `<span class="serv">${SERVICIOS[k][0]} ${SERVICIOS[k][1]}</span>`).join(' '));
+    if (!ver.length) {
+      const c = alrededorDe(x)[0];
+      if (c) det.push(`👣 Al lado: ${esc(c.p.nombre)}, a ${kmCorto(c.d)}${RECTA}`);
+    }
+    const acc = [enlacePueblo(x, '🔍 Qué hay'), ...accionesPlan(x)];
+    return `<article class="plan" data-id="${esc(x.id)}" style="--c:${colorPueblo(x)}">
+      ${miniatura(x)}
+      <div class="fila"><h3>${esc(x.nombre)}</h3>${chipKm(x)}</div>
+      <div class="meta">${metaPueblo(x)}</div>
+      ${det.length ? `<div class="detalle">${det.join('<br>')}</div>` : ''}
+      <div class="acciones">${acc.join('')}</div>
+      ${botonHecho(x)}
+      <div class="fuente">Fuente: ${textoFuente(x)} · verificado ${fechaCorta(x.verificado)}${creditoFoto(x)}</div>
+    </article>`;
+  }
+
+  // Un pueblo abierto: todo lo que hay en él y al lado
+  function pintarUnPueblo(x) {
+    const puntos = [{ p: x, color: colorPueblo(x), sub: x.tipo, r: 11 }];
+    let html = `<a class="volver" href="#pueblos">‹ Todos los pueblos y aldeas</a>`;
+    html += `<div class="fila"><div class="meta">${metaPueblo(x)}</div>${chipKm(x)}</div><div class="acciones">${accionesPlan(x).join('')}</div>${botonHecho(x)}`;
+    if (x.eventos.length) {
+      html += '<h2 class="seccion">🎉 Eventos</h2>' + listaPorDias(x.eventos, hoyISO());
+      x.eventos.forEach((ev) => puntos.push({ p: ev, color: COLORES.evento, sub: nombreDia(ev.inicio.slice(0, 10)) }));
+    }
+    const serv = Object.keys(SERVICIOS).map((k) => (x.servicios || []).find((v) => v.clase === k)).filter(Boolean);
+    if (serv.length) {
+      html += '<h2 class="seccion">En el pueblo</h2><div class="servicios">' + serv.map((v) => {
+        const [ico, txt] = SERVICIOS[v.clase];
+        return enlace(enlaceLlegar(v), `${ico} ${esc(v.nombre && !['agua', 'fuente', 'bus', 'cajero'].includes(v.clase) ? v.nombre : txt)}${v.n > 1 ? ` <small>y ${v.n - 1} más</small>` : ''}`);
+      }).join('') + `</div><p class="nota">Tócalo y te lleva. Datos de ${enlace(x.fuente_url, 'OpenStreetMap')}, verificados el ${fechaCorta(x.verificado)}: puede haber más cosas sin apuntar.</p>`;
+    }
+    GRUPOS_PUEBLO.forEach(([ico, , titulo, f]) => { html += bloque(`${ico} ${titulo}`, x.sitios.filter(f).sort(porKm), puntos); });
+    if (x.anuales.length) html += '<div class="dia">📅 Cada año</div>' + x.anuales.map(tarjetaAnual).join('');
+    const cerca4 = alrededorDe(x).slice(0, 12);
+    if (cerca4.length) {
+      html += `<h2 class="seccion">👣 Alrededor</h2><p class="nota">A menos de ${ALREDEDOR} km en línea recta, de más cerca a más lejos de ${esc(x.nombre)}. En las rutas se mide hasta un punto de la ruta, no hasta su inicio.</p>` +
+        cerca4.map(({ p, d }) => { puntos.push({ p, color: COLORES[p.categoria], sub: p.tipo }); return tarjetaSiempre(p, { nota: `👣 A ${kmCorto(d)} de ${esc(x.nombre)}${RECTA}` }); }).join('');
+    }
+    if (puntos.length === 1 && !serv.length) html += '<p class="vacio">Todavía no hay nada apuntado aquí en OpenStreetMap. Es un sitio para ir a descubrirlo.</p>';
+    html += `<a class="anadir" href="${URL_ANADIR}" target="_blank" rel="noopener">＋ Añadir algo que conozco aquí</a>`;
+    $('#lista').innerHTML = html;
+    return puntos;
+  }
+
+  function pintarPueblos() {
+    const x = estado.pueblo && estado.nucleos.find((y) => y.id === estado.pueblo);
+    $('#titulo-seccion').textContent = '🏘️ ' + (x ? x.nombre : VISTAS.pueblos.titulo);
+    if (x) return pintarUnPueblo(x);
+    if (estado.pueblo && estado.listo) estado.pueblo = null; // enlace a un pueblo que ya no está
+    const lista = listaPueblos();
+    $('#lista').innerHTML = !lista.length
+      ? `<p class="vacio">${estado.listo ? 'No hay pueblos ni aldeas a esta distancia.' : 'Cargando…'}</p>`
+      : lista.slice(0, estado.mostrados).map(tarjetaPueblo).join('') +
+        (lista.length > estado.mostrados ? `<button class="mas" id="mas">Ver más (${lista.length - estado.mostrados})</button>` : '');
+    if (estado.listo) $('#lista').insertAdjacentHTML('beforeend', '<a class="mas" href="#escapadas" style="text-align:center;text-decoration:none">🇵🇹 Los pueblos portugueses están en Portugal y escapadas</a>');
+    return lista.map((p) => ({ p, color: colorPueblo(p), sub: metaPueblo(p), r: p.tipo === 'Pueblo' ? 9 : 6 }));
+  }
+
+  // =====================================================================
   //  PLANES EN GRUPO (datos/grupos.json a mano + datos/salidas_grupo.json, scripts/grupos.py)
   // =====================================================================
   const diasHasta = (iso) => Math.round((Date.parse(iso.slice(0, 10) + 'T12:00:00') - Date.parse(hoyISO() + 'T12:00:00')) / 864e5);
@@ -1347,13 +1474,21 @@
     const sitios = encontrar(estado.siempre.concat(estado.destinos, estado.escapadas, estado.grupos), null, 'sitios');
     const temporada = encontrar(estado.temporada.filter((t) => t.meses.includes(mesActual())).concat(estado.temporada.filter((t) => !t.meses.includes(mesActual()))), null, 'temporada');
     const vets = encontrar(estado.vets || [], 'vet', 'vets');
-    const total = eventos.length + sitios.length + temporada.length + vets.length;
+    const pueblos = encontrar(estado.nucleos, null, 'pueblos');
+    const total = pueblos.length + eventos.length + sitios.length + temporada.length + vets.length;
     const nombreClave = clave ? clave.grupos.map((g) => g.ids.map((id) => PALABRA[id].icono + ' ' + PALABRA[id].nombre).join(' o ')).join(' + ') : '';
     const deCopas = clave && clave.grupos.some((g) => g.ids.includes('copas'));
+    const dePueblos = clave && clave.grupos.some((g) => g.ids.includes('pueblos'));
     const enGrupo = clave && clave.grupos.some((g) => g.ids.includes('grupo'));
-    let html = (enGrupo ? '<a class="ir-seccion grupo" href="#grupo">🤝 <span><b>Sección Planes en grupo</b><small>Salidas, clubes, asociaciones y voluntariado a los que puedes ir por tu cuenta</small></span><span class="flecha">›</span></a>' : deCopas ? '<a class="ir-seccion copas" href="#copas">🍸 <span><b>Sección De copas</b><small>Pubs, bares de copas y discotecas, y cuáles abren esta noche</small></span><span class="flecha">›</span></a>' : deNoche ? '<a class="ir-seccion" href="#noche">🌙 <span><b>Sección Noche</b><small>Satélites, planetas, luna, lluvias de estrellas y dónde mirar el cielo</small></span><span class="flecha">›</span></a>' : '') +
+    let html = (dePueblos ? '<a class="ir-seccion pueblos" href="#pueblos">🏘️ <span><b>Sección Pueblos y aldeas</b><small>Todos en el mapa, con lo que hay en cada uno</small></span><span class="flecha">›</span></a>' : enGrupo ? '<a class="ir-seccion grupo" href="#grupo">🤝 <span><b>Sección Planes en grupo</b><small>Salidas, clubes, asociaciones y voluntariado a los que puedes ir por tu cuenta</small></span><span class="flecha">›</span></a>' : deCopas ? '<a class="ir-seccion copas" href="#copas">🍸 <span><b>Sección De copas</b><small>Pubs, bares de copas y discotecas, y cuáles abren esta noche</small></span><span class="flecha">›</span></a>' : deNoche ? '<a class="ir-seccion" href="#noche">🌙 <span><b>Sección Noche</b><small>Satélites, planetas, luna, lluvias de estrellas y dónde mirar el cielo</small></span><span class="flecha">›</span></a>' : '') +
       `<p class="nota">${total ? `${total} ${total === 1 ? 'resultado' : 'resultados'} para «${esc(q.trim())}»${nombreClave ? ` · ${clave.grupos.length > 1 ? 'palabras clave' : 'palabra clave'} ${esc(nombreClave)}` : ''}` : `Nada para «${esc(q.trim())}». Prueba con otra palabra o con el nombre del pueblo.`}</p>`;
     const bloques = {};
+    if (pueblos.length) {
+      const [ya, resto] = [pueblos.slice(0, 4), pueblos.slice(4, 40)];
+      bloques.pueblos = `<div class="dia">🏘️ Pueblos y aldeas (${pueblos.length})</div>` + ya.map(tarjetaPueblo).join('') +
+        (resto.length ? `<details class="despues"><summary>Ver ${resto.length} más</summary>${resto.map(tarjetaPueblo).join('')}</details>` : '');
+      ya.concat(resto).forEach((p) => puntos.push({ p, color: colorPueblo(p), sub: metaPueblo(p) }));
+    }
     if (eventos.length) {
       bloques.eventos = `<div class="dia">🎉 Eventos por fecha (${eventos.length})</div>` + eventos.map((ev) => tarjetaEvento(ev, ev.por_que ? COLORES.especial : COLORES.evento)).join('');
       eventos.forEach((ev) => puntos.push({ p: ev, color: COLORES.evento, sub: '🎉 ' + nombreDia(ev.inicio.slice(0, 10)) }));
@@ -1369,8 +1504,8 @@
       bloques.vets = `<div class="dia">🐾 Veterinarios (${vets.length > 10 ? 'los 10 más cerca de ' + vets.length : vets.length})</div>` + vets.slice(0, 10).map(tarjetaVet).join('');
       vets.slice(0, 10).forEach((v) => puntos.push({ p: v, color: '#d23a5a', sub: 'Veterinario' }));
     }
-    // Primero el grupo que mejor encaja con lo escrito (a igualdad: eventos, sitios, temporada, veterinarios)
-    html += ['eventos', 'sitios', 'temporada', 'vets'].filter((k) => bloques[k]).sort((a, b) => mejor[b] - mejor[a]).map((k) => bloques[k]).join('');
+    // Primero el grupo que mejor encaja con lo escrito (a igualdad: pueblos, eventos, sitios, temporada, veterinarios)
+    html += ['pueblos', 'eventos', 'sitios', 'temporada', 'vets'].filter((k) => bloques[k]).sort((a, b) => mejor[b] - mejor[a]).map((k) => bloques[k]).join('');
     if (!estado.listo) html += '<p class="vacio">Cargando planes…</p>';
     $('#lista').innerHTML = html;
     return puntos;
@@ -1396,6 +1531,10 @@
         return n ? `${n} ${n === 1 ? 'evento' : 'eventos'} hasta el domingo` : 'Eventos, fiestas y lo especial';
       }
       case 'siempre': return `${estado.siempre.filter(dentro).length || '…'} sitios: visitar, rutas, comer`;
+      case 'pueblos': {
+        const l = estado.nucleos.filter(dentro), n = l.filter((x) => x.tipo === 'Pueblo').length;
+        return l.length ? `${n} pueblos y ${l.length - n} aldeas · qué hay en cada uno` : 'Qué hay en cada pueblo y en cada aldea';
+      }
       case 'copas': {
         const n = cerca(esCopas).length;
         return n ? `${n} ${n === 1 ? 'local' : 'locales'}${lejosDeTodo() ? '' : ` a ${estado.km} km`} · pubs y discotecas` : 'Pubs, bares de copas y discotecas';
@@ -1458,13 +1597,13 @@
     ahora: pintarAhora, hoy: pintarHoy, siempre: pintarSiempre, foto: pintarFoto, temporada: pintarTemporada,
     noche: () => window.PANoche ? window.PANoche.pintar() : [],
     especies: () => window.PAEspecies ? window.PAEspecies.pintar() : [],
-    perro: pintarPerro, agua: pintarAgua, comida: pintarComida, copas: pintarCopas, grupo: pintarGrupo, escapadas: pintarEscapadas, buscar: pintarBuscar
+    perro: pintarPerro, agua: pintarAgua, comida: pintarComida, copas: pintarCopas, pueblos: pintarPueblos, grupo: pintarGrupo, escapadas: pintarEscapadas, buscar: pintarBuscar
   };
 
   function pintarControles() {
     document.querySelectorAll('.radios button').forEach((b) => b.classList.toggle('activo', Number(b.dataset.km) === estado.km));
     document.querySelectorAll('.barra a').forEach((a) => a.classList.toggle('activo', a.dataset.ir === estado.vista));
-    document.body.classList.toggle('sin-radio', lejosDeTodo() || ['escapadas', 'temporada', 'hechos', 'buscar', 'especies', 'grupo'].includes(estado.vista));
+    document.body.classList.toggle('sin-radio', lejosDeTodo() || ['escapadas', 'temporada', 'hechos', 'buscar', 'especies', 'grupo'].includes(estado.vista) || !!estado.pueblo);
     const f = $('#filtros'), sp = $('#subpestanas');
     sp.innerHTML = estado.vista === 'escapadas'
       ? ['pt', 'es'].map((k) => `<button role="tab" data-sub="${k}" class="${(estado.sub || 'pt') === k ? 'activo' : ''}">${k === 'pt' ? '🇵🇹 Portugal' : '🇪🇸 Más lejos en España'}</button>`).join('')
@@ -1480,16 +1619,21 @@
         const n = prod.filter(GRUPOS_PRODUCTOR[g][1]).length;
         return n ? `<button data-cat="${g}" class="${g === (GRUPOS_PRODUCTOR[estado.cat] ? estado.cat : 'todo') ? 'activo' : ''}">${GRUPOS_PRODUCTOR[g][0]} <span class="cuenta">${n}</span></button>` : '';
       }).join('') : '';
+    } else if (estado.vista === 'pueblos' && !estado.pueblo) {
+      const l = estado.nucleos.filter(dentro);
+      f.innerHTML = l.length ? Object.keys(FILTROS_PUEBLO).map((g) => `<button data-cat="${g}" class="${g === estado.cat ? 'activo' : ''}">` +
+        `${g === 'todo' ? '' : `<i class="punto" style="background:${COLORES[g]}"></i>`}${FILTROS_PUEBLO[g][0]} <span class="cuenta">${l.filter(FILTROS_PUEBLO[g][1]).length}</span></button>`).join('') : '';
     } else f.innerHTML = '';
   }
 
   function pintarMapa(puntos) {
     capa.clearLayers();
     marcadores.clear();
-    puntos.forEach(({ p, color, sub }) => {
+    puntos.forEach(({ p, color, sub, r }) => {
       if (p.lat == null || marcadores.has(p.id)) return;
-      const m = L.circleMarker([p.lat, p.lon], { radius: 7, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
+      const m = L.circleMarker([p.lat, p.lon], { radius: r || 7, color: '#fff', weight: 1.5, fillColor: color, fillOpacity: 0.95 });
       const acc = p.titulo ? accionesEvento(p) : accionesPlan(p);
+      if (p.categoria === 'pueblo' && p.id !== estado.pueblo) acc.unshift(enlacePueblo(p, '🔍 Qué hay'));
       const img = p.foto && /^https:\/\//.test(p.foto.mini || '') ? `<a href="${esc(p.foto.grande)}" target="_blank" rel="noopener"><img class="pop-foto" src="${esc(p.foto.mini)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()"></a>` : '';
       m.bindPopup(img + `<b>${esc(p.nombre || p.titulo)}</b><br>${esc(sub || '')}${p.km != null ? ` · a ${kmCorto(p.km)}${p.recta ? RECTA : ''} de ${origen() === CASA ? 'la casa' : 'ti'}` : ''}` +
         (acc.length ? `<div class="acciones">${acc.join('')}</div>` : ''), { maxWidth: 260 });
@@ -1501,7 +1645,7 @@
 
   function pintarPie() {
     const v = estado.vista;
-    const act = v === 'hoy' ? estado.actualizado.hoy : v === 'escapadas' ? estado.actualizado.escapadas : v === 'temporada' ? estado.actualizado.temporada : v === 'grupo' ? estado.actualizado.grupo : estado.actualizado.siempre;
+    const act = v === 'hoy' ? estado.actualizado.hoy : v === 'escapadas' ? estado.actualizado.escapadas : v === 'temporada' ? estado.actualizado.temporada : v === 'grupo' ? estado.actualizado.grupo : v === 'pueblos' ? estado.actualizado.pueblos : estado.actualizado.siempre;
     const src = v === 'hoy' ? 'Agendas oficiales, prensa y lo que añades tú.'
       : v === 'temporada' ? 'Calendario tradicional y Andalucía Turismo.'
       : v === 'grupo' ? 'Webs de los propios grupos y prensa. Las salidas con fecha se leen cada jueves; las fichas de los grupos se revisan a mano.'
@@ -1522,7 +1666,7 @@
 
   // ---------- «Más cerca de»: la casa o mí ahora ----------
   // Secciones sin lugares, o con otro orden propio (temporada va por meses; lo hecho, por fecha), no lo llevan
-  const CON_ORDEN = ['ahora', 'hoy', 'siempre', 'grupo', 'copas', 'foto', 'noche', 'perro', 'agua', 'comida', 'escapadas', 'buscar'];
+  const CON_ORDEN = ['ahora', 'hoy', 'siempre', 'pueblos', 'grupo', 'copas', 'foto', 'noche', 'perro', 'agua', 'comida', 'escapadas', 'buscar'];
   const geo = { buscando: false, error: 0, turno: 0 };
 
   function pintarOrden() {
@@ -1613,8 +1757,18 @@
     pintarMapa(puntos);
   }
 
-  function irA(vista, desdeHash) {
+  // ruta: el nombre de una sección, o «pueblos/<id>» para un pueblo abierto
+  function irA(ruta, desdeHash) {
+    let [vista, pueblo] = ruta.split('/');
     if (!VISTAS[vista]) vista = 'inicio';
+    pueblo = vista === 'pueblos' && pueblo || null;
+    // «Atrás» avisa dos veces (popstate y hashchange): la segunda no debe mover la lista
+    if (desdeHash && irA.hecho && vista === estado.vista && pueblo === estado.pueblo) return;
+    irA.hecho = true;
+    // Al volver de un pueblo a la lista, se queda donde estabas
+    if (estado.vista === 'pueblos' && !estado.pueblo && pueblo) estado.dondeIba = $('#lista').scrollTop;
+    const alVolver = vista === 'pueblos' && !pueblo && estado.pueblo ? estado.dondeIba || 0 : 0;
+    estado.pueblo = pueblo;
     const cambia = vista !== estado.vista;
     if (cambia && estado.vista === 'especies' && window.PAEspecies) window.PAEspecies.salir();
     estado.vista = vista;
@@ -1632,9 +1786,10 @@
       $('#lista').scrollTop = 0;
     } else $('#inicio').scrollTop = 0;
     pintar(true);
+    if (alVolver) $('#lista').scrollTop = alVolver;
     refrescarUbicacion();
     if (!desdeHash) {
-      const h = vista === 'inicio' ? '' : '#' + vista;
+      const h = vista === 'inicio' ? '' : '#' + vista + (pueblo ? '/' + pueblo : '');
       if (location.hash !== h) history.pushState(null, '', h || location.pathname);
     }
   }
@@ -1642,9 +1797,9 @@
   function seleccionar(id, desdeLista) {
     document.querySelectorAll('.plan.sel').forEach((e) => e.classList.remove('sel'));
     let el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`);
-    if (!el && !desdeLista && estado.vista === 'siempre') {
-      const i = listaSiempre().findIndex((p) => p.id === id);
-      if (i >= 0) { estado.mostrados = i + 20; pintarSiempre(); el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`); }
+    if (!el && !desdeLista && ['siempre', 'pueblos'].includes(estado.vista) && !estado.pueblo) {
+      const i = (estado.vista === 'siempre' ? listaSiempre() : listaPueblos()).findIndex((p) => p.id === id);
+      if (i >= 0) { estado.mostrados = i + 20; PINTORES[estado.vista](); pintarPie(); el = document.querySelector(`.plan[data-id="${CSS.escape(id)}"]`); }
     }
     if (el) {
       const det = el.closest('details'); if (det) det.open = true;

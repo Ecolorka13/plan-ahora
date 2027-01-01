@@ -1,0 +1,5823 @@
+{
+ "actualizado": "2026-12-29",
+ "radio_km": 50,
+ "fuente": "OpenStreetMap (Overpass API) · © colaboradores de OpenStreetMap, ODbL",
+ "lugares": [
+  {
+   "id": "pueblo-n9176934013",
+   "nombre": "Estación de Almonaster",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.902066,
+   "lon": -6.797058,
+   "km_casa": 0.1,
+   "habitantes": 16,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/9176934013",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "tren",
+     "n": 1,
+     "nombre": "Almonaster - Cortegana",
+     "lat": 37.901018,
+     "lon": -6.797353
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1280975466",
+   "nombre": "El Arroyo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.892961,
+   "lon": -6.805263,
+   "km_casa": 1.2,
+   "habitantes": 47,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1280975466",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.892849,
+     "lon": -6.80463
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1460569466",
+   "nombre": "La Canaleja",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.901353,
+   "lon": -6.780864,
+   "km_casa": 1.4,
+   "habitantes": 34,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1460569466",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n2062881254",
+   "nombre": "Acebuche",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.888493,
+   "lon": -6.813036,
+   "km_casa": 2.0,
+   "habitantes": 37,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062881254",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1470838234",
+   "nombre": "Cortegana",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Cortegana",
+   "lat": 37.909302,
+   "lon": -6.819617,
+   "km_casa": 2.2,
+   "habitantes": 3760,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Cortegana (Huelva)",
+   "wikidata": "Q1615043",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1470838234",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 4,
+     "lat": 37.908146,
+     "lon": -6.822804
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.912023,
+     "lon": -6.818304
+    },
+    {
+     "clase": "fuente",
+     "n": 2,
+     "lat": 37.909398,
+     "lon": -6.820638
+    },
+    {
+     "clase": "iglesia",
+     "n": 4,
+     "nombre": "Iglesia del Divino Salvador",
+     "lat": 37.909047,
+     "lon": -6.819809
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Centro de Salud Cortegana",
+     "lat": 37.905586,
+     "lon": -6.826345
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 37.91046,
+     "lon": -6.820193
+    },
+    {
+     "clase": "tienda",
+     "n": 2,
+     "nombre": "Covirán",
+     "lat": 37.907935,
+     "lon": -6.823431
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cortegana_.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cortegana_.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n2062881251",
+   "nombre": "Las Veredas",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.885124,
+   "lon": -6.830027,
+   "km_casa": 3.4,
+   "habitantes": 270,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062881251",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n6391622012",
+   "nombre": "Almonaster la Real",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Almonaster la Real",
+   "lat": 37.872179,
+   "lon": -6.786602,
+   "km_casa": 3.4,
+   "habitantes": 574,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Almonaster la Real",
+   "wikidata": "Q533277",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/6391622012",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "nombre": "Fuente del Llano",
+     "lat": 37.872178,
+     "lon": -6.78679
+    },
+    {
+     "clase": "cajero",
+     "n": 1,
+     "nombre": "Caja Rural",
+     "lat": 37.871951,
+     "lon": -6.787654
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Márquez",
+     "lat": 37.872083,
+     "lon": -6.787612
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "nombre": "Fuente de la Ermita",
+     "lat": 37.871955,
+     "lon": -6.78777
+    },
+    {
+     "clase": "iglesia",
+     "n": 4,
+     "nombre": "Iglesia de San Martín",
+     "lat": 37.872907,
+     "lon": -6.78623
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Almonaster la Real",
+     "lat": 37.873542,
+     "lon": -6.788591
+    },
+    {
+     "clase": "panaderia",
+     "n": 1,
+     "lat": 37.872204,
+     "lon": -6.787511
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.873044,
+     "lon": -6.784985
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Almonaster_la_Real_R01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Almonaster_la_Real_R01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n9204595642",
+   "nombre": "El Repilado",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Jabugo",
+   "lat": 37.92713,
+   "lon": -6.770818,
+   "km_casa": 3.7,
+   "habitantes": 663,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/9204595642",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Parroquia de San Juan Bautista",
+     "lat": 37.927006,
+     "lon": -6.770723
+    },
+    {
+     "clase": "tren",
+     "n": 1,
+     "nombre": "Jabugo-Galaroza",
+     "lat": 37.927375,
+     "lon": -6.772989
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1283400210",
+   "nombre": "Los Romeros",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Jabugo",
+   "lat": 37.893683,
+   "lon": -6.749326,
+   "km_casa": 4.3,
+   "habitantes": 219,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1283400210",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.892464,
+     "lon": -6.74946
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n2062944691",
+   "nombre": "Molares",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.873767,
+   "lon": -6.753705,
+   "km_casa": 4.9,
+   "habitantes": 25,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062944691",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n2134981430",
+   "nombre": "Aguafria",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.884888,
+   "lon": -6.739125,
+   "km_casa": 5.4,
+   "habitantes": 69,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2134981430",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n10228037719",
+   "nombre": "El Quejigo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Jabugo",
+   "lat": 37.898004,
+   "lon": -6.735365,
+   "km_casa": 5.4,
+   "habitantes": 8,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037719",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 37.898121,
+     "lon": -6.729776
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n2062944710",
+   "nombre": "Calabazares",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.86129,
+   "lon": -6.752031,
+   "km_casa": 6.0,
+   "habitantes": 123,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062944710",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.861544,
+     "lon": -6.753304
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n9285454928",
+   "nombre": "Fuente del Oro",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Santa Ana la Real",
+   "lat": 37.87144,
+   "lon": -6.740074,
+   "km_casa": 6.0,
+   "habitantes": 8,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/9285454928",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n326074851",
+   "nombre": "Jabugo",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Jabugo",
+   "lat": 37.916805,
+   "lon": -6.729161,
+   "km_casa": 6.2,
+   "habitantes": 1250,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Jabugo",
+   "wikidata": "Q913504",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/326074851",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 4,
+     "lat": 37.916998,
+     "lon": -6.729019
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.913781,
+     "lon": -6.729811
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.916938,
+     "lon": -6.729126
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de San Miguel Arcángel",
+     "lat": 37.917029,
+     "lon": -6.728624
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Jabugo",
+     "lat": 37.91825,
+     "lon": -6.730111
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.914359,
+     "lon": -6.72758
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabugo_%28Huelva%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Jabugo_%28Huelva%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n2062761482",
+   "nombre": "La Pica",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Cortegana",
+   "lat": 37.955991,
+   "lon": -6.820202,
+   "km_casa": 6.4,
+   "habitantes": 12,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062761482",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n2062761382",
+   "nombre": "La Corte",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Cortegana",
+   "lat": 37.95291,
+   "lon": -6.831292,
+   "km_casa": 6.5,
+   "habitantes": 125,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062761382",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n2062761226",
+   "nombre": "Puerto Lucía",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Cortegana",
+   "lat": 37.961418,
+   "lon": -6.803529,
+   "km_casa": 6.7,
+   "habitantes": 33,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062761226",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n2062944616",
+   "nombre": "Escalada",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.844705,
+   "lon": -6.761109,
+   "km_casa": 7.0,
+   "habitantes": 49,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062944616",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n9285454927",
+   "nombre": "La Corte",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Santa Ana la Real",
+   "lat": 37.858778,
+   "lon": -6.736399,
+   "km_casa": 7.1,
+   "habitantes": 126,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/9285454927",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n2062944621",
+   "nombre": "Gil Márquez",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.849414,
+   "lon": -6.847119,
+   "km_casa": 7.2,
+   "habitantes": 35,
+   "habitantes_fecha": "2025",
+   "wikidata": "Q373782",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062944621",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.849999,
+     "lon": -6.847965
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Nuestra Señora del Carmen",
+     "lat": 37.850195,
+     "lon": -6.847827
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.850139,
+     "lon": -6.847901
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n10228004913",
+   "nombre": "Las Chinas",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "La Nava",
+   "lat": 37.932709,
+   "lon": -6.725068,
+   "km_casa": 7.2,
+   "habitantes": 10,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Las Chinas (Huelva)",
+   "wikidata": "Q5970335",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228004913",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.932321,
+     "lon": -6.724859
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita_de_la_Divina_Pastora%2C_Las_Chinas.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Ermita_de_la_Divina_Pastora%2C_Las_Chinas.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10228037730",
+   "nombre": "Las Chinas",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Galaroza",
+   "lat": 37.932055,
+   "lon": -6.724322,
+   "km_casa": 7.3,
+   "habitantes": 18,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Las Chinas (Huelva)",
+   "wikidata": "Q5970335",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037730",
+   "verificado": "2026-12-29",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ermita_de_la_Divina_Pastora%2C_Las_Chinas.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Ermita_de_la_Divina_Pastora%2C_Las_Chinas.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1432103319",
+   "nombre": "Santa Ana la Real",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Santa Ana la Real",
+   "lat": 37.863915,
+   "lon": -6.724426,
+   "km_casa": 7.6,
+   "habitantes": 291,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Santa Ana la Real",
+   "wikidata": "Q1630172",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103319",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.863827,
+     "lon": -6.724377
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Licenciado Francisco Javier Rojas Uceda",
+     "lat": 37.863708,
+     "lon": -6.724133
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de Nuestra Señora de Santa Ana",
+     "lat": 37.863603,
+     "lon": -6.724283
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio de Santa Ana la Real",
+     "lat": 37.865918,
+     "lon": -6.724749
+    },
+    {
+     "clase": "tienda",
+     "n": 2,
+     "nombre": "El Atardecer",
+     "lat": 37.863848,
+     "lon": -6.724245
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_Ana_La_Real_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Santa_Ana_La_Real_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n2062761477",
+   "nombre": "Los Bravos",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aroche",
+   "lat": 37.961193,
+   "lon": -6.844814,
+   "km_casa": 7.9,
+   "habitantes": 9,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062761477",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n10228037742",
+   "nombre": "Los Viejos",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aroche",
+   "lat": 37.958197,
+   "lon": -6.850217,
+   "km_casa": 7.9,
+   "habitantes": 1,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037742",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n376366630",
+   "nombre": "Castaño del Robledo",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Castaño del Robledo",
+   "lat": 37.895419,
+   "lon": -6.705398,
+   "km_casa": 8.1,
+   "habitantes": 186,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Castaño del Robledo",
+   "wikidata": "Q1635991",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/376366630",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "nombre": "Fuente El Calvario",
+     "lat": 37.896181,
+     "lon": -6.708851
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "lat": 37.894838,
+     "lon": -6.703963
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia Parroquial de Santiago El Mayor",
+     "lat": 37.895054,
+     "lon": -6.704098
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Auxiliar Castaño del Robledo",
+     "lat": 37.894959,
+     "lon": -6.703766
+    },
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 37.897572,
+     "lon": -6.705941
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.89576,
+     "lon": -6.705617
+    },
+    {
+     "clase": "tienda",
+     "n": 2,
+     "nombre": "Tienda de Edelmira",
+     "lat": 37.894599,
+     "lon": -6.704226
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Casta%C3%B1o_del_robledo_2.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Casta%C3%B1o_del_robledo_2.JPG",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n9285454926",
+   "nombre": "La Presa",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Santa Ana la Real",
+   "lat": 37.865421,
+   "lon": -6.717595,
+   "km_casa": 8.1,
+   "habitantes": 12,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/9285454926",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "nombre": "Fuente Cagancha",
+     "lat": 37.864006,
+     "lon": -6.716606
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n327248435",
+   "nombre": "Galaroza",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Galaroza",
+   "lat": 37.92628,
+   "lon": -6.70873,
+   "km_casa": 8.3,
+   "habitantes": 1277,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Galaroza",
+   "wikidata": "Q1615091",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/327248435",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.926524,
+     "lon": -6.712347
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.926231,
+     "lon": -6.705076
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.92621,
+     "lon": -6.705017
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Ermita de Nuestra Señora del Carmen",
+     "lat": 37.927547,
+     "lon": -6.708614
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.925337,
+     "lon": -6.712785
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "Supermercados Ecosuper",
+     "lat": 37.923605,
+     "lon": -6.70596
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Galaroza_-_009_%2830713828685%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Galaroza_-_009_%2830713828685%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n376404002",
+   "nombre": "La Nava",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "La Nava",
+   "lat": 37.963143,
+   "lon": -6.744385,
+   "km_casa": 8.3,
+   "habitantes": 251,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:La Nava",
+   "wikidata": "Q1635906",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/376404002",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Santa María de Gracia",
+     "lat": 37.963986,
+     "lon": -6.744675
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cabildo_viejo_de_La_Nava_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cabildo_viejo_de_La_Nava_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n2062817279",
+   "nombre": "Los Andreses",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aroche",
+   "lat": 37.964785,
+   "lon": -6.847806,
+   "km_casa": 8.3,
+   "habitantes": 4,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062817279",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n2062761281",
+   "nombre": "Las Cefiñas",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aroche",
+   "lat": 37.966886,
+   "lon": -6.857674,
+   "km_casa": 9.0,
+   "habitantes": 124,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062761281",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 2,
+     "lat": 37.966673,
+     "lon": -6.857503
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.968752,
+     "lon": -6.860697
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.967912,
+     "lon": -6.859423
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.968678,
+     "lon": -6.860152
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "La Tienda",
+     "lat": 37.966862,
+     "lon": -6.85788
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n2062761400",
+   "nombre": "El Puerto",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aroche",
+   "lat": 37.97378,
+   "lon": -6.876935,
+   "km_casa": 10.7,
+   "habitantes": 9,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062761400",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n10225854368",
+   "nombre": "El Cabezuelo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Alájar",
+   "lat": 37.868578,
+   "lon": -6.680707,
+   "km_casa": 10.9,
+   "habitantes": 11,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10225854368",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n10228037750",
+   "nombre": "El Calabacino",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Alájar",
+   "lat": 37.875207,
+   "lon": -6.677314,
+   "km_casa": 10.9,
+   "habitantes": 101,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037750",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 3,
+     "lat": 37.875344,
+     "lon": -6.676799
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Ermita Santísima Trinidad",
+     "lat": 37.87542,
+     "lon": -6.677408
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n2561191547",
+   "nombre": "El Collado",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Alájar",
+   "lat": 37.871162,
+   "lon": -6.674428,
+   "km_casa": 11.3,
+   "habitantes": 14,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2561191547",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.871407,
+     "lon": -6.675524
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1432103344",
+   "nombre": "Valdelarco",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Valdelarco",
+   "lat": 37.950783,
+   "lon": -6.683089,
+   "km_casa": 11.4,
+   "habitantes": 226,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Valdelarco",
+   "wikidata": "Q530504",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103344",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.950636,
+     "lon": -6.683219
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia del Divino Salvador",
+     "lat": 37.950529,
+     "lon": -6.683649
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Valdelarco_-_Iglesia_del_Divino_Salvador_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Valdelarco_-_Iglesia_del_Divino_Salvador_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n7829813732",
+   "nombre": "Navahermosa",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Galaroza",
+   "lat": 37.93055,
+   "lon": -6.669548,
+   "km_casa": 11.7,
+   "habitantes": 30,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Navahermosa (Huelva)",
+   "wikidata": "Q6038908",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/7829813732",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 2,
+     "nombre": "Fuente Nuestra Señora del Rosario",
+     "lat": 37.930229,
+     "lon": -6.668725
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.931184,
+     "lon": -6.670228
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Nuestra Señora del Rosario",
+     "lat": 37.931224,
+     "lon": -6.667922
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia_Navahermosa.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Iglesia_Navahermosa.JPG",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10228037746",
+   "nombre": "La Juliana",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.796677,
+   "lon": -6.815209,
+   "km_casa": 11.7,
+   "habitantes": 3,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037746",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1460569471",
+   "nombre": "Fuenteheridos",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Fuenteheridos",
+   "lat": 37.903487,
+   "lon": -6.66174,
+   "km_casa": 11.9,
+   "habitantes": 755,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Fuenteheridos",
+   "wikidata": "Q1632851",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1460569471",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "nombre": "Fuente de los Doce Caños",
+     "lat": 37.903569,
+     "lon": -6.660526
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Sosa Bancalero",
+     "lat": 37.902881,
+     "lon": -6.660788
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia Parroquial del Espíritu Santo",
+     "lat": 37.904374,
+     "lon": -6.661858
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Centro de Salud Fuenteheridos",
+     "lat": 37.905051,
+     "lon": -6.662416
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.905051,
+     "lon": -6.659712
+    },
+    {
+     "clase": "tienda",
+     "n": 2,
+     "nombre": "Covirán",
+     "lat": 37.903216,
+     "lon": -6.660642
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuenteheridos_-_Fuente_de_los_Turnos_de_Riego_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Fuenteheridos_-_Fuente_de_los_Turnos_de_Riego_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n375902180",
+   "nombre": "Alájar",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Alájar",
+   "lat": 37.874614,
+   "lon": -6.66506,
+   "km_casa": 12.0,
+   "habitantes": 545,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Alájar",
+   "wikidata": "Q450906",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/375902180",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 3,
+     "lat": 37.874608,
+     "lon": -6.662821
+    },
+    {
+     "clase": "bus",
+     "n": 2,
+     "lat": 37.874409,
+     "lon": -6.666163
+    },
+    {
+     "clase": "cajero",
+     "n": 2,
+     "lat": 37.874263,
+     "lon": -6.665672
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia de Alájar",
+     "lat": 37.874932,
+     "lon": -6.661861
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.874476,
+     "lon": -6.665647
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de San Marcos",
+     "lat": 37.873823,
+     "lon": -6.665267
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Alájar",
+     "lat": 37.875468,
+     "lon": -6.661518
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.874306,
+     "lon": -6.667287
+    },
+    {
+     "clase": "tienda",
+     "n": 6,
+     "nombre": "Comestibles Moya",
+     "lat": 37.874275,
+     "lon": -6.664718
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Alajar-P1040907.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Alajar-P1040907.JPG",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10228037747",
+   "nombre": "Dehesa",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.788883,
+   "lon": -6.788097,
+   "km_casa": 12.5,
+   "habitantes": 18,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037747",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n2062973360",
+   "nombre": "Cueva de la Mora",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.78022,
+   "lon": -6.802018,
+   "km_casa": 13.5,
+   "habitantes": 133,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062973360",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 37.779538,
+     "lon": -6.802963
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 37.780415,
+     "lon": -6.801765
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1985692331",
+   "nombre": "Los Madroñeros",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Alájar",
+   "lat": 37.865975,
+   "lon": -6.648083,
+   "km_casa": 13.7,
+   "habitantes": 8,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1985692331",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Ermita Virgen de la Salud",
+     "lat": 37.865715,
+     "lon": -6.648001
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n2063020094",
+   "nombre": "Patrás",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.801897,
+   "lon": -6.703793,
+   "km_casa": 13.8,
+   "habitantes": 145,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2063020094",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.800606,
+     "lon": -6.705613
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.802367,
+     "lon": -6.702298
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.802546,
+     "lon": -6.703326
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n967134130",
+   "nombre": "Aroche",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Aroche",
+   "lat": 37.943617,
+   "lon": -6.953959,
+   "km_casa": 14.5,
+   "habitantes": 2719,
+   "habitantes_fecha": "2025",
+   "web": "https://www.aroche.es/",
+   "wikipedia": "es:Aroche",
+   "wikidata": "Q1615179",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/967134130",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Nuestra Señora de la Asunción",
+     "lat": 37.945275,
+     "lon": -6.953994
+    },
+    {
+     "clase": "parque",
+     "n": 3,
+     "lat": 37.941737,
+     "lon": -6.953304
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aroche%2C_Spain.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aroche%2C_Spain.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n2062973413",
+   "nombre": "Valdelamusa",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Cortegana",
+   "lat": 37.787448,
+   "lon": -6.879631,
+   "km_casa": 14.6,
+   "habitantes": 298,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Valdelamusa",
+   "wikidata": "Q6158718",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2062973413",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "lat": 37.787739,
+     "lon": -6.878093
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.789507,
+     "lon": -6.87787
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n2063020150",
+   "nombre": "Santa Eulalia",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.809892,
+   "lon": -6.667895,
+   "km_casa": 15.2,
+   "habitantes": 3,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2063020150",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n327313638",
+   "nombre": "Los Marines",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Los Marines",
+   "lat": 37.903817,
+   "lon": -6.621194,
+   "km_casa": 15.5,
+   "habitantes": 405,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Los Marines",
+   "wikidata": "Q1635946",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/327313638",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.902706,
+     "lon": -6.624712
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.901925,
+     "lon": -6.621686
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Nuestra Señora de Gracia",
+     "lat": 37.903026,
+     "lon": -6.623517
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Los Marines",
+     "lat": 37.902194,
+     "lon": -6.622986
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 37.904334,
+     "lon": -6.621179
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_de_Los_Marines_-_panoramio.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Plaza_de_Los_Marines_-_panoramio.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1432103105",
+   "nombre": "Cortelazor",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Cortelazor",
+   "lat": 37.93559,
+   "lon": -6.624572,
+   "km_casa": 15.6,
+   "habitantes": 287,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Cortelazor",
+   "wikidata": "Q957544",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103105",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.934111,
+     "lon": -6.624507
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.935022,
+     "lon": -6.625924
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "lat": 37.935705,
+     "lon": -6.625248
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia Parroquial Nuestra Señora de los Remedios",
+     "lat": 37.935645,
+     "lon": -6.624296
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Auxiliar Cortelazor",
+     "lat": 37.934679,
+     "lon": -6.626027
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 37.935641,
+     "lon": -6.623465
+    },
+    {
+     "clase": "tienda",
+     "n": 2,
+     "lat": 37.935713,
+     "lon": -6.625147
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cortelazor_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cortelazor_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10228037735",
+   "nombre": "Lomero",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Cerro de Andévalo",
+   "lat": 37.805251,
+   "lon": -6.926614,
+   "km_casa": 15.6,
+   "habitantes": 5,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037735",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n375876441",
+   "nombre": "Linares de la Sierra",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Linares de la Sierra",
+   "lat": 37.879589,
+   "lon": -6.621067,
+   "km_casa": 15.7,
+   "habitantes": 266,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Linares de la Sierra",
+   "wikidata": "Q1635955",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/375876441",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 4,
+     "nombre": "Fuente Nueva",
+     "lat": 37.879509,
+     "lon": -6.620467
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.880562,
+     "lon": -6.621824
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Andrea del Carmen García Márquez",
+     "lat": 37.87999,
+     "lon": -6.622053
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de San Juan Bautista",
+     "lat": 37.87998,
+     "lon": -6.621413
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Linares de la Sierra",
+     "lat": 37.88014,
+     "lon": -6.622263
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Linares_de_la_Sierra_%28Huelva%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Linares_de_la_Sierra_%28Huelva%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1185275618",
+   "nombre": "Mina Concepción",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.776169,
+   "lon": -6.675705,
+   "km_casa": 17.5,
+   "habitantes": 83,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1185275618",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "merendero",
+     "n": 4,
+     "lat": 37.777452,
+     "lon": -6.678079
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1988936873",
+   "nombre": "Corterrangel",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aracena",
+   "lat": 37.93778,
+   "lon": -6.600672,
+   "km_casa": 17.7,
+   "habitantes": 16,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1988936873",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1241325704",
+   "nombre": "La Joya",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Almonaster la Real",
+   "lat": 37.753715,
+   "lon": -6.698493,
+   "km_casa": 18.6,
+   "habitantes": 2,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1241325704",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n538471469",
+   "nombre": "San Telmo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Cortegana",
+   "lat": 37.795037,
+   "lon": -6.967377,
+   "km_casa": 19.0,
+   "habitantes": 244,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:San Telmo (Huelva)",
+   "wikidata": "Q24238513",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/538471469",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.79558,
+     "lon": -6.965548
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.795028,
+     "lon": -6.968056
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia Parroquial Minas de San Telmo",
+     "lat": 37.79639,
+     "lon": -6.968081
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Auxiliar San Telmo",
+     "lat": 37.795774,
+     "lon": -6.968312
+    },
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 37.79566,
+     "lon": -6.965622
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.794546,
+     "lon": -6.966913
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1988936876",
+   "nombre": "Castañuelos",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aracena",
+   "lat": 37.936628,
+   "lon": -6.58076,
+   "km_casa": 19.4,
+   "habitantes": 97,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Castañuelos",
+   "wikidata": "Q5756746",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1988936876",
+   "verificado": "2026-12-29",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Casta%C3%B1uelo_02.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Casta%C3%B1uelo_02.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1432103109",
+   "nombre": "Cumbres de San Bartolomé",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Cumbres de San Bartolomé",
+   "lat": 38.077184,
+   "lon": -6.743232,
+   "km_casa": 20.1,
+   "habitantes": 341,
+   "habitantes_fecha": "2025",
+   "web": "https://www.cumbresdesanbartolome.es/",
+   "wikipedia": "es:Cumbres de San Bartolomé",
+   "wikidata": "Q1635913",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103109",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 38.078691,
+     "lon": -6.7437
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 38.077942,
+     "lon": -6.739081
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 38.077236,
+     "lon": -6.73944
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de San Bartolomé",
+     "lat": 38.076979,
+     "lon": -6.743229
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 38.076328,
+     "lon": -6.744906
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumbres_de_San_Bartolom%C3%A9.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cumbres_de_San_Bartolom%C3%A9.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1470837962",
+   "nombre": "Aracena",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Aracena",
+   "lat": 37.894941,
+   "lon": -6.56245,
+   "km_casa": 20.6,
+   "habitantes": 7188,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Aracena",
+   "wikidata": "Q624511",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1470837962",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 4,
+     "lat": 37.894143,
+     "lon": -6.561206
+    },
+    {
+     "clase": "bus",
+     "n": 2,
+     "lat": 37.890952,
+     "lon": -6.567909
+    },
+    {
+     "clase": "cajero",
+     "n": 1,
+     "nombre": "Caixabank",
+     "lat": 37.893836,
+     "lon": -6.562496
+    },
+    {
+     "clase": "farmacia",
+     "n": 3,
+     "lat": 37.893682,
+     "lon": -6.561071
+    },
+    {
+     "clase": "fuente",
+     "n": 16,
+     "nombre": "Fuente de los Grifos",
+     "lat": 37.893932,
+     "lon": -6.561366
+    },
+    {
+     "clase": "gasolinera",
+     "n": 4,
+     "nombre": "Estación de Servicio San Ginés",
+     "lat": 37.896994,
+     "lon": -6.569439
+    },
+    {
+     "clase": "iglesia",
+     "n": 11,
+     "nombre": "Ermita de Santa Lucía",
+     "lat": 37.89618,
+     "lon": -6.562017
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Centro de Salud Aracena",
+     "lat": 37.8883,
+     "lon": -6.558164
+    },
+    {
+     "clase": "panaderia",
+     "n": 2,
+     "nombre": "La Molinilla",
+     "lat": 37.893553,
+     "lon": -6.561396
+    },
+    {
+     "clase": "parque",
+     "n": 5,
+     "lat": 37.894292,
+     "lon": -6.561238
+    },
+    {
+     "clase": "tienda",
+     "n": 11,
+     "lat": 37.895877,
+     "lon": -6.563496
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Aracena_in_Spain_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Aracena_in_Spain_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1432103108",
+   "nombre": "Cumbres de Enmedio",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Cumbres de Enmedio",
+   "lat": 38.073125,
+   "lon": -6.69351,
+   "km_casa": 21.2,
+   "habitantes": 50,
+   "habitantes_fecha": "2025",
+   "web": "https://www.cumbresdeenmedio.es/es/",
+   "wikipedia": "es:Cumbres de Enmedio",
+   "wikidata": "Q1615164",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103108",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 38.072804,
+     "lon": -6.691488
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 38.071978,
+     "lon": -6.692781
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de San Pedro",
+     "lat": 38.072002,
+     "lon": -6.692636
+    },
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 38.072811,
+     "lon": -6.698058
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 38.072876,
+     "lon": -6.691583
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumbres_de_Enmedio_04.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cumbres_de_Enmedio_04.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n7375793230",
+   "nombre": "La Zarza",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "La Zarza-Perrunal",
+   "lat": 37.715043,
+   "lon": -6.855984,
+   "km_casa": 21.3,
+   "habitantes": 1015,
+   "habitantes_fecha": "2025",
+   "wikidata": "Q5965624",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/7375793230",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "lat": 37.712319,
+     "lon": -6.853601
+    },
+    {
+     "clase": "fuente",
+     "n": 2,
+     "lat": 37.713404,
+     "lon": -6.855546
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "iglesia de  La Zarza-Perrunal",
+     "lat": 37.712362,
+     "lon": -6.853919
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.712813,
+     "lon": -6.856506
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Tractor_Ruston-La_Zarza.png?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Tractor_Ruston-La_Zarza.png",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1283660720",
+   "nombre": "Ventas de Arriba",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Campofrío",
+   "lat": 37.766302,
+   "lon": -6.617337,
+   "km_casa": 21.8,
+   "habitantes": 37,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1283660720",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1432103184",
+   "nombre": "Hinojales",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Hinojales",
+   "lat": 38.00792,
+   "lon": -6.588224,
+   "km_casa": 21.8,
+   "habitantes": 314,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Hinojales",
+   "wikidata": "Q1635892",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103184",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 2,
+     "lat": 38.009083,
+     "lon": -6.587234
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 38.008882,
+     "lon": -6.589964
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Javier Antonio Viera Caballero",
+     "lat": 38.007288,
+     "lon": -6.588306
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia Parroquial de Nuestra Señora de la Consolación",
+     "lat": 38.008497,
+     "lon": -6.587641
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Hinojales",
+     "lat": 38.00846,
+     "lon": -6.591451
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 38.005925,
+     "lon": -6.587025
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Hinojales%2C_Huelva_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Hinojales%2C_Huelva_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n7375793229",
+   "nombre": "Perrunal",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "La Zarza-Perrunal",
+   "lat": 37.710052,
+   "lon": -6.871991,
+   "km_casa": 22.2,
+   "habitantes": 168,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/7375793229",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1432103107",
+   "nombre": "Cumbres Mayores",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Cumbres Mayores",
+   "lat": 38.062318,
+   "lon": -6.646624,
+   "km_casa": 22.3,
+   "habitantes": 1686,
+   "habitantes_fecha": "2025",
+   "web": "https://www.cumbresmayores.es/es/",
+   "wikipedia": "es:Cumbres Mayores",
+   "wikidata": "Q1615072",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103107",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 38.061618,
+     "lon": -6.643809
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 38.058971,
+     "lon": -6.644284
+    },
+    {
+     "clase": "cajero",
+     "n": 3,
+     "lat": 38.062759,
+     "lon": -6.644774
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "lat": 38.062334,
+     "lon": -6.64543
+    },
+    {
+     "clase": "fuente",
+     "n": 4,
+     "lat": 38.064431,
+     "lon": -6.645918
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia Parroquial de San Miguel Arcángel",
+     "lat": 38.063807,
+     "lon": -6.646971
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Centro de Salud Cumbres Mayores",
+     "lat": 38.059248,
+     "lon": -6.641459
+    },
+    {
+     "clase": "panaderia",
+     "n": 4,
+     "lat": 38.061794,
+     "lon": -6.648865
+    },
+    {
+     "clase": "parque",
+     "n": 3,
+     "lat": 38.061347,
+     "lon": -6.644026
+    },
+    {
+     "clase": "tienda",
+     "n": 8,
+     "lat": 38.062119,
+     "lon": -6.646934
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista_desde_el_castillo_de_Cumbres_Mayores_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Vista_desde_el_castillo_de_Cumbres_Mayores_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1990547044",
+   "nombre": "Carboneras",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aracena",
+   "lat": 37.918388,
+   "lon": -6.544289,
+   "km_casa": 22.3,
+   "habitantes": 105,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Carboneras (Huelva)",
+   "wikidata": "Q113457960",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1990547044",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 2,
+     "lat": 37.918358,
+     "lon": -6.543792
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.918748,
+     "lon": -6.543763
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.91804,
+     "lon": -6.544499
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de San Antonio Abad",
+     "lat": 37.918761,
+     "lon": -6.544451
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.918738,
+     "lon": -6.543638
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Carboneras%2C_Aracena_%28Huelva%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Carboneras%2C_Aracena_%28Huelva%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n890246766",
+   "nombre": "El Cerro de Andévalo",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "El Cerro de Andévalo",
+   "lat": 37.733497,
+   "lon": -6.938485,
+   "km_casa": 22.4,
+   "habitantes": 1973,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:El Cerro de Andévalo",
+   "wikidata": "Q1445364",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/890246766",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.734094,
+     "lon": -6.932121
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Estación de Servicio Agla Andévalo",
+     "lat": 37.73345,
+     "lon": -6.930718
+    },
+    {
+     "clase": "iglesia",
+     "n": 3,
+     "nombre": "Iglesia de Santa María de Gracia",
+     "lat": 37.735287,
+     "lon": -6.938886
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.733587,
+     "lon": -6.937856
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "lat": 37.733426,
+     "lon": -6.930857
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/El_Cerro_de_And%C3%A9valo_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:El_Cerro_de_And%C3%A9valo_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n11043488837",
+   "nombre": "El Villar",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Zalamea la Real",
+   "lat": 37.693797,
+   "lon": -6.739056,
+   "km_casa": 23.6,
+   "habitantes": 93,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/11043488837",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Santa Marina",
+     "lat": 37.693926,
+     "lon": -6.738658
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1432103093",
+   "nombre": "Campofrío",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Campofrío",
+   "lat": 37.765562,
+   "lon": -6.576703,
+   "km_casa": 24.6,
+   "habitantes": 671,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Campofrío (Huelva)",
+   "wikidata": "Q1615055",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103093",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.764775,
+     "lon": -6.574067
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia Parroquial de San Miguel Arcángel",
+     "lat": 37.767784,
+     "lon": -6.572717
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Campofrío",
+     "lat": 37.767091,
+     "lon": -6.577062
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "lat": 37.765089,
+     "lon": -6.574723
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Campofrio_07_plaza_de_toros_by-dpc.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Campofrio_07_plaza_de_toros_by-dpc.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n5103870173",
+   "nombre": "Jabuguillo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aracena",
+   "lat": 37.85929,
+   "lon": -6.515995,
+   "km_casa": 25.1,
+   "habitantes": 181,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/5103870173",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1432103104",
+   "nombre": "Corteconcepción",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Corteconcepción",
+   "lat": 37.896329,
+   "lon": -6.507326,
+   "km_casa": 25.5,
+   "habitantes": 357,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Corteconcepción",
+   "wikidata": "Q1635886",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103104",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 3,
+     "lat": 37.897127,
+     "lon": -6.50889
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia María Rosario Berral Carrero",
+     "lat": 37.895474,
+     "lon": -6.505423
+    },
+    {
+     "clase": "fuente",
+     "n": 2,
+     "lat": 37.897672,
+     "lon": -6.508909
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Nuestra Señora de la Inmaculada Concepción",
+     "lat": 37.898396,
+     "lon": -6.510324
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Corteconcepción",
+     "lat": 37.895885,
+     "lon": -6.506001
+    },
+    {
+     "clase": "merendero",
+     "n": 1,
+     "nombre": "Área Recreativa La Crucecita",
+     "lat": 37.900757,
+     "lon": -6.505786
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "El Mato",
+     "lat": 37.897734,
+     "lon": -6.509919
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia_de_San_Juan_Bautista_%28s._XVIII%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Juan_Bautista_%28s._XVIII%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n4299209690",
+   "nombre": "Traslasierra",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Campillo",
+   "lat": 37.699702,
+   "lon": -6.658651,
+   "km_casa": 25.5,
+   "habitantes": 30,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4299209690",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n10228037732",
+   "nombre": "Puerto Gil",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Corteconcepción",
+   "lat": 37.89228,
+   "lon": -6.498641,
+   "km_casa": 26.2,
+   "habitantes": 213,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037732",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1432103096",
+   "nombre": "Cañaveral de León",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Cañaveral de León",
+   "lat": 38.014842,
+   "lon": -6.528533,
+   "km_casa": 26.7,
+   "habitantes": 384,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Cañaveral de León",
+   "wikidata": "Q983430",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103096",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 2,
+     "lat": 38.014451,
+     "lon": -6.528098
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia Santa Marina",
+     "lat": 38.014356,
+     "lon": -6.528699
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "lat": 38.014922,
+     "lon": -6.528343
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Ca%C3%B1averal_de_Le%C3%B3n%2C_Huelva_96.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1averal_de_Le%C3%B3n%2C_Huelva_96.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n2676656848",
+   "nombre": "Valdezufre",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aracena",
+   "lat": 37.865652,
+   "lon": -6.493767,
+   "km_casa": 26.9,
+   "habitantes": 325,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Valdezufre",
+   "wikidata": "Q6158784",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2676656848",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.865606,
+     "lon": -6.494422
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.865685,
+     "lon": -6.492901
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.864859,
+     "lon": -6.494494
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.864916,
+     "lon": -6.491956
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n966638358",
+   "nombre": "Encinasola",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Encinasola",
+   "lat": 38.136924,
+   "lon": -6.871811,
+   "km_casa": 27.0,
+   "habitantes": 1248,
+   "habitantes_fecha": "2025",
+   "web": "https://www.encinasola.es/es/",
+   "wikipedia": "es:Encinasola (Huelva)",
+   "wikidata": "Q1445340",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/966638358",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 38.134271,
+     "lon": -6.871242
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia García Hernández",
+     "lat": 38.135706,
+     "lon": -6.871489
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Hydrogen by Wheels",
+     "lat": 38.141304,
+     "lon": -6.871625
+    },
+    {
+     "clase": "iglesia",
+     "n": 3,
+     "nombre": "Iglesia de San Andrés",
+     "lat": 38.135176,
+     "lon": -6.872583
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Encinasola",
+     "lat": 38.134548,
+     "lon": -6.870853
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "lat": 38.14135,
+     "lon": -6.8718
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Encinasola_fuerte_san_felipe.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Encinasola_fuerte_san_felipe.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n599583925",
+   "nombre": "Zalamea la Real",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Zalamea la Real",
+   "lat": 37.679366,
+   "lon": -6.660571,
+   "km_casa": 27.4,
+   "habitantes": 2624,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Zalamea la Real",
+   "wikidata": "Q1611833",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/599583925",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.676469,
+     "lon": -6.656306
+    },
+    {
+     "clase": "cajero",
+     "n": 4,
+     "lat": 37.679911,
+     "lon": -6.660468
+    },
+    {
+     "clase": "farmacia",
+     "n": 2,
+     "nombre": "Farmacia Fernández Vargas",
+     "lat": 37.679839,
+     "lon": -6.660416
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.680981,
+     "lon": -6.656076
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Estación de Servicio Deoil Zalamea la Real",
+     "lat": 37.674636,
+     "lon": -6.657187
+    },
+    {
+     "clase": "iglesia",
+     "n": 4,
+     "nombre": "Iglesia de Nuestra Señora de la Asunción",
+     "lat": 37.680353,
+     "lon": -6.660772
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio de Zalamea la Real",
+     "lat": 37.68161,
+     "lon": -6.661192
+    },
+    {
+     "clase": "panaderia",
+     "n": 1,
+     "nombre": "Panaderia Epi",
+     "lat": 37.678975,
+     "lon": -6.6604
+    },
+    {
+     "clase": "parque",
+     "n": 4,
+     "lat": 37.67557,
+     "lon": -6.661579
+    },
+    {
+     "clase": "tienda",
+     "n": 4,
+     "lat": 37.679638,
+     "lon": -6.660404
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Zalamea_la_Real_08.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Zalamea_la_Real_08.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n4170139047",
+   "nombre": "El Campillo",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "El Campillo",
+   "lat": 37.693432,
+   "lon": -6.62917,
+   "km_casa": 27.4,
+   "habitantes": 1933,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:El Campillo (Huelva)",
+   "wikidata": "Q1645087",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4170139047",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Vera Guarinos",
+     "lat": 37.692844,
+     "lon": -6.63053
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.693206,
+     "lon": -6.629897
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Lukoil",
+     "lat": 37.692018,
+     "lon": -6.633082
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Santa María de Jesús",
+     "lat": 37.694812,
+     "lon": -6.630467
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 37.69397,
+     "lon": -6.626791
+    },
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 37.692623,
+     "lon": -6.623626
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "nombre": "Zona Infantil",
+     "lat": 37.692636,
+     "lon": -6.62483
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/El_Campillo%2C_Huelva_29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:El_Campillo%2C_Huelva_29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10228004903",
+   "nombre": "Estación de Buitrón",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Zalamea la Real",
+   "lat": 37.682271,
+   "lon": -6.649008,
+   "km_casa": 27.6,
+   "habitantes": 20,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228004903",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 37.682355,
+     "lon": -6.647875
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1432103309",
+   "nombre": "Puerto Moral",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Puerto Moral",
+   "lat": 37.891739,
+   "lon": -6.479596,
+   "km_casa": 27.9,
+   "habitantes": 250,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Puerto Moral",
+   "wikidata": "Q1630332",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103309",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.890487,
+     "lon": -6.480096
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de San Pedro y San Pablo",
+     "lat": 37.892243,
+     "lon": -6.478214
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Auxiliar Puerto Moral",
+     "lat": 37.892185,
+     "lon": -6.4788
+    },
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 37.889021,
+     "lon": -6.481572
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.892564,
+     "lon": -6.478027
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Puerto_Moral_76.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Puerto_Moral_76.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10170831245",
+   "nombre": "La Dehesa",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Minas de Riotinto",
+   "lat": 37.714276,
+   "lon": -6.581812,
+   "km_casa": 28.1,
+   "habitantes": 238,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:La Dehesa (Minas de Riotinto)",
+   "wikidata": "Q98503026",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10170831245",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.713648,
+     "lon": -6.58229
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.713887,
+     "lon": -6.5829
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 37.714906,
+     "lon": -6.582894
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n890247614",
+   "nombre": "Calañas",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Calañas",
+   "lat": 37.654506,
+   "lon": -6.878634,
+   "km_casa": 28.4,
+   "habitantes": 2476,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Calañas",
+   "wikidata": "Q913249",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/890247614",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.653486,
+     "lon": -6.880039
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Moeve",
+     "lat": 37.653081,
+     "lon": -6.87659
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de Santa María de Gracia",
+     "lat": 37.654601,
+     "lon": -6.878951
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 37.651018,
+     "lon": -6.878371
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.651278,
+     "lon": -6.87698
+    },
+    {
+     "clase": "tren",
+     "n": 1,
+     "nombre": "Calañas",
+     "lat": 37.651775,
+     "lon": -6.876286
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cala%C3%B1as_78.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cala%C3%B1as_78.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n599546278",
+   "nombre": "Higuera la Real",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Higuera la Real",
+   "lat": 38.142664,
+   "lon": -6.68957,
+   "km_casa": 28.5,
+   "habitantes": 2145,
+   "habitantes_fecha": "2025",
+   "web": "https://higueralareal.es/",
+   "wikipedia": "es:Higuera la Real",
+   "wikidata": "Q953685",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/599546278",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Ramos Ramos",
+     "lat": 38.14057,
+     "lon": -6.690212
+    },
+    {
+     "clase": "fuente",
+     "n": 6,
+     "lat": 38.14471,
+     "lon": -6.689299
+    },
+    {
+     "clase": "iglesia",
+     "n": 3,
+     "nombre": "Iglesia de Santa Catalina",
+     "lat": 38.14213,
+     "lon": -6.689014
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 38.142371,
+     "lon": -6.692006
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 38.145414,
+     "lon": -6.689371
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "Niño del Socorro",
+     "lat": 38.14034,
+     "lon": -6.690834
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Templo_de_San_Bartolom%C3%A9.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Templo_de_San_Bartolom%C3%A9.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1277643659",
+   "nombre": "Minas de Riotinto",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Minas de Riotinto",
+   "lat": 37.693457,
+   "lon": -6.595784,
+   "km_casa": 29.1,
+   "habitantes": 2915,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Minas de Riotinto",
+   "wikidata": "Q923830",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1277643659",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 2,
+     "lat": 37.693591,
+     "lon": -6.592136
+    },
+    {
+     "clase": "cajero",
+     "n": 2,
+     "lat": 37.69257,
+     "lon": -6.593071
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Licenciado José Luis González Hoyo",
+     "lat": 37.692321,
+     "lon": -6.593386
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Repsol",
+     "lat": 37.69442,
+     "lon": -6.604398
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Ermita de Santa Bárbara",
+     "lat": 37.692713,
+     "lon": -6.596061
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 37.692759,
+     "lon": -6.598253
+    },
+    {
+     "clase": "panaderia",
+     "n": 1,
+     "lat": 37.691932,
+     "lon": -6.592417
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 37.692222,
+     "lon": -6.596739
+    },
+    {
+     "clase": "tienda",
+     "n": 2,
+     "nombre": "El Jamón",
+     "lat": 37.691445,
+     "lon": -6.59651
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Riotintodesdeelaire.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Riotintodesdeelaire.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n919859900",
+   "nombre": "Fuentes de León",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Fuentes de León",
+   "lat": 38.068126,
+   "lon": -6.540216,
+   "km_casa": 29.2,
+   "habitantes": 2098,
+   "habitantes_fecha": "2025",
+   "web": "https://fuentesdeleon.es/",
+   "wikidata": "Q24008783",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/919859900",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "cajero",
+     "n": 2,
+     "nombre": "Ibercaja",
+     "lat": 38.066848,
+     "lon": -6.540459
+    },
+    {
+     "clase": "fuente",
+     "n": 10,
+     "nombre": "Fuente del Judío",
+     "lat": 38.068192,
+     "lon": -6.541201
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Iberdoex Noga",
+     "lat": 38.070763,
+     "lon": -6.540333
+    },
+    {
+     "clase": "iglesia",
+     "n": 7,
+     "nombre": "Ermita de Santa Ana",
+     "lat": 38.067479,
+     "lon": -6.541071
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Centro de salud Nuestra Señora de los Ángeles",
+     "lat": 38.066456,
+     "lon": -6.539305
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 38.069695,
+     "lon": -6.538039
+    },
+    {
+     "clase": "tienda",
+     "n": 3,
+     "nombre": "El desavío",
+     "lat": 38.067301,
+     "lon": -6.539167
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n2084905412",
+   "nombre": "La Granada de Río-Tinto",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "La Granada de Río-Tinto",
+   "lat": 37.76896,
+   "lon": -6.508656,
+   "km_casa": 29.3,
+   "habitantes": 223,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:La Granada de Riotinto",
+   "wikidata": "Q1635876",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/2084905412",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.769119,
+     "lon": -6.508942
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Irene Palomo Ibáñez",
+     "lat": 37.76821,
+     "lon": -6.508887
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.768528,
+     "lon": -6.507987
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Nuestra Señora de la Granada",
+     "lat": 37.769034,
+     "lon": -6.508851
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Auxiliar La Granada de Río-Tinto",
+     "lat": 37.769688,
+     "lon": -6.508007
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.767048,
+     "lon": -6.508284
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "Alimentación Marín Ramos",
+     "lat": 37.77004,
+     "lon": -6.50777
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Granada_de_R%C3%ADo_Tinto_01.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:La_Granada_de_R%C3%ADo_Tinto_01.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10228004915",
+   "nombre": "Alto de la Mesa",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Minas de Riotinto",
+   "lat": 37.69562,
+   "lon": -6.589042,
+   "km_casa": 29.3,
+   "habitantes": 542,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228004915",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.69381,
+     "lon": -6.591968
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Parroquia de Santa Bárbara",
+     "lat": 37.692656,
+     "lon": -6.591425
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "Dia",
+     "lat": 37.692825,
+     "lon": -6.589571
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n9274450819",
+   "nombre": "El Buitrón",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Zalamea la Real",
+   "lat": 37.639542,
+   "lon": -6.738592,
+   "km_casa": 29.6,
+   "habitantes": 47,
+   "habitantes_fecha": "2025",
+   "wikidata": "Q97628819",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/9274450819",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.638877,
+     "lon": -6.738553
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n10228004910",
+   "nombre": "Presa de Aracena",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Puerto Moral",
+   "lat": 37.910704,
+   "lon": -6.458142,
+   "km_casa": 29.8,
+   "habitantes": 5,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228004910",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n5103866472",
+   "nombre": "La Umbría",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Aracena",
+   "lat": 37.860975,
+   "lon": -6.459168,
+   "km_casa": 30.0,
+   "habitantes": 222,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/5103866472",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1315584490",
+   "nombre": "Higuera de la Sierra",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Higuera de la Sierra",
+   "lat": 37.836515,
+   "lon": -6.447885,
+   "km_casa": 31.5,
+   "habitantes": 1271,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Higuera de la Sierra",
+   "wikidata": "Q1615134",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1315584490",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.836511,
+     "lon": -6.451199
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.837813,
+     "lon": -6.447545
+    },
+    {
+     "clase": "iglesia",
+     "n": 3,
+     "nombre": "Iglesia de San Sebastián",
+     "lat": 37.838559,
+     "lon": -6.447365
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Higuera de la Sierra",
+     "lat": 37.837154,
+     "lon": -6.44717
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "El Rinconcillo",
+     "lat": 37.836078,
+     "lon": -6.44738
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Higuera_de_la_Sierra_17.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Higuera_de_la_Sierra_17.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n884213608",
+   "nombre": "Nerva",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Nerva",
+   "lat": 37.695079,
+   "lon": -6.55048,
+   "km_casa": 31.6,
+   "habitantes": 5077,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Nerva (Huelva)",
+   "wikidata": "Q1645078",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/884213608",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "nombre": "Fuente la Reu",
+     "lat": 37.697376,
+     "lon": -6.54995
+    },
+    {
+     "clase": "farmacia",
+     "n": 3,
+     "nombre": "Farmacia Licenciado Diego Algarín",
+     "lat": 37.694673,
+     "lon": -6.550918
+    },
+    {
+     "clase": "fuente",
+     "n": 5,
+     "lat": 37.695423,
+     "lon": -6.550256
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Estación de Servicio Moeve Nerva",
+     "lat": 37.693616,
+     "lon": -6.549456
+    },
+    {
+     "clase": "iglesia",
+     "n": 7,
+     "nombre": "Parroquia de San Bartolomé",
+     "lat": 37.695157,
+     "lon": -6.55109
+    },
+    {
+     "clase": "panaderia",
+     "n": 1,
+     "nombre": "Abuela Aguaucho",
+     "lat": 37.696692,
+     "lon": -6.549989
+    },
+    {
+     "clase": "tienda",
+     "n": 4,
+     "nombre": "Super Nerva",
+     "lat": 37.696447,
+     "lon": -6.550204
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre_del_ayuntamiento_de_Nerva_%28Huelva%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Torre_del_ayuntamiento_de_Nerva_%28Huelva%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n3804824989",
+   "nombre": "Monte Sorromero",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Zalamea la Real",
+   "lat": 37.672103,
+   "lon": -6.578461,
+   "km_casa": 31.9,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3804824989",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n890236736",
+   "nombre": "Cabezas Rubias",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Cabezas Rubias",
+   "lat": 37.725913,
+   "lon": -7.086784,
+   "km_casa": 32.0,
+   "habitantes": 671,
+   "habitantes_fecha": "2025",
+   "web": "https://www.cabezasrubias.es/es/",
+   "wikipedia": "es:Cabezas Rubias",
+   "wikidata": "Q1635899",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/890236736",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.727169,
+     "lon": -7.08895
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Carrero Palanco",
+     "lat": 37.726703,
+     "lon": -7.086903
+    },
+    {
+     "clase": "fuente",
+     "n": 2,
+     "nombre": "Plaza del médico D. Bartolomé",
+     "lat": 37.726503,
+     "lon": -7.086432
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de Nuestra Señora de la Consolación",
+     "lat": 37.726615,
+     "lon": -7.086297
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Cabezas Rubias",
+     "lat": 37.7263,
+     "lon": -7.088592
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.727024,
+     "lon": -7.088789
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cabezas_Rubias_40.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cabezas_Rubias_40.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n252455246",
+   "nombre": "Fregenal de la Sierra",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Fregenal de la Sierra",
+   "lat": 38.166397,
+   "lon": -6.652575,
+   "km_casa": 32.1,
+   "habitantes": 4642,
+   "habitantes_fecha": "2025",
+   "web": "https://www.fregenaldelasierra.es/",
+   "wikipedia": "es:Fregenal de la Sierra",
+   "wikidata": "Q1613587",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/252455246",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "cajero",
+     "n": 1,
+     "nombre": "Caja Rural de Extremadura",
+     "lat": 38.168729,
+     "lon": -6.65397
+    },
+    {
+     "clase": "farmacia",
+     "n": 5,
+     "nombre": "Farmacia Rodríguez-Armijo Chardomnet",
+     "lat": 38.165906,
+     "lon": -6.655713
+    },
+    {
+     "clase": "fuente",
+     "n": 7,
+     "lat": 38.167168,
+     "lon": -6.655146
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Moeve",
+     "lat": 38.168424,
+     "lon": -6.649783
+    },
+    {
+     "clase": "iglesia",
+     "n": 5,
+     "nombre": "Iglesia de Santa Catalina",
+     "lat": 38.167419,
+     "lon": -6.652613
+    },
+    {
+     "clase": "medico",
+     "n": 3,
+     "lat": 38.165107,
+     "lon": -6.65784
+    },
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 38.169627,
+     "lon": -6.649682
+    },
+    {
+     "clase": "parque",
+     "n": 5,
+     "lat": 38.164238,
+     "lon": -6.651639
+    },
+    {
+     "clase": "tienda",
+     "n": 4,
+     "nombre": "Supermercado Calderón",
+     "lat": 38.16719,
+     "lon": -6.653857
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Fregenaldesdearriba.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Fregenaldesdearriba.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n8050789007",
+   "nombre": "Membrillo Alto",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Zalamea la Real",
+   "lat": 37.637011,
+   "lon": -6.643922,
+   "km_casa": 32.3,
+   "habitantes": 22,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/8050789007",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.63732,
+     "lon": -6.644026
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n3804824976",
+   "nombre": "Las Delgadas",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Zalamea la Real",
+   "lat": 37.658811,
+   "lon": -6.575937,
+   "km_casa": 33.2,
+   "habitantes": 27,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Las Delgadas",
+   "wikidata": "Q5970385",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3804824976",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.659542,
+     "lon": -6.575699
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n538462552",
+   "nombre": "Sotiel Coronada",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Calañas",
+   "lat": 37.602094,
+   "lon": -6.852543,
+   "km_casa": 33.6,
+   "habitantes": 212,
+   "habitantes_fecha": "2025",
+   "wikidata": "Q61054003",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/538462552",
+   "verificado": "2026-12-29",
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Puente-Sotiel_Coronada_%28Huelva%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Puente-Sotiel_Coronada_%28Huelva%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n332267946",
+   "nombre": "Segura de León",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Segura de León",
+   "lat": 38.120173,
+   "lon": -6.52874,
+   "km_casa": 33.9,
+   "habitantes": 1702,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Segura de León",
+   "wikidata": "Q1354528",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/332267946",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "nombre": "Parada de Autobuses",
+     "lat": 38.119612,
+     "lon": -6.533204
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Rodríguez Armijo",
+     "lat": 38.120849,
+     "lon": -6.529871
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Estación de Servicio Díaz Gata",
+     "lat": 38.116047,
+     "lon": -6.529045
+    },
+    {
+     "clase": "iglesia",
+     "n": 5,
+     "nombre": "Iglesia de Nuestra Señora de la Asunción",
+     "lat": 38.120125,
+     "lon": -6.52917
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Médico",
+     "lat": 38.120428,
+     "lon": -6.529548
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 38.11664,
+     "lon": -6.528023
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Castillo_de_Segura_de_Le%C3%B3n_%2816080810642%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Castillo_de_Segura_de_Le%C3%B3n_%2816080810642%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1241349634",
+   "nombre": "El Pozuelo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Zalamea la Real",
+   "lat": 37.611452,
+   "lon": -6.677242,
+   "km_casa": 33.9,
+   "habitantes": 27,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1241349634",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.612286,
+     "lon": -6.677287
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n919863533",
+   "nombre": "Bodonal de la Sierra",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Bodonal de la Sierra",
+   "lat": 38.146655,
+   "lon": -6.561066,
+   "km_casa": 34.2,
+   "habitantes": 981,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Bodonal de la Sierra",
+   "wikidata": "Q1066654",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/919863533",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 2,
+     "nombre": "Parada de Autobuses",
+     "lat": 38.148039,
+     "lon": -6.561185
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Quintanilla Quintanilla",
+     "lat": 38.148009,
+     "lon": -6.559791
+    },
+    {
+     "clase": "fuente",
+     "n": 4,
+     "lat": 38.14682,
+     "lon": -6.56052
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de San Blas",
+     "lat": 38.14652,
+     "lon": -6.560484
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Médico",
+     "lat": 38.147768,
+     "lon": -6.561774
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 38.141119,
+     "lon": -6.554764
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_Espa%C3%B1a-Bodonal.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Plaza_Espa%C3%B1a-Bodonal.JPG",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10228037733",
+   "nombre": "Montes de San Benito",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Cerro de Andévalo",
+   "lat": 37.681612,
+   "lon": -7.072862,
+   "km_casa": 34.4,
+   "habitantes": 229,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Montes de San Benito",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228037733",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.680588,
+     "lon": -7.072359
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.682412,
+     "lon": -7.072857
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Auxiliar Montes de San Benito",
+     "lat": 37.680667,
+     "lon": -7.072284
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1241299990",
+   "nombre": "Los Campillos",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Valverde del Camino",
+   "lat": 37.584333,
+   "lon": -6.775656,
+   "km_casa": 35.3,
+   "habitantes": 56,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1241299990",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n4258871368",
+   "nombre": "Arroyomolinos de León",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Arroyomolinos de León",
+   "lat": 38.023571,
+   "lon": -6.422491,
+   "km_casa": 35.6,
+   "habitantes": 903,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Arroyomolinos de León",
+   "wikidata": "Q1630500",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4258871368",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 5,
+     "lat": 38.023085,
+     "lon": -6.421706
+    },
+    {
+     "clase": "cajero",
+     "n": 2,
+     "nombre": "La Caixa",
+     "lat": 38.02433,
+     "lon": -6.422162
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Pérez-Carrasco",
+     "lat": 38.023002,
+     "lon": -6.421529
+    },
+    {
+     "clase": "fuente",
+     "n": 3,
+     "lat": 38.024357,
+     "lon": -6.421845
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Santiago el Mayor",
+     "lat": 38.026319,
+     "lon": -6.420928
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Arroyomolinos de León",
+     "lat": 38.024186,
+     "lon": -6.420241
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Arroyomolinos_de_Le%C3%B3n.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Arroyomolinos_de_Le%C3%B3n.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n3804814040",
+   "nombre": "Marigenta",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Zalamea la Real",
+   "lat": 37.623391,
+   "lon": -6.581884,
+   "km_casa": 36.2,
+   "habitantes": 18,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Marigenta",
+   "wikidata": "Q104816766",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/3804814040",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Ermita de Santa Cruz",
+     "lat": 37.623275,
+     "lon": -6.582139
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n890241803",
+   "nombre": "Santa Bárbara de Casa",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Santa Bárbara de Casa",
+   "lat": 37.795669,
+   "lon": -7.188579,
+   "km_casa": 36.3,
+   "habitantes": 1119,
+   "habitantes_fecha": "2025",
+   "web": "https://www.santabarbaradecasa.es/es/",
+   "wikipedia": "es:Santa Bárbara de Casa",
+   "wikidata": "Q1618178",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/890241803",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "cajero",
+     "n": 2,
+     "nombre": "Cajasol",
+     "lat": 37.796739,
+     "lon": -7.188075
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "lat": 37.797876,
+     "lon": -7.18868
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Q8",
+     "lat": 37.791465,
+     "lon": -7.180804
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de Nuestra Señora de la Piedad",
+     "lat": 37.796854,
+     "lon": -7.188535
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 37.796697,
+     "lon": -7.188874
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.794172,
+     "lon": -7.186922
+    },
+    {
+     "clase": "tienda",
+     "n": 6,
+     "nombre": "Dia",
+     "lat": 37.795529,
+     "lon": -7.189088
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_B%C3%A1rbara_de_Casa%2C_Huelva_051.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Santa_B%C3%A1rbara_de_Casa%2C_Huelva_051.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n9204595643",
+   "nombre": "Villanueva de las Cruces",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Villanueva de las Cruces",
+   "lat": 37.627822,
+   "lon": -7.02407,
+   "km_casa": 36.4,
+   "habitantes": 374,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Villanueva de las Cruces",
+   "wikidata": "Q1630132",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/9204595643",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.626425,
+     "lon": -7.024138
+    },
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.626884,
+     "lon": -7.024264
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Eduardo Luis Limón Vizcaíno",
+     "lat": 37.626921,
+     "lon": -7.024297
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.627908,
+     "lon": -7.024908
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia Parroquial de Santa María de la Cruz",
+     "lat": 37.62796,
+     "lon": -7.02466
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio de Villanueva de las Cruces",
+     "lat": 37.626894,
+     "lon": -7.024028
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.626847,
+     "lon": -7.02447
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Villanueva_de_las_Cruces.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Villanueva_de_las_Cruces.JPG",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1470839531",
+   "nombre": "Valverde del Camino",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Valverde del Camino",
+   "lat": 37.573961,
+   "lon": -6.754356,
+   "km_casa": 36.6,
+   "habitantes": 12134,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Valverde del Camino",
+   "wikidata": "Q844038",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1470839531",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Azogil Mora",
+     "lat": 37.574779,
+     "lon": -6.748088
+    },
+    {
+     "clase": "fuente",
+     "n": 6,
+     "lat": 37.575535,
+     "lon": -6.756024
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Repsol",
+     "lat": 37.567833,
+     "lon": -6.751389
+    },
+    {
+     "clase": "iglesia",
+     "n": 4,
+     "nombre": "Parroquia Nuestra Señora del Resposo",
+     "lat": 37.572319,
+     "lon": -6.753607
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Centro Sanitario Valverde del Camino",
+     "lat": 37.573437,
+     "lon": -6.748363
+    },
+    {
+     "clase": "panaderia",
+     "n": 1,
+     "nombre": "Panaderia Sanchez",
+     "lat": 37.574594,
+     "lon": -6.749638
+    },
+    {
+     "clase": "parque",
+     "n": 6,
+     "lat": 37.575992,
+     "lon": -6.755284
+    },
+    {
+     "clase": "tienda",
+     "n": 4,
+     "nombre": "Dia",
+     "lat": 37.577793,
+     "lon": -6.751837
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_Ram%C3%B3n_y_Cajal.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Plaza_Ram%C3%B3n_y_Cajal.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n890244720",
+   "nombre": "Rosal de la Frontera",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Rosal de la Frontera",
+   "lat": 37.967908,
+   "lon": -7.220472,
+   "km_casa": 37.8,
+   "habitantes": 1689,
+   "habitantes_fecha": "2025",
+   "web": "https://www.rosaldelafrontera.es/es/",
+   "wikipedia": "es:Rosal de la Frontera",
+   "wikidata": "Q537499",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/890244720",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 2,
+     "lat": 37.967852,
+     "lon": -7.220019
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Rodríguez Almenara",
+     "lat": 37.967264,
+     "lon": -7.222863
+    },
+    {
+     "clase": "fuente",
+     "n": 3,
+     "lat": 37.966113,
+     "lon": -7.224071
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Repsol",
+     "lat": 37.968831,
+     "lon": -7.215871
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de San Isidro Labrador",
+     "lat": 37.967536,
+     "lon": -7.220263
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 37.967564,
+     "lon": -7.221032
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "nombre": "Zona Infantil",
+     "lat": 37.96323,
+     "lon": -7.218793
+    },
+    {
+     "clase": "tienda",
+     "n": 2,
+     "nombre": "Casa Emilio",
+     "lat": 37.967703,
+     "lon": -7.221331
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosal_de_la_Frontera.jpeg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Rosal_de_la_Frontera.jpeg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1395076764",
+   "nombre": "El Madroño",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "El Madroño",
+   "lat": 37.645739,
+   "lon": -6.511901,
+   "km_casa": 37.9,
+   "habitantes": 156,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:El Madroño",
+   "wikidata": "Q431308",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1395076764",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 3,
+     "nombre": "Iglesia de San Blas",
+     "lat": 37.645821,
+     "lon": -6.512328
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.645424,
+     "lon": -6.512925
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia_de_San_Blas_%28El_Madro%C3%B1o%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Blas_%28El_Madro%C3%B1o%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n10228004907",
+   "nombre": "Puerto Blanco",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Valverde del Camino",
+   "lat": 37.555627,
+   "lon": -6.773168,
+   "km_casa": 38.5,
+   "habitantes": 109,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228004907",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n882492499",
+   "nombre": "Cabeza la Vaca",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Cabeza la Vaca",
+   "lat": 38.085616,
+   "lon": -6.420759,
+   "km_casa": 38.8,
+   "habitantes": 1220,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Cabeza la Vaca",
+   "wikidata": "Q1372523",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/882492499",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Cardeno Forastero",
+     "lat": 38.086148,
+     "lon": -6.421022
+    },
+    {
+     "clase": "fuente",
+     "n": 3,
+     "nombre": "Fuente de Abajo",
+     "lat": 38.086037,
+     "lon": -6.419047
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Estación de Servicio San Benito",
+     "lat": 38.086682,
+     "lon": -6.415587
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Nuestra Señora de los Ángeles",
+     "lat": 38.08688,
+     "lon": -6.421904
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Médico",
+     "lat": 38.086296,
+     "lon": -6.422222
+    },
+    {
+     "clase": "panaderia",
+     "n": 2,
+     "nombre": "Panificadora Macías",
+     "lat": 38.086173,
+     "lon": -6.419703
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 38.08656,
+     "lon": -6.414385
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "Autoservicio Los Genaros",
+     "lat": 38.086221,
+     "lon": -6.419818
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramica_cabeza_la_vaca.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Panoramica_cabeza_la_vaca.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1389977289",
+   "nombre": "El Peralejo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.71551,
+   "lon": -6.413655,
+   "km_casa": 39.5,
+   "habitantes": 14,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1389977289",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1432103089",
+   "nombre": "Berrocal",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Berrocal",
+   "lat": 37.608796,
+   "lon": -6.542224,
+   "km_casa": 39.5,
+   "habitantes": 280,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Berrocal (Huelva)",
+   "wikidata": "Q1774823",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103089",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de San Juan Bautista",
+     "lat": 37.608982,
+     "lon": -6.54215
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Berrocal",
+     "lat": 37.607015,
+     "lon": -6.541335
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.609485,
+     "lon": -6.542891
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_de_Berrocal_%28Huelva%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Plaza_de_Berrocal_%28Huelva%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n697708702",
+   "nombre": "Minas de Cala",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Cala",
+   "lat": 37.95555,
+   "lon": -6.349653,
+   "km_casa": 39.7,
+   "habitantes": 2,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/697708702",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1395076767",
+   "nombre": "Juan Gallego",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Madroño",
+   "lat": 37.663016,
+   "lon": -6.456777,
+   "km_casa": 40.0,
+   "habitantes": 18,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1395076767",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Capilla de la Cruz",
+     "lat": 37.663238,
+     "lon": -6.456451
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.663042,
+     "lon": -6.456412
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1389255062",
+   "nombre": "Zufre",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Zufre",
+   "lat": 37.8339,
+   "lon": -6.338874,
+   "km_casa": 40.9,
+   "habitantes": 695,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Zufre",
+   "wikidata": "Q228243",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1389255062",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 5,
+     "nombre": "Fuente del Concejo",
+     "lat": 37.83396,
+     "lon": -6.338947
+    },
+    {
+     "clase": "iglesia",
+     "n": 3,
+     "nombre": "Iglesia Parroquieal de la Purísima Concepción",
+     "lat": 37.833855,
+     "lon": -6.338542
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Zufre",
+     "lat": 37.832343,
+     "lon": -6.342735
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 37.832682,
+     "lon": -6.340747
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista_de_Zufre.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Vista_de_Zufre.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1395076766",
+   "nombre": "Juan Antón",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Madroño",
+   "lat": 37.656734,
+   "lon": -6.450145,
+   "km_casa": 40.9,
+   "habitantes": 18,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1395076766",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.656064,
+     "lon": -6.450793
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1389977305",
+   "nombre": "Peroamigo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.733505,
+   "lon": -6.380812,
+   "km_casa": 41.1,
+   "habitantes": 12,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1389977305",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1390907430",
+   "nombre": "Las Cortecillas",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.743594,
+   "lon": -6.373416,
+   "km_casa": 41.2,
+   "habitantes": 13,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1390907430",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1395076768",
+   "nombre": "Villargordo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Madroño",
+   "lat": 37.660207,
+   "lon": -6.434226,
+   "km_casa": 41.7,
+   "habitantes": 33,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1395076768",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.660636,
+     "lon": -6.434091
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n966594978",
+   "nombre": "La Bazana",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Jerez de los Caballeros",
+   "lat": 38.275736,
+   "lon": -6.745537,
+   "km_casa": 41.9,
+   "habitantes": 323,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:La Bazana",
+   "wikidata": "Q5962177",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/966594978",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n10228004906",
+   "nombre": "Los Pinos",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Valverde del Camino",
+   "lat": 37.5201,
+   "lon": -6.789476,
+   "km_casa": 42.4,
+   "habitantes": 368,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10228004906",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1389977298",
+   "nombre": "La Aulaga",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.684947,
+   "lon": -6.399217,
+   "km_casa": 42.5,
+   "habitantes": 70,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1389977298",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.685105,
+     "lon": -6.401072
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1241337071",
+   "nombre": "La Florida",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Valverde del Camino",
+   "lat": 37.523955,
+   "lon": -6.704655,
+   "km_casa": 42.7,
+   "habitantes": 45,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1241337071",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n4268599850",
+   "nombre": "Cala",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Cala",
+   "lat": 37.971925,
+   "lon": -6.316831,
+   "km_casa": 42.9,
+   "habitantes": 1091,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Cala (Huelva)",
+   "wikidata": "Q913228",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/4268599850",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 4,
+     "lat": 37.973656,
+     "lon": -6.320147
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Supriano Vázquez",
+     "lat": 37.971368,
+     "lon": -6.314733
+    },
+    {
+     "clase": "fuente",
+     "n": 3,
+     "lat": 37.971867,
+     "lon": -6.316768
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de Santa María Magdalena",
+     "lat": 37.972,
+     "lon": -6.316501
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 37.97113,
+     "lon": -6.316426
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.971681,
+     "lon": -6.316221
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "Supermercados Mauri",
+     "lat": 37.969246,
+     "lon": -6.312034
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Road_in_Cala_%28Huelva%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Road_in_Cala_%28Huelva%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n252457676",
+   "nombre": "Oliva de la Frontera",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Oliva de la Frontera",
+   "lat": 38.276988,
+   "lon": -6.918433,
+   "km_casa": 43.1,
+   "habitantes": 4806,
+   "habitantes_fecha": "2025",
+   "web": "https://olivafrontera.com/",
+   "wikipedia": "es:Oliva de la Frontera",
+   "wikidata": "Q947183",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/252457676",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "cajero",
+     "n": 5,
+     "nombre": "Caja Almendralejo",
+     "lat": 38.276556,
+     "lon": -6.918423
+    },
+    {
+     "clase": "farmacia",
+     "n": 3,
+     "nombre": "Farmacia-Óptica Nuria Fuentes",
+     "lat": 38.276747,
+     "lon": -6.918406
+    },
+    {
+     "clase": "fuente",
+     "n": 4,
+     "lat": 38.276693,
+     "lon": -6.918072
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Repsol",
+     "lat": 38.282915,
+     "lon": -6.91547
+    },
+    {
+     "clase": "iglesia",
+     "n": 4,
+     "nombre": "Convento de las Hermanas de la Cruz",
+     "lat": 38.27652,
+     "lon": -6.918901
+    },
+    {
+     "clase": "medico",
+     "n": 7,
+     "nombre": "Cefira - Centro de Fisioterapia",
+     "lat": 38.277645,
+     "lon": -6.917322
+    },
+    {
+     "clase": "panaderia",
+     "n": 6,
+     "nombre": "Panadería San Marcos",
+     "lat": 38.276444,
+     "lon": -6.919601
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 38.276859,
+     "lon": -6.917315
+    },
+    {
+     "clase": "tienda",
+     "n": 11,
+     "nombre": "Dia",
+     "lat": 38.277386,
+     "lon": -6.918287
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Santuariovirgengracia.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Santuariovirgengracia.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1395076765",
+   "nombre": "El Álamo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Madroño",
+   "lat": 37.635379,
+   "lon": -6.433431,
+   "km_casa": 43.6,
+   "habitantes": 42,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1395076765",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.634481,
+     "lon": -6.435698
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n1389977306",
+   "nombre": "Valdeflores",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.731505,
+   "lon": -6.348961,
+   "km_casa": 43.7,
+   "habitantes": 94,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1389977306",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.730817,
+     "lon": -6.347221
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.731488,
+     "lon": -6.348285
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n890236194",
+   "nombre": "Tharsis",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Alosno",
+   "lat": 37.600487,
+   "lon": -7.120086,
+   "km_casa": 43.9,
+   "habitantes": 1844,
+   "habitantes_fecha": "2025",
+   "wikidata": "Q9086636",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/890236194",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 37.599792,
+     "lon": -7.123181
+    },
+    {
+     "clase": "fuente",
+     "n": 3,
+     "lat": 37.601993,
+     "lon": -7.120631
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Santa Bárbara",
+     "lat": 37.601741,
+     "lon": -7.12225
+    },
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 37.600599,
+     "lon": -7.124116
+    },
+    {
+     "clase": "parque",
+     "n": 4,
+     "lat": 37.601894,
+     "lon": -7.121127
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista_general_de_Tharsis_%28Huelva%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Vista_general_de_Tharsis_%28Huelva%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1389977304",
+   "nombre": "Minas del Castillo de las Guardas",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.698509,
+   "lon": -6.363236,
+   "km_casa": 44.3,
+   "habitantes": 72,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1389977304",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n11962554697",
+   "nombre": "Fuente Pinar Bajo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.69218,
+   "lon": -6.366013,
+   "km_casa": 44.5,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/11962554697",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "lat": 37.695394,
+     "lon": -6.367682
+    },
+    {
+     "clase": "merendero",
+     "n": 1,
+     "lat": 37.695826,
+     "lon": -6.366913
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n11962554698",
+   "nombre": "Fuente Pinar Alto",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.691716,
+   "lon": -6.363938,
+   "km_casa": 44.6,
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/11962554698",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "merendero",
+     "n": 2,
+     "lat": 37.690692,
+     "lon": -6.362444
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.690704,
+     "lon": -6.362754
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n966596085",
+   "nombre": "Valuengo",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Jerez de los Caballeros",
+   "lat": 38.303087,
+   "lon": -6.71275,
+   "km_casa": 45.3,
+   "habitantes": 364,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Valuengo",
+   "wikidata": "Q6159395",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/966596085",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 38.303159,
+     "lon": -6.714285
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Gasolinera Sociedad Cooperativa Sierra de Jerez",
+     "lat": 38.303814,
+     "lon": -6.710772
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n945666572",
+   "nombre": "Navahermosa",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Beas",
+   "lat": 37.492966,
+   "lon": -6.785541,
+   "km_casa": 45.4,
+   "habitantes": 27,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/945666572",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1432483075",
+   "nombre": "Calera de León",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Calera de León",
+   "lat": 38.10615,
+   "lon": -6.336242,
+   "km_casa": 46.4,
+   "habitantes": 909,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Calera de León",
+   "wikidata": "Q1074219",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432483075",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Álvarez Aguilar",
+     "lat": 38.107663,
+     "lon": -6.336818
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Estación de Servicio Tentudía",
+     "lat": 38.105288,
+     "lon": -6.332601
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de Santiago Apóstol",
+     "lat": 38.106105,
+     "lon": -6.337593
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Médico",
+     "lat": 38.107603,
+     "lon": -6.335873
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 38.103242,
+     "lon": -6.334475
+    },
+    {
+     "clase": "tienda",
+     "n": 5,
+     "nombre": "Los Artilleros",
+     "lat": 38.106517,
+     "lon": -6.336707
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Conventual_de_los_Caballeros_de_la_Orden_de_Santiago.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Conventual_de_los_Caballeros_de_la_Orden_de_Santiago.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n252456790",
+   "nombre": "Jerez de los Caballeros",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Jerez de los Caballeros",
+   "lat": 38.320199,
+   "lon": -6.771339,
+   "km_casa": 46.6,
+   "habitantes": 8027,
+   "habitantes_fecha": "2025",
+   "web": "https://jerezcaballeros.es/",
+   "wikipedia": "es:Jerez de los Caballeros",
+   "wikidata": "Q1153945",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/252456790",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 7,
+     "lat": 38.318954,
+     "lon": -6.770664
+    },
+    {
+     "clase": "cajero",
+     "n": 4,
+     "lat": 38.320128,
+     "lon": -6.771205
+    },
+    {
+     "clase": "farmacia",
+     "n": 4,
+     "nombre": "Farmacia Gilberto Gascón Betegón",
+     "lat": 38.320214,
+     "lon": -6.77103
+    },
+    {
+     "clase": "fuente",
+     "n": 4,
+     "lat": 38.319156,
+     "lon": -6.770694
+    },
+    {
+     "clase": "iglesia",
+     "n": 10,
+     "nombre": "Iglesia de San Miguel Arcangel",
+     "lat": 38.320335,
+     "lon": -6.771478
+    },
+    {
+     "clase": "medico",
+     "n": 4,
+     "nombre": "Clínica Jara",
+     "lat": 38.319182,
+     "lon": -6.772502
+    },
+    {
+     "clase": "panaderia",
+     "n": 2,
+     "nombre": "La fuente de los santos",
+     "lat": 38.320647,
+     "lon": -6.773304
+    },
+    {
+     "clase": "parque",
+     "n": 5,
+     "lat": 38.318155,
+     "lon": -6.770822
+    },
+    {
+     "clase": "tienda",
+     "n": 5,
+     "nombre": "Dia",
+     "lat": 38.323755,
+     "lon": -6.771398
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cielo_-3_%2830302704056%29.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cielo_-3_%2830302704056%29.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n8198313794",
+   "nombre": "Fuente de la Corcha",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Beas",
+   "lat": 37.485204,
+   "lon": -6.860023,
+   "km_casa": 46.6,
+   "habitantes": 58,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/8198313794",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n966281210",
+   "nombre": "Valencia del Mombuey",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Valencia del Mombuey",
+   "lat": 38.242269,
+   "lon": -7.118847,
+   "km_casa": 47.2,
+   "habitantes": 698,
+   "habitantes_fecha": "2025",
+   "web": "https://valenciadelmombuey.com/",
+   "wikipedia": "es:Valencia del Mombuey",
+   "wikidata": "Q1658582",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/966281210",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "nombre": "Parada de Autobuses",
+     "lat": 38.243131,
+     "lon": -7.12043
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia Rodríguez Vázquez",
+     "lat": 38.243301,
+     "lon": -7.119476
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 38.242218,
+     "lon": -7.11667
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Galp",
+     "lat": 38.239548,
+     "lon": -7.121853
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de la Purísima Concepción",
+     "lat": 38.242985,
+     "lon": -7.118754
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 38.244568,
+     "lon": -7.119345
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 38.242221,
+     "lon": -7.116412
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Retablo_Mayor_ip.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Retablo_Mayor_ip.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1241304076",
+   "nombre": "La Caba",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Berrocal",
+   "lat": 37.551384,
+   "lon": -6.481611,
+   "km_casa": 47.8,
+   "habitantes": 3,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1241304076",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1389977294",
+   "nombre": "La Alcornocosa",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.736052,
+   "lon": -6.292896,
+   "km_casa": 48.0,
+   "habitantes": 34,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1389977294",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.736294,
+     "lon": -6.293542
+    }
+   ]
+  },
+  {
+   "id": "pueblo-n890235223",
+   "nombre": "Alosno",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Alosno",
+   "lat": 37.549672,
+   "lon": -7.115795,
+   "km_casa": 48.1,
+   "habitantes": 2123,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Alosno",
+   "wikidata": "Q1615027",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/890235223",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "cajero",
+     "n": 1,
+     "lat": 37.548188,
+     "lon": -7.1147
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Estación de Servicio Alosno",
+     "lat": 37.546028,
+     "lon": -7.124028
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de Nuestra Señora de Gracia",
+     "lat": 37.549605,
+     "lon": -7.114718
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Alosno",
+     "lat": 37.549246,
+     "lon": -7.114535
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 37.548949,
+     "lon": -7.118972
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Cascabeleros_sanjuan.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Cascabeleros_sanjuan.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1261711145",
+   "nombre": "El Castillo de las Guardas",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.693622,
+   "lon": -6.313911,
+   "km_casa": 48.3,
+   "habitantes": 777,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:El Castillo de las Guardas",
+   "wikidata": "Q1447317",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1261711145",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "nombre": "Farmacia María Sanabria Ramírez",
+     "lat": 37.693231,
+     "lon": -6.315006
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.691313,
+     "lon": -6.316122
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "1parroquia de San Juan Bautista",
+     "lat": 37.691682,
+     "lon": -6.313253
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "lat": 37.691555,
+     "lon": -6.315095
+    },
+    {
+     "clase": "parque",
+     "n": 3,
+     "lat": 37.693635,
+     "lon": -6.313937
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista_de_El_Castillo_de_las_Guardas.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Vista_de_El_Castillo_de_las_Guardas.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n11046101279",
+   "nombre": "Los Humeros",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.738352,
+   "lon": -6.286035,
+   "km_casa": 48.4,
+   "habitantes": 12,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/11046101279",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n1261712009",
+   "nombre": "Archidona",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "El Castillo de las Guardas",
+   "lat": 37.714503,
+   "lon": -6.287317,
+   "km_casa": 49.4,
+   "habitantes": 46,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1261712009",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n919865359",
+   "nombre": "Valencia del Ventoso",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Valencia del Ventoso",
+   "lat": 38.265927,
+   "lon": -6.473652,
+   "km_casa": 49.5,
+   "habitantes": 1819,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Valencia del Ventoso",
+   "wikidata": "Q24009448",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/919865359",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "bus",
+     "n": 1,
+     "lat": 38.267616,
+     "lon": -6.471474
+    },
+    {
+     "clase": "farmacia",
+     "n": 2,
+     "nombre": "Farmacia Barrial Centeno",
+     "lat": 38.266542,
+     "lon": -6.473594
+    },
+    {
+     "clase": "fuente",
+     "n": 2,
+     "lat": 38.265789,
+     "lon": -6.475295
+    },
+    {
+     "clase": "iglesia",
+     "n": 2,
+     "nombre": "Iglesia de Nuestra Señora de la Esperanza",
+     "lat": 38.265007,
+     "lon": -6.47437
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Médico \"Doctor Juan Antonio González Barroso\"",
+     "lat": 38.269461,
+     "lon": -6.476018
+    },
+    {
+     "clase": "parque",
+     "n": 2,
+     "lat": 38.264838,
+     "lon": -6.474472
+    },
+    {
+     "clase": "tienda",
+     "n": 1,
+     "nombre": "Dia",
+     "lat": 38.268237,
+     "lon": -6.471474
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC_8747-1024x751.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:DSC_8747-1024x751.jpg",
+    "credito": "Wikipedia"
+   }
+  },
+  {
+   "id": "pueblo-n10658007717",
+   "nombre": "Pinos de Trigueros",
+   "categoria": "pueblo",
+   "tipo": "Aldea",
+   "municipio": "Trigueros",
+   "lat": 37.458091,
+   "lon": -6.864438,
+   "km_casa": 49.6,
+   "habitantes": 21,
+   "habitantes_fecha": "2025",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/10658007717",
+   "verificado": "2026-12-29"
+  },
+  {
+   "id": "pueblo-n968589942",
+   "nombre": "Zahínos",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Zahínos",
+   "lat": 38.330536,
+   "lon": -6.954666,
+   "km_casa": 49.7,
+   "habitantes": 2776,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Zahínos",
+   "wikidata": "Q1641406",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/968589942",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "cajero",
+     "n": 4,
+     "nombre": "Caixabank",
+     "lat": 38.332116,
+     "lon": -6.95541
+    },
+    {
+     "clase": "farmacia",
+     "n": 1,
+     "lat": 38.328286,
+     "lon": -6.954724
+    },
+    {
+     "clase": "fuente",
+     "n": 5,
+     "lat": 38.331365,
+     "lon": -6.955904
+    },
+    {
+     "clase": "gasolinera",
+     "n": 1,
+     "nombre": "Iberdoex",
+     "lat": 38.336219,
+     "lon": -6.957128
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Nuestra Señora de los Remedios",
+     "lat": 38.329078,
+     "lon": -6.95189
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Consultorio Médico",
+     "lat": 38.327943,
+     "lon": -6.955076
+    },
+    {
+     "clase": "panaderia",
+     "n": 1,
+     "nombre": "Panadería Zahínos",
+     "lat": 38.329876,
+     "lon": -6.954096
+    },
+    {
+     "clase": "parque",
+     "n": 1,
+     "lat": 38.332424,
+     "lon": -6.955277
+    },
+    {
+     "clase": "tienda",
+     "n": 6,
+     "nombre": "Tienda de Andres",
+     "lat": 38.33023,
+     "lon": -6.954204
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Zah%C3%ADnos_-_Iglesia_parroquial.jpg?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Zah%C3%ADnos_-_Iglesia_parroquial.jpg",
+    "credito": "Wikimedia Commons"
+   }
+  },
+  {
+   "id": "pueblo-n1432103322",
+   "nombre": "Santa Olalla del Cala",
+   "categoria": "pueblo",
+   "tipo": "Pueblo",
+   "municipio": "Santa Olalla del Cala",
+   "lat": 37.906664,
+   "lon": -6.229317,
+   "km_casa": 49.8,
+   "habitantes": 2015,
+   "habitantes_fecha": "2025",
+   "wikipedia": "es:Santa Olalla del Cala",
+   "wikidata": "Q1614548",
+   "fuente": "OpenStreetMap",
+   "fuente_url": "https://www.openstreetmap.org/node/1432103322",
+   "verificado": "2026-12-29",
+   "servicios": [
+    {
+     "clase": "agua",
+     "n": 1,
+     "lat": 37.906782,
+     "lon": -6.224782
+    },
+    {
+     "clase": "bus",
+     "n": 4,
+     "lat": 37.908041,
+     "lon": -6.230019
+    },
+    {
+     "clase": "cajero",
+     "n": 2,
+     "nombre": "Cajasol",
+     "lat": 37.906329,
+     "lon": -6.22969
+    },
+    {
+     "clase": "farmacia",
+     "n": 2,
+     "lat": 37.906413,
+     "lon": -6.22993
+    },
+    {
+     "clase": "fuente",
+     "n": 1,
+     "lat": 37.906646,
+     "lon": -6.229388
+    },
+    {
+     "clase": "gasolinera",
+     "n": 2,
+     "nombre": "Repsol",
+     "lat": 37.904297,
+     "lon": -6.221766
+    },
+    {
+     "clase": "iglesia",
+     "n": 1,
+     "nombre": "Iglesia de Nuestra Señora de la Asunción",
+     "lat": 37.905044,
+     "lon": -6.234866
+    },
+    {
+     "clase": "medico",
+     "n": 1,
+     "nombre": "Centro de Salud Santa Olalla de Cala",
+     "lat": 37.907791,
+     "lon": -6.228895
+    },
+    {
+     "clase": "tienda",
+     "n": 2,
+     "lat": 37.905373,
+     "lon": -6.231773
+    }
+   ],
+   "foto": {
+    "mini": "https://commons.wikimedia.org/wiki/Special:FilePath/Skyline_Santa_Olalla_del_Cala_Spain_2_Oct_2012.JPG?width=240",
+    "grande": "https://commons.wikimedia.org/wiki/File:Skyline_Santa_Olalla_del_Cala_Spain_2_Oct_2012.JPG",
+    "credito": "Wikimedia Commons"
+   }
+  }
+ ]
+}
