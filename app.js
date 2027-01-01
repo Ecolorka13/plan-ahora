@@ -1104,6 +1104,7 @@
     const acc = [];
     if (g.whatsapp) acc.push(enlace(`https://wa.me/${g.whatsapp}?text=${encodeURIComponent(mensaje)}`, '💬 WhatsApp ya escrito'));
     else if (g.email) acc.push(`<a href="mailto:${esc(g.email)}?subject=${encodeURIComponent(asunto || g.asunto || g.nombre)}&amp;body=${encodeURIComponent(mensaje)}">✉️ Correo ya escrito</a>`);
+    else acc.push(`<button type="button" class="b-copiar" data-copiar="${esc(mensaje)}">📋 Copiar mensaje</button>`);
     return acc;
   }
   function accionesGrupo(g) {
@@ -1114,12 +1115,15 @@
     return acc;
   }
   // Próxima clase de una actividad semanal
+  // Festivos de fecha fija en Andalucía; los locales y los que cambian de día no están, por eso se avisa
+  const FESTIVOS = ['01-01', '01-06', '02-28', '05-01', '08-15', '10-12', '11-01', '12-06', '12-08', '12-25'];
   function proximaClase(g) {
     const ahora = new Date(), hm = hora(ahora);
     for (let i = 0; i < 8; i++) {
       const iso = masDias(hoyISO(), i), dia = new Date(iso + 'T12:00:00').getDay() || 7;
+      if (FESTIVOS.includes(iso.slice(5))) continue;
       const c = (g.clases || []).filter((x) => x.dia === dia && iso >= x.desde && iso <= x.hasta && (i > 0 || x.hora > hm)).sort((a, b) => a.hora.localeCompare(b.hora))[0];
-      if (c) return `📅 <b>Próximo día: ${esc(nombreDia(iso).toLowerCase())} a las ${esc(c.hora)}</b> (${esc(c.que)}, si no es festivo)`;
+      if (c) return `📅 <b>Próximo día: ${esc(nombreDia(iso).toLowerCase())} a las ${esc(c.hora)}</b> (${esc(c.que)}, si no es festivo local)`;
     }
     return '';
   }
@@ -1168,7 +1172,7 @@
       const mismos = estado.grupos.filter((x) => x.lat === g.lat && x.lon === g.lon), i = mismos.indexOf(g), a = 2 * Math.PI * i / mismos.length;
       return mismos.length < 2 ? g : Object.assign({}, g, { lat: g.lat + 0.0045 * Math.sin(a), lon: g.lon + 0.0057 * Math.cos(a) });
     };
-    let html = '<div class="aviso ok">🤝 <b>Puedes ir por tu cuenta.</b><div class="meta">Para conocer gente funciona mejor repetir con el mismo grupo que probar uno distinto cada semana. El botón «ya escrito» abre el mensaje preparado: lo revisas y lo mandas tú.</div></div>';
+    let html = '<div class="aviso ok">🤝 <b>Para ir por tu cuenta.</b><div class="meta">Para conocer gente funciona mejor repetir con el mismo grupo que probar uno distinto cada semana. Los botones «ya escrito» abren un mensaje preparado: lo revisas y lo mandas tú.</div></div>';
     if (estado.salidas.length) html += '<h2 class="seccion">📅 Con fecha</h2>' + estado.salidas.map(tarjetaSalida).join('');
     estado.salidas.forEach((x) => puntos.push({ p: x, color: COLORES.evento, sub: nombreDiaLargo(x.inicio.slice(0, 10)) }));
     const seccion = (b, titulo, nota) => {
@@ -1684,6 +1688,11 @@
   });
   $('#lista').addEventListener('click', (e) => {
     if (e.target.closest('a, summary')) return;
+    if (e.target.dataset.copiar) {
+      const b = e.target, fin = (t) => { b.textContent = t; setTimeout(() => { b.textContent = '📋 Copiar mensaje'; }, 2500); };
+      (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.copiar) : Promise.reject()).then(() => fin('✓ Copiado: pégalo en su formulario'), () => fin('No se ha podido copiar'));
+      return;
+    }
     if (e.target.id === 'mas') {
       estado.mostrados += POR_PAGINA;
       const y = $('#lista').scrollTop; pintarMapa(PINTORES[estado.vista]()); pintarPie(); $('#lista').scrollTop = y; return;

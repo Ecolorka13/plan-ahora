@@ -45,10 +45,10 @@
   },
   {
    "id": "g-senderismo-sevilla", "bloque": "repite", "icono": "🎒", "nombre": "Senderismo Sevilla: Reto Aracena", "tipo": "Rutas por etapas", "localidad": "Alájar", "lat": 37.87461, "lon": -6.66506,
-   "que": "Un grupo que sale de Sevilla y cruza la sierra de pueblo en pueblo, una etapa al mes. Son etapas largas, de unos 22-24 km.",
+   "que": "Un grupo que sale de Sevilla y cruza la sierra de pueblo en pueblo, una etapa al mes. Son etapas largas, de 20 a 24 km.",
    "cuando": "Una etapa al mes: 17 de enero, 21 de febrero y 14 de marzo de 2027.",
    "solo": "Sí, y no hace falta ser socio.",
-   "precio": "La etapa de enero: 36 € con transporte desde Sevilla, 26 € para socios.",
+   "precio": "Entre 36 y 39 € con transporte desde Sevilla; socios, entre 26 y 29 €.",
    "paso": "Pregunta si puedes unirte directamente en el pueblo de salida, sin ir a Sevilla.",
    "email": "info@senderismosevilla.net", "telefono": "+34 640 35 46 73", "web": "https://senderismosevilla.net/calendario-proximas-excursiones",
    "mensaje": "Hola. Me interesa la próxima etapa del Reto Aracena. Iría por mi cuenta y ya estoy en la sierra. ¿Puedo unirme en el pueblo de salida? ¿Qué precio tendría sin el transporte desde Sevilla?",
@@ -56,7 +56,7 @@
    "fuente": "Senderismo Sevilla", "fuente_url": "https://senderismosevilla.net/calendario-proximas-excursiones", "verificado": "2027-01-01", "etiquetas": ["grupo", "rutas", "pueblos", "deporte"]
   },
   {
-   "id": "g-peludos", "bloque": "ayuda", "icono": "🐶", "nombre": "Peludos Sierra de Aracena", "tipo": "Protectora de animales", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
+   "id": "g-peludos", "bloque": "ayuda", "palabras_extra": "voluntariado voluntario voluntaria voluntarios colaborar ayudar", "icono": "🐶", "nombre": "Peludos Sierra de Aracena", "tipo": "Protectora de animales", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
    "que": "Rescatan perros y gatos y los cuidan en casas de acogida hasta que encuentran familia. No tienen refugio propio, así que no hay un sitio fijo al que ir.",
    "cuando": "Todo el año, sin horario.",
    "solo": "Sí: el equipo lo forman voluntarios.",
@@ -68,7 +68,7 @@
    "fuente": "Peludos Sierra de Aracena", "fuente_url": "https://peludossierradearacena.org/adoptados", "verificado": "2027-01-01", "etiquetas": ["grupo", "fauna", "gratis"]
   },
   {
-   "id": "g-trail-voluntario", "bloque": "ayuda", "icono": "🎽", "nombre": "Voluntariado en el Sierra de Aracena Trail", "tipo": "Voluntariado deportivo", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
+   "id": "g-trail-voluntario", "bloque": "ayuda", "palabras_extra": "voluntariado voluntario voluntaria voluntarios colaborar ayudar", "icono": "🎽", "nombre": "Voluntariado en el Sierra de Aracena Trail", "tipo": "Voluntariado deportivo", "localidad": "Aracena", "lat": 37.89494, "lon": -6.56245,
    "que": "La carrera de montaña de Aracena admite voluntarios. No hace falta correr.",
    "cuando": "Sábado 17 de abril de 2027.", "fecha": "2027-04-17",
    "solo": "Sí: te apuntas tú directamente.",
@@ -81,8 +81,8 @@
   },
   {
    "id": "g-cabriles", "bloque": "pregunta", "icono": "🥾", "nombre": "Club de Senderismo Los Cabriles", "tipo": "Club de senderismo", "localidad": "Encinasola", "lat": 38.13692, "lon": -6.87181,
-   "que": "Rutas por la sierra y por la raya con Portugal. Cada invierno organizan una concentración de senderistas; la de 2026 fue la número XIV.",
-   "cuando": "La última concentración fue a mediados de enero de 2026. No hemos encontrado la fecha de 2027: pregunta ya, porque suele ser en enero.", "meses_ojo": [12, 1],
+   "que": "Rutas por la sierra y por la raya con Portugal. Organizan una concentración de senderistas que ya va por la XIV edición.",
+   "cuando": "La última concentración fue a mediados de enero de 2026. No hemos encontrado la fecha de 2027: pregunta ya, por si vuelve a ser en enero.", "meses_ojo": [12, 1],
    "solo": "No lo dicen expresamente, pero admiten a no socios.",
    "precio": "Un precio para socios y otro para no socios.",
    "paso": "Pregunta por la concentración de 2027. Es un día con mucha gente nueva.",
