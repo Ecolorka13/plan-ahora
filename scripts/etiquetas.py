@@ -293,6 +293,7 @@ def main():
         de_ia = ia.get(fid, set())
         if tf == "sitio" and not x.get("copas"):  # «Copas» en un sitio solo la ponen copas.py o Eco
             de_ia = de_ia - {"copas"}
+        de_ia = de_ia - {"grupo"}  # «En grupo» solo la lleva su sección (datos/grupos.json) o la pone Eco
         e = reglas(x, tf) | de_ia | set(x.get("etiquetas_manual") or [])
         corr = extra.get(fid) or {}
         e = (e | set(corr.get("poner", []))) - set(corr.get("quitar", []))

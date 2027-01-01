@@ -56,6 +56,7 @@
   {"id": "talleres", "nombre": "Talleres y charlas", "icono": "🧑‍🎨", "grupo": "Fiestas y cultura", "sinonimos": ["taller", "talleres", "curso", "cursos", "charla", "charlas", "conferencia", "presentacion", "jornadas"]},
   {"id": "tradiciones", "nombre": "Tradiciones", "icono": "🧶", "grupo": "Fiestas y cultura", "sinonimos": ["tradicion", "tradiciones", "tradicional", "costumbres", "oficios", "folclore", "folklore"]},
 
+  {"id": "grupo", "nombre": "En grupo", "icono": "🤝", "grupo": "Para quién y cuándo", "sinonimos": ["grupo", "grupos", "quedada", "quedadas", "club", "clubs", "clubes", "asociacion", "asociaciones", "conocer gente", "gente", "amigos", "socializar", "apuntarse"]},
   {"id": "con-perro", "nombre": "Con perro", "icono": "🐾", "grupo": "Para quién y cuándo", "sinonimos": ["perro", "perros", "con perro", "mascota", "mascotas", "dog friendly", "petfriendly", "pet friendly"]},
   {"id": "con-ninos", "nombre": "Con niños", "icono": "🧒", "grupo": "Para quién y cuándo", "sinonimos": ["ninos", "nino", "infantil", "infantiles", "familia", "familias", "peques", "familiar"]},
   {"id": "gratis", "nombre": "Gratis", "icono": "🆓", "grupo": "Para quién y cuándo", "sinonimos": ["gratis", "gratuito", "gratuita", "sin coste", "entrada libre", "libre"]},

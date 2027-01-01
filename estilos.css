@@ -399,6 +399,9 @@ body.colocando #mapa { cursor: crosshair; }
 }
 .ir-seccion.copas { background: #a3277f; }
 .ir-seccion.pueblos { background: #2c5fa8; }
+.ir-seccion.grupo { background: #c2410c; }
+.b-copiar { border: 0; background: none; padding: 0; font: inherit; font-weight: 600; color: var(--verde); cursor: pointer; }
+.grupo-det p { margin: 0 0 5px; }
 .ir-seccion span:not(.flecha) { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
 .ir-seccion b { font-size: 15px; }
 .ir-seccion small { font-size: 12.5px; opacity: .85; }
