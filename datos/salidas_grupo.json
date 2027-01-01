@@ -1,0 +1,105 @@
+{
+ "actualizado": "2027-01-01",
+ "salidas": [
+  {
+   "id": "sg-32fb87d22ead",
+   "grupo": "g-senderismo-sevilla",
+   "titulo": "Vuelta a la Presa Romana de Proserpina",
+   "inicio": "2027-01-09",
+   "fin": null,
+   "todo_el_dia": false,
+   "lugar": "",
+   "municipio": "La Presa",
+   "lat": 37.86542,
+   "lon": -6.71759,
+   "km_casa": 8.1,
+   "descripcion": "7 km",
+   "precio": null,
+   "cierre": null,
+   "url": "https://senderismosevilla.net/vuelta-a-la-presa-romana-de-proserpina",
+   "fuente": "Senderismo Sevilla",
+   "fuente_url": "https://senderismosevilla.net/vuelta-a-la-presa-romana-de-proserpina",
+   "verificado": "2027-01-01",
+   "etiquetas": [
+    "grupo",
+    "rutas",
+    "deporte"
+   ]
+  },
+  {
+   "id": "sg-2d36d872f9c8",
+   "grupo": "g-enclave",
+   "titulo": "Ruta entre Cumbres y Horizontes · Aracena",
+   "inicio": "2027-01-09T09:30",
+   "fin": null,
+   "todo_el_dia": false,
+   "lugar": "",
+   "municipio": "Aracena",
+   "lat": 37.89494,
+   "lon": -6.56245,
+   "km_casa": 20.6,
+   "descripcion": "10 km, dificultad media-baja",
+   "precio": "12 €",
+   "cierre": "2027-01-08",
+   "url": "https://enclavedeportivo.com/actividades/ruta-entre-cumbres-y-horizontes-%c2%b7-aracena-9-de-enero/",
+   "fuente": "Enclave Deportivo",
+   "fuente_url": "https://enclavedeportivo.com/actividades/ruta-entre-cumbres-y-horizontes-%c2%b7-aracena-9-de-enero/",
+   "verificado": "2027-01-01",
+   "etiquetas": [
+    "grupo",
+    "rutas",
+    "deporte"
+   ]
+  },
+  {
+   "id": "sg-b78c3c8fa109",
+   "grupo": "g-enclave",
+   "titulo": "Desafío Techo de Huelva",
+   "inicio": "2027-01-16T09:30",
+   "fin": null,
+   "todo_el_dia": false,
+   "lugar": "",
+   "municipio": "Arroyomolinos de León",
+   "lat": 38.02357,
+   "lon": -6.42249,
+   "km_casa": 35.6,
+   "descripcion": "16 km, 600 m de desnivel, dificultad media-alta",
+   "precio": "12 €",
+   "cierre": "2027-01-15",
+   "url": "https://enclavedeportivo.com/actividades/desafio-techo-de-huelva-16-de-enero/",
+   "fuente": "Enclave Deportivo",
+   "fuente_url": "https://enclavedeportivo.com/actividades/desafio-techo-de-huelva-16-de-enero/",
+   "verificado": "2027-01-01",
+   "etiquetas": [
+    "grupo",
+    "rutas",
+    "deporte"
+   ]
+  },
+  {
+   "id": "sg-c36432d95c71",
+   "grupo": "g-senderismo-sevilla",
+   "titulo": "Reto Sierra Aracena de Alajar a Fuenteheridos",
+   "inicio": "2027-01-17",
+   "fin": null,
+   "todo_el_dia": false,
+   "lugar": "",
+   "municipio": "Alájar",
+   "lat": 37.87461,
+   "lon": -6.66506,
+   "km_casa": 12.0,
+   "descripcion": "24 km, 800 m de desnivel",
+   "precio": "36 € con transporte y 26 € socios",
+   "cierre": null,
+   "url": "https://senderismosevilla.net/reto-aracena-etapa-2-alajar-fuenteheridos",
+   "fuente": "Senderismo Sevilla",
+   "fuente_url": "https://senderismosevilla.net/reto-aracena-etapa-2-alajar-fuenteheridos",
+   "verificado": "2027-01-01",
+   "etiquetas": [
+    "grupo",
+    "rutas",
+    "deporte"
+   ]
+  }
+ ]
+}
